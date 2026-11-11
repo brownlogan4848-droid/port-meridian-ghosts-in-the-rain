@@ -22,7 +22,7 @@
     "stress": 0,
     "strain": 0,
     "inventory": [],
-    "character_creation_step": "6: Decisions 45–48 confirmed in one batch: ST Close Duster-Line Wall Glide + Turnstile Leg Reap; ST Ranged Two-Silhouette Sweep + Split-Frame Shot-to-Throw; next D49 starting equipment selection",
+    "character_creation_step": "6: D45-D48 technique slots confirmed; post-D48 rules correction: full technique plus automatic half-normal-damage GHOST contact; Split-Frame shot and immediate resisted TN14 Grounded throw same action. D49 equipment selection next.",
     "recorded_age": 27,
     "physique": "lean and wiry",
     "height": "5'11\"",
@@ -186,7 +186,7 @@
         "tier": "EX",
         "implant_slots": 2,
         "minimum_required_slots": 2,
-        "active_mechanical_effect": null,
+        "active_mechanical_effect": "one automatic half-normal-raw-damage additional contact/shot on a successful matching-pair 3d6 Attack, alongside full equipped technique, in same Attack action; +1 Strain and one actual extra round if ranged",
         "resource_cost": "1 Strain per executed qualifying Reflex Twin-Strike; no activation action",
         "maintenance_effect": null,
         "acquisition": "pre-existing historically granted implant, already installed; legal title unverifiable; actual grantor unknown",
@@ -215,18 +215,18 @@
           "two actions and one reaction only",
           "-2 second Attack penalty remains",
           "no simultaneous two-mode stacking",
-          "no free attacks, movement, reloads or extra techniques",
+          "one automatic additional half-normal-damage GHOST contact, but no bonus Attack action, new equipped technique, free reload or ammo",
           "no free auto-aim, armor penetration, guaranteed grapples or remote hacking",
           "still subject to trained skills, technique slots, ammo, Strain, range, and situational modifier caps"
         ],
         "signature_ability": {
           "name": "GHOST Reflex Twin-Strike",
-          "trigger": "At least two of the natural 3d6 attack dice show the same face and the initial attack hits; triples qualify; applies on any qualifying hitting attack subject to later Strain/activation limits",
-          "hit_pattern": "one action, one roll, primary normal hit plus a reduced automatic reflex contact",
+          "trigger": "Original legal natural 3d6 Attack with at least two matching dice (triples qualify) AND a hit versus TN/Defense, including a declared equipped technique; operational implant + physically legal follow-up",
+          "hit_pattern": "FULL declared technique on-hit effect AND automatic additional half-normal-raw-damage GHOST hit on same already-hit target in same Attack action, no second attacker roll/action",
           "primary_damage": "normal weapon/attack damage and usual armor",
-          "secondary_damage_rule": "max(1, min(2, floor(original_weapon_base_damage / 2))) raw base damage before applying target's Protection separately; only penetrating damage deals minimum 1 as ordinary rules permit",
-          "secondary_targets": "same target automatically follows from successful initial hit if physical contact is possible; alternatively one other legal visible reachable target, same attack total must reach its own Defense",
-          "gun_fu_ammo": "second projectile consumes one additional round from same held firearm",
+          "secondary_damage_rule": "max(1, floor(normal_attack_raw_damage_before_armor / 2)), ignoring technique tradeoff and critical/technique-only bonuses, with separate Protection; former raw-2 ceiling removed",
+          "secondary_targets": "same already-hit target automatically hit without second roll/Defense check; alternately one different legal target if same original attack total reaches its Defense; never third distinct target",
+          "gun_fu_ammo": "primary technique real rounds PLUS one real extra cartridge for GHOST contact; ordinary pistol + GHOST = 2, Two-Silhouette Sweep + GHOST = 3",
           "no_second_attack_roll": true,
           "no_extra_action_or_reaction": true,
           "no_second_attack_penalty_waiver": true,
@@ -243,7 +243,13 @@
           "strain_cap": 6,
           "penalty_at_strain_4_or_5": "-2 to implant-based checks under core 3d6 rules",
           "shutdown_at_strain_6": "active power stops upon reaching Strain 6, after the triggering action resolves; restore via core cooling/maintenance procedure",
-          "strain_charge_timing": "after one physically legal and executed reflex follow-up, even if second target is not hit or armor negates damage; no Strain if original Attack misses or follow-up cannot execute"
+          "strain_charge_timing": "once after an executed additional physical contact, even if armor fully negates damage or a redirected target misses; no contact no Strain; at 6 shutdown after triggering action",
+          "co_resolves_with_one_equipped_technique": true,
+          "technique_effect_preserved_on_matching_hit": true,
+          "guaranteed_same_target_extra_contact": true,
+          "followup_ratio": 0.5,
+          "followup_rounding": "floor, minimum raw damage 1",
+          "old_raw_damage_cap_superseded": 2
         },
         "maintenance_contact": {
           "access_via": "Johns",
@@ -433,7 +439,7 @@
       "equipped_close": 2,
       "equipped_ranged": 2,
       "next_decision": 49,
-      "compatibility": "GHOST Twin-Strike automatic matched-pair priority over incompatible attack technique riders; 2 actions+1 reaction unchanged"
+      "compatibility": "ONE equipped technique's full effect plus automatic EX GHOST extra half-normal-raw-damage contact when original 3d6 hit contains matching dice; same Attack action, no second attacker roll; Split-Frame immediate TN14 resisted throw"
     },
     "combat_techniques_detail": {
       "quality": "Standard",
@@ -452,7 +458,7 @@
           "cost": "-1 damage on hit",
           "counterplay": "Attack may miss; pre-roll defender reaction; cover and path must physically exist",
           "tier": "ST",
-          "g_host_compatibility": "automatic GHOST Twin-Strike replaces this technique's attack-linked special effect when a legal matching-pair primary Attack hits"
+          "g_host_compatibility": "Full on-hit technique effect AND one automatic half-normal-raw-damage GHOST contact on successful natural matched-pair Attack; same target automatically hit; separate Protection, +1 Strain and an extra real firearm round if applicable; never new Attack action"
         },
         {
           "id": "GF-C10",
@@ -467,7 +473,7 @@
           "cost": "forfeit hit damage",
           "counterplay": "Attack may miss; pre-roll defender reaction; target still fights/crawls; can stand with Move action",
           "tier": "ST",
-          "g_host_compatibility": "automatic GHOST Twin-Strike replaces this technique's attack-linked special effect when a legal matching-pair primary Attack hits"
+          "g_host_compatibility": "Full on-hit technique effect AND one automatic half-normal-raw-damage GHOST contact on successful natural matched-pair Attack; same target automatically hit; separate Protection, +1 Strain and an extra real firearm round if applicable; never new Attack action"
         }
       ],
       "ranged": [
@@ -481,10 +487,10 @@
           "requires": "held loaded firearm; two visible legal targets within 3 m of one another; 2 rounds available",
           "effect": "One 3d6 roll at -2 vs both Defenses; two bullets spent; -1 weapon damage per hit, separate Protection.",
           "action": "1 Attack action; no more than two targets",
-          "cost": "2 rounds; -2 Attack accuracy; -1 damage per hit",
+          "cost": "two actual primary rounds, -2 shared Attack accuracy and -1 damage per primary hit; on qualified GHOST follow-up another real cartridge (3 rounds total) and +1 Strain",
           "counterplay": "Independent Defense/cover/armor per target; reaction window for each defender; ammo and line of sight",
           "tier": "ST",
-          "g_host_compatibility": "automatic GHOST Twin-Strike replaces this technique's attack-linked special effect when a legal matching-pair primary Attack hits"
+          "g_host_compatibility": "Full on-hit technique effect AND one automatic half-normal-raw-damage GHOST contact on successful natural matched-pair Attack; same target automatically hit; separate Protection, +1 Strain and an extra real firearm round if applicable; never new Attack action"
         },
         {
           "id": "GF-R11",
@@ -493,13 +499,28 @@
           "decision": 48,
           "skill": "Sidearms + Brawling",
           "required_rank": 3,
-          "requires": "Sidearms 3, Brawling 2; held loaded pistol; target within 0–2 m",
-          "effect": "On hit, -1 pistol damage; +1 on the next legal Brawling Attack against that same target this turn.",
-          "action": "1 Attack action; subsequent melee attack costs another Attack action",
-          "cost": "1 cartridge; -1 pistol damage on hit; subsequent Attack takes normal -2 second-Attack penalty if applicable",
-          "counterplay": "Attack may miss; target must remain reachable; normal reaction, armor, independent next Attack and end-of-turn expiration",
+          "requires": "Sidearms 3, Brawling 2, loaded held pistol, free controlling hand, reachable target 0–2 m, real clear landing",
+          "effect": "On pistol hit at 0–2 m, -1 pistol damage AND immediate SAME-Attack-action thrown takedown attempt. Target chooses 3d6+Might+Brawling or 3d6+Agility+Evasion versus TN14. Fail -> violently Grounded in existing clear floor at/in position or up to 1 m away; pass -> remains standing. No second Logan Attack roll or action, no extra throw HP damage.",
+          "action": "one Attack action and one original attacker 3d6 hit; target makes one independent TN14 physical resistance check after hit",
+          "cost": "one primary cartridge; -1 pistol raw damage on hit; additional actual cartridge and +1 Strain if GHOST half-damage contact fires",
+          "counterplay": "pre-roll attack reaction; after successful shot defender resists Grounded against TN14 with Might+Brawling or Agility+Evasion; physically impossible throw declared before roll",
           "tier": "ST",
-          "g_host_compatibility": "automatic GHOST Twin-Strike replaces this technique's attack-linked special effect when a legal matching-pair primary Attack hits"
+          "g_host_compatibility": "Full on-hit technique effect AND one automatic half-normal-raw-damage GHOST contact on successful natural matched-pair Attack; same target automatically hit; separate Protection, +1 Strain and an extra real firearm round if applicable; never new Attack action",
+          "throw_resistance": {
+            "TN": 14,
+            "defender_roll_options": [
+              "3d6+Might+Brawling",
+              "3d6+Agility+Evasion"
+            ],
+            "defender_chooses": true,
+            "failed_result": "Grounded in physically clear space at or within 1m",
+            "successful_result": "remains upright",
+            "uses_original_attacker_dice_for_initial_hit": true,
+            "second_attacker_roll": false,
+            "extra_attack_action": false,
+            "extra_throw_damage": 0,
+            "resistance_spends_reaction": false
+          }
         }
       ],
       "one_technique_per_attack": true,
@@ -511,7 +532,32 @@
       "g_host_strain_per_executed_followup": 1,
       "gear_purchases_from_technique_selection": 0
     },
-    "combat_techniques_finalized": true
+    "combat_techniques_finalized": true,
+    "combat_rules_revision_after_decision_48": {
+      "status": "player-confirmed rules correction, not an additional technique choice",
+      "ghost_same_target_automatic_half_normal_damage": true,
+      "ghost_full_technique_effect_preserved": true,
+      "ghost_followup_raw_damage_rule": "max(1, floor(normal_attack_raw_damage_before_armor / 2)), ignoring technique tradeoff and critical/technique-only bonuses, with separate Protection; former raw-2 ceiling removed",
+      "ghost_strain_per_executed_contact": 1,
+      "split_frame_shot_and_throw_same_action": true,
+      "split_frame_throw_resistance": {
+        "TN": 14,
+        "defender_roll_options": [
+          "3d6+Might+Brawling",
+          "3d6+Agility+Evasion"
+        ],
+        "defender_chooses": true,
+        "failed_result": "Grounded in physically clear space at or within 1m",
+        "successful_result": "remains upright",
+        "uses_original_attacker_dice_for_initial_hit": true,
+        "second_attacker_roll": false,
+        "extra_attack_action": false,
+        "extra_throw_damage": 0,
+        "resistance_spends_reaction": false
+      },
+      "next_decision": 49,
+      "reference": "01_RULES/GUN_FU_AND_CLOSE_QUARTERS_TECHNIQUES.md"
+    }
   },
   "story_axes": {
     "concordance_mandate": 1,
