@@ -16,7 +16,7 @@
     "stress": 0,
     "strain": 0,
     "inventory": [],
-    "character_creation_step": "1: decisions confirmed through Decision 23 (home district Halo Stack); next Decision 24 residence type",
+    "character_creation_step": "1: decisions confirmed through Decision 24 (Detective's Loft in Halo Stack); next Decision 25 professional license/operating status",
     "recorded_age": 27,
     "physique": "lean and wiry",
     "height": "5'11\"",
@@ -66,7 +66,11 @@
       "current_belief": "He presently interprets dangerous synthetic incidents as glitches/errors; not an objective diagnosis or fixed moral conclusion"
     },
     "home_district": "Halo Stack",
-    "character_creation_last_confirmed_decision": 23
+    "character_creation_last_confirmed_decision": 24,
+    "residence_type": "Detective's Loft",
+    "residence_description": "Private home and investigation workspace in Halo Stack; exact building, financing, facilities and security not yet determined",
+    "residence_building_id": null,
+    "residence_functional_upgrades": []
   },
   "story_axes": {
     "concordance_mandate": 1,
@@ -76,78 +80,6 @@
     "retaliation_spiral": 1
   },
   "case_status": {
-    "01": {
-      "status": "unknown",
-      "pressure": 0,
-      "known_leads": [],
-      "verified_evidence": [],
-      "witnesses": [],
-      "choices": []
-    },
-    "02": {
-      "status": "unknown",
-      "pressure": 0,
-      "known_leads": [],
-      "verified_evidence": [],
-      "witnesses": [],
-      "choices": []
-    },
-    "03": {
-      "status": "unknown",
-      "pressure": 0,
-      "known_leads": [],
-      "verified_evidence": [],
-      "witnesses": [],
-      "choices": []
-    },
-    "04": {
-      "status": "unknown",
-      "pressure": 0,
-      "known_leads": [],
-      "verified_evidence": [],
-      "witnesses": [],
-      "choices": []
-    },
-    "05": {
-      "status": "unknown",
-      "pressure": 0,
-      "known_leads": [],
-      "verified_evidence": [],
-      "witnesses": [],
-      "choices": []
-    },
-    "06": {
-      "status": "unknown",
-      "pressure": 0,
-      "known_leads": [],
-      "verified_evidence": [],
-      "witnesses": [],
-      "choices": []
-    },
-    "07": {
-      "status": "unknown",
-      "pressure": 0,
-      "known_leads": [],
-      "verified_evidence": [],
-      "witnesses": [],
-      "choices": []
-    },
-    "08": {
-      "status": "unknown",
-      "pressure": 0,
-      "known_leads": [],
-      "verified_evidence": [],
-      "witnesses": [],
-      "choices": []
-    },
-    "09": {
-      "status": "unknown",
-      "pressure": 0,
-      "known_leads": [],
-      "verified_evidence": [],
-      "witnesses": [],
-      "choices": []
-    },
     "10": {
       "status": "unknown",
       "pressure": 0,
@@ -469,6 +401,78 @@
       "choices": []
     },
     "50": {
+      "status": "unknown",
+      "pressure": 0,
+      "known_leads": [],
+      "verified_evidence": [],
+      "witnesses": [],
+      "choices": []
+    },
+    "01": {
+      "status": "unknown",
+      "pressure": 0,
+      "known_leads": [],
+      "verified_evidence": [],
+      "witnesses": [],
+      "choices": []
+    },
+    "02": {
+      "status": "unknown",
+      "pressure": 0,
+      "known_leads": [],
+      "verified_evidence": [],
+      "witnesses": [],
+      "choices": []
+    },
+    "03": {
+      "status": "unknown",
+      "pressure": 0,
+      "known_leads": [],
+      "verified_evidence": [],
+      "witnesses": [],
+      "choices": []
+    },
+    "04": {
+      "status": "unknown",
+      "pressure": 0,
+      "known_leads": [],
+      "verified_evidence": [],
+      "witnesses": [],
+      "choices": []
+    },
+    "05": {
+      "status": "unknown",
+      "pressure": 0,
+      "known_leads": [],
+      "verified_evidence": [],
+      "witnesses": [],
+      "choices": []
+    },
+    "06": {
+      "status": "unknown",
+      "pressure": 0,
+      "known_leads": [],
+      "verified_evidence": [],
+      "witnesses": [],
+      "choices": []
+    },
+    "07": {
+      "status": "unknown",
+      "pressure": 0,
+      "known_leads": [],
+      "verified_evidence": [],
+      "witnesses": [],
+      "choices": []
+    },
+    "08": {
+      "status": "unknown",
+      "pressure": 0,
+      "known_leads": [],
+      "verified_evidence": [],
+      "witnesses": [],
+      "choices": []
+    },
+    "09": {
       "status": "unknown",
       "pressure": 0,
       "known_leads": [],
