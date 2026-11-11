@@ -171,7 +171,7 @@
         "status": "owned, available"
       }
     ],
-    "character_creation_step": "Stage 9: D64 Option C confirmed. NOCTURNE-15 is an unregistered privately built firearm with no government-issued serial; ordinary forensic traceability and possible legal complications. D63 independent carry authorization stays valid but is not a registration exemption. Next D65: Halo Stack Detective's Loft building/address specifics; no session.",
+    "character_creation_step": "Stage 9: D65 Option C saved: Detective's Loft at Slateglass Annex, Upper Halo Stack near Trellis Tower; descriptive location only. D66 occupancy/tenure and financial obligations next. No campaign session.",
     "recorded_age": 27,
     "physique": "lean and wiry",
     "height": "5'11\"",
@@ -235,10 +235,10 @@
       "current_belief": "He presently interprets dangerous synthetic incidents as glitches/errors; not an objective diagnosis or fixed moral conclusion"
     },
     "home_district": "Halo Stack",
-    "character_creation_last_confirmed_decision": 64,
+    "character_creation_last_confirmed_decision": 65,
     "residence_type": "Detective's Loft",
-    "residence_description": "Private home and investigation workspace in Halo Stack; exact building, financing, facilities and security not yet determined",
-    "residence_building_id": null,
+    "residence_description": "Private Detective's Loft and investigation workspace in the independent Slateglass Annex residential stack in Upper Halo Stack near Trellis Tower. Sleek corporate architecture, panoramic high-rise city views and enclosed pedestrian connections nearby are descriptive only; no functional upgrades or legal access privileges.",
+    "residence_building_id": "SLATEGLASS-ANNEX-UPPER-HALO-STACK",
     "residence_functional_upgrades": [],
     "professional_license": {
       "type": "Specialist Hunter",
@@ -1044,7 +1044,7 @@
       "escaped Replicant knowledge"
     ],
     "case_board_status": "PENDING_STAGE_9_SIGNING",
-    "case_board_next_step": "Decision 65: select fictional Halo Stack Detective's Loft location/building/address, leaving unknown tenancy/security/financial upgrades unresolved until chosen.",
+    "case_board_next_step": "Decision 66: select legal occupancy/tenure and any ordinary rent/financing status for Logan's Slateglass Annex Detective's Loft; no unpaid debt, grant, equipment or monthly cost assumed until choice.",
     "g_host_return_hook": {
       "status": "LOCKED_FUTURE_ATTEMPT_NOT_TRIGGERED",
       "actor": "unidentified entity or organization that actually ran Logan's GHOST training",
@@ -1105,6 +1105,29 @@
       "starting_fees_assessed": 0,
       "other_status_changes": false,
       "source": "Player-confirmed Decision 64 Option C"
+    },
+    "residence_building_name": "Slateglass Annex",
+    "residence_area": "Upper Halo Stack",
+    "residence_location_near": "Trellis Tower (HS-02)",
+    "residence_address_descriptor": "Slateglass Annex, Upper Halo Stack, Port Meridian",
+    "residence_location_decision": {
+      "decision": 65,
+      "option": "C",
+      "building": "Slateglass Annex",
+      "district": "Halo Stack",
+      "area": "Upper Halo Stack",
+      "nearby_established_site": "Trellis Tower (HS-02)",
+      "building_kind": "independent residential stack",
+      "status": "LOCATION_SELECTED",
+      "specific_unit": null,
+      "street_number": null,
+      "tenure": "UNDECIDED_D66",
+      "rent": null,
+      "ownership": null,
+      "security_features": [],
+      "facility_upgrades": [],
+      "mechanical_bonus": false,
+      "credits_spent": 0
     }
   },
   "story_axes": {
