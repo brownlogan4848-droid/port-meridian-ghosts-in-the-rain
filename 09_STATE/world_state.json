@@ -6,7 +6,7 @@
     "origin": "UNDECIDED",
     "origin_card_sealed": false,
     "character_creation_complete": false,
-    "credits_before_purchases": 2000,
+    "credits_before_purchases": 1760,
     "combat_actions_per_turn": 2,
     "combat_reactions_per_round": 1,
     "close_techniques_equipped": [
@@ -56,16 +56,45 @@
           "extra_attack_accuracy": false
         },
         "budget_allocation_credits": 2500,
-        "magazines_owned": 0,
-        "magazine_inserted": false,
-        "rounds_loaded": 0,
+        "magazines_owned": 4,
+        "magazine_inserted": true,
+        "rounds_loaded": 15,
         "loose_ammunition": 0,
-        "ready_to_fire": false,
+        "ready_to_fire": true,
         "source": "04_EQUIPMENT/LOGAN_NOCTURNE_15_SIGNATURE_PISTOL.md",
-        "note": "one prebuilt owned EX weapon, no purchased magazines, cartridges, holster, armor or attachments"
+        "note": "One inserted loaded standard 15-round magazine, plus three separately tracked loaded spare magazines with 45 total rounds. No loose cartridges, holster, armor or paid attachments.",
+        "extra_magazines": 3,
+        "reserve_rounds_in_spare_magazines": 45,
+        "inserted_magazine_id": "N15-MAG-01",
+        "total_owned_ammo_rounds": 60,
+        "ammo_magazine_ids": [
+          "N15-MAG-01",
+          "N15-MAG-02",
+          "N15-MAG-03",
+          "N15-MAG-04"
+        ],
+        "ammunition_type": "standard pistol"
+      },
+      {
+        "id": "NOCTURNE-15-SPARE-MAGAZINES-D52",
+        "kind": "ammunition_supply",
+        "name": "3 spare loaded NOCTURNE-15 standard magazines",
+        "compatible_weapon_id": "LOGAN-NOCTURNE-15-UNIQUE",
+        "ammo_type": "standard pistol",
+        "magazines_count": 3,
+        "magazine_ids": [
+          "N15-MAG-02",
+          "N15-MAG-03",
+          "N15-MAG-04"
+        ],
+        "rounds_per_magazine": 15,
+        "total_rounds": 45,
+        "purchase_decision": 52,
+        "cost_allocation_credits": 180,
+        "note": "Fourth purchased magazine is inserted in NOCTURNE-15, not duplicated here. Exactly 60 rounds total: 15 inserted + 45 spare."
       }
     ],
-    "character_creation_step": "6: D51 EX NOCTURNE-15 in inventory under 2500-credit shared craftsmanship exception; 2000 remaining, EX Hand-Fitted Retention Index +1 once/scene disarm resistance, no magazines/ammo. Next D52 ammo/magazine purchase.",
+    "character_creation_step": "6: D52 4 loaded NOCTURNE-15 magazines bought (240 credits), 15 loaded in pistol, 3 spares with 45 rounds, 60 total, 1760 remaining; D53 armor selection next",
     "recorded_age": 27,
     "physique": "lean and wiry",
     "height": "5'11\"",
@@ -115,7 +144,7 @@
       "current_belief": "He presently interprets dangerous synthetic incidents as glitches/errors; not an objective diagnosis or fixed moral conclusion"
     },
     "home_district": "Halo Stack",
-    "character_creation_last_confirmed_decision": 51,
+    "character_creation_last_confirmed_decision": 52,
     "residence_type": "Detective's Loft",
     "residence_description": "Private home and investigation workspace in Halo Stack; exact building, financing, facilities and security not yet determined",
     "residence_building_id": null,
@@ -604,8 +633,8 @@
     "equipment_approach": "CUSTOM_GHOST_HUNTER",
     "equipment_approach_confirmed": true,
     "equipment_starting_budget": 4500,
-    "equipment_credits_spent": 2500,
-    "equipment_credits_remaining": 2000,
+    "equipment_credits_spent": 2740,
+    "equipment_credits_remaining": 1760,
     "equipment_purchase_history": [
       {
         "decision": 51,
@@ -624,6 +653,26 @@
         "includes_armor": false,
         "unpaid_debt_created": false,
         "professional_favors_created": false
+      },
+      {
+        "decision": 52,
+        "type": "loaded standard ammunition magazines",
+        "item_name": "4 NOCTURNE-15 loaded 15-round magazines",
+        "compatible_weapon_id": "LOGAN-NOCTURNE-15-UNIQUE",
+        "quantity": 4,
+        "unit_price_credits": 60,
+        "total_price_credits": 240,
+        "credits_before": 2000,
+        "credits_after": 1760,
+        "standard_rounds_per_magazine": 15,
+        "total_rounds_purchased": 60,
+        "inserted_magazine_count": 1,
+        "inserted_rounds": 15,
+        "spare_magazines_count": 3,
+        "spare_rounds": 45,
+        "loose_rounds": 0,
+        "source": "04_EQUIPMENT/WEAPONS_AND_MODS.md",
+        "explicit_user_approval": true
       }
     ],
     "primary_firearm_selected": {
@@ -658,8 +707,8 @@
       "benchmark_derivation": "EX multiplier 6 × Kestrel 9 ST 850 = 5100, before bespoke +1 accuracy valuation",
       "first_purchase_authorized": true,
       "starting_budget_exception_approved": true,
-      "ammunition_count": 0,
-      "extra_magazines": 0,
+      "ammunition_count": 60,
+      "extra_magazines": 3,
       "actual_equipment_credit_deduction": 2500,
       "reference": "04_EQUIPMENT/LOGAN_NOCTURNE_15_SIGNATURE_PISTOL.md",
       "signature_feature": {
@@ -676,17 +725,67 @@
       },
       "starting_resource_treatment": "Option B: Shared Craftsmanship Investment, one-off pre-campaign signature asset",
       "price_is_final_scope": "starting credit allocation only; not ordinary market or resale value",
-      "magazines_owned": 0,
-      "magazine_inserted": false,
-      "rounds_loaded": 0,
+      "magazines_owned": 4,
+      "magazine_inserted": true,
+      "rounds_loaded": 15,
       "loose_ammunition": 0,
       "attachments_installed": [],
-      "ready_to_fire": false,
+      "ready_to_fire": true,
       "resale_value_status": "no fixed liquid starting cash value; adjudicate any later sale in story",
-      "no_assumed_debt_or_favor": true
+      "no_assumed_debt_or_favor": true,
+      "loaded_magazines_count": 4,
+      "reserve_rounds_in_spare_magazines": 45,
+      "ammo_type": "standard pistol",
+      "ammo_magazines": [
+        {
+          "id": "N15-MAG-01",
+          "rounds": 15,
+          "capacity": 15,
+          "ammo_type": "standard pistol",
+          "location": "inserted in NOCTURNE-15",
+          "purchase_decision": 52
+        },
+        {
+          "id": "N15-MAG-02",
+          "rounds": 15,
+          "capacity": 15,
+          "ammo_type": "standard pistol",
+          "location": "carried loaded spare",
+          "purchase_decision": 52
+        },
+        {
+          "id": "N15-MAG-03",
+          "rounds": 15,
+          "capacity": 15,
+          "ammo_type": "standard pistol",
+          "location": "carried loaded spare",
+          "purchase_decision": 52
+        },
+        {
+          "id": "N15-MAG-04",
+          "rounds": 15,
+          "capacity": 15,
+          "ammo_type": "standard pistol",
+          "location": "carried loaded spare",
+          "purchase_decision": 52
+        }
+      ],
+      "current_ammo_distribution": {
+        "inserted_magazine_id": "N15-MAG-01",
+        "inserted_rounds": 15,
+        "spare_magazine_ids": [
+          "N15-MAG-02",
+          "N15-MAG-03",
+          "N15-MAG-04"
+        ],
+        "spare_rounds": 45,
+        "loose_rounds": 0,
+        "total_rounds": 60
+      },
+      "last_confirmed_ammo_decision": 52
     },
     "primary_firearm_purchased": true,
-    "equipment_selection_step": "Decision 52: choose and approve compatible standard ammunition magazine quantity; no automatic purchase",
+    "equipment_selection_step": "Decision 53: select and approve protective armor/tailoring; no purchase until player approval",
     "unique_signature_pistol_design_confirmed": true
   },
   "story_axes": {
