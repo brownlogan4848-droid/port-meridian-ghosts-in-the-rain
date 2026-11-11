@@ -1,6 +1,6 @@
 # Logan Brown — character creation ledger (player-facing)
 
-**Status:** Stage 1/9, identity and professional background in progress. **Next:** Decision 26, what Logan remembers about receiving his Specialist credential. **Session:** not started; no rolls, XP, purchases or encounters. This document is the authoritative readable record of **player-confirmed** character choices. Do not infer the organization behind GHOST, Logan's true biological origin, or the reason for his release.
+**Status:** Stage 1/9, identity and professional background in progress. **Next:** Decision 27, one meaningful real personal relationship from Logan's life outside GHOST. **Session:** not started; no rolls, XP, purchases or encounters. This document is the authoritative readable record of **player-confirmed** character choices. Do not infer the organization behind GHOST, Logan's true biological origin, or the reason for his release.
 
 ## Identity and appearance — confirmed
 
@@ -62,6 +62,11 @@ As he encountered more cases, he began noticing that so-called Replicant 'defect
 
 **Unanswered:** How and why Logan was granted S-RED, who approved or underwrote his file, and whether the designation has any connection to GHOST. Do not resolve any of these just because the license exists. Badge device/visual credential is part of legal identification, not a purchased combat or hacking upgrade.
 
+### Decision 26 — the badge was already his
+**Player-confirmed earliest memory:** Following the fragmented end of his GHOST memories, Logan found an **already-functioning, officially registered red Specialist badge** among his personal belongings. He has **no recollection of applying for, earning, receiving, or activating** the S-RED endorsement. Ordinary credential verification recognized the badge as legitimate. This is what Logan remembers, **not an explanation** of the badge's source, issuer, timing, purpose, sponsor or any possible link to GHOST.
+
+**Unresolved:** Who put it among his belongings, how it was issued/registered, why the credential has protected records, and whether any of this is connected to his time in GHOST. The player has not chosen a canonical answer, and none should be asserted absent actual discoveries.
+
 ## Creation decisions ledger
 
 | # | Decision | Confirmed choice |
@@ -85,10 +90,11 @@ As he encountered more cases, he began noticing that so-called Replicant 'defect
 | 23 | Home district | **Halo Stack**, the vertically stratified technology/research district |
 | 24 | Residence | **Detective's Loft** in Halo Stack; one private residence and investigation workspace; building, tenure, cost, office facilities, equipment and security unselected |
 | 25 | Professional license | **Registered Specialist Hunter (S-RED)**; rare high-risk 14-R endorsement, red illuminated SPECIALIST badge, protected routine identity data and limited priority hazard-scene authority; not unrestricted access or extra combat actions |
+| 26 | First memory of badge | Found a fully functional and registered Specialist badge among his belongings after GHOST memory fragmentation; cannot remember applying or receiving it |
 
 ## Pending, not assumed
-- **Next:** Decision 26, what Logan remembers about first receiving his Specialist badge and S-RED designation. Loft building, funding, detailed facilities and security still unselected.
-- Later identity/history: license origin/activation detail (Decision 26), a meaningful real relationship, a person negatively affected by his work, specialty contact and complication, and other relevant story choices.
+- **Next:** Decision 27, a meaningful real relationship in Logan's life outside GHOST; no relationship, loyalty or contact has been chosen yet. Loft building, funding, detailed facilities and security still unselected.
+- Later identity/history: a meaningful real relationship (Decision 27), a person negatively affected by his work, specialty contact and complication, and other relevant story choices. Badge issuance remains a genuine unresolved mystery.
 - Attributes: seven attributes start at 1, distribute +6, max 3 at creation; **nothing allocated**.
 - Skills: 22 ranks; **nothing allocated**. Investigation 2+, one firearm 1+, one Forensics/Streetwise/Bureaucracy 1+ by finalization.
 - Two Standard noncombat abilities; two equipped close-combat techniques; two equipped ranged techniques, all **unselected**.
