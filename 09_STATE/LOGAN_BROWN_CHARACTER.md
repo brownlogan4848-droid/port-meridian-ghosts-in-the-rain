@@ -1,6 +1,6 @@
 # Logan Brown — character creation ledger (player-facing)
 
-**Status:** Stage 3/9 trained skill allocation in progress. **Next:** Decision 41, continue purchasing ranks from the remaining 10 trained-skill points. **Session:** not started; no rolls, XP, purchases or encounters. This document is the authoritative readable record of **player-confirmed** character choices. Do not infer the organization behind GHOST, Logan's true biological origin, or the reason for his release.
+**Status:** Stage 3/9 trained skills complete, all 22 skill ranks assigned. **Next:** Decision 42, Stage 4/9 specialty contact selection. **Session:** not started; no rolls, XP, purchases or encounters. This document is the authoritative readable record of **player-confirmed** character choices. Do not infer the organization behind GHOST, Logan's true biological origin, or the reason for his release.
 
 ## Identity and appearance — confirmed
 
@@ -237,6 +237,32 @@ As he encountered more cases, he began noticing that so-called Replicant 'defect
 
 **Next:** Decision 41 selects further skill rank spending from the **10 remaining**. Skill ranks use the training pool; physical equipment purchases later use the separate **4,500-credit** gear budget. No credits are spent on these four training allocations.
 
+### Decision 41 — remaining seven skill purchases: all 22 training points spent
+**Player-confirmed batch:** The user selected exactly seven additional trained skills at these ranks, in one submission: **Evasion 3, Stealth 1, Intrusion 1, Vehicles 2, Streetwise 1, Empathy 1, Deception 1**. These cost **3+1+1+2+1+1+1=10** of the previously unspent 10 training ranks. The four previously confirmed Expert skills remain untouched.
+
+**Final trained-skill allocation (all other official skills rank 0/untrained):**
+
+| Skill | Rank | Training spent |
+|---|---:|---:|
+| Sidearms | 3 · Expert | 3 |
+| Brawling | 3 · Expert | 3 |
+| Investigation | 3 · Expert | 3 |
+| Forensics | 3 · Expert | 3 |
+| **Evasion** | **3 · Expert** | **3** |
+| Stealth | 1 · Practiced | 1 |
+| Intrusion | 1 · Practiced | 1 |
+| Vehicles | 2 · Professional | 2 |
+| Streetwise | 1 · Practiced | 1 |
+| Empathy | 1 · Practiced | 1 |
+| Deception | 1 · Practiced | 1 |
+| **Total** | **11 trained skills** | **22 / 22** |
+
+**Validation:** All ranks are between 0 and the character-creation limit of **3**; **0 training points remain**. Sidearms 3, Investigation 3, and Forensics 3 continue to satisfy all three licensed retriever training minimums. A trained rank does not confer a professional procedure without the normal rank-2 minimum and tools; in particular, **Intrusion 1** gives practiced intrusion skill but not unrestricted deep professional hacking.
+
+**Updated derived combat defenses:** With **Agility 3** and **Evasion 3**, Defense = `11+3+3=17` and Guard = `min(10,3+3+3)=9`. **HP remains 16** from Endurance 2. Neither this selection nor GHOST's Exquisite implant adds more actions, reactions, equipment, extra skill ranks, bonus damage or new powers.
+
+**Next:** With Stage 3 now completed, **Decision 42 begins Stage 4/9, choosing a specialty contact** under `03_PLAYER/CHARACTER_CREATION.md`. Logan already has Johns as an established genuine friend and GHOST-related complication; do not rewrite Johns or manufacture an additional weakness while choosing the contact.
+
 ## Creation decisions ledger
 
 | # | Decision | Confirmed choice |
@@ -274,13 +300,14 @@ As he encountered more cases, he began noticing that so-called Replicant 'defect
 | 37 | Primary attribute | **Agility 3** (raised from 1, spending 2 of 6 bonus attribute points); other six attributes remain 1 at that point; 4 bonus points unspent after D37 |
 | 38 | Secondary attribute | **Perception 3** (raised from 1, spending 2 more bonus attribute points); Agility 3 unchanged, five other attributes 1 at that point; 2 of 6 bonus points remained after D38 |
 | 39 | Final attribute allocation | **Might 2, Endurance 2** (+1 to each); Agility 3, Perception 3, Logic/Nerve/Presence 1 unchanged; 13-point total finalized, 6/6 bonus points spent, Health 16 |
-| 40 | Four Expert trained skill purchases | **Sidearms 3, Brawling 3, Investigation 3, Forensics 3**; 12/22 ranks spent, 10 remain; all three retriever requirements fulfilled |
+| 40 | Four Expert trained skill purchases | **Sidearms 3, Brawling 3, Investigation 3, Forensics 3**; 12/22 ranks spent at that point, all retriever requirements fulfilled |
+| 41 | Final seven skill purchases | **Evasion 3, Stealth 1, Intrusion 1, Vehicles 2, Streetwise 1, Empathy 1, Deception 1**; 10 ranks purchased, **22/22 spent; 0 remain**, Defense 17 and Guard 9 |
 
 ## Pending, not assumed
-- **Next:** Decision 41, purchase further trained skill ranks from the **10 remaining**. Sidearms, Brawling, Investigation and Forensics are each **Expert 3**, all other skills **0**. All three licensed-retriever skill requirements are now satisfied. GHOST remains EX with 2/4 slots, unverified legal title and no assumed purchase.
-- Later identity/history: remaining optional contact details and story choices only when relevant; Stage 3 trained skills are next. Legal title and GHOST origins are genuine unresolved mysteries. Johns remains a friend and arms dealer; the escaped Replicant is unresolved; badge issuance and implant origin remain unknown.
-- Attributes: **FINAL** Might 2, Agility 3, Endurance 2, Perception 3, Logic 1, Nerve 1, Presence 1. Total **13/13**, **6/6 bonus points spent**, Health **16**. Current Defense **14**, Guard **6** with Evasion 0, both recalculate if Evasion ranks are purchased.
-- Skills: **Sidearms 3, Brawling 3, Investigation 3, Forensics 3** confirmed (12/22 training ranks spent; **10 remain**). Remaining 19 trained skills are at rank 0; official creation maximum rank 3. All minimum licensed-retriever skill prerequisites fulfilled.
+- **Next:** Decision 42, Stage 4 specialty contact choice. **All 22/22 skill training ranks are spent**, with 11 trained skills confirmed. Johns and the Exquisite GHOST implant remain established; no new affiliation or origin has been decided.
+- Later identity/history: Stage 4 specialty contact next; John's established relationship and GHOST complications remain as previously recorded. Legal title and GHOST origins are genuine unresolved mysteries. Johns remains a friend and arms dealer; the escaped Replicant is unresolved; badge issuance and implant origin remain unknown.
+- Attributes: **FINAL** Might 2, Agility 3, Endurance 2, Perception 3, Logic 1, Nerve 1, Presence 1. Total **13/13**, **6/6 bonus points spent**, Health **16**. Current Defense **17**, Guard **9** with Evasion 3; Health **16**.
+- Skills **FINAL:** Sidearms 3, Brawling 3, Investigation 3, Forensics 3, **Evasion 3**, Stealth 1, Intrusion 1, Vehicles 2, Streetwise 1, Empathy 1, Deception 1. **22/22 training ranks spent; 0 remain**, all other 12 official skills rank 0; creation maximum rank 3. All licensed retriever prerequisites satisfied.
 - Two Standard noncombat abilities; two equipped close-combat techniques; two equipped ranged techniques, all **unselected**.
 - Equipment, armor, additional cyberware, and actual upgrades to wrist console, tactical coat or smart boots **unselected**; the installed EX GHOST palmar system and bounded Reflex Twin-Strike +1 Strain rule are established, with maintenance accessed through Johns and paid by negotiated credits/favors when agreed. **Unverified legal ownership** produces no initial purchase cost or debt. Starting credits **4,500**, unspent.
 - Origin choice still **UNDECIDED**. No sealed origin decision has been made.

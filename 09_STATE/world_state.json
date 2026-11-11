@@ -16,7 +16,7 @@
     "stress": 0,
     "strain": 0,
     "inventory": [],
-    "character_creation_step": "3: Decision 40 four Expert skills Sidearms/Brawling/Investigation/Forensics rank 3; 12 of 22 spent, 10 remaining; next Decision 41 skills",
+    "character_creation_step": "4: skills completed through Decision 41 (22/22 ranks; Evasion 3, Defense 17, Guard 9); next Decision 42 specialty contact",
     "recorded_age": 27,
     "physique": "lean and wiry",
     "height": "5'11\"",
@@ -66,7 +66,7 @@
       "current_belief": "He presently interprets dangerous synthetic incidents as glitches/errors; not an objective diagnosis or fixed moral conclusion"
     },
     "home_district": "Halo Stack",
-    "character_creation_last_confirmed_decision": 40,
+    "character_creation_last_confirmed_decision": 41,
     "residence_type": "Detective's Loft",
     "residence_description": "Private home and investigation workspace in Halo Stack; exact building, financing, facilities and security not yet determined",
     "residence_building_id": null,
@@ -276,7 +276,7 @@
     "implant_slots_total_safe": 4,
     "implant_slots_occupied": 2,
     "implant_slots_available": 2,
-    "character_creation_stage": 3,
+    "character_creation_stage": 4,
     "attributes": {
       "Might": 2,
       "Agility": 3,
@@ -290,18 +290,25 @@
     "attribute_bonus_points_spent": 6,
     "attributes_finalized": true,
     "health_max": 16,
-    "defense": 14,
-    "guard": 6,
+    "defense": 17,
+    "guard": 9,
     "trained_skills": {
       "Sidearms": 3,
       "Brawling": 3,
       "Investigation": 3,
-      "Forensics": 3
+      "Forensics": 3,
+      "Evasion": 3,
+      "Stealth": 1,
+      "Intrusion": 1,
+      "Vehicles": 2,
+      "Streetwise": 1,
+      "Empathy": 1,
+      "Deception": 1
     },
     "skill_ranks_total": 22,
-    "skill_ranks_spent": 12,
-    "skill_ranks_remaining": 10,
-    "skills_finalized": false
+    "skill_ranks_spent": 22,
+    "skill_ranks_remaining": 0,
+    "skills_finalized": true
   },
   "story_axes": {
     "concordance_mandate": 1,
