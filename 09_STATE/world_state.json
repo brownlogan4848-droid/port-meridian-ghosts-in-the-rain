@@ -16,7 +16,7 @@
     "stress": 0,
     "strain": 0,
     "inventory": [],
-    "character_creation_step": "1: decisions through Decision 29 (installed GHOST palmar cyberware); next Decision 30 choose primary implant function",
+    "character_creation_step": "1: decisions through Decision 30 (Ghost Adaptive Combat System primary function confirmed); next Decision 31 implant operating tier",
     "recorded_age": 27,
     "physique": "lean and wiry",
     "height": "5'11\"",
@@ -66,7 +66,7 @@
       "current_belief": "He presently interprets dangerous synthetic incidents as glitches/errors; not an objective diagnosis or fixed moral conclusion"
     },
     "home_district": "Halo Stack",
-    "character_creation_last_confirmed_decision": 29,
+    "character_creation_last_confirmed_decision": 30,
     "residence_type": "Detective's Loft",
     "residence_description": "Private home and investigation workspace in Halo Stack; exact building, financing, facilities and security not yet determined",
     "residence_building_id": null,
@@ -139,11 +139,11 @@
     ],
     "personal_complication": {
       "type": "GHOST palmar cyberware",
-      "summary": "Historically granted integrated bilateral implant embedded beneath both palms extending along fingers; blends with normal hands",
+      "summary": "Historically granted integrated bilateral GHOST implant beneath palms and fingers; now identified as Ghost Adaptive Combat System for bounded firearm and close-combat feedback",
       "physical_presence": "installed",
       "open_questions": [
         "grantor, manufacturer, precise installation history",
-        "mechanical capabilities and activation status",
+        "quality tier, exact bounded mechanical benefit and activation costs",
         "maintenance/repair/firmware restrictions",
         "legal/forensic signature",
         "possible connection to GHOST program"
@@ -154,11 +154,11 @@
     "installed_cyberware": [
       {
         "id": "GHOST-PALMAR-D29",
-        "name": "GHOST Palmar Implant",
-        "status": "physically installed; function not yet selected",
+        "name": "GHOST Palmar Implant — Ghost Adaptive Combat System",
+        "status": "physically installed; primary function selected; numeric effects pending tier and balance",
         "position": "subdermal bilateral palms and fingers",
         "appearance": "seamlessly blends with natural-looking hands",
-        "category": "custom; see Decision 30",
+        "category": "integrated gun-fu and close-quarter tactile combat feedback",
         "tier": null,
         "implant_slots": null,
         "minimum_required_slots": 1,
@@ -168,7 +168,33 @@
         "acquisition": "historically granted; grantor unknown",
         "starting_credits_spent": 0,
         "budget_reconciliation_pending": true,
-        "reference": "04_EQUIPMENT/CYBERWARE_AND_GEAR.md"
+        "reference": "04_EQUIPMENT/CYBERWARE_AND_GEAR.md",
+        "primary_function": "Ghost Adaptive Combat System",
+        "operating_modes": [
+          {
+            "name": "gun-fu",
+            "scope": "held firearm grip alignment, trigger control, recoil-response feedback, and weapon transitions",
+            "range": "held weapon only",
+            "numeric_effect": null
+          },
+          {
+            "name": "close combat",
+            "scope": "touch-range weapon retention, grappling pressure, disarms and precise hand control",
+            "range": "physical hand contact",
+            "numeric_effect": null
+          }
+        ],
+        "one_mode_per_use": true,
+        "current_quality_tier": null,
+        "usage_frequency": null,
+        "universal_limits": [
+          "two actions and one reaction only",
+          "-2 second Attack penalty remains",
+          "no simultaneous two-mode stacking",
+          "no free attacks, movement, reloads or extra techniques",
+          "no free auto-aim, armor penetration, guaranteed grapples or remote hacking",
+          "still subject to trained skills, technique slots, ammo, Strain, range, and situational modifier caps"
+        ]
       }
     ]
   },
