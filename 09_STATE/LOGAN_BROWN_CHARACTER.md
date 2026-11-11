@@ -1,6 +1,6 @@
 # Logan Brown — character creation ledger (player-facing)
 
-**Status:** Stage 1/9, identity and professional background in progress. **Next:** Decision 32, choose the implant's first bounded usable tactical benefit. **Session:** not started; no rolls, XP, purchases or encounters. This document is the authoritative readable record of **player-confirmed** character choices. Do not infer the organization behind GHOST, Logan's true biological origin, or the reason for his release.
+**Status:** Stage 1/9, identity and professional background in progress. **Next:** Decision 33, decide the activation and Strain cost of the GHOST Reflex Twin-Strike. **Session:** not started; no rolls, XP, purchases or encounters. This document is the authoritative readable record of **player-confirmed** character choices. Do not infer the organization behind GHOST, Logan's true biological origin, or the reason for his release.
 
 ## Identity and appearance — confirmed
 
@@ -109,6 +109,21 @@ As he encountered more cases, he began noticing that so-called Replicant 'defect
 
 **Not yet selected:** A specific numeric bonus, signature usable technique/effect, activation timing, frequency, Strain charge, maintenance risks, credit valuation or budget offsets. Exquisite is a **quality classification**, not itself a combat buff. Until the upcoming decisions settle these, no gameplay effect is active. The original starting **4,500 credits** are still unspent; final equipment balance is pending. No extra actions/reactions, second-Attack penalty exception, universal hit/damage increase, forced drawback or hidden origin revelation is created by this selection.
 
+### Decision 32 — GHOST Reflex Twin-Strike: matching-pair cascade
+**Player-confirmed concept:** Logan's Exquisite Ghost Adaptive Combat System recognizes a matching pair on the **three natural attack dice** (e.g. 4,4,2; three of a kind also qualify). **If the attack hits**, his extraordinary trained reflexes automatically deliver a **second rapid impact**, inside the same flowing gun-fu or close-quarters maneuver. This happens on *any qualifying hitting Attack*, not as a once-per-combat activation. Logan may route the second impact onto the original target or, when two enemies are in legal reach/weapon range, **toggle it onto the other target**. The intended fiction is visibly unnatural, deadly precision. This is an original *implant-triggered combat rider*, not an additional Attack action or reaction.
+
+**Exact bounded attack resolution for the chosen signature:**
+1. Spend **one normal Attack action** using one declared eligible held firearm or close-combat hand technique. Roll exactly **one 3d6 Attack** with the ordinary attribute, trained skill, situational modifiers, target Defense, range/cover/weapon rules, and **-2 on the second Attack action that turn** as applicable. No substitute dice, reroll, guaranteed success or bonus to the attack roll.
+2. The trigger is at least **two matching face values** on the three *natural d6*, **plus a hit** on the primary target. It does not trigger on a miss and cannot make an impossible attack legal.
+3. The primary contact inflicts ordinary damage and applies the standard Defense, Protection and wound rules. **The reflex follow-up is a second physical impact resolved within that same Attack action, not a second full-strength Attack or reaction.** It has **no second attack roll**.
+4. **Single target:** The reflex impact connects automatically with the already-hit target if a second physical contact is possible. Apply a **reduced second damage packet** with base damage `max(1, min(2, floor(original_weapon_base_damage / 2)))`; target Protection applies separately, and only a physically penetrating strike deals minimum damage under the standard rules. This keeps the Exquisite edge to at most 2 additional raw damage and does not double full weapon damage.
+5. **Two targets:** Logan may instead redirect that reduced second impact to **one** other currently visible, reachable and legal target (within melee reach or held weapon's effective/max range, as normal). The **same original 3d6 attack total** must equal or exceed the second target's own Defense, including its cover and range conditions; if not, the follow-up misses them. Apply the same reduced second damage packet to that target's Protection. No third target.
+6. **Ammunition and equipment:** In gun-fu mode the second projectile consumes its own normal round; the weapon must have the remaining ammunition and be capable of firing it. In contact combat mode the second impact must be physically plausible with the same hands/held weapon. No simultaneous separate melee and firearm modes, free draw, free reload, movement, armor-bypass, or reach extension.
+7. **One attack-linked technique:** The GHOST Reflex Twin-Strike is the one special combat effect resolved on that Attack; it cannot be combined with another attack-modifying equipped technique on the same roll. It does **not** use one of the separate two Close/two Ranged *equipped technique slots*, because it is the single EX implant's unique signature rider, but it also cannot double any technique's benefits.
+8. Natural **18** still receives its normal critical option and natural **3** still causes a complication per core rules when applicable; three matching dice count as a pair but do not add a third impact. The standard two-actions/one-reaction limit, once-per-attack roll, armor and damage packet rules remain intact.
+
+**Not decided yet:** The automatic trigger's **Strain/activation overhead** (Decision 33), sustainable frequency under the 0–6 Strain track, later maintenance costs/risks, and how the historically granted Exquisite system is reconciled to starting resources. No charge or maintenance liability has been invented yet. Until activation accounting is settled, treat the ability as a **confirmed signature design pending full mechanical activation**, not a free perk usable before character finalization. Do not infer GHOST affiliation, handlers, manufacturer, implantation date, Logan's biology, or any hidden control from this signature.
+
 ## Creation decisions ledger
 
 | # | Decision | Confirmed choice |
@@ -138,14 +153,15 @@ As he encountered more cases, he began noticing that so-called Replicant 'defect
 | 29 | Personal complication / cyberware | **GHOST palmar implant**, granted in the past: seamlessly embedded under both palms and extending along fingers; actual function, drawback, tier and installed-system slots pending |
 | 30 | Primary implant function | **Ghost Adaptive Combat System**: integrated gun-fu weapon-handling and touch-range close-combat feedback, mutually exclusive benefits per use; usable numerical benefit pending |
 | 31 | Implant operating tier | **Exquisite (EX)**; one bilateral implant occupies **2 of 4** safe implant slots, leaving **2**; precise effects, costs and maintenance pending |
+| 32 | Signature combat ability | **GHOST Reflex Twin-Strike**: any natural 3d6 pair (including triples) on a hitting Attack triggers a second reduced impact on the same target or a second legal target using the same roll; all within one Attack action, no extra action/reaction; Strain pending |
 
 ## Pending, not assumed
-- **Next:** Decision 32, select the GHOST system's first bounded signature tactical benefit within Exquisite rules. The system already occupies 2/4 implant slots; activation, usage limits, Strain, maintenance, credit balance and other equipment remain pending.
-- Later identity/history: cyberware benefit, activation, service and resource balance details (starting Decision 32), any additional specialty contact and remaining choices. Johns remains a friend and arms dealer; the escaped Replicant is unresolved; badge issuance and implant origin remain unknown.
+- **Next:** Decision 33, choose how automatic GHOST Reflex Twin-Strike triggers are paid for with Strain/activation limits; maintenance, credit balance and other equipment remain pending. Exquisite system occupies 2/4 safe implant slots.
+- Later identity/history: cyberware activation/Strain (Decision 33), service and resource-balance details, any additional specialty contact and remaining choices. Johns remains a friend and arms dealer; the escaped Replicant is unresolved; badge issuance and implant origin remain unknown.
 - Attributes: seven attributes start at 1, distribute +6, max 3 at creation; **nothing allocated**.
 - Skills: 22 ranks; **nothing allocated**. Investigation 2+, one firearm 1+, one Forensics/Streetwise/Bureaucracy 1+ by finalization.
 - Two Standard noncombat abilities; two equipped close-combat techniques; two equipped ranged techniques, all **unselected**.
-- Equipment, armor, **finalized cyberware bonuses**, and actual upgrades to wrist console, tactical coat or smart boots **unselected**; the GHOST palmar system's dual combat-feedback purpose and Exquisite grade are chosen, but its usable mechanical effect remains pending. Starting credits **4,500**, unspent.
+- Equipment, armor, **finalized cyberware bonuses**, and actual upgrades to wrist console, tactical coat or smart boots **unselected**; the GHOST palmar system's dual combat-feedback purpose, Exquisite grade and matching-pair twin-strike signature are chosen, but activation/Strain and resource accounting remain pending. Starting credits **4,500**, unspent.
 - Origin choice still **UNDECIDED**. No sealed origin decision has been made.
 - No official character-completion approval and no opening scene.
 

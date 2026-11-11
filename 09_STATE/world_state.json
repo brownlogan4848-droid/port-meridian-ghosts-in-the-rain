@@ -16,7 +16,7 @@
     "stress": 0,
     "strain": 0,
     "inventory": [],
-    "character_creation_step": "1: choices confirmed through Decision 31 (EX GHOST system uses 2 of 4 implant slots); next Decision 32 first bounded combat benefit",
+    "character_creation_step": "1: decisions through Decision 32 (EX GHOST Reflex Twin-Strike chosen); next Decision 33 automatic trigger Strain/activation cost",
     "recorded_age": 27,
     "physique": "lean and wiry",
     "height": "5'11\"",
@@ -66,7 +66,7 @@
       "current_belief": "He presently interprets dangerous synthetic incidents as glitches/errors; not an objective diagnosis or fixed moral conclusion"
     },
     "home_district": "Halo Stack",
-    "character_creation_last_confirmed_decision": 31,
+    "character_creation_last_confirmed_decision": 32,
     "residence_type": "Detective's Loft",
     "residence_description": "Private home and investigation workspace in Halo Stack; exact building, financing, facilities and security not yet determined",
     "residence_building_id": null,
@@ -143,7 +143,7 @@
       "physical_presence": "installed",
       "open_questions": [
         "grantor, manufacturer, precise installation history",
-        "exact bounded mechanical benefit and activation costs (EX tier and two-slot requirement already confirmed)",
+        "automatic Reflex Twin-Strike Strain/activation accounting (signature mechanics chosen)",
         "maintenance/repair/firmware restrictions",
         "legal/forensic signature",
         "possible connection to GHOST program"
@@ -155,7 +155,7 @@
       {
         "id": "GHOST-PALMAR-D29",
         "name": "GHOST Palmar Implant — Ghost Adaptive Combat System",
-        "status": "installed; Exquisite operating grade confirmed; tactical effect not finalized",
+        "status": "installed EX system; Reflex Twin-Strike defined; activation/Strain cost pending",
         "position": "subdermal bilateral palms and fingers",
         "appearance": "seamlessly blends with natural-looking hands",
         "category": "integrated gun-fu and close-quarter tactile combat feedback",
@@ -186,7 +186,7 @@
         ],
         "one_mode_per_use": true,
         "current_quality_tier": "Exquisite",
-        "usage_frequency": null,
+        "usage_frequency": "automatic on each qualifying natural doubles-or-triples hit, limited by pending Strain rules",
         "universal_limits": [
           "two actions and one reaction only",
           "-2 second Attack penalty remains",
@@ -194,7 +194,29 @@
           "no free attacks, movement, reloads or extra techniques",
           "no free auto-aim, armor penetration, guaranteed grapples or remote hacking",
           "still subject to trained skills, technique slots, ammo, Strain, range, and situational modifier caps"
-        ]
+        ],
+        "signature_ability": {
+          "name": "GHOST Reflex Twin-Strike",
+          "trigger": "At least two of the natural 3d6 attack dice show the same face and the initial attack hits; triples qualify; applies on any qualifying hitting attack subject to later Strain/activation limits",
+          "hit_pattern": "one action, one roll, primary normal hit plus a reduced automatic reflex contact",
+          "primary_damage": "normal weapon/attack damage and usual armor",
+          "secondary_damage_rule": "max(1, min(2, floor(original_weapon_base_damage / 2))) raw base damage before applying target's Protection separately; only penetrating damage deals minimum 1 as ordinary rules permit",
+          "secondary_targets": "same target automatically follows from successful initial hit if physical contact is possible; alternatively one other legal visible reachable target, same attack total must reach its own Defense",
+          "gun_fu_ammo": "second projectile consumes one additional round from same held firearm",
+          "no_second_attack_roll": true,
+          "no_extra_action_or_reaction": true,
+          "no_second_attack_penalty_waiver": true,
+          "no_extra_target_beyond_two": true,
+          "no_dual_technique_stack": true,
+          "trigger_frequency": "every qualifying hit while functional and within pending Strain constraints; no separate once-per-combat limit adopted",
+          "natural_18_and_3": "normal critical success/complication rules apply; triple dice do not cause three contacts",
+          "strain_cost": null,
+          "activation_overhead": null,
+          "maintenance_cost": null,
+          "resource_balance": "pending",
+          "mechanically_enabled_for_play": false,
+          "reference": "04_EQUIPMENT/CYBERWARE_AND_GEAR.md"
+        }
       }
     ],
     "implant_slots_total_safe": 4,
