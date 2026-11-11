@@ -171,7 +171,7 @@
         "status": "owned, available"
       }
     ],
-    "character_creation_step": "Stage 9: D68 Option A confirmed, no known outstanding non-property personal debts or unpaid favors. D67 owned Slateglass Annex finances remain protected/unknown. D69 professional client contact and case-intake method next, no session begun.",
+    "character_creation_step": "Stage 9: D69 Option B saved. Primary professional inquiries reach Logan's existing wrist console privately; he retains case acceptance agency; assigned civic-forensic AI and S-RED limits remain intact. D70 emergency contact/crisis-notification preference next. No session begun.",
     "recorded_age": 27,
     "physique": "lean and wiry",
     "height": "5'11\"",
@@ -235,7 +235,7 @@
       "current_belief": "He presently interprets dangerous synthetic incidents as glitches/errors; not an objective diagnosis or fixed moral conclusion"
     },
     "home_district": "Halo Stack",
-    "character_creation_last_confirmed_decision": 68,
+    "character_creation_last_confirmed_decision": 69,
     "residence_type": "Detective's Loft",
     "residence_description": "Private Detective's Loft and investigation workspace in the independent Slateglass Annex residential stack in Upper Halo Stack near Trellis Tower. Sleek corporate architecture, panoramic high-rise city views and enclosed pedestrian connections nearby are descriptive only; no functional upgrades or legal access privileges.",
     "residence_building_id": "SLATEGLASS-ANNEX-UPPER-HALO-STACK",
@@ -1044,7 +1044,7 @@
       "escaped Replicant knowledge"
     ],
     "case_board_status": "PENDING_STAGE_9_SIGNING",
-    "case_board_next_step": "Decision 69: choose how prospective clients contact Logan and how professional case requests are received; preserve his assigned civic AI as an existing contact, no new device, authority or automated investigation perks.",
+    "case_board_next_step": "Decision 70: choose emergency contact / crisis-notification preference for Logan's professional records, without treating Johns, his assigned civic AI or any other person as automatically obligated to respond.",
     "g_host_return_hook": {
       "status": "LOCKED_FUTURE_ATTEMPT_NOT_TRIGGERED",
       "actor": "unidentified entity or organization that actually ran Logan's GHOST training",
@@ -1185,6 +1185,27 @@
       "automatic_enforcement": false,
       "automatic_heat": 0,
       "source": "Player-confirmed Decision 68 Option A"
+    },
+    "professional_client_intake": {
+      "decision": 69,
+      "choice": "B",
+      "status": "ESTABLISHED",
+      "primary_method": "PRIVATE_WRIST_CONSOLE_CHANNEL",
+      "device": "Logan's existing wrist console",
+      "client_inquiries_received_on_existing_device": true,
+      "client_choice_and_case_acceptance": "Logan personally reviews and chooses which client requests to accept, reject or ignore",
+      "public_residential_address_advertised": false,
+      "other_legitimate_contact_methods_prohibited": false,
+      "authorized_ai_contact": "CIVIC-FORENSIC-AI-D42",
+      "ai_role_unchanged": "Lawful civic evidence/records procedural help only, not automatically assigned new intake screening or autonomous case selection",
+      "automatic_client_screening": false,
+      "automatic_client_acquisition": false,
+      "new_comms_hardware": false,
+      "new_ai_privileges": false,
+      "no_free_investigation_bonuses": true,
+      "new_credit_charge": 0,
+      "active_cases_created": 0,
+      "source": "Player-confirmed Decision 69 Option B"
     }
   },
   "story_axes": {
