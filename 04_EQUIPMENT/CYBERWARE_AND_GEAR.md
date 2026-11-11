@@ -45,9 +45,16 @@ Cyberware changes available techniques or one check, never adds actions. Corpora
 
 **Service boundaries:** A competent technician can be approached for regular inspection, calibration, diagnostics and appropriately resourced repair attempts; extraordinary intervention needs sufficient tools, parts, downtime, consent, and possibly further evidence. There is **no guaranteed free repair, special cyberware upgrade, open-ended availability, automatic confidentiality, or technician knowledge of Logan's missing history**. Johns is the referral and coordination contact, not automatically the operator.
 
-**Unresolved financial terms:** Service price, frequency, contract/barter arrangement, parts and any inherited-implant starting-budget adjustment are **not selected**. Do not spend credits or create debts at this step. Ordinary *combat* Strain cooling through the already-defined Recover/cold-pack/safe-power-down rules remains available without having to visit this specialist, and the 4+ penalty/6 shutdown remain unchanged.
+**Decision 35 payment model selected:** Credits and Professional Favors. Each appointment is negotiated for quoted parts/labor and, when mutually accepted, occasional professional help; no fixed cost, debt, retainer or owed favor is established. Frequency, specific prices, parts and inherited-implant starting-budget adjustment remain **unselected**. Do not spend credits or create debts at this step. Ordinary *combat* Strain cooling through the already-defined Recover/cold-pack/safe-power-down rules remains available without having to visit this specialist, and the 4+ penalty/6 shutdown remain unchanged.
 
-**Next Decision 35:** How Logan pays for ongoing specialist maintenance. The **Exquisite** status, **2/4 occupied implant slots**, **1 Strain on each executed automatic matched-dice Reflex Twin-Strike**, and standard **two actions/one reaction** are immutable confirmed choices.
+**Decision 35 confirmed; Decision 36 next:** Determine inherited Exquisite implant's starting-resource treatment. The **Exquisite** status, **2/4 occupied implant slots**, **1 Strain on each executed automatic matched-dice Reflex Twin-Strike**, and standard **two actions/one reaction** remain confirmed choices.
+
+### Decision 35 — Mixed Credits and Professional Favors
+**Confirmed:** GHOST implant service is supplied by the specialist reached via Johns and compensated through a **case-by-case negotiated mix of credits for actual labor/parts and occasional professional or investigative favors**. This is a flexible compensation framework, not an obligation for Logan to take every proposed job or a promise of free repairs.
+
+**Service transaction protocol:** Quote costs, parts availability, diagnostic limitations and time; offer credits, a voluntary favor or an agreed mix. Accept or reject terms in-play. Only after mutual agreement should a specific owed favor, price, delivery deadline or legal exposure enter `09_STATE/world_state.json`. Johns may coordinate the introduction, but is not bound to provide free equipment, subsidize service, or command the technician. The technician retains independent agency and informed consent.
+
+**No charges incurred at Decision 35:** No price, debtor, credit reduction, upfront retainer, accepted favor or warranty is created. Logan still has **4,500 starting credits** before purchases, and core Strain Recover remains unchanged. The historical **Exquisite** implantation's initial resource/balance treatment is a separate choice in **Decision 36**; do not silently equate its market example prices to a debt.
 
 ## 24 cyberware versions
 

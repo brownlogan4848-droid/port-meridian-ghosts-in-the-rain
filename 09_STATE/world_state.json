@@ -16,7 +16,7 @@
     "stress": 0,
     "strain": 0,
     "inventory": [],
-    "character_creation_step": "1: decisions through Decision 34 (Johns-arranged specialist technician for EX GHOST); next Decision 35 payment terms",
+    "character_creation_step": "1: decisions through Decision 35 (GHOST maintenance credits + negotiated professional favors); next Decision 36 inherited Exquisite implant starting-resource treatment",
     "recorded_age": 27,
     "physique": "lean and wiry",
     "height": "5'11\"",
@@ -66,7 +66,7 @@
       "current_belief": "He presently interprets dangerous synthetic incidents as glitches/errors; not an objective diagnosis or fixed moral conclusion"
     },
     "home_district": "Halo Stack",
-    "character_creation_last_confirmed_decision": 34,
+    "character_creation_last_confirmed_decision": 35,
     "residence_type": "Detective's Loft",
     "residence_description": "Private home and investigation workspace in Halo Stack; exact building, financing, facilities and security not yet determined",
     "residence_building_id": null,
@@ -115,7 +115,8 @@
         "allegiance": "individual with own motives; no automatic favors, discounts or combat support",
         "knowledge_of_GHOST": "not established",
         "reference": "05_CHARACTERS/RECURRING_CAST.md",
-        "g_host_cyberware_maintenance_referral": "Connects Logan to an unnamed specialist cyberware technician whom Johns trusts; not assumed to personally service implants; fees, exact technical competence and availability unresolved"
+        "g_host_cyberware_maintenance_referral": "Connects Logan to an unnamed specialist cyberware technician whom Johns trusts; not assumed to personally service implants; fees, exact technical competence and availability unresolved",
+        "g_host_cyberware_payment_terms": "Johns refers Logan; actual technician quotes are negotiated using credits and occasional freely agreed investigative/professional favors; no debt or free servicing assumed"
       }
     ],
     "past_retrieval_encounters": [
@@ -144,7 +145,7 @@
       "physical_presence": "installed",
       "open_questions": [
         "grantor, manufacturer, precise installation history",
-        "maintenance payment terms and inherited starting-resource balance (Johns-arranged technician confirmed; Efficient Reflex +1 Strain)",
+        "inherited Exquisite starting-resource treatment pending; maintenance payment model credits + voluntary professional favors confirmed",
         "exact service scope, repair limits and proprietary firmware requirements (technician accessible via Johns)",
         "legal/forensic signature",
         "possible connection to GHOST program"
@@ -156,7 +157,7 @@
       {
         "id": "GHOST-PALMAR-D29",
         "name": "GHOST Palmar Implant — Ghost Adaptive Combat System",
-        "status": "Exquisite implanted twin-strike; maintenance access via Johns' specialist confirmed; fees and start balance pending",
+        "status": "EX implanted GHOST twin-strike; John-arranged specialist maintenance via credits and negotiated professional favors; inherited start balance pending",
         "position": "subdermal bilateral palms and fingers",
         "appearance": "seamlessly blends with natural-looking hands",
         "category": "integrated gun-fu and close-quarter tactile combat feedback",
@@ -214,7 +215,7 @@
           "strain_cost": 1,
           "activation_overhead": "none; automatic on qualifying hit while active",
           "maintenance_cost": null,
-          "resource_balance": "maintenance contact via Johns confirmed; costs and inherited Exquisite starting balance pending",
+          "resource_balance": "EX implant starting-resource treatment pending Decision 36; paid maintenance via negotiated credits and favors established without charges",
           "mechanically_enabled_for_play": false,
           "reference": "04_EQUIPMENT/CYBERWARE_AND_GEAR.md",
           "strain_cap": 6,
@@ -231,14 +232,28 @@
           "workshop_location": null,
           "frequency": null,
           "service_fees": null,
-          "payment_structure": null,
+          "payment_structure": "Credits and Professional Favors: negotiated mix of paid parts/labor and occasional mutually accepted professional assistance, per service",
           "component_source": "unselected",
           "hidden_knowledge_about_GHOST": "none confirmed",
           "guarantees": "none: no free service, discounts, upgrades, guaranteed spare parts or unrestricted repair",
           "references": [
             "05_CHARACTERS/RECURRING_CAST.md",
             "04_EQUIPMENT/CYBERWARE_AND_GEAR.md"
-          ]
+          ],
+          "payment_terms": {
+            "model": "mixed credits and voluntary professional favors",
+            "payments": "quoted and agreed per inspection, calibration or repair",
+            "parts_and_labor": "credits when negotiated",
+            "favors": "occasional professional/investigative assistance, only when specifically offered and accepted",
+            "recurring_retainers": "none confirmed",
+            "outstanding_credit_debt": "none established",
+            "outstanding_favors": [],
+            "starting_credits_spent": 0,
+            "actual_quotes": [],
+            "fixed_price": null,
+            "no_guaranteed_discounts_or_free_services": true,
+            "no_automatic_cases": true
+          }
         }
       }
     ],
@@ -695,7 +710,7 @@
       "current_location": null,
       "outstanding_favors": [],
       "known_hostilities": [],
-      "notes": "Weapon dealer, black-market seller. No initial specific inventory, discounts, debts, or criminal affiliations preselected. Confirmed D34: Johns arranges GHOST implant service access via a trusted specialist technician; price and technician identity pending."
+      "notes": "Weapon dealer, black-market seller. No initial specific inventory, discounts, debts, or criminal affiliations preselected. Confirmed D34: Johns arranges GHOST implant service access via a trusted specialist technician; price and technician identity pending. D35: technician service payment model is credits plus negotiated professional favors, without any current owed favor or costs."
     },
     {
       "id": "UNIDENTIFIED-ESCAPED-REPLICANT-D28",

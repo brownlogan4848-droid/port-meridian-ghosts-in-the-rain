@@ -1,6 +1,6 @@
 # Logan Brown — character creation ledger (player-facing)
 
-**Status:** Stage 1/9, identity and professional background in progress. **Next:** Decision 35, decide the service-payment arrangement for Logan's GHOST implant maintenance. **Session:** not started; no rolls, XP, purchases or encounters. This document is the authoritative readable record of **player-confirmed** character choices. Do not infer the organization behind GHOST, Logan's true biological origin, or the reason for his release.
+**Status:** Stage 1/9, identity and professional background in progress. **Next:** Decision 36, decide how Logan's inherited Exquisite implant is counted against starting resources. **Session:** not started; no rolls, XP, purchases or encounters. This document is the authoritative readable record of **player-confirmed** character choices. Do not infer the organization behind GHOST, Logan's true biological origin, or the reason for his release.
 
 ## Identity and appearance — confirmed
 
@@ -138,9 +138,18 @@ As he encountered more cases, he began noticing that so-called Replicant 'defect
 
 **Keeper implementation:** Logan can approach Johns to request a service appointment, routine inspection, safe calibration or diagnosis. The technician is a real, independent service NPC with their own availability, professional limits and agency; familiarity with ordinary cybernetics does **not** confer full knowledge of the GHOST system's original manufacturer, restricted design, unknown program, hidden functions or Logan's identity. Complex procedures may require proper parts, documented consent, additional investigation, equipment and reasonable downtime. Routine use of the core Recover/Strain-cooling rules remains unaffected, with **no added repair prerequisite** for normal 0–6 Strain management.
 
-**Still unselected:** Technician's name, age, background, workshop and physical location; service prices or retainer, payment methods, schedules, diagnostic results, confidentiality agreements, rare component access, warranty/support and whether anyone can perform complete proprietary repairs. John's friendship does **not** confer free service, discounts, unearned implant upgrades, guaranteed parts or automatic protection from legal scrutiny. If the technician discovers anything, it must emerge from playable examination and evidence.
+**Decision 35 sets the broad payment method:** negotiated credits for labor/parts combined with occasional professional favors. Still unselected: the technician's name, age, background, workshop and physical location; actual service prices, amounts or value of favors, schedules, diagnostic results, confidentiality agreements, rare component access, warranty/support and whether anyone can perform complete proprietary repairs. John's friendship does **not** confer free service, discounts, unearned implant upgrades, guaranteed parts or automatic protection from legal scrutiny. If the technician discovers anything, it must emerge from playable examination and evidence.
 
-**Decision 35 next:** Choose the economic arrangement for regular service without fabricating specific credit charges or silently deducting from Logan's **4,500 unspent starting credits**. Maintain the Exquisite tier, **2/4 occupied slots**, **1 Strain per executed automatic matching-dice Twin-Strike**, two actions and one reaction, original 3d6/damage rules, and all unresolved GHOST/badge/origin mysteries.
+**Decision 35 confirmed:** Credits and Professional Favors is the maintenance payment model; actual credit charges and favor terms are decided case by case, not deducted or owed by default. Decision 36 will settle the inherited Exquisite implant's treatment within starting resources. Maintain Exquisite tier, **2/4 occupied slots**, **1 Strain per executed automatic matching-dice Twin-Strike**, two actions and one reaction, and all unresolved GHOST/badge/origin mysteries.
+
+### Decision 35 — Credits and Professional Favors: negotiated maintenance
+**Player-confirmed:** Logan compensates Johns' trusted specialist technician through a **negotiated combination of credits and occasional professional favors**. He can pay for parts and labor in credits, while the technician may sometimes agree to receive relevant investigative or specialist assistance in place of some payment. The proportions and terms depend on the particular service; neither side is entitled to force a transaction, and not every repair automatically becomes a side mission.
+
+**Operational procedure:** For each proposed inspection, calibration, component replacement or repair, the technician states available parts, labor, time and terms; Logan may negotiate a credit quote, a mutually agreed professional favor, a combination, or decline. When a favor is agreed, record its specific objective, consent, deadline if any, consequences, and completion in the campaign state. The technician has agency and may refuse a barter offer. Johns can coordinate introductions but does **not** owe the payment and is not automatically the mechanic.
+
+**No invented obligation:** No specific price, advance retainer, recurring fixed fee, debt, accepted favor, equipment upgrade, private information access, or free service is being established by Decision 35. **Starting credits remain 4,500, unspent.** Routine combat Strain cooling continues under core Recover rules, unaffected by whether a paid appointment is scheduled.
+
+**Still unresolved:** The technician's identity and exact service capabilities, GHOST hardware provenance, and the economic handling of the already-implanted Exquisite system at character creation. **Decision 36 will establish the latter, one choice at a time.**
 
 ## Creation decisions ledger
 
@@ -174,14 +183,15 @@ As he encountered more cases, he began noticing that so-called Replicant 'defect
 | 32 | Signature combat ability | **GHOST Reflex Twin-Strike**: any natural 3d6 pair (including triples) on a hitting Attack triggers a second reduced impact on the same target or a second legal target using the same roll; all within one Attack action, no extra action/reaction |
 | 33 | Activation and Strain | **Efficient Reflex System**: automatic Twin-Strike without separate activation action, **+1 Strain per executed trigger**, normal 4+ penalty and 6 Strain shutdown, no additional actions/reactions |
 | 34 | Implant maintenance access | **Specialist cyberware technician arranged through Johns**, his trusted black-market dealer friend; technician identity, exact scope and prices still undecided |
+| 35 | Maintenance payment arrangement | **Credits and Professional Favors**, case-by-case negotiated paid parts/labor and occasional mutually accepted professional assistance; no rate, debt or outstanding favor presumed |
 
 ## Pending, not assumed
-- **Next:** Decision 35, choose how Logan pays for the technician's ongoing GHOST servicing. No rates, debts, parts or fees are assumed; inherited-system starting balance and other equipment choices remain pending. Exquisite system occupies 2/4 safe implant slots.
-- Later identity/history: maintenance service-payment terms (Decision 35), inherited Exquisite implant resource-balance details, any additional specialty contact and remaining choices. Johns remains a friend and arms dealer; the escaped Replicant is unresolved; badge issuance and implant origin remain unknown.
+- **Next:** Decision 36, choose how the historically granted Exquisite GHOST implant is treated in Logan's 4,500-credit starting resource balance. Service is paid through credits and negotiated favors; no price/debt/favor has been incurred. Exquisite system occupies 2/4 safe slots.
+- Later identity/history: inherited Exquisite implant resource-balance decision (Decision 36), any additional specialty contact and remaining choices. Johns remains a friend and arms dealer; the escaped Replicant is unresolved; badge issuance and implant origin remain unknown.
 - Attributes: seven attributes start at 1, distribute +6, max 3 at creation; **nothing allocated**.
 - Skills: 22 ranks; **nothing allocated**. Investigation 2+, one firearm 1+, one Forensics/Streetwise/Bureaucracy 1+ by finalization.
 - Two Standard noncombat abilities; two equipped close-combat techniques; two equipped ranged techniques, all **unselected**.
-- Equipment, armor, **finalized cyberware bonuses**, and actual upgrades to wrist console, tactical coat or smart boots **unselected**; the GHOST palmar system's dual combat-feedback purpose, Exquisite grade and matching-pair twin-strike signature are chosen, with Efficient Reflex +1 Strain per executed trigger; a service technician is arranged through Johns; service-payment terms and resource accounting remain pending. Starting credits **4,500**, unspent.
+- Equipment, armor, **finalized cyberware bonuses**, and actual upgrades to wrist console, tactical coat or smart boots **unselected**; the GHOST palmar system's dual combat-feedback purpose, Exquisite grade and matching-pair twin-strike signature are chosen, with Efficient Reflex +1 Strain per executed trigger; a service technician is arranged through Johns; payment by negotiated credits/favors is established, while any actual charges and inherited implant starting-resource accounting remain pending. Starting credits **4,500**, unspent.
 - Origin choice still **UNDECIDED**. No sealed origin decision has been made.
 - No official character-completion approval and no opening scene.
 
