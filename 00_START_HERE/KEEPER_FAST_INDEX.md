@@ -1,0 +1,37 @@
+# KEEPER FAST INDEX — open this at the beginning of EVERY session (v2)
+
+Port Meridian is **not** Vesper, Detroit, Night City or Los Angeles. Original setting, 2189, fictional North Atlantic estuary. 8 districts, 88 keyed places, 50 authored cases. Player: one male private detective specializing in missing/deviant synthetic retrievals, with fully autonomous additional PCs if joined. His identity, beliefs and speech are never written by the Keeper.
+
+## Minimum files per scene, optimized for quick context
+1. `09_STATE/CURRENT_CAMPAIGN_STATE.md` + `09_STATE/world_state.json` (**state, authoritative past choices**).
+2. `01_RULES/COMBAT.md` + `01_RULES/TACTICAL_EDGE_CASES.md` (**2 actions and 1 reaction**); `01_RULES/CORE_3D6.md` for checks and resources.
+3. `02_WORLD/locations.json` **one relevant site object** + `02_WORLD/districts/<district>.md` for street detail. `02_WORLD/LIVING_CITY_OPERATIONS.md` for culture/government; `02_WORLD/EMERGENT_PERSONHOOD.md` when playing synthetic subjectivity.
+4. `07_CASES/case_index.json` **only the relevant ID**, then `07_CASES/keeper/CASE_XX_*.md` only when the case is actually active. Use `07_CASES/CASE_BOARD_PLAYER.md` for public hooks. Case dossier now contains a **v2 deep play layer** including a battle clock.
+5. `05_CHARACTERS/ADVERSARIES.md`, `01_RULES/QUALITY_TIERS_AND_TECHNIQUES.md` when combat is imminent; `08_KEEPER/SCENE_PACK_01_HARBOR_NINE.md` for Case 01 first armed clash.
+6. `06_FACTIONS/FACTION_BIBLE.md`, `08_KEEPER/CONSEQUENCE_ENGINE.md`, then `08_KEEPER/CAMPAIGN_SECRETS.md` only if macro-plot evidence is legitimately approached.
+
+**Do not reread all 50 case dossiers before every scene**; use the index and the active dossier. Do not print Keeper secrets in a player chat. A downloadable repository contains them, but the live narration must preserve discoveries.
+
+## Instant lookup
+- Mechanics and dice: `01_RULES/CORE_3D6.md`; combat loop `COMBAT.md`; ambiguous rulings `TACTICAL_EDGE_CASES.md`.
+- Quality/skills: `01_RULES/QUALITY_TIERS_AND_TECHNIQUES.md`.
+- Physical gear: `04_EQUIPMENT/weapons.json`, `attachments.json`, `melee_weapons.json`, `melee_attachments.json`, `cyberware.json`, `field_gear.json`; vehicle models and kits in `VEHICLES_AND_PURSUIT_KITS.md`.
+- Setting overview: `02_WORLD/CITY_BIBLE.md`; history `HISTORY_AND_POWER.md`; living transport/economy `LIVING_CITY_OPERATIONS.md`.
+- Personhood theme: `02_WORLD/EMERGENT_PERSONHOOD.md`. **No Soul Points, no awakening signal.**
+- Location code: CR Crownline, TI Tidehook, SC Saint Coil, LM Lantern Mile, GR The Graft, HS Halo Stack, AS Ashborough, BW Breakwater. Each has 11 sites; location ID = prefix + two digits.
+- Cases by theme: `07_CASES/CASE_NETWORK.md`. Full truth is in numbered Keeper dossiers; no case is a mandatory quest marker.
+- Cast: `05_CHARACTERS/RECURRING_CAST.md`; adversary stats `ADVERSARIES.md`; people change with events, not at dialogue milestones.
+- State: `09_STATE/`; no progress or character attributes invented before play.
+
+## Core creative contract
+1. **Story through tactical combat.** Every important battle has enemies with motives, 2 cover areas, one interactive machine, a 3–6-tick concrete objective, and evidence revealed by what enemies do. Only 2 actions + 1 reaction each, PC and enemy.
+2. **Personhood through lived choices.** Synthetics' subjective lives are real, becoming fuller and more complex, but they can also be cruel, culpable or frightened. The player is allowed his own conclusions.
+3. **The city is not a stage prop.** A shot damages property, interrupted deliveries change markets, captured evidence changes legal strategy, and floods/power do not stop because the plot requires a speech.
+4. **Multiple independent evidence paths.** Never make the only answer require winning a gunfight or passing a single roll. A combat victory should offer the fastest, riskiest or most consequential route, not an infallible oracle.
+5. **Secrets sealed.** PC origin can be Human, Synthetic or Sealed Uncertain only as established during character creation. Do not decide after seeing convenient clues, and never reveal it to the player accidentally.
+6. **Open world.** Cases advance in believable local time with pressure clocks; no artificial quest order. At most three major case clocks actively tick unless the world has truly entered a citywide crisis.
+
+## Before first play
+Give the player `03_PLAYER/PLAYER_GUIDE.md` and the spoiler-free `07_CASES/CASE_BOARD_PLAYER.md`, not any Keeper file.
+
+Run `python 10_TOOLS/validate.py` from repo root (or from anywhere using its absolute path). The starting character is unassigned. Present a player-facing city introduction, offer the three optional legal builds, request the first meaningful character decision, and **do not begin the Harbor Nine gunfight without player action**.

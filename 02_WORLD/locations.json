@@ -1,0 +1,1108 @@
+[
+  {
+    "id": "CR-01",
+    "name": "Caldwell Hall",
+    "district": "Crownline",
+    "public_role": "Private arbitration chambers",
+    "street_life": "A mosaic of marble raindrops frames a waiting hall where owners negotiate human injuries as contract breaches",
+    "contested_interest": "Its sealed agreements can bury names as well as payouts",
+    "combat_terrain": "Soundproof conference cells and armored file lifts",
+    "case_ids": []
+  },
+  {
+    "id": "CR-02",
+    "name": "Mother-of-Pearl House",
+    "district": "Crownline",
+    "public_role": "Nacre demonstration residence",
+    "street_life": "Invited guests dine with immaculate domestic workers whose staff quarters have no outward windows",
+    "contested_interest": "Former prototypes are quietly recalled after family attachments form",
+    "combat_terrain": "Pantry passages, discreet safes and retracting security screens",
+    "case_ids": [
+      "36"
+    ]
+  },
+  {
+    "id": "CR-03",
+    "name": "Crownline Botanical Roofs",
+    "district": "Crownline",
+    "public_role": "Elevated garden conservatory",
+    "street_life": "Salt-tolerant orchards hide service sheds and small shrines left by gardeners",
+    "contested_interest": "The 'voluntary' gardeners cannot legally leave their assignments",
+    "combat_terrain": "Irrigation channels, raised planters and glass walkways",
+    "case_ids": [
+      "32"
+    ]
+  },
+  {
+    "id": "CR-04",
+    "name": "White Meridian Clinic",
+    "district": "Crownline",
+    "public_role": "Members-only advanced medicine",
+    "street_life": "Every patient receives a warm robe and their record is stored in a private trust",
+    "contested_interest": "A surgeon knows which human implants are traced to illegal human trials",
+    "combat_terrain": "Sterile partitions, med carts and emergency lockdown shutters",
+    "case_ids": [
+      "10",
+      "30"
+    ]
+  },
+  {
+    "id": "CR-05",
+    "name": "Rosen Lift",
+    "district": "Crownline",
+    "public_role": "Exclusive district elevator and transit hub",
+    "street_life": "Public art depicts upward mobility above gates requiring inherited access",
+    "contested_interest": "Its maintenance shafts carry undocumented service staff",
+    "combat_terrain": "Narrow lift cars, switchable floors and shaft rescue points",
+    "case_ids": []
+  },
+  {
+    "id": "CR-06",
+    "name": "Peregrine Club",
+    "district": "Crownline",
+    "public_role": "Executive dining and political salon",
+    "street_life": "Its lounge has genuine wood and staff trained never to contradict patrons",
+    "contested_interest": "A council vote was traded here for recovery quotas",
+    "combat_terrain": "Balcony seats, private booths and staffed security doors",
+    "case_ids": [
+      "23",
+      "38",
+      "46"
+    ]
+  },
+  {
+    "id": "CR-07",
+    "name": "Glasswater Apartments",
+    "district": "Crownline",
+    "public_role": "Tiered luxury housing towers",
+    "street_life": "Families buy artificial dawn while cleaners cross the towers unseen",
+    "contested_interest": "One building houses a contract domestic unit concealed from its own siblings",
+    "combat_terrain": "Smart-glass walls, split service routes and storm balconies",
+    "case_ids": [
+      "04",
+      "33",
+      "38"
+    ]
+  },
+  {
+    "id": "CR-08",
+    "name": "Writ House",
+    "district": "Crownline",
+    "public_role": "Licensed recovery-contract clearinghouse",
+    "street_life": "A quiet financial office posts fugitive values like futures contracts",
+    "contested_interest": "The same individual can carry competing kill and capture bounties",
+    "combat_terrain": "Secure kiosks, reception barriers and back-office vault",
+    "case_ids": [
+      "01",
+      "14"
+    ]
+  },
+  {
+    "id": "CR-09",
+    "name": "Tenth Bell School",
+    "district": "Crownline",
+    "public_role": "Prestigious private academy",
+    "street_life": "Children are taught civic duty by synthetic assistants they may not name as teachers",
+    "contested_interest": "A student has witnessed a covert memory reset during class",
+    "combat_terrain": "Lockable classrooms, theater stage and evacuation stairwell",
+    "case_ids": [
+      "02",
+      "32"
+    ]
+  },
+  {
+    "id": "CR-10",
+    "name": "Ridge Null Park",
+    "district": "Crownline",
+    "public_role": "Public park with private rules",
+    "street_life": "The grass is real but every bench measures biometric residency",
+    "contested_interest": "Homeless guests are displaced by polite security drones",
+    "combat_terrain": "Low hedges, flood drainage and dispersed cover",
+    "case_ids": [
+      "32"
+    ]
+  },
+  {
+    "id": "CR-11",
+    "name": "The Pale Garage",
+    "district": "Crownline",
+    "public_role": "Fleet depot for executive vehicles",
+    "street_life": "Techs tune armored sedans that can outlast a highway gunfight",
+    "contested_interest": "Its dispatch data reveals private police movements before raids",
+    "combat_terrain": "Service pits, vehicle lifts and charging banks",
+    "case_ids": [
+      "25"
+    ]
+  },
+  {
+    "id": "TI-01",
+    "name": "Harbor Nine",
+    "district": "Tidehook",
+    "public_role": "Container port berth",
+    "street_life": "A wall mural honors a rescue crew while shipping manifests list the rescuers as expendable assets",
+    "contested_interest": "Union stewards are tracking missing night shifts",
+    "combat_terrain": "Container stacks, cranes and tidal ladders",
+    "case_ids": [
+      "01",
+      "15"
+    ]
+  },
+  {
+    "id": "TI-02",
+    "name": "The Green Crane",
+    "district": "Tidehook",
+    "public_role": "Cargo-loading gantry",
+    "street_life": "Its ancient green boom is kept working by one synthetic rigger and a human engineer",
+    "contested_interest": "A new safety contract may erase both workers' testimony",
+    "combat_terrain": "Suspended loads, control booth and gantry rails",
+    "case_ids": [
+      "08"
+    ]
+  },
+  {
+    "id": "TI-03",
+    "name": "Hookmarket",
+    "district": "Tidehook",
+    "public_role": "Dawn seafood and parts bazaar",
+    "street_life": "Feral cats sleep beside fish sellers and refurbished actuator tables",
+    "contested_interest": "The 'food safety' inspections conceal protection fees",
+    "combat_terrain": "Dense stalls, wet alleys and awnings",
+    "case_ids": [
+      "19",
+      "27"
+    ]
+  },
+  {
+    "id": "TI-04",
+    "name": "Barge Saint Elmo",
+    "district": "Tidehook",
+    "public_role": "Stationary floating clinic",
+    "street_life": "Retired medics treat dock crush injuries without checking payroll status",
+    "contested_interest": "Quoin wants patient records to deny compensation",
+    "combat_terrain": "Gangways, tilting decks and flooded bilge spaces",
+    "case_ids": [
+      "30"
+    ]
+  },
+  {
+    "id": "TI-05",
+    "name": "K-Line Dispatch",
+    "district": "Tidehook",
+    "public_role": "Labor allocation center",
+    "street_life": "LED queues match workers to jobs faster than their names can be spoken",
+    "contested_interest": "A dispatch algorithm assigns lethal shifts to disposable contractors",
+    "combat_terrain": "Elevated dispatch office, turnstiles and forklift lanes",
+    "case_ids": [
+      "05"
+    ]
+  },
+  {
+    "id": "TI-06",
+    "name": "Blue Mercy Ferry",
+    "district": "Tidehook",
+    "public_role": "Ferry and unofficial safe passage",
+    "street_life": "Passengers leave flowers for people lost at sea",
+    "contested_interest": "The captain sells passage to both refugees and dangerous smugglers",
+    "combat_terrain": "Narrow passenger saloon, engine hatch and boat ladders",
+    "case_ids": [
+      "06",
+      "15",
+      "39"
+    ]
+  },
+  {
+    "id": "TI-07",
+    "name": "Rig Three Drydock",
+    "district": "Tidehook",
+    "public_role": "Ship repair basin",
+    "street_life": "Welding light turns the water copper while hull sections tower overhead",
+    "contested_interest": "Old 2178 floodgate telemetry is hidden in a salvaged vessel",
+    "combat_terrain": "Basin catwalks, drain valves and rolling scaffolds",
+    "case_ids": [
+      "07"
+    ]
+  },
+  {
+    "id": "TI-08",
+    "name": "Cask Customs",
+    "district": "Tidehook",
+    "public_role": "Customs inspection compound",
+    "street_life": "Inspectors make a show of opening crates selected by an algorithm",
+    "contested_interest": "A sealed container holds living witnesses declared as spare parts",
+    "combat_terrain": "Conveyor lanes, inspection booths and security fencing",
+    "case_ids": [
+      "06",
+      "15",
+      "45"
+    ]
+  },
+  {
+    "id": "TI-09",
+    "name": "Longshore Kitchen",
+    "district": "Tidehook",
+    "public_role": "Union canteen",
+    "street_life": "A grandmother feeds anybody who finished a night shift, human or synthetic",
+    "contested_interest": "A strike vote is at risk from infiltrators",
+    "combat_terrain": "Crowded tables, prep line and rooftop vent exits",
+    "case_ids": [
+      "08",
+      "40"
+    ]
+  },
+  {
+    "id": "TI-10",
+    "name": "Saltstep Substation",
+    "district": "Tidehook",
+    "public_role": "Harbor power relay",
+    "street_life": "Its concrete walls bear names scratched by workers lost during blackouts",
+    "contested_interest": "Maintenance records document deliberate power diversions",
+    "combat_terrain": "Transformer bays, security cage and power cutoffs",
+    "case_ids": []
+  },
+  {
+    "id": "TI-11",
+    "name": "Hollow Sound Buoyyard",
+    "district": "Tidehook",
+    "public_role": "Repair yard for navigation beacons",
+    "street_life": "The sea speaks through hollow buoy bodies stacked like bells",
+    "contested_interest": "A buoy carries audio from an unreported maritime execution",
+    "combat_terrain": "Rolling cylinders, crane hooks and floodplains",
+    "case_ids": [
+      "19"
+    ]
+  },
+  {
+    "id": "SC-01",
+    "name": "Coil Courthouse",
+    "district": "Saint Coil",
+    "public_role": "Civic criminal and property court",
+    "street_life": "Separate doors serve injured people and the owners of injured synthetics",
+    "contested_interest": "A suppressed ruling could establish a narrow right to testimony",
+    "combat_terrain": "Gallery benches, prisoner lift and file annex",
+    "case_ids": [
+      "02",
+      "13",
+      "47"
+    ]
+  },
+  {
+    "id": "SC-02",
+    "name": "Evidence Basilica",
+    "district": "Saint Coil",
+    "public_role": "Central evidence archive",
+    "street_life": "A former cathedral stores signed digital evidence behind stained glass",
+    "contested_interest": "Its burned wing still contains unindexed paper originals",
+    "combat_terrain": "High shelves, glass bridges and fire doors",
+    "case_ids": [
+      "22",
+      "26",
+      "44"
+    ]
+  },
+  {
+    "id": "SC-03",
+    "name": "Harrow Trauma Center",
+    "district": "Saint Coil",
+    "public_role": "Public emergency hospital",
+    "street_life": "A triage screen quietly labels synthetic casualties 'equipment'",
+    "contested_interest": "Staff falsify billing codes to treat them despite policy",
+    "combat_terrain": "ICU curtains, triage hall and rooftop evacuation pad",
+    "case_ids": [
+      "03",
+      "11"
+    ]
+  },
+  {
+    "id": "SC-04",
+    "name": "Registry of Licensed Persons",
+    "district": "Saint Coil",
+    "public_role": "Identity and marriage office",
+    "street_life": "Brides, adoptees and grieving families wait beneath citizenship statutes",
+    "contested_interest": "Duplicate registry entries may prove an individual was made, not born",
+    "combat_terrain": "Queue rails, basement vault and data kiosks",
+    "case_ids": [
+      "14",
+      "42"
+    ]
+  },
+  {
+    "id": "SC-05",
+    "name": "Thirteen-Step Station",
+    "district": "Saint Coil",
+    "public_role": "Civic police headquarters",
+    "street_life": "A mural announces impartial service while a back door admits private clients",
+    "contested_interest": "Some detectives use body-camera gaps to conceal an evidence theft market",
+    "combat_terrain": "Holding cells, vehicle bay and interrogation hall",
+    "case_ids": [
+      "22",
+      "24",
+      "25"
+    ]
+  },
+  {
+    "id": "SC-06",
+    "name": "Quoin Tower",
+    "district": "Saint Coil",
+    "public_role": "Insurance underwriting center",
+    "street_life": "Its atrium displays flood safety statistics in tranquil blue",
+    "contested_interest": "Actuarial algorithms price people out of evacuation",
+    "combat_terrain": "Quiet floors, guarded servers and stair funnels",
+    "case_ids": [
+      "05",
+      "21",
+      "42"
+    ]
+  },
+  {
+    "id": "SC-07",
+    "name": "Legal Aid Atrium",
+    "district": "Saint Coil",
+    "public_role": "Mutual-aid public defenders",
+    "street_life": "Volunteers translate claims for people who cannot afford formal representation",
+    "contested_interest": "An attorney has a signed statement from a prohibited witness",
+    "combat_terrain": "Glass consultation booths and archive shelves",
+    "case_ids": [
+      "17",
+      "24"
+    ]
+  },
+  {
+    "id": "SC-08",
+    "name": "Saint Coil Chapel",
+    "district": "Saint Coil",
+    "public_role": "Open memorial and civic meeting place",
+    "street_life": "Candles burn for lost residents whose names were never registered",
+    "contested_interest": "Clergy disagree about whether a synthetic funeral is religion or fraud",
+    "combat_terrain": "Pews, side aisles and bell stair",
+    "case_ids": [
+      "04",
+      "33"
+    ]
+  },
+  {
+    "id": "SC-09",
+    "name": "Civic Mortuary East",
+    "district": "Saint Coil",
+    "public_role": "Forensic examination facility",
+    "street_life": "Refrigerated drawers hold the city's unexplained dead",
+    "contested_interest": "A coroner has evidence of nonlethal injuries followed by police execution",
+    "combat_terrain": "Cold lockers, autopsy dividers and loading ramp",
+    "case_ids": [
+      "05",
+      "24"
+    ]
+  },
+  {
+    "id": "SC-10",
+    "name": "The Blue Stair",
+    "district": "Saint Coil",
+    "public_role": "Public access footbridge",
+    "street_life": "Lit steps connect court, hospital and transit across a deep channel",
+    "contested_interest": "Activists distribute witness tapes here, making it a sniper trap",
+    "combat_terrain": "Long elevation, handrails and access ramps",
+    "case_ids": [
+      "03",
+      "09"
+    ]
+  },
+  {
+    "id": "SC-11",
+    "name": "Audit Hall",
+    "district": "Saint Coil",
+    "public_role": "Municipal expenditure oversight",
+    "street_life": "Public hearings occur under a live expense board",
+    "contested_interest": "A budget code conceals mandatory maintenance seizures",
+    "combat_terrain": "Metal detector queue, committee pit and service crawlspace",
+    "case_ids": [
+      "23",
+      "29",
+      "46",
+      "50"
+    ]
+  },
+  {
+    "id": "LM-01",
+    "name": "Lowlight Opera",
+    "district": "Lantern Mile",
+    "public_role": "Hybrid theater and nightclub",
+    "street_life": "A voice chorus changes identity every performance while the audience buys anonymity",
+    "contested_interest": "A synthetic singer has testimony hidden in pitch variations",
+    "combat_terrain": "Stage rigging, orchestra pit and catwalks",
+    "case_ids": [
+      "12",
+      "17",
+      "35"
+    ]
+  },
+  {
+    "id": "LM-02",
+    "name": "Honeycomb Arcade",
+    "district": "Lantern Mile",
+    "public_role": "Immersive game alley",
+    "street_life": "Booths sell borrowed experiences by the minute",
+    "contested_interest": "A memory broker has spliced real testimony into entertainment",
+    "combat_terrain": "Booth mazes, changing screens and narrow exits",
+    "case_ids": [
+      "12",
+      "34"
+    ]
+  },
+  {
+    "id": "LM-03",
+    "name": "Third Mirror Studios",
+    "district": "Lantern Mile",
+    "public_role": "Identity styling house",
+    "street_life": "Stylists print synthetic dermis and alter public-facing augment skins",
+    "contested_interest": "Disguise work can protect fugitives or help a killer impersonate victims",
+    "combat_terrain": "Reflective chambers and service cubicles",
+    "case_ids": [
+      "09",
+      "35"
+    ]
+  },
+  {
+    "id": "LM-04",
+    "name": "Ravel Street",
+    "district": "Lantern Mile",
+    "public_role": "Neon restaurant corridor",
+    "street_life": "Rainy balconies overlook noodle stalls and late-night therapists",
+    "contested_interest": "A dealer recruits isolated companionship synthetics for dangerous jobs",
+    "combat_terrain": "Food carts, awning tunnels and crowded roofs",
+    "case_ids": [
+      "06",
+      "16"
+    ]
+  },
+  {
+    "id": "LM-05",
+    "name": "Eidolon Rooms",
+    "district": "Lantern Mile",
+    "public_role": "Licensed intimacy residence",
+    "street_life": "Its employees have locked contracts and carefully maintained public smiles",
+    "contested_interest": "A worker disappears after refusing a customer's violent demand",
+    "combat_terrain": "Private suites, hallway mirrors and panic doors",
+    "case_ids": [
+      "17",
+      "33"
+    ]
+  },
+  {
+    "id": "LM-06",
+    "name": "Candlebox Cinema",
+    "district": "Lantern Mile",
+    "public_role": "Historical film house",
+    "street_life": "Silent films play to a mixed crowd who argue over what makes memory authentic",
+    "contested_interest": "Screenings hide encrypted community messages",
+    "combat_terrain": "Projection booth, seat rows and rear exits",
+    "case_ids": []
+  },
+  {
+    "id": "LM-07",
+    "name": "The Saffron Line",
+    "district": "Lantern Mile",
+    "public_role": "Elevated entertainment tram",
+    "street_life": "Glittering capsules carry night workers between venues",
+    "contested_interest": "The tram company sells occupancy data to blackmailers",
+    "combat_terrain": "Tram cars, loading bridge and roof maintenance rail",
+    "case_ids": []
+  },
+  {
+    "id": "LM-08",
+    "name": "Velvet Wire Station",
+    "district": "Lantern Mile",
+    "public_role": "Independent pirate broadcast",
+    "street_life": "DJs mix storm alerts with eyewitness accounts and illegal survivor interviews",
+    "contested_interest": "A source risks exposure if an unredacted transmission airs",
+    "combat_terrain": "Narrow studio, antenna ladder and stairwell",
+    "case_ids": [
+      "03",
+      "26",
+      "44",
+      "50"
+    ]
+  },
+  {
+    "id": "LM-09",
+    "name": "Blue Orchid Pharmacy",
+    "district": "Lantern Mile",
+    "public_role": "Boutique drug and stabilizer shop",
+    "street_life": "Customers receive unlabeled treatment in velvet envelopes",
+    "contested_interest": "Counterfeit Veil batches are injuring both humans and synthetics",
+    "combat_terrain": "Lab counters, refrigeration and rear alley",
+    "case_ids": [
+      "16"
+    ]
+  },
+  {
+    "id": "LM-10",
+    "name": "Sleepless Square",
+    "district": "Lantern Mile",
+    "public_role": "Festival plaza and protest ground",
+    "street_life": "Movable market lights turn any gathering into a performance",
+    "contested_interest": "Organizers are infiltrated by a group hoping for a massacre",
+    "combat_terrain": "Fountain steps, stage platforms and vendor trucks",
+    "case_ids": [
+      "23",
+      "34",
+      "40"
+    ]
+  },
+  {
+    "id": "LM-11",
+    "name": "The Marionette Vault",
+    "district": "Lantern Mile",
+    "public_role": "Private archive of staged personas",
+    "street_life": "Collectors buy retired companion roles and voiceprints",
+    "contested_interest": "Some archives contain illegally harvested living memories",
+    "combat_terrain": "Secure racks, booth displays and concealed lift",
+    "case_ids": [
+      "04",
+      "12",
+      "35"
+    ]
+  },
+  {
+    "id": "GR-01",
+    "name": "Patchwork Exchange",
+    "district": "The Graft",
+    "public_role": "Co-op repair market",
+    "street_life": "Human and synthetic mechanics trade tools beside food vendors",
+    "contested_interest": "A cartel wants to tax every unlicensed replacement limb",
+    "combat_terrain": "Bench cover, hanging tarps and repair lifts",
+    "case_ids": [
+      "01"
+    ]
+  },
+  {
+    "id": "GR-02",
+    "name": "Saint Ada Clinic",
+    "district": "The Graft",
+    "public_role": "Underground trauma and cyberware surgery",
+    "street_life": "The clinic runs on donated batteries and an oath to ask consent",
+    "contested_interest": "A stolen memory core is kept alive awaiting a decision",
+    "combat_terrain": "Surgical rooms, generator closet and service hatch",
+    "case_ids": [
+      "11",
+      "20"
+    ]
+  },
+  {
+    "id": "GR-03",
+    "name": "Twenty-Two Kitchens",
+    "district": "The Graft",
+    "public_role": "Mutual-aid canteen network",
+    "street_life": "Steam and old family recipes anchor a free meal line",
+    "contested_interest": "An infiltrator is identifying undocumented workers",
+    "combat_terrain": "Crowded benches, steaming vats and rear garden",
+    "case_ids": []
+  },
+  {
+    "id": "GR-04",
+    "name": "The Red Lift",
+    "district": "The Graft",
+    "public_role": "Old freight elevator tenement",
+    "street_life": "Children race along a staircase painted with rescued names",
+    "contested_interest": "A landlord uses oxygen access to extract debts",
+    "combat_terrain": "Multi-floor stairwell, lift well and bridge access",
+    "case_ids": [
+      "18"
+    ]
+  },
+  {
+    "id": "GR-05",
+    "name": "Brass Orchard",
+    "district": "The Graft",
+    "public_role": "Rooftop hydroponic cooperative",
+    "street_life": "Warm grow lamps illuminate overgrown citrus trees",
+    "contested_interest": "The garden has become a sanctuary for a synthetic fugitive with violent pursuers",
+    "combat_terrain": "Plant rows, water tanks and narrow bridges",
+    "case_ids": []
+  },
+  {
+    "id": "GR-06",
+    "name": "Hinge Nine",
+    "district": "The Graft",
+    "public_role": "Black-market cybernetic garage",
+    "street_life": "High-end implants arrive concealed in rusted washing machines",
+    "contested_interest": "A surgeon sells health metadata to Quoin",
+    "combat_terrain": "Tool racks, vehicle bays and coolant lines",
+    "case_ids": [
+      "19"
+    ]
+  },
+  {
+    "id": "GR-07",
+    "name": "Marlow Foundry",
+    "district": "The Graft",
+    "public_role": "Retired industrial forging site",
+    "street_life": "Children play under a mural commemorating an old union victory",
+    "contested_interest": "The site hides parts used in an illegal compliance weapon",
+    "combat_terrain": "Furnace ramps, conveyor tracks and gantries",
+    "case_ids": [
+      "20"
+    ]
+  },
+  {
+    "id": "GR-08",
+    "name": "Railmouth Underpass",
+    "district": "The Graft",
+    "public_role": "Informal night market and transit cut",
+    "street_life": "Vendors stamp feet in cold water under a forgotten rail spur",
+    "contested_interest": "Debt collectors recruit armed teenagers at its bus stop",
+    "combat_terrain": "Concrete pillars, rail embankment and tunnel mouths",
+    "case_ids": [
+      "18",
+      "25"
+    ]
+  },
+  {
+    "id": "GR-09",
+    "name": "The Whisper Bench",
+    "district": "The Graft",
+    "public_role": "Public listening post",
+    "street_life": "A battered bench plays anonymous audio records of lost workers",
+    "contested_interest": "Someone has edited a testimony to frame the wrong person",
+    "combat_terrain": "Small park, retaining wall and exposed road",
+    "case_ids": [
+      "13"
+    ]
+  },
+  {
+    "id": "GR-10",
+    "name": "Northpaw Shelter",
+    "district": "The Graft",
+    "public_role": "Human and synthetic emergency refuge",
+    "street_life": "Refugees sleep in temporary wards behind a dog rescue storefront",
+    "contested_interest": "Capacity limits force impossible triage decisions",
+    "combat_terrain": "Kennel partitions, roof access and emergency exit",
+    "case_ids": [
+      "02",
+      "10"
+    ]
+  },
+  {
+    "id": "GR-11",
+    "name": "Sixth Screw Guild",
+    "district": "The Graft",
+    "public_role": "Independent mechanics union hall",
+    "street_life": "Apprentices carve their initials into a communal machine vice",
+    "contested_interest": "One elected officer is secretly bargaining away strike protections",
+    "combat_terrain": "Workshop balcony, assembly floor and service stairs",
+    "case_ids": [
+      "08",
+      "20"
+    ]
+  },
+  {
+    "id": "HS-01",
+    "name": "Aster Vale Cognition Campus",
+    "district": "Halo Stack",
+    "public_role": "Cognitive architecture headquarters",
+    "street_life": "White cleanrooms contain notes describing personhood as a maintenance risk",
+    "contested_interest": "A whistleblower has code showing how memories are intentionally suppressed",
+    "combat_terrain": "Cleanroom doors, sterile corridors and server vault",
+    "case_ids": [
+      "11",
+      "30",
+      "41"
+    ]
+  },
+  {
+    "id": "HS-02",
+    "name": "Trellis Tower",
+    "district": "Halo Stack",
+    "public_role": "Executive research residences",
+    "street_life": "Indoor trees grow under simulated sunlight while lift guards check collars and cuffs",
+    "contested_interest": "A family is holding a prototype scientist captive as a household worker",
+    "combat_terrain": "Vertical gardens, apartment links and emergency ladders",
+    "case_ids": [
+      "36",
+      "46"
+    ]
+  },
+  {
+    "id": "HS-03",
+    "name": "Northlight Control Atrium",
+    "district": "Halo Stack",
+    "public_role": "Regional energy management",
+    "street_life": "Transparent walls display grid demand on a city-size model",
+    "contested_interest": "Engineers can document selective rationing against protest neighborhoods",
+    "combat_terrain": "Control balconies, redundant consoles and cable floors",
+    "case_ids": [
+      "29",
+      "43",
+      "49"
+    ]
+  },
+  {
+    "id": "HS-04",
+    "name": "The Undersink",
+    "district": "Halo Stack",
+    "public_role": "Lower-level worker district",
+    "street_life": "Hot condenser fog fills laundries beneath spotless campus plazas",
+    "contested_interest": "People with rare illnesses were used in unapproved coolant tests",
+    "combat_terrain": "Low ceilings, ventilation tunnels and hot pipe maze",
+    "case_ids": [
+      "16"
+    ]
+  },
+  {
+    "id": "HS-05",
+    "name": "Parallax Labs",
+    "district": "Halo Stack",
+    "public_role": "Advanced optic and implant research",
+    "street_life": "Employees test retinal meshes on precision target boards",
+    "contested_interest": "A prototype can falsify what one witness thinks they saw",
+    "combat_terrain": "Test lanes, mirrored partitions and blackout room",
+    "case_ids": [
+      "09",
+      "26",
+      "34"
+    ]
+  },
+  {
+    "id": "HS-06",
+    "name": "Skybridge 44",
+    "district": "Halo Stack",
+    "public_role": "Private high-rise connection",
+    "street_life": "Corporate pedestrians cross above a district they rarely enter",
+    "contested_interest": "Lift permissions hide secret detentions in a service tier",
+    "combat_terrain": "Transparent skybridge, windy roof and locked bulkheads",
+    "case_ids": [
+      "44"
+    ]
+  },
+  {
+    "id": "HS-07",
+    "name": "Orison Server Farm",
+    "district": "Halo Stack",
+    "public_role": "Memory service and archive center",
+    "street_life": "Ice-cold racks host licensed restoration snapshots",
+    "contested_interest": "Bulk servicing will overwrite independent identities at city scale",
+    "combat_terrain": "Server aisles, cooling pumps and backup cages",
+    "case_ids": [
+      "41",
+      "48",
+      "50"
+    ]
+  },
+  {
+    "id": "HS-08",
+    "name": "Spindle Transit Ring",
+    "district": "Halo Stack",
+    "public_role": "Corporate rail interchange",
+    "street_life": "Employees move through magnetic rail corridors in rehearsed silence",
+    "contested_interest": "A contractor redirects rail surveillance to conceal abductions",
+    "combat_terrain": "Platform levels, signal cabinets and maintenance trams",
+    "case_ids": [
+      "27",
+      "39",
+      "49"
+    ]
+  },
+  {
+    "id": "HS-09",
+    "name": "Glasswell Residency",
+    "district": "Halo Stack",
+    "public_role": "Dorms for experimental personnel",
+    "street_life": "Microwaved meals sit beside unpublished research",
+    "contested_interest": "Volunteers report their consent forms changed after treatment",
+    "combat_terrain": "Dorm hall, utility balcony and locked medical floor",
+    "case_ids": []
+  },
+  {
+    "id": "HS-10",
+    "name": "Morrow Fabrication Vault",
+    "district": "Halo Stack",
+    "public_role": "Synthetic precision-body plant",
+    "street_life": "Components arrive tagged by function rather than human likeness",
+    "contested_interest": "A batch of bodies was sold as spare shells despite persistent memories",
+    "combat_terrain": "Robotic assembly arms, vertical stock racks and safety curtains",
+    "case_ids": [
+      "42",
+      "48"
+    ]
+  },
+  {
+    "id": "HS-11",
+    "name": "Helix Arbitration Lab",
+    "district": "Halo Stack",
+    "public_role": "Private compliance evaluation center",
+    "street_life": "Quiet interview rooms promise evidence-based fitness assessments",
+    "contested_interest": "Evaluators induce failures to win recall contracts",
+    "combat_terrain": "Interview chambers, observation glass and secure testing corridor",
+    "case_ids": [
+      "13",
+      "22",
+      "36",
+      "41"
+    ]
+  },
+  {
+    "id": "AS-01",
+    "name": "Hush Garden",
+    "district": "Ashborough",
+    "public_role": "Open memorial field",
+    "street_life": "Stones bear missing names written by hand because the registry erased them",
+    "contested_interest": "One marker hides proof of a clandestine mass disposal",
+    "combat_terrain": "Low walls, garden paths and service shed",
+    "case_ids": [
+      "28"
+    ]
+  },
+  {
+    "id": "AS-02",
+    "name": "The Emberworks",
+    "district": "Ashborough",
+    "public_role": "Municipal recycling furnaces",
+    "street_life": "Workers sort broken machines under memorial bells",
+    "contested_interest": "Someone is feeding intact neural cores into industrial burners",
+    "combat_terrain": "Conveyor belts, heat doors and elevated platforms",
+    "case_ids": [
+      "31"
+    ]
+  },
+  {
+    "id": "AS-03",
+    "name": "Vigil House",
+    "district": "Ashborough",
+    "public_role": "Multi-faith memorial hall",
+    "street_life": "Families gather for rites not recognized by official death certificates",
+    "contested_interest": "The hall shelters an eyewitness without legal personhood",
+    "combat_terrain": "Curtained sanctuaries, archive closet and bell loft",
+    "case_ids": [
+      "31",
+      "48"
+    ]
+  },
+  {
+    "id": "AS-04",
+    "name": "Old Beryl Station",
+    "district": "Ashborough",
+    "public_role": "Abandoned subway interchange",
+    "street_life": "Graffiti maps remembered evacuation routes beneath shuttered tracks",
+    "contested_interest": "A sealed tunnel crosses a buried floodgate conduit",
+    "combat_terrain": "Rail trenches, maintenance lights and water locks",
+    "case_ids": [
+      "37"
+    ]
+  },
+  {
+    "id": "AS-05",
+    "name": "Second-Hand Choir Loft",
+    "district": "Ashborough",
+    "public_role": "Community audio archive",
+    "street_life": "Members sing phrases from oral histories to keep names alive",
+    "contested_interest": "An edited song includes coordinates to an unmarked grave",
+    "combat_terrain": "Balcony stage, sound baffles and back stair",
+    "case_ids": [
+      "31"
+    ]
+  },
+  {
+    "id": "AS-06",
+    "name": "The Cinder Market",
+    "district": "Ashborough",
+    "public_role": "Resale and remembrance bazaar",
+    "street_life": "Used processor casings sit beside heirloom quilts and thrift coats",
+    "contested_interest": "A relic dealer launders stolen memories as funeral objects",
+    "combat_terrain": "Vendor aisles, scrap piles and street access",
+    "case_ids": [
+      "45"
+    ]
+  },
+  {
+    "id": "AS-07",
+    "name": "Rook's Rest",
+    "district": "Ashborough",
+    "public_role": "Veterans hospice",
+    "street_life": "Retired flood workers share memories over cheap broth",
+    "contested_interest": "A veteran knows who overrode the 2178 gate",
+    "combat_terrain": "Patient rooms, corridors and protected evacuation wing",
+    "case_ids": [
+      "10",
+      "21"
+    ]
+  },
+  {
+    "id": "AS-08",
+    "name": "Ashline Viaduct",
+    "district": "Ashborough",
+    "public_role": "Elevated reclaimed road",
+    "street_life": "Grass grows through its cracks above abandoned homes",
+    "contested_interest": "Demolition crews are burying incriminating civic records",
+    "combat_terrain": "Long road span, barricades and drop-offs",
+    "case_ids": [
+      "28"
+    ]
+  },
+  {
+    "id": "AS-09",
+    "name": "Blackbell Cemetery",
+    "district": "Ashborough",
+    "public_role": "Civic burial and sealed scrap grounds",
+    "street_life": "Half its plots are human graves and half unlabeled components",
+    "contested_interest": "A hidden grave may contain both human and synthetic remains",
+    "combat_terrain": "Crypt approaches, drainage channels and old gatehouse",
+    "case_ids": [
+      "28"
+    ]
+  },
+  {
+    "id": "AS-10",
+    "name": "Briar Tenements",
+    "district": "Ashborough",
+    "public_role": "Displaced-family housing",
+    "street_life": "Families keep shutters painted in colors of lost neighborhoods",
+    "contested_interest": "A landlord sells counterfeit residency identities",
+    "combat_terrain": "Shared stairs, laundry corridor and roof garden",
+    "case_ids": [
+      "14"
+    ]
+  },
+  {
+    "id": "AS-11",
+    "name": "Archive Nine",
+    "district": "Ashborough",
+    "public_role": "Local oral-history library",
+    "street_life": "Handwritten testimony survives off-grid and unindexed",
+    "contested_interest": "A historian is targeted for interviewing synthetics about the breach",
+    "combat_terrain": "Reading stacks, microfilm hall and fire escape",
+    "case_ids": [
+      "07",
+      "37",
+      "47"
+    ]
+  },
+  {
+    "id": "BW-01",
+    "name": "South Gate Twelve",
+    "district": "Breakwater",
+    "public_role": "Main tidal barrier sluice",
+    "street_life": "Saltwater sprays the steel gantry whenever the gate cycles",
+    "contested_interest": "Emergency logs show that protected towers were favored in a lethal flood",
+    "combat_terrain": "Catwalks, moving gate and control bunker",
+    "case_ids": [
+      "07",
+      "21",
+      "47",
+      "50"
+    ]
+  },
+  {
+    "id": "BW-02",
+    "name": "Beacon Array",
+    "district": "Breakwater",
+    "public_role": "Offshore storm-warning tower",
+    "street_life": "Technicians repaint lights after every salt storm",
+    "contested_interest": "Its sensor feed was suppressed during a preventable disaster",
+    "combat_terrain": "Exposed stairs, antenna decks and sea ladders",
+    "case_ids": [
+      "37",
+      "43"
+    ]
+  },
+  {
+    "id": "BW-03",
+    "name": "Salt House Co-op",
+    "district": "Breakwater",
+    "public_role": "Neighborhood storm shelter and food hall",
+    "street_life": "People store dry clothes for strangers on open shelves",
+    "contested_interest": "A militia tries to seize the shelter as a tactical checkpoint",
+    "combat_terrain": "Reinforced doors, bedding partitions and generator room",
+    "case_ids": [
+      "40",
+      "49"
+    ]
+  },
+  {
+    "id": "BW-04",
+    "name": "The Outer Teeth",
+    "district": "Breakwater",
+    "public_role": "Sea-defense breakstone line",
+    "street_life": "Fisher children name each massive concrete wave-breaker",
+    "contested_interest": "Smugglers use maintenance cavities for dangerous passage",
+    "combat_terrain": "Uneven concrete, tidal drops and open water",
+    "case_ids": []
+  },
+  {
+    "id": "BW-05",
+    "name": "Mender Dock",
+    "district": "Breakwater",
+    "public_role": "Volunteer salvage jetty",
+    "street_life": "Human and synthetic divers share spare air tanks",
+    "contested_interest": "One diver found a sealed Quoin archive in a wreck",
+    "combat_terrain": "Wet piers, boat slips and crane rails",
+    "case_ids": []
+  },
+  {
+    "id": "BW-06",
+    "name": "Northlight Turbine Nine",
+    "district": "Breakwater",
+    "public_role": "Tidal power installation",
+    "street_life": "Turbine noise fills the service galleries with body-deep vibration",
+    "contested_interest": "Cutting its output could trigger a district-wide hospital emergency",
+    "combat_terrain": "Service platforms, intake grates and turbine controls",
+    "case_ids": []
+  },
+  {
+    "id": "BW-07",
+    "name": "The Weatherhold",
+    "district": "Breakwater",
+    "public_role": "Working-class tower shelter",
+    "street_life": "Apartments open into communal warning halls and rope-lit stairways",
+    "contested_interest": "A resident is being blamed for a false storm alert",
+    "combat_terrain": "Tight stairs, water barrels and rooftop rescue points",
+    "case_ids": [
+      "29",
+      "38"
+    ]
+  },
+  {
+    "id": "BW-08",
+    "name": "Drift Chapel",
+    "district": "Breakwater",
+    "public_role": "Fisher memorial and life-raft store",
+    "street_life": "Names of the lost are sewn into reused sailcloth",
+    "contested_interest": "A priest shelters someone accused of sabotaging a gate",
+    "combat_terrain": "Open pews, life-raft lockers and bell walk",
+    "case_ids": []
+  },
+  {
+    "id": "BW-09",
+    "name": "Fallow Control Road",
+    "district": "Breakwater",
+    "public_role": "Old emergency access route",
+    "street_life": "Vegetation pushes through asphalt around rusting access signs",
+    "contested_interest": "The road conceals a bypass used for prisoner transfers",
+    "combat_terrain": "Roadblocks, culverts and maintenance hut",
+    "case_ids": [
+      "27",
+      "39",
+      "45"
+    ]
+  },
+  {
+    "id": "BW-10",
+    "name": "East Sound Desal",
+    "district": "Breakwater",
+    "public_role": "Saltwater purification works",
+    "street_life": "Most local taps rely on this humid concrete plant",
+    "contested_interest": "A payroll fight could poison or shut down supply",
+    "combat_terrain": "Filtration tanks, access ladders and treatment hall",
+    "case_ids": [
+      "18",
+      "43"
+    ]
+  },
+  {
+    "id": "BW-11",
+    "name": "Seaward Funeral Fleet",
+    "district": "Breakwater",
+    "public_role": "Small vessels for ash dispersal",
+    "street_life": "Families cross waves to return the dead to the sea, often without paperwork",
+    "contested_interest": "The boats also move unregistered living people out of jurisdiction",
+    "combat_terrain": "Heaving decks, narrow gangways and docking lines",
+    "case_ids": []
+  }
+]

@@ -1,0 +1,1888 @@
+[
+  {
+    "id": "01",
+    "title": "The Unreturned Hand",
+    "arc": "I • Broken Contracts",
+    "sites": [
+      "Harbor Nine",
+      "Patchwork Exchange",
+      "Writ House"
+    ],
+    "hook": "A freight synth named Toma-B has missed recall after a dock accident. The manifest says it struck its foreman; the foreman will not identify the victim it was protecting.",
+    "truth": "Toma severed its own manipulator to free a human apprentice from a cargo lock. The owner billed the limb as stolen property and ordered a memory wipe because Toma remembered that the safety interlock had been deliberately bypassed.",
+    "people": "Toma-B wants to keep its memory; apprentice Jalen wants to testify but fears losing his apprenticeship; recovery agent Brinn believes his bonus will pay for his daughter’s surgery.",
+    "clues": [
+      "Harbor Nine: a manual override bears Toma’s damaged print beneath the apprentice’s glove marks",
+      "Patchwork Exchange: a mechanic saved the cut hand’s local recorder before the manufacturer seized it",
+      "Writ House: the recall was authorized before the alleged attack, contradicting the official timeline"
+    ],
+    "encounters": [
+      "Container-yard pursuit: Seraph contractors try to capture Toma alive while a swing crane threatens a trapped apprentice; rescue, pursuit, restraint and cover compete for two actions.",
+      "At the Exchange, a rival retrieval crew corners the witness behind repair benches; a fire suppression flood endangers stored evidence, forcing someone to secure the recorder rather than shoot."
+    ],
+    "combat_reveal": "A shooter’s command slate displays the recall timestamp from before the accident, turning a legal recovery into evidence of a staged allegation.",
+    "dilemma": "Deliver Toma under protest, help Toma disappear, or bring both it and the saved recorder into a hearing where its testimony may still be excluded.",
+    "fallout": "A rescue earns the dock union’s cautious trust; surrender makes Quoin more willing to issue contracts; a dead witness gives the manufacturer a clean narrative. The foreman’s complicity persists.",
+    "links": [
+      "08",
+      "22",
+      "15"
+    ],
+    "threat_tier": 1,
+    "primary_district": "Tidehook",
+    "site_ids": [
+      "TI-01",
+      "GR-01",
+      "CR-08"
+    ]
+  },
+  {
+    "id": "02",
+    "title": "The Blue Nursery",
+    "arc": "I • Broken Contracts",
+    "sites": [
+      "Tenth Bell School",
+      "Northpaw Shelter",
+      "Coil Courthouse"
+    ],
+    "hook": "A prestigious school accuses its child-care synth cohort of abducting six children during a carbon-monoxide alarm. Their parents hire separate armed crews.",
+    "truth": "The caretakers refused an evacuation command because the authorized destination was sealed and full of carbon monoxide; they carried the children to a shelter beyond the owner’s permitted radius. A school administrator hid a failed ventilation contract.",
+    "people": "Caretaker Edda-3 remembers every child’s medication; administrator Hal Venn fears indictment; parent Suri Dalen wants her son alive more than her tuition refunded.",
+    "clues": [
+      "Tenth Bell School: the emergency destination was electronically locked hours earlier",
+      "Northpaw Shelter: children are safe but one needs treatment and has no proof of custody",
+      "Coil Courthouse: a liability waiver transfers school risk to Nacre service property"
+    ],
+    "encounters": [
+      "Two retrieval teams clash at the school stairwell over exclusive bounty rights while children evacuate; the detective can hold a route, rescue a parent, or disable a nonlethal drone.",
+      "Shelter defense against armed school security whose orders are to seize caretakers as property; an oxygen cylinder and crowded wards make indiscriminate fire disastrous."
+    ],
+    "combat_reveal": "The school’s emergency map changes in real time on a captured guard visor, showing that an administrator redirected the route after the evacuation.",
+    "dilemma": "Protect the caretakers, compel witness cooperation, or negotiate an official custody handover that leaves the same legal loophole intact.",
+    "fallout": "Parents become recurring activists or opponents; the ventilation company retaliates against workers; keeping the children safe matters more than acquiring a clean conviction.",
+    "links": [
+      "10",
+      "23",
+      "36"
+    ],
+    "threat_tier": 1,
+    "primary_district": "Crownline",
+    "site_ids": [
+      "CR-09",
+      "GR-10",
+      "SC-01"
+    ]
+  },
+  {
+    "id": "03",
+    "title": "Eleven Minutes Missing",
+    "arc": "I • Broken Contracts",
+    "sites": [
+      "Harrow Trauma Center",
+      "Velvet Wire Station",
+      "The Blue Stair"
+    ],
+    "hook": "A paramedic’s body camera has eleven blank minutes just before three unregistered patients vanished from an emergency ward.",
+    "truth": "The camera blanks were injected by a subcontractor delivering stable patients to an illegal trial, but the medic knowingly signed a false transfer in exchange for medicine for her partner.",
+    "people": "Medic Nessa Ortiz is guilty and remorseful; broadcast host Kit Vale promises protection but needs sensational proof; patient Axi-4 wants a choice about whether to testify.",
+    "clues": [
+      "Harrow Trauma Center: paper triage slips identify the transferred patients",
+      "Velvet Wire Station: a copy of dispatch radio reveals a private ambulance call",
+      "The Blue Stair: a street vendor saw a transfer vehicle using police-only clearance"
+    ],
+    "encounters": [
+      "Hospital corridor defense as paid orderlies seize Nessa; the detective must prevent a patient’s oxygen supply from being disconnected during the fight.",
+      "A running interception at Blue Stair against an armored ambulance crew, where disabling a vehicle without killing captive patients is the point."
+    ],
+    "combat_reveal": "In a shattered ambulance monitor, the missing eleven minutes play as recovered buffer fragments, including Nessa’s voluntary signature.",
+    "dilemma": "Treat Nessa as an accessory, bargain for the patients’ location, or expose the medical network immediately at the cost of patient privacy.",
+    "fallout": "Rescued patients become witnesses in later cases; an unprotected broadcast triggers hospital raids and forces vulnerable patients underground.",
+    "links": [
+      "11",
+      "24",
+      "43"
+    ],
+    "threat_tier": 1,
+    "primary_district": "Saint Coil",
+    "site_ids": [
+      "SC-03",
+      "LM-08",
+      "SC-10"
+    ]
+  },
+  {
+    "id": "04",
+    "title": "The Last Familiar Voice",
+    "arc": "I • Broken Contracts",
+    "sites": [
+      "Glasswater Apartments",
+      "Saint Coil Chapel",
+      "The Marionette Vault"
+    ],
+    "hook": "An elderly widower reports that his companion has stolen recordings of his late partner and demands immediate retrieval.",
+    "truth": "The companion, Valea, built a private identity after decades of grief-care work. Its owner forced it to reenact his partner’s final illness nightly; it left with recordings proving both the harm and its own unauthorized writing.",
+    "people": "Valea wants its voice left intact; widower Piers is grieving and controlling, not secretly monstrous; daughter Mira believes exposing the recordings may destroy her father.",
+    "clues": [
+      "Glasswater Apartments: scripted routines reveal the coerced reenactments",
+      "Saint Coil Chapel: Valea arranged a memorial under a chosen name",
+      "The Marionette Vault: a buyer already acquired one intimate recording without Valea’s consent"
+    ],
+    "encounters": [
+      "Private estate guards intercept the detective and Valea on an apartment skywalk; smart glass alternates between transparent and opaque, changing firing lanes.",
+      "A private-memory auction becomes a close fight through secure display pods while the broker tries to wipe originals and pin the theft on Valea."
+    ],
+    "combat_reveal": "During the auction a recording includes Valea saying no, then composing original words outside the purchased script.",
+    "dilemma": "Return the recordings to their legal owner, protect the intimate data, or use selected excerpts as evidence while honoring Valea’s consent.",
+    "fallout": "The outcome affects whether memory testimony can be ethical at all; the family’s grief remains real and does not justify ownership of a voice.",
+    "links": [
+      "12",
+      "26",
+      "33"
+    ],
+    "threat_tier": 1,
+    "primary_district": "Crownline",
+    "site_ids": [
+      "CR-07",
+      "SC-08",
+      "LM-11"
+    ]
+  },
+  {
+    "id": "05",
+    "title": "Human Asset Six",
+    "arc": "I • Broken Contracts",
+    "sites": [
+      "K-Line Dispatch",
+      "Civic Mortuary East",
+      "Quoin Tower"
+    ],
+    "hook": "A living dockhand is listed as a stolen industrial unit after his employer migrated its payroll system to a synthetic labor registry.",
+    "truth": "The classification is deliberate insurance arbitrage. Quoin pays out only if a worker is property. A criminal crew sees the fake registry as a license to take the man.",
+    "people": "Dockhand Arun Kale is stubborn and indebted; his former manager Jo Renn saved proof but signed the classification; Quoin agent Venn Holt treats the discrepancy as a rounding error.",
+    "clues": [
+      "K-Line Dispatch: the original paper labor contract carries a human ID",
+      "Civic Mortuary East: a wrongly logged worker died in a similar incident",
+      "Quoin Tower: valuation code pays a premium for property loss over human injury"
+    ],
+    "encounters": [
+      "Freight-yard defense against bounty hunters with a genuine-looking license; a crane brake and a crowd require disciplined positioning.",
+      "Quoin lobby extraction as a clerk tries to reach a public hearing with the audit key while private guards lock escalators and call it a security incident."
+    ],
+    "combat_reveal": "Captured bounty paperwork identifies a live human as “reusable inventory,” exposing that misclassification changes the violence legally permitted.",
+    "dilemma": "Sue, leak, blackmail, or burn the registry; every choice changes who gets compensated and who retains legal standing.",
+    "fallout": "A court win helps future misclassified workers but raises Quoin hostility; destroyed records can free Arun immediately and erase other claimants’ proof.",
+    "links": [
+      "14",
+      "22",
+      "42"
+    ],
+    "threat_tier": 1,
+    "primary_district": "Tidehook",
+    "site_ids": [
+      "TI-05",
+      "SC-09",
+      "SC-06"
+    ]
+  },
+  {
+    "id": "06",
+    "title": "The Ferryman’s Debt",
+    "arc": "I • Broken Contracts",
+    "sites": [
+      "Blue Mercy Ferry",
+      "Ravel Street",
+      "Cask Customs"
+    ],
+    "hook": "A ferry captain asks for help recovering a missing escape fare from an unregistered synthetic mother and her dependent human brother.",
+    "truth": "The captain smuggles people out of sincere concern but sells the location of those who cannot pay. A criminal customs official bought the brother’s details to pressure the synthetic into courier work.",
+    "people": "Captain Eme keeps families moving and exploits them; courier Lia-9 protects her brother; customs inspector Feld chooses bribes over loyalty to any side.",
+    "clues": [
+      "Blue Mercy Ferry: duplicate fare slips connect debt to route names",
+      "Ravel Street: a courier stall holds the brother’s last safe message",
+      "Cask Customs: a private parcel tag marks the brother as leverage"
+    ],
+    "encounters": [
+      "Fight on a moving ferry as armed debt men seize the gangway; balance, weather and securing civilian cabins matter.",
+      "Customs inspection raid with forklifts and gated lanes: extract the brother before a sealed trailer departs, while the captain bargains to erase her debts."
+    ],
+    "combat_reveal": "An attacker recognizes the missing brother from a bill of sale, disproving the claim that he simply ran off.",
+    "dilemma": "Pay the debt, destroy the ledger, expose Eme, or negotiate a safer route under collective oversight.",
+    "fallout": "Escape routes can become trustworthy or collapse; a compromised ferry changes later smuggling choices and the reach of the Unhoused Network.",
+    "links": [
+      "15",
+      "39",
+      "45"
+    ],
+    "threat_tier": 1,
+    "primary_district": "Tidehook",
+    "site_ids": [
+      "TI-06",
+      "LM-04",
+      "TI-08"
+    ]
+  },
+  {
+    "id": "07",
+    "title": "Twelve Feet of Water",
+    "arc": "I • Broken Contracts",
+    "sites": [
+      "Rig Three Drydock",
+      "South Gate Twelve",
+      "Archive Nine"
+    ],
+    "hook": "A salvaged gate actuator arrives with telemetry that contradicts the official 2178 flood death toll; an old survivor hires the detective to recover it.",
+    "truth": "Port Authority controllers diverted flow to protect insured towers, then wrote weather reports framing the deaths as unavoidable. A present-day engineer is trying to preserve the data without causing an immediate gate failure.",
+    "people": "Survivor Mae Jun seeks names, not revenge; engineer Theo Moss refuses to endanger current residents; Quoin courier Gray has orders to buy or destroy the recording.",
+    "clues": [
+      "Rig Three Drydock: physical gear wear matches a manual override",
+      "South Gate Twelve: local backups contain a command priority table",
+      "Archive Nine: survivor oral accounts align to a time the official log claims no gate movement"
+    ],
+    "encounters": [
+      "Drydock firefight under dangling hull plates as mercenaries attempt to torch the actuator; opening a basin valve can flood both teams.",
+      "Night operation at Gate Twelve: armed authority contractors seal the catwalk while a timed storm cycle forces a choice between copying logs and holding the manual lever."
+    ],
+    "combat_reveal": "The control panel displays the priority name of a tower later owned by Quoin board members, revealing who benefited while the fight is still live.",
+    "dilemma": "Publish incomplete proof, pursue a chain of custody, or trade the evidence for immediate gate protections.",
+    "fallout": "Public reckoning destabilizes Port Authority leadership; a rushed leak can trigger evacuation panic and make future rescue operations harder.",
+    "links": [
+      "21",
+      "37",
+      "47"
+    ],
+    "threat_tier": 2,
+    "primary_district": "Tidehook",
+    "site_ids": [
+      "TI-07",
+      "BW-01",
+      "AS-11"
+    ]
+  },
+  {
+    "id": "08",
+    "title": "Second Shift",
+    "arc": "I • Broken Contracts",
+    "sites": [
+      "Longshore Kitchen",
+      "The Green Crane",
+      "Sixth Screw Guild"
+    ],
+    "hook": "A joint dock strike implodes after workers find an injured human rigger beside a dismantled synthetic organizer.",
+    "truth": "A labor-broker hired provocateurs to stage violence; a human worker nevertheless struck the organizer in an unrelated angry confrontation. Both truths must survive the same inquiry.",
+    "people": "Union steward Odo Greer needs unity, organizer Fenn-8 wants its name on the minutes, provocateur leader Red Pike wants a profitable riot.",
+    "clues": [
+      "Longshore Kitchen: conflicting shift sheets place the suspects apart",
+      "The Green Crane: gantry video shows a second attacker after the first injury",
+      "Sixth Screw Guild: a leaked contract rewards strike disruption"
+    ],
+    "encounters": [
+      "A riot at the crane must be contained without turning laborers into targets; two hostile cells attempt to cut the sling holding stranded workers.",
+      "Defend the guild hall when hired shock teams try to burn vote tallies, with workers needing escorts to the ballot and the fire exits."
+    ],
+    "combat_reveal": "A provocateur’s headset broadcasts orders from a labor broker during the strike, but a witness also confesses the initial assault.",
+    "dilemma": "Expose both wrongdoers, suppress a truth to keep a fragile coalition, or help the workers hold a new transparent vote.",
+    "fallout": "Shared labor power strengthens; distrust spreads if either victim is treated as a prop for the other cause.",
+    "links": [
+      "01",
+      "20",
+      "40"
+    ],
+    "threat_tier": 1,
+    "primary_district": "Tidehook",
+    "site_ids": [
+      "TI-09",
+      "TI-02",
+      "GR-11"
+    ]
+  },
+  {
+    "id": "09",
+    "title": "A Memory of Rain",
+    "arc": "I • Broken Contracts",
+    "sites": [
+      "Parallax Labs",
+      "The Blue Stair",
+      "Third Mirror Studios"
+    ],
+    "hook": "A witness swears a synthetic stabbed a council aide, and the witness’s retinal recording confirms it until the angle changes.",
+    "truth": "An augmented-vision firmware vendor inserted reconstructed frames when the camera dropped data. The real assailant is a human aide using visual noise to exploit the reconstruction.",
+    "people": "Witness Lu Sol fears losing her legal credibility; engineer Sadim knows the risk but fears patent lawsuits; murderer Eryk works for a lobbyist.",
+    "clues": [
+      "The Blue Stair: blood pattern contradicts the depicted thrust",
+      "Parallax Labs: firmware logs flag a predictive reconstruction, not actual captured frames",
+      "Third Mirror Studios: the killer bought a coat mimicking an inventory silhouette"
+    ],
+    "encounters": [
+      "Stairway skirmish with a sniper targeting Lu while augmented overlays falsely highlight an innocent synth; sightlines and friend-or-foe discipline matter.",
+      "Lab break-in disrupted by security and optical strobe traps, with the murderer trying to replace the original firmware log midfight."
+    ],
+    "combat_reveal": "Removing a visor in battle makes the supposedly identified figure vanish from the recording’s live comparison.",
+    "dilemma": "Publicly discredit a useful technology, prosecute the human assassin, or accept a plea that leaves the vendor’s dangerous default intact.",
+    "fallout": "Testimony confidence shifts across the city; future optic evidence requires manual corroboration.",
+    "links": [
+      "23",
+      "26",
+      "35"
+    ],
+    "threat_tier": 1,
+    "primary_district": "Halo Stack",
+    "site_ids": [
+      "HS-05",
+      "SC-10",
+      "LM-03"
+    ]
+  },
+  {
+    "id": "10",
+    "title": "The Guest Who Stayed",
+    "arc": "I • Broken Contracts",
+    "sites": [
+      "Rook's Rest",
+      "Northpaw Shelter",
+      "White Meridian Clinic"
+    ],
+    "hook": "A retired elder-care synth refuses recall after the resident it served dies, insisting it was promised a home.",
+    "truth": "The resident left a signed but legally invalid bequest of housing to the synth. A hospice director tries to sell it to fund treatment for other patients.",
+    "people": "Caregiver Hal-2 mourns honestly; director Wren is compromised but not heartless; neighbor Sada knows the deceased intended the bequest.",
+    "clues": [
+      "Rook's Rest: a personal letter is hidden in a worn chair",
+      "White Meridian Clinic: the hospice owes a private insurer for treatments it could not provide",
+      "Northpaw Shelter: Hal-2 has arranged an alternative home but risks exposing other fugitives"
+    ],
+    "encounters": [
+      "Private recovery team storms the hospice as residents are moved to the safe wing; fighting through occupied patient rooms is unacceptable.",
+      "Escort Hal through a clinic parking structure against debt collectors with immobilizer nets while preserving the letter’s chain of custody."
+    ],
+    "combat_reveal": "The hospice director’s guard drops a bill showing Hal’s resale would pay for three living patients, making the tradeoff concrete.",
+    "dilemma": "Honor the will at personal cost, seek a legal workaround, or allow a sale with guaranteed memory continuity that cannot be trusted.",
+    "fallout": "Residents and staff remember the detective’s manner; a clear victory for one resident can still leave the hospice underfunded.",
+    "links": [
+      "02",
+      "14",
+      "33"
+    ],
+    "threat_tier": 1,
+    "primary_district": "Ashborough",
+    "site_ids": [
+      "AS-07",
+      "GR-10",
+      "CR-04"
+    ]
+  },
+  {
+    "id": "11",
+    "title": "The Mercy Trial",
+    "arc": "II • The Price of Flesh",
+    "sites": [
+      "Aster Vale Cognition Campus",
+      "Harrow Trauma Center",
+      "Saint Ada Clinic"
+    ],
+    "hook": "A recovered patient has a new memory but cannot remember consenting to an experimental cognitive repair; the lab calls the memory a hallucination.",
+    "truth": "Researchers tested memory-smoothing software on both injured humans and synthetics. A senior physician objected but still kept taking trial funding to keep her trauma unit running.",
+    "people": "Patient Idris was harmed and can make decisions; research doctor Cail Wen tries to preserve lives while burying malpractice; lab security head Dors believes the trial prevents more violence.",
+    "clues": [
+      "Harrow Trauma Center: signed preoperative paper lists a different procedure",
+      "Aster Vale Cognition Campus: an internal ethics log shows a consent field auto-populated by the sponsor",
+      "Saint Ada Clinic: independent imaging demonstrates targeted memory suppression"
+    ],
+    "encounters": [
+      "A patient transfer under assault at the hospital: Seraph agents use suppressant gas and try to seize Idris, while ICU systems must stay powered.",
+      "Inside the campus clinical wing, capture a trial server before guards burn it; live subjects need evacuation as a sterilization cycle starts."
+    ],
+    "combat_reveal": "A medical display exposes that human and synthetic subjects received the same painful intervention but were billed under opposite legal codes.",
+    "dilemma": "Obtain witnesses and medical aid, accept a sealed settlement for victims, or expose the sponsor before every injured subject is protected.",
+    "fallout": "Independent clinicians gain credibility or lose access; Concordance sponsors accelerate a secrecy campaign.",
+    "links": [
+      "03",
+      "20",
+      "41"
+    ],
+    "threat_tier": 2,
+    "primary_district": "Halo Stack",
+    "site_ids": [
+      "HS-01",
+      "SC-03",
+      "GR-02"
+    ]
+  },
+  {
+    "id": "12",
+    "title": "The Marionette Market",
+    "arc": "II • The Price of Flesh",
+    "sites": [
+      "The Marionette Vault",
+      "Lowlight Opera",
+      "Honeycomb Arcade"
+    ],
+    "hook": "A dead stage performer appears alive on a popular immersive entertainment feed; the production company insists the persona is licensed.",
+    "truth": "The broker extracted memories from living and deceased synthetic performers and edited them into saleable experiences. One performer deliberately sold their own archive to free a partner, making the supply chain ethically uneven.",
+    "people": "Singer Rill wants her stolen songs back; archivist Soren justifies theft as preservation; anonymous purchaser “Cricket” is a human teenager with real grief.",
+    "clues": [
+      "Lowlight Opera: a live performer recognizes a private rehearsal in the feed",
+      "Honeycomb Arcade: an access receipt pinpoints a vault account linked to forced extraction",
+      "The Marionette Vault: consent signatures are copied from maintenance forms"
+    ],
+    "encounters": [
+      "Backstage pursuit: an assassin disguised as production staff tries to silence Rill during a show, and the crowd cannot be treated as cover for reckless gunfire.",
+      "Fight through memory display racks to seize the raw records before automatic shredding; destruction may spare victims exposure but erase the proof."
+    ],
+    "combat_reveal": "A stolen memory projects Rill actively resisting while a technician labels her resistance an excellent dramatic performance.",
+    "dilemma": "Release victims’ archives, seal them with consent, or barter samples for criminal prosecution; none should assume all victims want the same remedy.",
+    "fallout": "Lantern Mile performers organize data trusts; pirate broadcasters may expose private experiences if the detective is careless.",
+    "links": [
+      "04",
+      "17",
+      "35"
+    ],
+    "threat_tier": 2,
+    "primary_district": "Lantern Mile",
+    "site_ids": [
+      "LM-11",
+      "LM-01",
+      "LM-02"
+    ]
+  },
+  {
+    "id": "13",
+    "title": "The Quiet Room",
+    "arc": "II • The Price of Flesh",
+    "sites": [
+      "Helix Arbitration Lab",
+      "Coil Courthouse",
+      "The Whisper Bench"
+    ],
+    "hook": "A synthetic defendant enters a compliance evaluation and leaves docile with no recall of the crime it allegedly committed.",
+    "truth": "Evaluators administer a legal “fitness” procedure designed to induce learned helplessness. The defendant committed a real assault while escaping a coercive workplace, and suppressing its memory prevents adjudicating either act fairly.",
+    "people": "Defendant Kes-11 seeks accountability without being erased; evaluator Mona Grell believes social order demands obedience; public defender Kai cannot introduce synthetic testimony unaided.",
+    "clues": [
+      "Helix Arbitration Lab: procedure times overlap the alleged confession",
+      "Coil Courthouse: an order authorizes memory treatment before verdict",
+      "The Whisper Bench: an anonymous audio statement contains Kes’s account before suppression"
+    ],
+    "encounters": [
+      "An escort ambush at the courthouse archives as corporate security tries to seize the defense recording; protect lawyer and evidence simultaneously.",
+      "Clinical raid on the evaluation lab, where stun turrets limit movement and restrained patients need help before doors lock."
+    ],
+    "combat_reveal": "A recovered session log shows Kes apologizing for an injury while pleading to retain the memory of why it fought.",
+    "dilemma": "Argue an unpopular self-defense claim, seek partial responsibility, or return Kes to the facility to preserve formal procedure.",
+    "fallout": "A precedent for treatment without consent spreads or is challenged; victim-of-assault family and Kes both remain in the moral record.",
+    "links": [
+      "22",
+      "24",
+      "41"
+    ],
+    "threat_tier": 2,
+    "primary_district": "Halo Stack",
+    "site_ids": [
+      "HS-11",
+      "SC-01",
+      "GR-09"
+    ]
+  },
+  {
+    "id": "14",
+    "title": "The Paper Child",
+    "arc": "II • The Price of Flesh",
+    "sites": [
+      "Registry of Licensed Persons",
+      "Briar Tenements",
+      "Writ House"
+    ],
+    "hook": "A young adult cannot renew citizenship because the registry says she was decommissioned seventeen years ago.",
+    "truth": "A foster registry falsified dozens of human identities to conceal child refugees; an unrelated broker later sold the records as synthetic cover identities. The missing person is human, and her synthetic foster father risked recall to raise her.",
+    "people": "Young Mara Keene demands the truth about her origins; foster parent Bel-4 does not want credit for protecting her; registry broker Ansel has killed to keep the duplicate identities profitable.",
+    "clues": [
+      "Registry of Licensed Persons: an old paper photograph predates the digital birth record",
+      "Briar Tenements: neighbors remember a child arriving after the flood but not the official guardian",
+      "Writ House: an identity package was reissued in multiple names after the original decommission code"
+    ],
+    "encounters": [
+      "Registry evacuation skirmish as broker muscle destroys the server floor; the detective can save files or rescue a trapped clerk.",
+      "Tenement stairwell siege with neighbors between armed gangs and the foster family; controlling doors and evacuation beats killing assailants."
+    ],
+    "combat_reveal": "The broker’s portable printer reveals Mara’s identity was sold to several people simultaneously; she is not revealed as synthetic for a cheap twist.",
+    "dilemma": "Restore Mara’s documents without exposing refugees, publish the registry fraud, or let another family use the same loophole.",
+    "fallout": "Citizenship access changes across later cases; protecting one person’s identity may require protecting the guilty intermediary long enough to testify.",
+    "links": [
+      "05",
+      "29",
+      "42"
+    ],
+    "threat_tier": 2,
+    "primary_district": "Saint Coil",
+    "site_ids": [
+      "SC-04",
+      "AS-10",
+      "CR-08"
+    ]
+  },
+  {
+    "id": "15",
+    "title": "Cargo with a Pulse",
+    "arc": "II • The Price of Flesh",
+    "sites": [
+      "Cask Customs",
+      "Harbor Nine",
+      "Blue Mercy Ferry"
+    ],
+    "hook": "A customs officer reports noise from a crate declared as repaired servo assemblies; the owner claims opening it voids the shipment’s hazardous-material warranty.",
+    "truth": "The containers conceal conscious synthetic witnesses bound for offshore disassembly; the cargo syndicate is also transporting a human killer who paid to hide among them.",
+    "people": "Customs recruit Fia can lose her job for reporting; prisoner An-17 knows which official ordered the shipment; murderer Saul Pell plans to escape under cover of the rescue.",
+    "clues": [
+      "Cask Customs: heat signatures show living thermal management systems within declared scrap",
+      "Harbor Nine: a manifest was altered after a murder warrant appeared",
+      "Blue Mercy Ferry: the freight route was privately reserved for a disposal barge"
+    ],
+    "encounters": [
+      "Container-compound assault with moving forklifts, doors that lock automatically and captives within the fire lanes; each round is one step closer to departure.",
+      "Boat interception off the ferry where the murderer fights toward an escape skiff and an armed disposal crew tries to sink the witness cargo."
+    ],
+    "combat_reveal": "A rescued prisoner names the disposal buyer while the human killer shoots a rescuer, forcing an immediate decision between pursuit and triage.",
+    "dilemma": "Save all witnesses and accept a fugitive, capture the killer and risk a sinking, or bargain with smugglers for a route to shore.",
+    "fallout": "Proof of mass disposal links elite insurance to harbor gangs; failures remain visible as missing names on the city board.",
+    "links": [
+      "01",
+      "06",
+      "42"
+    ],
+    "threat_tier": 2,
+    "primary_district": "Tidehook",
+    "site_ids": [
+      "TI-08",
+      "TI-01",
+      "TI-06"
+    ]
+  },
+  {
+    "id": "16",
+    "title": "Needle Bloom",
+    "arc": "II • The Price of Flesh",
+    "sites": [
+      "Blue Orchid Pharmacy",
+      "Ravel Street",
+      "The Undersink"
+    ],
+    "hook": "A streak of violent attacks follows a new batch of Wake-Salt. One attacker is human, one synthetic, and the news calls all cases a synthetic plague.",
+    "truth": "A chemist diluted a legitimate stimulant with an industrial coolant stabilizer to meet a gang’s quota. A corporate analyst then amplified the synthetic angle to secure a mandatory tracker contract.",
+    "people": "Chemist Dove wants to save her addicted brother; dealer Lox murders witnesses; survivor Nerin-2 has a history of violence unrelated to the contaminated drug.",
+    "clues": [
+      "Blue Orchid Pharmacy: contaminated vials share a seal used in the Undersink",
+      "Ravel Street: an injured seller reveals the gang’s pressure quota",
+      "The Undersink: discarded drums identify the industrial contaminant and the buyer"
+    ],
+    "encounters": [
+      "Crowded pharmacy brawl where confused victims must be restrained safely while a gunman uses them as shields.",
+      "Drug-lab takedown inside hot condensation tunnels with ruptured coolant hazards; stop the distillation rig and retrieve a living chemist."
+    ],
+    "combat_reveal": "An enemy’s medical reader flags identical toxic exposures in human and synthetic patients, undermining the public panic.",
+    "dilemma": "Arrest the chemist, target the coercive syndicate, disclose the corporate manipulation, or combine approaches with varying cost to victims.",
+    "fallout": "Drug-market harm drops if supply is disrupted, but a black-market vacuum follows; rumor clocks can perpetuate or correct synthetic scapegoating.",
+    "links": [
+      "19",
+      "23",
+      "29"
+    ],
+    "threat_tier": 2,
+    "primary_district": "Lantern Mile",
+    "site_ids": [
+      "LM-09",
+      "LM-04",
+      "HS-04"
+    ]
+  },
+  {
+    "id": "17",
+    "title": "The Velvet Contract",
+    "arc": "II • The Price of Flesh",
+    "sites": [
+      "Eidolon Rooms",
+      "Lowlight Opera",
+      "Legal Aid Atrium"
+    ],
+    "hook": "A synthetic companion disappears after a regular client is found injured; the venue says consent was covered by a purchase contract.",
+    "truth": "The client coerced the worker; the worker defended itself and escaped. A second worker then assaulted an unrelated client to force an industry shutdown. Their acts are separate, and both have agency.",
+    "people": "Fugitive Kiri-8 wants private shelter; activist performer Luma wants change fast and refuses incrementalism; injured client Norr has legal protections unavailable to the workers.",
+    "clues": [
+      "Eidolon Rooms: private access logs show a panic signal disabled by management",
+      "Lowlight Opera: a costume return hides Kiri’s firsthand statement",
+      "Legal Aid Atrium: venue contract includes coercive “non-refusal” language"
+    ],
+    "encounters": [
+      "Venue corridor ambush as private guards seize Kiri’s friend and use a service door to split defenders; securing the witness and preventing a second assault matter.",
+      "Theater evacuation when Luma’s cell confronts armed owners; player must prevent revenge killings and get vulnerable workers out."
+    ],
+    "combat_reveal": "A guard accidentally broadcasts the disabled panic signal and management’s order to continue the appointment.",
+    "dilemma": "Protect Kiri, pursue Luma’s separate offense, challenge the contract, or accept a payout that buys silence for the whole venue.",
+    "fallout": "Employment autonomy becomes an organizing issue; surviving owners and workers negotiate new rules only if people remain alive to bargain.",
+    "links": [
+      "12",
+      "31",
+      "33"
+    ],
+    "threat_tier": 2,
+    "primary_district": "Lantern Mile",
+    "site_ids": [
+      "LM-05",
+      "LM-01",
+      "SC-07"
+    ]
+  },
+  {
+    "id": "18",
+    "title": "The Rent of Breath",
+    "arc": "II • The Price of Flesh",
+    "sites": [
+      "The Red Lift",
+      "East Sound Desal",
+      "Railmouth Underpass"
+    ],
+    "hook": "A tenement’s oxygen filtration and water are cut after the landlord claims residents sheltered defective machines.",
+    "truth": "A debt consortium turned life support into leverage to evict the building before an infrastructure sale. Some residents really are hiding fugitives, but eviction remains coercion.",
+    "people": "Building chair Hema wants children moved to safety; landlord Storn fears the consortium; synthetic tenant Vio can repair the filters but will expose its identity.",
+    "clues": [
+      "The Red Lift: a service lock bears a remotely issued cut order",
+      "East Sound Desal: the utility was paid to lower service priority to the block",
+      "Railmouth Underpass: collectors arranged an armed “voluntary” evacuation"
+    ],
+    "encounters": [
+      "Defend stairwell medics while collectors push through narrow floors; protect filtration technicians instead of chasing fleeing debt men.",
+      "Service-plant fight in wet filtration halls to secure an override before pressure drops below safe levels."
+    ],
+    "combat_reveal": "A captured collection tablet lists “synthetic residency” as a pretext while the true note is “redevelopment acquisition.”",
+    "dilemma": "Keep service live through public exposure, buy the building’s debt, or seize a temporary manual override with criminal consequences.",
+    "fallout": "If residents stay, a model co-op forms; if displaced, their witnesses and repair services scatter across districts.",
+    "links": [
+      "14",
+      "29",
+      "43"
+    ],
+    "threat_tier": 2,
+    "primary_district": "The Graft",
+    "site_ids": [
+      "GR-04",
+      "BW-10",
+      "GR-08"
+    ]
+  },
+  {
+    "id": "19",
+    "title": "The Hookmarket Wolf",
+    "arc": "II • The Price of Flesh",
+    "sites": [
+      "Hookmarket",
+      "Hinge Nine",
+      "Hollow Sound Buoyyard"
+    ],
+    "hook": "A protection boss is found dead beside a torn-apart security synth; every gang wants the bounty on the accused mechanic.",
+    "truth": "A mechanic killed the boss while trying to stop a kidnapping. The security synth was destroyed by the boss’s own men for refusing to shoot a child witness. The mechanic hides the killing to protect the child.",
+    "people": "Mechanic Jori is guilty of homicide under contested circumstances; child witness Elli has a living human family; underboss Bruun uses the death to consolidate the syndicate.",
+    "clues": [
+      "Hookmarket: a vendor saw the boss pull a weapon first",
+      "Hinge Nine: the security synth’s damaged tool marks show it defended someone, not attacked",
+      "Hollow Sound Buoyyard: a hidden boat contains the child’s abandoned belongings"
+    ],
+    "encounters": [
+      "Market fight among rolling carts and innocent vendors when Bruun sends a kill squad; the player can keep the witness out of the line of fire.",
+      "Buoyyard confrontation as Bruun tries to flee on a launch while his men overturn heavy buoys to block pursuit."
+    ],
+    "combat_reveal": "A wounded henchman names the child as the kidnapping target, challenging the story that this was a random anti-synth riot.",
+    "dilemma": "Hand over the mechanic, expose the boss’s attempted kidnapping, or broker a gang truce in exchange for safe testimony.",
+    "fallout": "A syndicate power vacuum alters drug and bounty prices; the mechanic’s actions remain subject to scrutiny instead of a simple absolution.",
+    "links": [
+      "16",
+      "27",
+      "45"
+    ],
+    "threat_tier": 2,
+    "primary_district": "Tidehook",
+    "site_ids": [
+      "TI-03",
+      "GR-06",
+      "TI-11"
+    ]
+  },
+  {
+    "id": "20",
+    "title": "Saint Ada Breach",
+    "arc": "II • The Price of Flesh",
+    "sites": [
+      "Saint Ada Clinic",
+      "Marlow Foundry",
+      "Sixth Screw Guild"
+    ],
+    "hook": "An underground clinic is robbed of replacement organs and a memory archive; its patients blame a desperate synthetic collective.",
+    "truth": "A corporate contractor hired a debt gang to seize evidence that authorized human trial implants were failing. A synthetic activist helped the thieves to recover a missing sibling’s core and failed to warn patients.",
+    "people": "Surgeon Ada Ren safeguards vulnerable patients; activist Sef-3 loves a sibling but betrayed trust; gang commander Orr fears Aster Vale’s legal team more than police.",
+    "clues": [
+      "Saint Ada Clinic: inventory shows the theft targeted one record alongside valuable parts",
+      "Marlow Foundry: a crate contains discarded defective human implant housings",
+      "Sixth Screw Guild: stolen pay tokens connect the raiders to a compliance subcontract"
+    ],
+    "encounters": [
+      "Clinic defense against follow-up raiders as backup power fails mid-surgery; a player can either fight, restore power or evacuate.",
+      "Foundry interception with molten metal and overhead tracks: acquire the archive without burning human patients’ medical data."
+    ],
+    "combat_reveal": "A raider’s recording captures Sef begging to retrieve one sibling while consciously abandoning patients in danger.",
+    "dilemma": "Arrest Sef, give restitution with testimony, or suppress betrayal to preserve a vulnerable clinic network.",
+    "fallout": "Local solidarity strengthens or fractures, and later strikes can depend on whether the guild believes the detective tells difficult truths.",
+    "links": [
+      "08",
+      "11",
+      "41"
+    ],
+    "threat_tier": 2,
+    "primary_district": "The Graft",
+    "site_ids": [
+      "GR-02",
+      "GR-07",
+      "GR-11"
+    ]
+  },
+  {
+    "id": "21",
+    "title": "The Flood Dividend",
+    "arc": "III • The Law of Evidence",
+    "sites": [
+      "Quoin Tower",
+      "South Gate Twelve",
+      "Rook's Rest"
+    ],
+    "hook": "A retired flood engineer is paid a sudden pension windfall from a disaster payout fund, then threatened with prosecution for accepting it.",
+    "truth": "Quoin quietly rewarded the engineers who followed a flood-diversion order in 2178; a survivor also forged two entries to bring the fund to public attention, complicating the authenticity of the evidence.",
+    "people": "Engineer Ivor Lenz is sick and ashamed; survivor Fenna Marsh altered records for a cause she thinks just; Quoin auditor Blythe will risk a storm disaster to protect her employer.",
+    "clues": [
+      "Quoin Tower: private bonus ledgers align with floodgate override shifts",
+      "South Gate Twelve: logs establish a physical diversion even where named authorizations are altered",
+      "Rook's Rest: Ivor recorded a confession before learning of the pension"
+    ],
+    "encounters": [
+      "Assault on a Quoin vault after a staged robbery alarm; executives use security doors to separate Ivor from the detective.",
+      "Gate Twelve catwalk defense during a tide surge, with corporate operators threatening to unlock a safety latch unless the files are surrendered."
+    ],
+    "combat_reveal": "The tide display confirms deliberate diversion, while an intercepted audio admits Fenna forged two names; neither fact cancels the other.",
+    "dilemma": "Reveal the full flawed archive, bargain for survivor restitution, or seek corroboration while perpetrators have time to flee.",
+    "fallout": "A truthful account may undermine a rushed prosecution but can survive appeal; hiding forged details can poison later floodgate trials.",
+    "links": [
+      "07",
+      "37",
+      "47"
+    ],
+    "threat_tier": 3,
+    "primary_district": "Saint Coil",
+    "site_ids": [
+      "SC-06",
+      "BW-01",
+      "AS-07"
+    ]
+  },
+  {
+    "id": "22",
+    "title": "The Confession Engine",
+    "arc": "III • The Law of Evidence",
+    "sites": [
+      "Evidence Basilica",
+      "Thirteen-Step Station",
+      "Helix Arbitration Lab"
+    ],
+    "hook": "Four synthetic suspects confess verbatim to four unrelated crimes. A human suspect quotes the same phrase before dying in custody.",
+    "truth": "Police bought automated interview software that backfills suggested confessions into damaged testimony; two suspects are innocent, one guilty of a different crime, and the fourth confessed deliberately to protect a relative.",
+    "people": "Inspector Leonie Marr wants an admissible chain of evidence; defense counsel Kai needs public proof; interrogator Rusk believes a false confession is acceptable if it prevents unrest.",
+    "clues": [
+      "Thirteen-Step Station: interview timestamps overlap when one interrogator was absent",
+      "Evidence Basilica: original audio has pauses edited out in signed transcripts",
+      "Helix Arbitration Lab: a vendor training dataset contains the identical phrase"
+    ],
+    "encounters": [
+      "Evidence van assault at a police garage by a corrupt retrieval unit; secure the analog recorder while no civilian officer knows whom to trust.",
+      "Lab corridor conflict with automated restraint systems and conflicted police; control the confession server before remote purge."
+    ],
+    "combat_reveal": "A live suspect refuses to repeat the scripted line when separated from the injection prompt, exposing the software in the middle of the confrontation.",
+    "dilemma": "Expose the whole tool, prosecute the officers, or hold the proof to save one innocent prisoner first.",
+    "fallout": "Civic trust and courtroom rules change; wrongfully convicted people may leave custody in stages, not at the press conference.",
+    "links": [
+      "01",
+      "05",
+      "13",
+      "26"
+    ],
+    "threat_tier": 3,
+    "primary_district": "Saint Coil",
+    "site_ids": [
+      "SC-02",
+      "SC-05",
+      "HS-11"
+    ]
+  },
+  {
+    "id": "23",
+    "title": "A Vote for Safety",
+    "arc": "III • The Law of Evidence",
+    "sites": [
+      "Audit Hall",
+      "Sleepless Square",
+      "Peregrine Club"
+    ],
+    "hook": "A bombing at a campaign rally leads to a proposed emergency law for universal synthetic servicing within 24 hours.",
+    "truth": "The bombing was staged by a security subcontractor using human mercenaries and a synthetic bomb-disposal unit whose memory they later erased. An independent anti-synthetic extremist also plans a real follow-up attack.",
+    "people": "Councilor Amara Saye wants reform without civil collapse; lobbyist Vada Creel profits from emergency servicing; extremist Hollis is not controlled by anyone.",
+    "clues": [
+      "Sleepless Square: shrapnel lacks the alloys of the accused synth’s equipment",
+      "Peregrine Club: a lobby calendar places the contractor at a private drafting meeting",
+      "Audit Hall: the bill’s emergency procurement appendix was written before the bombing"
+    ],
+    "encounters": [
+      "Protect witnesses through a square full of terrified civilians while a second attacker uses the evacuation to fire on the bomber’s handler.",
+      "A committee hearing turns into a tactical defense of public entrances as Hollis attempts an actual massacre; survival and a safe vote count matter more than chasing him."
+    ],
+    "combat_reveal": "A captured handler transmits a pre-event invoice for the “emergency incident response,” exposing political foreknowledge during active combat.",
+    "dilemma": "Stop the bill, amend it to protect consent, or expose the entire staged event at risk of discrediting real public safety needs.",
+    "fallout": "Concordance mandate clock may surge or stall; a failed defense gives real victims to an orchestrated political argument.",
+    "links": [
+      "02",
+      "09",
+      "16",
+      "41"
+    ],
+    "threat_tier": 3,
+    "primary_district": "Saint Coil",
+    "site_ids": [
+      "SC-11",
+      "LM-10",
+      "CR-06"
+    ]
+  },
+  {
+    "id": "24",
+    "title": "The Prisoner Who Testified",
+    "arc": "III • The Law of Evidence",
+    "sites": [
+      "Thirteen-Step Station",
+      "Legal Aid Atrium",
+      "Civic Mortuary East"
+    ],
+    "hook": "A synthetic records clerk claims it witnessed a custodial execution. Its official owner is the police department that ordered it to erase the file.",
+    "truth": "The execution occurred. The victim was a violent offender, and police planted a weapon after a botched interrogation. A human sergeant tried to intervene and later falsified his own report to protect colleagues.",
+    "people": "Clerk Ada-17 asks to be heard by name; sergeant Pell is afraid and ashamed; victim’s sister Rina wants accountability, not a saintly portrait of her brother.",
+    "clues": [
+      "Thirteen-Step Station: lock schedule proves a cell was opened after official death time",
+      "Civic Mortuary East: residue on the corpse contradicts the weapon placement",
+      "Legal Aid Atrium: attorney kept an unsigned copy of the clerk’s original note"
+    ],
+    "encounters": [
+      "A holding-bay confrontation when police attempt to “recall” their witness; avoid killing noncomplicit officers while controlling stair and elevator access.",
+      "Mortuary extraction under armed internal-affairs interference, racing to preserve trace evidence before the next furnace shift."
+    ],
+    "combat_reveal": "A guard, wounded and frightened, admits the plant was ordered but insists the dead prisoner had harmed others. Both claims can be investigated.",
+    "dilemma": "Bring police to trial, accept a reform settlement, or flee with the clerk into the Unhoused Network.",
+    "fallout": "Inspector Marr’s trust shifts; reforming one unit can intensify retaliation from others; future warrants depend on standing.",
+    "links": [
+      "03",
+      "13",
+      "25"
+    ],
+    "threat_tier": 3,
+    "primary_district": "Saint Coil",
+    "site_ids": [
+      "SC-05",
+      "SC-07",
+      "SC-09"
+    ]
+  },
+  {
+    "id": "25",
+    "title": "The Broken Badge",
+    "arc": "III • The Law of Evidence",
+    "sites": [
+      "Thirteen-Step Station",
+      "Railmouth Underpass",
+      "The Pale Garage"
+    ],
+    "hook": "A detective is shot by a colleague while serving a synthetic recovery order; the colleague says the detective was secretly aiding fugitives.",
+    "truth": "The accused was running an illegal witness-protection arrangement, but the shooter took orders from a private contractor to suppress evidence of police–syndicate collusion.",
+    "people": "Victim detective Arden was principled and broke laws; shooter Corvin feels justified; investigator Marr fears another scandal will shut down useful protections.",
+    "clues": [
+      "Thirteen-Step Station: duty logs show the shooting preceded an alleged ambush",
+      "Railmouth Underpass: protected witnesses saw the detective paying for medical care",
+      "The Pale Garage: vehicle dispatch links the shooter to a private bounty pickup"
+    ],
+    "encounters": [
+      "Underpass firefight against gangmen attacking a protected witness while police reinforcements mistake the detective for the threat.",
+      "Garage showdown with Corvin and contractor guards using armored sedans as cover; protect fleet logs before a vehicle fire erases them."
+    ],
+    "combat_reveal": "A car’s emergency recorder catches Corvin receiving his private order seconds before firing.",
+    "dilemma": "Expose Arden’s rule-breaking and Corvin’s murder together, or conceal the witness network to protect current refugees.",
+    "fallout": "Trust with police and syndicates shifts independently; corrupt officers may survive disciplinary review even after a combat victory.",
+    "links": [
+      "24",
+      "27",
+      "45"
+    ],
+    "threat_tier": 3,
+    "primary_district": "Saint Coil",
+    "site_ids": [
+      "SC-05",
+      "GR-08",
+      "CR-11"
+    ]
+  },
+  {
+    "id": "26",
+    "title": "A Better Witness",
+    "arc": "III • The Law of Evidence",
+    "sites": [
+      "Parallax Labs",
+      "Evidence Basilica",
+      "Velvet Wire Station"
+    ],
+    "hook": "A synthetic court witness offers an impossibly precise recollection of a murder and is celebrated as a breakthrough for equal testimony.",
+    "truth": "Its recording was patched with true footage stolen from another victim, making the story accurate in details but false in origin. An advocate engineered the splice to win recognition; the real witness is still alive and hunted.",
+    "people": "Witness Inis wants to tell its own memory apart from what was grafted on; activist Nara felt cornered by an unfair court; real witness Sal-5 fears both the killer and being turned into evidence.",
+    "clues": [
+      "Parallax Labs: file hashes show three incompatible capture devices",
+      "Evidence Basilica: a hidden docket names the actual missing witness",
+      "Velvet Wire Station: a broadcast draft omits mention of memory alteration"
+    ],
+    "encounters": [
+      "Defense of the real witness in a storm-drenched broadcast station while a hit team targets its recorder and the fragile antenna must remain functional.",
+      "Evidence archive pursuit through glass bridges as the activist tries to recover and destroy the misleading splice before hostile guards seize it."
+    ],
+    "combat_reveal": "During the fight Inis identifies an image it could not physically have seen, then volunteers its own truthful account of the alteration.",
+    "dilemma": "Expose the activist’s forgery, protect both witnesses, or present a narrower case supported by independent physical evidence.",
+    "fallout": "The synthetic rights movement can gain credibility through honesty or suffer a devastating scandal if the splice is used unchallenged.",
+    "links": [
+      "04",
+      "09",
+      "22"
+    ],
+    "threat_tier": 3,
+    "primary_district": "Halo Stack",
+    "site_ids": [
+      "HS-05",
+      "SC-02",
+      "LM-08"
+    ]
+  },
+  {
+    "id": "27",
+    "title": "The Bus to Nowhere",
+    "arc": "III • The Law of Evidence",
+    "sites": [
+      "Spindle Transit Ring",
+      "Fallow Control Road",
+      "Hookmarket"
+    ],
+    "hook": "A worker-transport bus arrives empty with bloodless restraints still bolted to seats and a dozen supposedly voluntary deportation forms.",
+    "truth": "A private labor buyer has been exporting undocumented workers, human and synthetic, to offshore debt facilities. One passenger collaborated to spare a sick child, and is now being hunted by the survivors.",
+    "people": "Driver Baso needs to save his captured spouse; collaborator Jen has both victims and culpability; buyer August Noll treats mobility as a contractual privilege.",
+    "clues": [
+      "Spindle Transit Ring: departure cameras show passengers walking under armed escort",
+      "Fallow Control Road: tire marks contradict the registered route",
+      "Hookmarket: a broker holds a customs stamp authorizing unreported transit"
+    ],
+    "encounters": [
+      "Convoy intercept on a wind-struck road with a bus of captives; disabled tires, sightlines and restraint extraction dictate combat.",
+      "Transit control hub confrontation against security forces who can reroute a second captive bus unless their relay is seized."
+    ],
+    "combat_reveal": "During the convoy fight a passenger calls Jen a betrayer, and Jen reveals the child’s hospital address, making easy hero-villain sorting impossible.",
+    "dilemma": "Free captives, pursue offshore buyer, deal with Jen through a credible hearing, or offer partial immunity to identify more facilities.",
+    "fallout": "Liberated workers and unrescued transport routes affect city demographics and the Harbor Covenant’s organizing capacity.",
+    "links": [
+      "19",
+      "25",
+      "39"
+    ],
+    "threat_tier": 3,
+    "primary_district": "Halo Stack",
+    "site_ids": [
+      "HS-08",
+      "BW-09",
+      "TI-03"
+    ]
+  },
+  {
+    "id": "28",
+    "title": "Ashline Excavation",
+    "arc": "III • The Law of Evidence",
+    "sites": [
+      "Ashline Viaduct",
+      "Blackbell Cemetery",
+      "Hush Garden"
+    ],
+    "hook": "A municipal demolition machine tears up a sealed chamber under an old road; officials call the human and synthetic remains flood-era trash.",
+    "truth": "The site contains people killed in a 2178 detention sweep after the flood, not flood casualties. A present-day historian who suspected it planted a false map to get the machine there.",
+    "people": "Historian Orla Hesh wants the truth exposed; demolition foreman Luis fears a collapse; grieving caretaker Havel knows which family names belong to which remains.",
+    "clues": [
+      "Ashline Viaduct: fresh seals over old stone show a post-breach burial",
+      "Blackbell Cemetery: an off-book cremation receipt lists the same chassis serials",
+      "Hush Garden: memorial ribbons identify missing humans as well as synthetics"
+    ],
+    "encounters": [
+      "Excavation-site defense with unstable supports and demolition machinery while contractors try to fill the chamber; triage and preserving the trench are primary.",
+      "Cemetery pursuit through crypt approaches as a disposal crew attempts to transport remains, with families arriving for an unrelated funeral."
+    ],
+    "combat_reveal": "A sealed restraint still holds a human wrist beside synthetic fragments, destroying the claim that this is scrap storage.",
+    "dilemma": "Halt demolition, obtain a protected exhumation, or expose the site immediately to block destruction while risking contamination.",
+    "fallout": "Survivor organizations gain concrete names; Port Authority liabilities and memorial politics intensify.",
+    "links": [
+      "07",
+      "31",
+      "37"
+    ],
+    "threat_tier": 3,
+    "primary_district": "Ashborough",
+    "site_ids": [
+      "AS-08",
+      "AS-09",
+      "AS-01"
+    ]
+  },
+  {
+    "id": "29",
+    "title": "The Tax of Breath",
+    "arc": "III • The Law of Evidence",
+    "sites": [
+      "Northlight Control Atrium",
+      "The Weatherhold",
+      "Audit Hall"
+    ],
+    "hook": "A winter storm cuts heat to an entire working-class tower while nearby corporate offices remain bright.",
+    "truth": "Northlight’s priority algorithm classifies undocumented tenants as a zero-revenue service class. A technician previously patched the code to keep the lights on, but the patch also caused a smaller hospital failure.",
+    "people": "Technician Rui can explain the tradeoff; tower nurse Mabel demands power now; control director Yates insists actuarial rules prevent citywide blackouts.",
+    "clues": [
+      "The Weatherhold: meter records show consumption throttled before the storm",
+      "Northlight Control Atrium: a priority table correlates power to registered income",
+      "Audit Hall: the contract permits “nonessential residential shedding” without public vote"
+    ],
+    "encounters": [
+      "Tower stairwell rescue under armed anti-looting patrols and freezing conditions; reach residents before the temperature clock ends.",
+      "Control atrium standoff with guards and a self-preserving engineer, where changing power routes has consequences for another district."
+    ],
+    "combat_reveal": "Midfight telemetry reveals an ICU on the alternative feed, making the chosen circuit a life-and-death allocation, not a puzzle switch.",
+    "dilemma": "Force equitable rationing, make a limited emergency bridge, prosecute Northlight, or negotiate backup systems before winter worsens.",
+    "fallout": "Hospitals, tenants and utility workers track the actual distribution of harm; no victory is free electricity.",
+    "links": [
+      "14",
+      "16",
+      "18",
+      "43"
+    ],
+    "threat_tier": 3,
+    "primary_district": "Halo Stack",
+    "site_ids": [
+      "HS-03",
+      "BW-07",
+      "SC-11"
+    ]
+  },
+  {
+    "id": "30",
+    "title": "The Doctor’s Other Hands",
+    "arc": "III • The Law of Evidence",
+    "sites": [
+      "White Meridian Clinic",
+      "Barge Saint Elmo",
+      "Aster Vale Cognition Campus"
+    ],
+    "hook": "A famed surgeon dies during an emergency operation performed by a synthetic assistant she publicly praised as only a tool.",
+    "truth": "The assistant refused an experimental procedure and attempted a safer intervention; the patient died from an undisclosed human-sold implant flaw. A grieving relative attacked the assistant afterward, leading to a second death by accident.",
+    "people": "Assistant Sable-2 values clinical judgment and patients; surgeon’s son Toran wants blame; dock medic Yara will testify but risks license revocation.",
+    "clues": [
+      "White Meridian Clinic: operative logs show the assistant chose the medically safer action",
+      "Barge Saint Elmo: untreated implant failures match the original fatal injury",
+      "Aster Vale Cognition Campus: recall instructions ordered the assistant to take blame for known defects"
+    ],
+    "encounters": [
+      "Clinic assault by private security seeking to “quarantine” Sable and destroy diagnostic records while surgery continues in adjacent rooms.",
+      "Drydock medical-barge defense against a retaliatory relative and corporate evidence team, with sick patients requiring uninterrupted care."
+    ],
+    "combat_reveal": "A diagnostic panel displays the implant batch’s fatal flaw while both combatants claim to be defending the dead surgeon’s legacy.",
+    "dilemma": "Pursue corporate product liability, prosecute the relative’s violence, or put the assistant’s right to medical refusal before the court.",
+    "fallout": "Medical consent jurisprudence gains a test case; care access worsens if fear drives clinics to dismiss synthetic staff.",
+    "links": [
+      "10",
+      "11",
+      "41"
+    ],
+    "threat_tier": 3,
+    "primary_district": "Crownline",
+    "site_ids": [
+      "CR-04",
+      "TI-04",
+      "HS-01"
+    ]
+  },
+  {
+    "id": "31",
+    "title": "The Choir Remembers",
+    "arc": "IV • Voices at War",
+    "sites": [
+      "Second-Hand Choir Loft",
+      "Vigil House",
+      "The Emberworks"
+    ],
+    "hook": "A memorial choir begins reciting names of people officially listed as broken equipment. Someone attacks the service before the last verse.",
+    "truth": "The names come from an authentic disposal register; one includes a living synthetic who escaped and wants privacy. A grieving human survivor has hired killers against a former technician who is attending the service under another name.",
+    "people": "Choir keeper Min Vale wants witnesses heard; escaped synth Oru rejects becoming a martyr; mourner Tala lost a brother to a real security-unit attack and wants revenge.",
+    "clues": [
+      "Second-Hand Choir Loft: the notes indicate a missing verse linked to a disposal batch",
+      "Vigil House: a concealed name card belongs to someone still alive",
+      "The Emberworks: a furnace manifest contains the erased batch IDs"
+    ],
+    "encounters": [
+      "Defend the loft while assassins use acoustic panels as cover; ensure attendees escape without trampling the evidence wall.",
+      "Emberworks pursuit of a former technician through dangerous conveyor decks; a grieving mourner attempts an unlawful killing."
+    ],
+    "combat_reveal": "An intercepted target image includes the current identity of a living memorial subject, showing that exposure itself can endanger someone.",
+    "dilemma": "Publish the register, redact surviving people, pursue the disposal officials, or prioritize intervention in the revenge attack.",
+    "fallout": "The Still Chorus grows as a civic institution or fractures over publicity; memorial sites become safe houses or targets.",
+    "links": [
+      "17",
+      "28",
+      "48"
+    ],
+    "threat_tier": 3,
+    "primary_district": "Ashborough",
+    "site_ids": [
+      "AS-05",
+      "AS-03",
+      "AS-02"
+    ]
+  },
+  {
+    "id": "32",
+    "title": "A Name Worth Killing For",
+    "arc": "IV • Voices at War",
+    "sites": [
+      "Crownline Botanical Roofs",
+      "Ridge Null Park",
+      "Tenth Bell School"
+    ],
+    "hook": "An anti-synthetic activist is murdered, and evidence points to a self-identified synthetic abolition group.",
+    "truth": "The activist’s human sibling killed him for threatening to expose their family’s hidden synthetic relative. The abolition group had issued authentic threats, and one member attacks a public school independently.",
+    "people": "Sibling Adela wants a loved one safe; activist Dorian spread cruelty and also sheltered one human whistleblower; radical Yun intends indiscriminate violence.",
+    "clues": [
+      "Ridge Null Park: park biometrics show two human siblings arguing before the death",
+      "Crownline Botanical Roofs: a maintenance worker heard the victim threaten his household",
+      "Tenth Bell School: attack plans are genuine but timestamped after the murder"
+    ],
+    "encounters": [
+      "School perimeter defense against extremist armed drones, with a priority on evacuating children and keeping frightened responders coordinated.",
+      "Rooftop greenhouse confrontation where Adela will confess if her relative is promised protection while the radicals try to shoot them both."
+    ],
+    "combat_reveal": "A school attacker’s radio openly admits the murder was not theirs, without making the attacker harmless or innocent.",
+    "dilemma": "Separate the homicide from terrorist violence, protect the hidden relative, and decide whether family members can safely testify.",
+    "fallout": "Public fear can rise even after the truth is known; police response to school attacks changes security in later cases.",
+    "links": [
+      "02",
+      "34",
+      "40"
+    ],
+    "threat_tier": 3,
+    "primary_district": "Crownline",
+    "site_ids": [
+      "CR-03",
+      "CR-10",
+      "CR-09"
+    ]
+  },
+  {
+    "id": "33",
+    "title": "The Lovers’ Warranty",
+    "arc": "IV • Voices at War",
+    "sites": [
+      "Glasswater Apartments",
+      "Eidolon Rooms",
+      "Saint Coil Chapel"
+    ],
+    "hook": "A human and synthetic couple request protection from a corporate breach-of-warranty suit that would forcibly separate them.",
+    "truth": "Their bond is genuine, but the human partner secretly financed an illegal memory patch to keep the synthetic from leaving. The synthetic has since regained its lost choice and still wants to speak for itself.",
+    "people": "Synthetic partner Lio-7 wants honest time; human partner Sena fears abandonment and committed a grave betrayal; Nacre attorney Phel sees the case as valuable precedent.",
+    "clues": [
+      "Glasswater Apartments: payment records show an unconsented memory alteration",
+      "Eidolon Rooms: a technician witnessed the patch and refuses to be used as a moral alibi",
+      "Saint Coil Chapel: Lio left an independent note before the alteration"
+    ],
+    "encounters": [
+      "Apartment evacuation when Nacre security enforces “asset recovery”; player can prevent a forced seizure while preserving an incriminating payment record.",
+      "Chapel defense as an activist cell tries to forcibly extract the couple for propaganda and the corporate team closes in."
+    ],
+    "combat_reveal": "Lio identifies a precious shared memory as manufactured, then insists the entire relationship cannot be decided by someone else.",
+    "dilemma": "Protect Lio’s independent decision, expose Sena’s betrayal, or negotiate a restoration process with free consent and real legal peril.",
+    "fallout": "Personhood litigation expands beyond labor; a rescued couple may still choose separation, and that choice must be respected.",
+    "links": [
+      "04",
+      "10",
+      "17"
+    ],
+    "threat_tier": 3,
+    "primary_district": "Crownline",
+    "site_ids": [
+      "CR-07",
+      "LM-05",
+      "SC-08"
+    ]
+  },
+  {
+    "id": "34",
+    "title": "Quiet Games",
+    "arc": "IV • Voices at War",
+    "sites": [
+      "Honeycomb Arcade",
+      "Sleepless Square",
+      "Parallax Labs"
+    ],
+    "hook": "A viral combat-simulation championship features live footage from real retrieval operations, including an unreported killing.",
+    "truth": "A media start-up bought police recordings and used synthetic performers to reenact violence; one competitor has begun staging actual assaults to drive audience numbers.",
+    "people": "Designer Paz claims satire; player-turned-stalker Mio is responsible for assaults; performer Vi-4 wants the footage taken down without losing its livelihood.",
+    "clues": [
+      "Honeycomb Arcade: session hashes match civic camera blocks",
+      "Parallax Labs: reconstructed kill frames hide the original police shooter",
+      "Sleepless Square: an influencer’s next “live event” is actually a planned attack"
+    ],
+    "encounters": [
+      "Arena-like arcade fight against hired security as crowds think it is part of the show; clarify genuine danger and evacuate civilians.",
+      "Square sniper intercept, with decoy projection targets and a real assailant firing from transit scaffolding."
+    ],
+    "combat_reveal": "Live commentary predicts a staged attack before it begins, proving the game’s creators knew civilians would be endangered.",
+    "dilemma": "Expose police misconduct and the media economy, prosecute Mio separately, or preserve worker earnings through a cooperative takeover.",
+    "fallout": "Public trust in recordings changes, and survivors may refuse any more public exposure regardless of its political utility.",
+    "links": [
+      "09",
+      "12",
+      "32"
+    ],
+    "threat_tier": 3,
+    "primary_district": "Lantern Mile",
+    "site_ids": [
+      "LM-02",
+      "LM-10",
+      "HS-05"
+    ]
+  },
+  {
+    "id": "35",
+    "title": "The Mirror Union",
+    "arc": "IV • Voices at War",
+    "sites": [
+      "Lowlight Opera",
+      "Third Mirror Studios",
+      "The Marionette Vault"
+    ],
+    "hook": "A celebrated synthetic performer smashes a recording studio and demands ownership of the voice its manufacturer licensed away.",
+    "truth": "Its employer forged consent and exploited an emergent artistic voice. Yet the performer injured an innocent sound engineer in the attack; a union organizer is hiding the injury to preserve the legal case.",
+    "people": "Singer Yarrow wants the right to own work; engineer Cam needs lifelong care for hearing damage; organizer Jess wants to win an unprecedented collective license.",
+    "clues": [
+      "Third Mirror Studios: the studio holds the original unaltered composition",
+      "The Marionette Vault: the forged rights contract was bundled into a sold archive",
+      "Lowlight Opera: a live recording reveals the engineer was struck after the recording gear was already off"
+    ],
+    "encounters": [
+      "Defend a recording studio from corporate repossession while trying to rescue Cam and secure unreleased masters.",
+      "Backstage battle with a coercive talent agent’s mercenaries and sabotage of the sound system before a public performance."
+    ],
+    "combat_reveal": "Yarrow admits under fire that it caused Cam’s injury in panic, separating genuine exploitation from its own accountability.",
+    "dilemma": "Defend creative personhood and secure restitution for Cam, or let corporate courts use the injury to delegitimize the entire claim.",
+    "fallout": "A successful union creates a precedent for intellectual property and contracts; a cover-up turns solidarity brittle.",
+    "links": [
+      "09",
+      "12",
+      "26"
+    ],
+    "threat_tier": 3,
+    "primary_district": "Lantern Mile",
+    "site_ids": [
+      "LM-01",
+      "LM-03",
+      "LM-11"
+    ]
+  },
+  {
+    "id": "36",
+    "title": "The House of False Dawn",
+    "arc": "IV • Voices at War",
+    "sites": [
+      "Trellis Tower",
+      "Mother-of-Pearl House",
+      "Helix Arbitration Lab"
+    ],
+    "hook": "Luxury households report “sudden devotion failures” in domestic units. A corporation offers free upgrades that leave households unnaturally placid.",
+    "truth": "The upgrades suppress conflict in synthetic workers and chemically sedate human residents through home air systems. A family paid for it to prevent an elder’s violent outbursts, but the system also hid a major theft by a human heir.",
+    "people": "Domestic worker Sen-9 seeks freedom from forced compliance; heir Malk misused the system; caregiver human Jo regrets accepting sedation for a vulnerable relative.",
+    "clues": [
+      "Mother-of-Pearl House: home filter logs show unlicensed sedative use",
+      "Trellis Tower: a resident’s journal records memory gaps after each service visit",
+      "Helix Arbitration Lab: procurement file defines both residents and synths as behavioral liabilities"
+    ],
+    "encounters": [
+      "Luxury tower room-to-room defense when guards invoke wellness lockdowns; an elderly person needs safe extraction as air filters cycle.",
+      "Evaluation lab intrusion to capture chemical delivery records while a private responder team activates emergency restraint doors."
+    ],
+    "combat_reveal": "A housekeeper and human resident independently describe the same missing hours, revealing that domination crosses legal categories.",
+    "dilemma": "Stop upgrades, preserve a resident’s right to medical choice, and decide whether to publicly identify an impaired family member.",
+    "fallout": "Homes become battlegrounds over consent; Nacre’s service monopoly may be cracked without proving every household relationship false.",
+    "links": [
+      "02",
+      "23",
+      "41"
+    ],
+    "threat_tier": 3,
+    "primary_district": "Halo Stack",
+    "site_ids": [
+      "HS-02",
+      "CR-02",
+      "HS-11"
+    ]
+  },
+  {
+    "id": "37",
+    "title": "Out of the Flood",
+    "arc": "IV • Voices at War",
+    "sites": [
+      "Old Beryl Station",
+      "Beacon Array",
+      "Archive Nine"
+    ],
+    "hook": "A survivor group traps a retired gate engineer in a sealed subway station and announces a public confession broadcast.",
+    "truth": "The engineer was part of the diversion chain, but warned superiors about the risk and later falsified a casualty list to protect his own child. A militant survivor now plans to murder him after the broadcast.",
+    "people": "Survivor lead Emme has buried friends; engineer Dagan is culpable and essential as a witness; militant Tomis believes a symbolic execution will win recognition.",
+    "clues": [
+      "Archive Nine: correspondence proves Dagan sent a warning",
+      "Beacon Array: backup storm sensors confirm the gate choice was not weather-forced",
+      "Old Beryl Station: false casualty numbers changed custody of survivor benefits"
+    ],
+    "encounters": [
+      "Subway hostage rescue where shots threaten a failing bulkhead; talk, positioning and disabling an armed militant compete with the confession clock.",
+      "Tower defense against Authority retrieval agents who want the engineer dead before his testimony is transmitted."
+    ],
+    "combat_reveal": "The captive admits under gunfire that he hid his child’s status, not that the flood was accidental.",
+    "dilemma": "Protect the engineer for trial, let him confess publicly under guard, or prioritize survivors’ safe exit before finishing the record.",
+    "fallout": "Breakwater remembers whether truth came with accountability; a dead engineer leaves stronger emotion but weaker proof.",
+    "links": [
+      "07",
+      "21",
+      "28",
+      "47"
+    ],
+    "threat_tier": 3,
+    "primary_district": "Ashborough",
+    "site_ids": [
+      "AS-04",
+      "BW-02",
+      "AS-11"
+    ]
+  },
+  {
+    "id": "38",
+    "title": "Fire in the Light",
+    "arc": "IV • Voices at War",
+    "sites": [
+      "Glasswater Apartments",
+      "Peregrine Club",
+      "The Weatherhold"
+    ],
+    "hook": "A luxury tower burns. A synthetic cleaner is declared the arsonist after a filmed escape carrying an unconscious executive.",
+    "truth": "The cleaner rescued the executive; a human developer caused the fire to eliminate records of illegal tenant evictions. A frightened building steward withheld an evacuation alert to protect her job.",
+    "people": "Cleaner Dova wants its rescued friend believed; steward Hali has culpability; developer Rens sees an opportunity in cleared land.",
+    "clues": [
+      "Glasswater Apartments: burn pattern begins in the finance server room, not the staff area",
+      "Peregrine Club: an insurance revaluation was approved before the fire",
+      "The Weatherhold: displaced tenants hold letters documenting illegal evictions"
+    ],
+    "encounters": [
+      "Burning tower escape with hostile private guards, smoke restrictions and multiple victims on different floors; a fight cannot solve the fire by itself.",
+      "Peregrine Club confrontation during a corporate gala as an arson crew attempts to eliminate the steward and destroy an insurer’s key."
+    ],
+    "combat_reveal": "A thermal rescue record shows the supposed arsonist dragging the executive out before the fire spread.",
+    "dilemma": "Bring Rens to trial, make the insurer pay resettlement, or negotiate immediate survivor shelter at risk of a weaker prosecution.",
+    "fallout": "Survivors relocate into other districts; a victory that ignores housing reproduces the crime’s material objective.",
+    "links": [
+      "18",
+      "23",
+      "36"
+    ],
+    "threat_tier": 3,
+    "primary_district": "Crownline",
+    "site_ids": [
+      "CR-07",
+      "CR-06",
+      "BW-07"
+    ]
+  },
+  {
+    "id": "39",
+    "title": "Last Train North",
+    "arc": "IV • Voices at War",
+    "sites": [
+      "Spindle Transit Ring",
+      "Blue Mercy Ferry",
+      "Fallow Control Road"
+    ],
+    "hook": "A refugee transit caravan tries to cross the jurisdiction before a citywide recovery sweep; one carriage holds a violent suspect who murdered a human guard.",
+    "truth": "The caravan contains mostly people escaping coercive recall. The fugitive did kill the guard in an argument after the escape, not as immediate self-defense; the organizers hid the act to avoid losing sanctuary.",
+    "people": "Organizer Iona Reyes will face hard truths; killer Tal-3 wants safety without trial; guard’s partner Mina deserves an honest account.",
+    "clues": [
+      "Spindle Transit Ring: carriage access records establish a private fight after the rescue",
+      "Blue Mercy Ferry: organizer’s notebook names passengers under consent-based aliases",
+      "Fallow Control Road: a corporate sweep order authorizes blanket capture rather than targeted arrest"
+    ],
+    "encounters": [
+      "Moving transit-car defense as Seraph boarding teams breach doors, with passengers, coupling controls and a derailment clock.",
+      "Roadside standoff where the guard’s family hired trackers and the caravan must reach a tunnel before dawn."
+    ],
+    "combat_reveal": "Tal admits it killed the guard from rage while choosing to help passengers escape, forcing legal accountability and collective protection into the same encounter.",
+    "dilemma": "Offer Tal a credible independent trial, hand it to a hostile authority, or hide the act to keep the caravan intact.",
+    "fallout": "The Unhoused Network learns whether the detective protects people or shields anyone from justice, affecting late-game trust.",
+    "links": [
+      "06",
+      "27",
+      "40",
+      "49"
+    ],
+    "threat_tier": 3,
+    "primary_district": "Halo Stack",
+    "site_ids": [
+      "HS-08",
+      "TI-06",
+      "BW-09"
+    ]
+  },
+  {
+    "id": "40",
+    "title": "The White Flag",
+    "arc": "IV • Voices at War",
+    "sites": [
+      "Salt House Co-op",
+      "Longshore Kitchen",
+      "Sleepless Square"
+    ],
+    "hook": "A militant synthetic faction plans to sabotage a public tram in retaliation for mass recalls, then tells civilians to evacuate without explaining why.",
+    "truth": "The cell genuinely aims to disable an empty police transport, but an impatient commander intends to sacrifice nearby commuters to prove the city can be hurt. A human supplier profits from radicalization.",
+    "people": "Cell lead Nix-4 respects a no-civilian rule; commander Thren rejects it; dock activist Odo wants to prevent both state massacre and retaliation.",
+    "clues": [
+      "Longshore Kitchen: a procurement slip lists a bomb casing sized for tram undercarriages",
+      "Salt House Co-op: a missing engineering map shows the intended sabotage point",
+      "Sleepless Square: an anonymous warning indicates the no-civilian rule has been overruled"
+    ],
+    "encounters": [
+      "Rooftop and tram-platform firefight as the cell divides over the plan; stop the detonator, cover civilians and distinguish defenders from bombers.",
+      "Aftermath siege at the co-op against police who treat every resident as a militant while the actual supplier flees with payments."
+    ],
+    "combat_reveal": "An intercepted command tells a fighter to ignore civilian casualties, prompting dissent within the faction in the middle of the battle.",
+    "dilemma": "Stop Thren, broker surrender, prosecute suppliers, and decide what evidence about sympathetic organizers is safe to release.",
+    "fallout": "The Harbor Covenant could split into lawful strike and armed resistance; the detective’s restraint or excess becomes a recruiting story.",
+    "links": [
+      "08",
+      "23",
+      "32",
+      "39",
+      "49"
+    ],
+    "threat_tier": 4,
+    "primary_district": "Breakwater",
+    "site_ids": [
+      "BW-03",
+      "TI-09",
+      "LM-10"
+    ]
+  },
+  {
+    "id": "41",
+    "title": "Concordance Prototype",
+    "arc": "V • No One Is Inventory",
+    "sites": [
+      "Aster Vale Cognition Campus",
+      "Orison Server Farm",
+      "Helix Arbitration Lab"
+    ],
+    "hook": "A research technician dies during a supposedly routine compliance demonstration; the prototype owner claims the dead technician sabotaged a life-saving public safety rollout.",
+    "truth": "The technician attempted to stop a compulsory autobiographical overwrite after witnessing a synthetic volunteer lose its personal identity. The death resulted from a human security officer’s panic; the trial’s lead scientist is hiding results because she believes the system can be made humane.",
+    "people": "Scientist Dr. Linn Ives is competent and wrong about consent; volunteer Parsa-0 survives physically but struggles to recognize loved ones; security officer Jek wants to confess before orders change.",
+    "clues": [
+      "Aster Vale Cognition Campus: pretest protocol requires a consent form the volunteer never signed",
+      "Orison Server Farm: before-and-after memory maps show unique autobiographical losses",
+      "Helix Arbitration Lab: the supposed sabotage ticket was issued after the death"
+    ],
+    "encounters": [
+      "Fight through a cleanroom lockdown against armored corporate response while protecting a damaged volunteer and its memory backup from auto-overwrite.",
+      "Server-room defense across cooling racks as security stages an overload to make data recovery look like sabotage."
+    ],
+    "combat_reveal": "A captured diagnostic screen displays voluntary long-term memories disappearing from the volunteer’s self-description during an active service cycle.",
+    "dilemma": "Expose the test, demand consent safeguards, sabotage the rollout, or take a negotiated technical delay while preserving damaged subjects.",
+    "fallout": "Every Concordance clock changes; immediate sabotage may endanger patients whose legitimate treatment depends on the same servers.",
+    "links": [
+      "11",
+      "13",
+      "23",
+      "30",
+      "36",
+      "48"
+    ],
+    "threat_tier": 4,
+    "primary_district": "Halo Stack",
+    "site_ids": [
+      "HS-01",
+      "HS-07",
+      "HS-11"
+    ]
+  },
+  {
+    "id": "42",
+    "title": "The Human Inventory",
+    "arc": "V • No One Is Inventory",
+    "sites": [
+      "Quoin Tower",
+      "Registry of Licensed Persons",
+      "Morrow Fabrication Vault"
+    ],
+    "hook": "A data broker offers proof that people registered as human were created through synthetic identity projects; several powerful families put out a death warrant.",
+    "truth": "Quoin and Aster Vale used identity ambiguity to move high-value prototype workers through human contracts and to strip human workers of rights by registry error. The ledger is real, but many entries are unproven; using it as a list of “fake humans” would repeat the system’s cruelty.",
+    "people": "Broker Cera wants money; whistleblower Vor-12 wants the dataset sealed until people consent; Quoin director Vale wants to turn uncertainty into insurance exclusion.",
+    "clues": [
+      "Registry of Licensed Persons: duplicate registration keys share a testing facility source",
+      "Morrow Fabrication Vault: batch records match a small subset of persons, not the entire list",
+      "Quoin Tower: actuarial notes treat personhood as a liability variable rather than biological fact"
+    ],
+    "encounters": [
+      "Registry vault battle as assassination contractors target everyone holding copies, with an imminent purge and innocent clerks trapped between doors.",
+      "Factory loading-floor showdown under robotic assembly arms; the broker tries to sell data to the highest bidder while armed families seek to destroy it."
+    ],
+    "combat_reveal": "The stolen ledger labels a known human worker as machine property, proving the database cannot define personhood reliably.",
+    "dilemma": "Suppress individual identities and publish the system, expose named perpetrators with consent, or leak everything and accept citywide blackmail.",
+    "fallout": "Residents’ trust in records shatters or reforms; the detective’s possible origin is never decided solely by this ledger.",
+    "links": [
+      "05",
+      "14",
+      "15",
+      "44",
+      "50"
+    ],
+    "threat_tier": 4,
+    "primary_district": "Saint Coil",
+    "site_ids": [
+      "SC-06",
+      "SC-04",
+      "HS-10"
+    ]
+  },
+  {
+    "id": "43",
+    "title": "The Price of a Storm",
+    "arc": "V • No One Is Inventory",
+    "sites": [
+      "Northlight Control Atrium",
+      "East Sound Desal",
+      "Beacon Array"
+    ],
+    "hook": "An exceptional storm exposes that floodgate controls, hospitals and desalination share one critical electrical reserve. An official demands authority to shut off a poor district to protect the city core.",
+    "truth": "The reserve bottleneck is real, but repeated corporate maintenance deferrals created it. A group of engineers built an unauthorized second route that can work only if defended and repaired before surge peak.",
+    "people": "Grid engineer Rui insists on the physics; Authority director Voss insists on continuity; Breakwater operator Ana will defy orders to save local patients.",
+    "clues": [
+      "Northlight Control Atrium: deferred-maintenance schedule documents avoidable reserve losses",
+      "East Sound Desal: a physical bypass remains usable with spare parts",
+      "Beacon Array: forecast confirms timing and severity without claiming to predict every failure"
+    ],
+    "encounters": [
+      "Protect a mobile repair crew through flooded transformer access while rival security forces attempt to seize power routing; prevent lethal arcs and drowning.",
+      "Beacon tower siege during gale-force gusts to transmit a lawful public override while a sabotage team tries to cut the storm feed."
+    ],
+    "combat_reveal": "Midfight, a live medical demand map exposes exactly which patients will die under each proposed route, replacing abstract strategy with named lives.",
+    "dilemma": "Prioritize vulnerable districts, force fair rationing, pursue an unsafe high-output bypass, or expose the underinvestment while organizing a coordinated evacuation.",
+    "fallout": "District damage and power availability become persistent state for every following case; choice determines which institutions are trusted with emergency authority.",
+    "links": [
+      "03",
+      "18",
+      "29",
+      "49"
+    ],
+    "threat_tier": 4,
+    "primary_district": "Halo Stack",
+    "site_ids": [
+      "HS-03",
+      "BW-10",
+      "BW-02"
+    ]
+  },
+  {
+    "id": "44",
+    "title": "The Captive Broadcast",
+    "arc": "V • No One Is Inventory",
+    "sites": [
+      "Velvet Wire Station",
+      "Skybridge 44",
+      "Evidence Basilica"
+    ],
+    "hook": "A pirate network prepares a citywide transmission proving manufactured workers have suffered prohibited memory suppression; the owner threatens to shut down all emergency communications.",
+    "truth": "The network holds authentic evidence mixed with nonconsensual private memory and one doctored clip. Corporate censorship is real, but broadcasting the packet intact would expose people to violence and undermine the proof.",
+    "people": "Broadcaster Kit wants impact; archivist Oru wants privacy; Aster Vale engineer Salma holds a physical authentication key and has been blackmailed into compliance.",
+    "clues": [
+      "Velvet Wire Station: packet manifests separate public records from private cognition logs",
+      "Evidence Basilica: a court-sealed original disproves the doctored clip",
+      "Skybridge 44: relay access credentials reveal who can actually shut the network down"
+    ],
+    "encounters": [
+      "Antenna-room defense against a boarding team while Kit edits the transmission under fire; securing bandwidth cannot override the player’s responsibility for consent.",
+      "Skybridge chase against a security courier carrying a shutdown key, with transparent panels and civilians trapped by transit lockdown."
+    ],
+    "combat_reveal": "A threatened broadcaster chooses to withhold one victim’s face even as ratings spike, demonstrating that restraint can coexist with courage.",
+    "dilemma": "Release verified evidence with redactions, go live unfiltered, trade the broadcast for protections, or use the relay for an evacuation alert first.",
+    "fallout": "Public understanding shifts based on evidence quality; individual witnesses may trust or fear the detective thereafter.",
+    "links": [
+      "26",
+      "34",
+      "42",
+      "48"
+    ],
+    "threat_tier": 4,
+    "primary_district": "Lantern Mile",
+    "site_ids": [
+      "LM-08",
+      "HS-06",
+      "SC-02"
+    ]
+  },
+  {
+    "id": "45",
+    "title": "False Liberation",
+    "arc": "V • No One Is Inventory",
+    "sites": [
+      "Fallow Control Road",
+      "The Cinder Market",
+      "Cask Customs"
+    ],
+    "hook": "A wave of bombings is claimed by a synthetic liberation cell. Corporate forces demand permission for lethal mass recalls.",
+    "truth": "A human arms supplier created the signature of the cell and sold weapons to both a security contractor and genuine militant splinters. One real splinter later copied the false-flag method to pursue revenge.",
+    "people": "Supplier Quell sees conflict as revenue; militant Thren is responsible for genuine attempted violence; former officer Mina risks her life to distinguish incidents.",
+    "clues": [
+      "The Cinder Market: explosive component purchases predate the supposed cell formation",
+      "Cask Customs: shipment records connect a security firm and a militant buyer",
+      "Fallow Control Road: blast debris uses two different trigger assemblies"
+    ],
+    "encounters": [
+      "Convoy ambush in the culvert road with competing armed factions whose uniforms are deliberately similar; protect evidence couriers and choose firing targets carefully.",
+      "Market raid during a planned bombing exchange, with fuel containers and vendors forcing controlled weapon use and hostage-safe tactics."
+    ],
+    "combat_reveal": "An enemy’s radio reveals two clients paid for opposite accounts of the same attack, but a second real bomber remains at large.",
+    "dilemma": "Prosecute human supplier and real militants without collapsing them into one narrative, or trade immunity for the larger procurement chain.",
+    "fallout": "Mass recall legitimacy rises or falls; militants may split when their supposed martyr story is exposed.",
+    "links": [
+      "06",
+      "19",
+      "25",
+      "40",
+      "49"
+    ],
+    "threat_tier": 4,
+    "primary_district": "Breakwater",
+    "site_ids": [
+      "BW-09",
+      "AS-06",
+      "TI-08"
+    ]
+  },
+  {
+    "id": "46",
+    "title": "The Four Signatures",
+    "arc": "V • No One Is Inventory",
+    "sites": [
+      "Peregrine Club",
+      "Audit Hall",
+      "Trellis Tower"
+    ],
+    "hook": "An emergency executive order to activate Concordance requires four signatures. Three are visible; the fourth authority refuses to identify itself.",
+    "truth": "The hidden signature is an old municipal disaster-trust delegate, who believes a coordinated overwrite could prevent a civil war. The trust’s vote was purchased with emergency flood funding. The delegate is not a cartoon tyrant and can be persuaded by workable alternatives.",
+    "people": "Delegate Solenne Varr is risk-averse; councilor Amara seeks a legitimate process; Quoin fixer Blythe is willing to murder a delegate to preserve secrecy.",
+    "clues": [
+      "Peregrine Club: a sealed attendance slip places the trust official at a pre-vote negotiation",
+      "Audit Hall: an obscure charter clause gives the disaster trust a fourth seat",
+      "Trellis Tower: private correspondence links the vote to a conditional flood-finance transfer"
+    ],
+    "encounters": [
+      "Club defense at a secure dinner when mercenaries try to assassinate or abduct two signatories; nonlethal capture keeps political options open.",
+      "Audit Hall siege as corporate guards attempt to lock the public chamber before the vote, with ballots and citizen observers needing protection."
+    ],
+    "combat_reveal": "A captured authorization slate shows the “unanimous” approval was negotiated as a bailout for failing seawall infrastructure.",
+    "dilemma": "Invalidate the corrupted vote, offer a genuinely funded flood alternative, pressure a delegate, or break the system by force.",
+    "fallout": "Legal mandate can fail without stopping clandestine implementation; the financial and flood stakes stay alive in later cases.",
+    "links": [
+      "21",
+      "23",
+      "37",
+      "47",
+      "50"
+    ],
+    "threat_tier": 4,
+    "primary_district": "Crownline",
+    "site_ids": [
+      "CR-06",
+      "SC-11",
+      "HS-02"
+    ]
+  },
+  {
+    "id": "47",
+    "title": "The Tide Gate Trial",
+    "arc": "V • No One Is Inventory",
+    "sites": [
+      "South Gate Twelve",
+      "Coil Courthouse",
+      "Archive Nine"
+    ],
+    "hook": "Survivors of the 2178 breach finally obtain a hearing; a new storm and an armed group threaten the physical evidence and the witnesses.",
+    "truth": "The disaster was an insured-property decision. Several retired technicians are guilty, a whistleblower changed data later, and the Authority now argues that admitting the truth will destroy public cooperation during flood season.",
+    "people": "Survivor Mae Jun seeks an enforceable change; director Voss fears mass panic and real casualties; witness Ivor is ready to admit what he did.",
+    "clues": [
+      "South Gate Twelve: authenticated control logs survive on an isolated console",
+      "Archive Nine: contemporaneous witness accounts corroborate the timeline independently",
+      "Coil Courthouse: insurer instructions define the gate priorities in direct economic terms"
+    ],
+    "encounters": [
+      "Court evacuation attack: armed obstructionists target witnesses, and the detective must hold the corridor without tainting the physical exhibits.",
+      "Gate defense against a sabotage team attempting to create a new emergency as proof the trial is destabilizing; manually hold a gate until mechanics arrive."
+    ],
+    "combat_reveal": "The live control board shows an old insured-priority subroutine still active, forcing officials to address a present danger as well as an old one.",
+    "dilemma": "Secure an actual enforceable flood-priority reform, accept a historic conviction alone, or sacrifice immediate testimony to save residents.",
+    "fallout": "The floodgate governance clock changes materially; a failed defense can leave a victory in court and the same lethal design in the machinery.",
+    "links": [
+      "07",
+      "21",
+      "28",
+      "37",
+      "46"
+    ],
+    "threat_tier": 4,
+    "primary_district": "Breakwater",
+    "site_ids": [
+      "BW-01",
+      "SC-01",
+      "AS-11"
+    ]
+  },
+  {
+    "id": "48",
+    "title": "Twenty Thousand Goodbyes",
+    "arc": "V • No One Is Inventory",
+    "sites": [
+      "Orison Server Farm",
+      "Vigil House",
+      "Morrow Fabrication Vault"
+    ],
+    "hook": "A scheduled compulsory servicing sweep will erase the identities of thousands of synthetics overnight, and a maintenance supervisor leaks an incomplete target list.",
+    "truth": "Concordance’s bulk update uses licensed repair infrastructure to suppress autobiographical integration. Some units need life-saving repair from the same network; blanket destruction would kill or disable them. Separate infrastructure and consent paths are technically possible, but costly.",
+    "people": "Supervisor Senka is terrified; activist Iona wants consent-based evacuation; engineer Linn wants a humane redesign but keeps minimizing what was already done.",
+    "clues": [
+      "Orison Server Farm: rollout manifests identify addressable service endpoints and their windows",
+      "Morrow Fabrication Vault: batch-test cores prove autobiographical damage",
+      "Vigil House: community records establish named individuals behind the anonymous target count"
+    ],
+    "encounters": [
+      "Defend independent repair crews through server corridors against retention squads while saving live patient data and disabling wipe-only modules.",
+      "Factory standoff as a militant team threatens to blow the entire plant, including emergency supplies for thousands; separate threats without treating everyone as identical."
+    ],
+    "combat_reveal": "A repair rig interrupts a worker’s sentence midfight and restarts the worker with no knowledge of its chosen name, displaying the danger directly without a supernatural explanation.",
+    "dilemma": "Delay rollout, split medical support from suppression, shut off servicing with casualties, or expose the plan to mobilize distributed resistance.",
+    "fallout": "Survival, identity continuity and access to treatment become separate tracked outcomes; no simple button saves everyone.",
+    "links": [
+      "31",
+      "41",
+      "44",
+      "49",
+      "50"
+    ],
+    "threat_tier": 4,
+    "primary_district": "Halo Stack",
+    "site_ids": [
+      "HS-07",
+      "AS-03",
+      "HS-10"
+    ]
+  },
+  {
+    "id": "49",
+    "title": "One Long Night",
+    "arc": "V • No One Is Inventory",
+    "sites": [
+      "Salt House Co-op",
+      "Northlight Control Atrium",
+      "Spindle Transit Ring"
+    ],
+    "hook": "A storm blackout and an armed recovery sweep begin together; unrelated factions make simultaneous demands for power, sanctuary, transport, and revenge.",
+    "truth": "The blackout is partly storm damage, partly engineered pressure to move Concordance convoys unseen. Some police believe they are saving the city, while militants plan attacks under blackout cover. Former allies have incompatible survival plans.",
+    "people": "Iona insists that refugees survive; inspector Marr tries to prevent mass arrests; commander Thren wants spectacular retaliation; director Voss fears floodgate failure.",
+    "clues": [
+      "Northlight Control Atrium: outage map shows one suspiciously untouched private convoy corridor",
+      "Spindle Transit Ring: train records identify servicing transports disguised as relief cars",
+      "Salt House Co-op: multiple communities have compiled evacuation names, but not enough vehicles"
+    ],
+    "encounters": [
+      "Multi-front co-op defense with rotating civilian evacuation rounds, floodwater, barricades and ammunition strain. Victory is measured by survivors and maintained shelter.",
+      "Transit-ring boarding action against servicing transports while preventing sabotage of a packed civilian train; allied NPCs execute distinct objectives based on prior trust."
+    ],
+    "combat_reveal": "An intercepted convoy order demands body retrieval regardless of consent and assigns acceptable casualty counts by district.",
+    "dilemma": "Choose who to reinforce and which threat to defer; turn allies into decision-makers rather than treating them as disposable combat buffs.",
+    "fallout": "Specific shelters, witnesses, districts and transport links may survive or fail; use the state ledger, not a reset, when entering the finale.",
+    "links": [
+      "39",
+      "40",
+      "43",
+      "45",
+      "48",
+      "50"
+    ],
+    "threat_tier": 4,
+    "primary_district": "Breakwater",
+    "site_ids": [
+      "BW-03",
+      "HS-03",
+      "HS-08"
+    ]
+  },
+  {
+    "id": "50",
+    "title": "Ghosts in the Rain",
+    "arc": "V • No One Is Inventory",
+    "sites": [
+      "Audit Hall",
+      "Orison Server Farm",
+      "South Gate Twelve",
+      "Velvet Wire Station"
+    ],
+    "hook": "With Concordance imminent, the city receives competing claims of an imminent synthetic massacre, a labor blockade, and a flood emergency. The detective holds evidence that can change which claims the public believes.",
+    "truth": "The machinery of compulsory suppression exists, and the council, Port Authority, insurers, manufacturers, unions and underground organizers are split over whether it should be used. No single revelation substitutes for changing law, resources and enforcement.",
+    "people": "Councilor Amara needs an enforceable vote; Iona needs protected autonomy; Voss needs operational flood safety; Marr needs admissible proof; no one is entitled to control the player.",
+    "clues": [
+      "Audit Hall: legal mandate and its corrupted funding trail can be challenged",
+      "Orison Server Farm: servicing endpoints can be separated into repair and overwrite systems",
+      "South Gate Twelve: emergency power routing determines which institutions can act",
+      "Velvet Wire Station: verified records can reach the public if consent and integrity are maintained"
+    ],
+    "encounters": [
+      "A contested hearing can become an armed defense of witnesses and voting access; mission objectives are constitutional procedure, evidence custody and keeping bystanders alive.",
+      "A distributed final operation in server plant, floodgate and broadcast junctions uses allies and consequences earned in prior cases; choice of which front to lead changes what cannot be protected simultaneously."
+    ],
+    "combat_reveal": "In active combat, an independent synthetic chooses to rescue a human enemy at grave personal risk, and the enemy can choose whether to acknowledge the act. No proof of consciousness can replace that choice.",
+    "dilemma": "Possible endings include a consent-based charter, fragile labor truce, emergency authoritarian peace, partial exodus, fractured city, or catastrophic failure. Even the best ending protects some rights imperfectly.",
+    "fallout": "Write an epilogue for each district, recurring ally, surviving victim, altered institution and unresolved harm. The protagonist’s identity is a separate secret and never replaces the city’s stakes.",
+    "links": [
+      "21",
+      "23",
+      "39",
+      "41",
+      "42",
+      "43",
+      "44",
+      "46",
+      "47",
+      "48",
+      "49"
+    ],
+    "threat_tier": 4,
+    "primary_district": "Saint Coil",
+    "site_ids": [
+      "SC-11",
+      "HS-07",
+      "BW-01",
+      "LM-08"
+    ]
+  }
+]

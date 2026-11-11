@@ -1,0 +1,83 @@
+# Logan Brown — character creation ledger (player-facing)
+
+**Status:** Stage 1/9, identity and professional background in progress. **Next:** Decision 23, current home/base district. **Session:** not started; no rolls, XP, purchases or encounters. This document is the authoritative readable record of **player-confirmed** character choices. Do not infer the organization behind GHOST, Logan's true biological origin, or the reason for his release.
+
+## Identity and appearance — confirmed
+
+| Field | Player-confirmed value |
+|---|---|
+| Full name | Logan Brown |
+| Official recorded age | 27; his actual origins remain unresolved |
+| Official legal presentation | Registered human; not proof of biological origin |
+| Occupation | Independent private detective specializing in synthetic/Replicant fugitive retrieval |
+| Height | 5'11" (about 180 cm) |
+| Physique | Lean and wiry |
+| Skin | Light complexion, unusually smooth and beautiful skin |
+| Face | Sharp, handsome features; defined jawline and high cheekbones |
+| Eyes | Amber; unusually bright, glistening eyes |
+| Hair | Blond, medium-length and swept back, natural layers and loose strands |
+| Facial hair | Clean-shaven |
+| Voice | Normally quiet, cold, controlled and measured; becomes smooth, confident and charismatic when he relaxes |
+| Demeanor | Usually relaxed but dangerous, with a cold, calculating, observant side; this is **not** a player-behavior restriction |
+
+### Clothes and presentation — confirmed, cosmetic until equipment purchased
+- **Style:** Blend of Street Hunter and Corporate Professional; purposeful, sleek and understated, no exposed steampunk machinery.
+- **Coat:** Tailored black-and-charcoal combat-cut duster, approximately knee-length, split back, articulated panels, discreet reinforced seams and tactical lining. Black and gray exterior with dark red accents on inner outlines/seams. Designed with accessory slots, but actual storage, armor, mod slots and costs are **not yet assigned**.
+- **Underlayers:** Fitted dark-gray turtleneck, black tactical trousers and a low-profile equipment harness.
+- **Boots:** Sleek urban smart boots with subtly embedded electronics. Any active features must be purchased/selected later.
+- **Signature accessory:** Sleek wrist console. Actual communications, hacking, sensors, power and quality tier have **not yet been chosen or paid for**.
+
+## Decision 20 — professional background: GHOST
+
+**Player-established history:** Logan remembers being recruited at **17** by an unidentified covert organization. He no longer remembers who it was or the circumstances that brought him there. For years he underwent brutal hand-to-hand instruction, firearms and gun-handling drills, close-quarters gun-fu, tactical fighting and extensive, technologically sophisticated military simulations.
+
+His training culminated in a large command simulation: Logan directed a squad of operatives he knew as **Ghosts** against teams commanded by other, actual trainees. The exercises tested battlefield leadership and improvisation as well as individual close and ranged combat. Logan excelled. His final clear memories of the program give way to a fragmented recollection of being back on Port Meridian's streets.
+
+**Not decided:** Who recruited him, the organization's mission and affiliations, whether the Ghost squad members were human/synthetic/simulated, what happened to other trainees, whether the training ever included real deployments, and why he was released. No answers may be retrofitted to force a reveal without earned evidence. GHOST is a **background designation**, not a confirmed public corporate or military program name.
+
+### Decision 21 — release timeline
+**Unknown due to fragmented memory.** Do not invent a release age or count the number of years he has been a private detective. His legal recorded age remains 27; that does not establish his true origin or memory continuity.
+
+### Decision 22 — why he became a Replicant hunter
+**Searching for GHOST.** Logan suspects a synthetic manufacturer, military supplier or related technology organization may hold records or recognize something about his lost past. Private retrieval work offers legitimate and gray-market ways to enter corporate facilities, encounter technical personnel, review restricted archives and potentially recognize someone connected to the training.
+
+As he encountered more cases, he began noticing that so-called Replicant 'defects' and disappearances were increasingly complicated. That made the work personally interesting beyond a route to answers. He also knows synthetics can be lethally dangerous when they experience what **he currently interprets as** glitches or errors. His interpretation is his own working theory, **not a confirmed diagnosis** and **not a predetermined moral position**. The player chooses how his beliefs develop.
+
+### Background implications, not free stats
+- **Narrative strengths:** Prior combat conditioning, gun handling, simulated squad command and professional tactical instincts. A strong foundation for later allocating Brawling, Sidearms, Evasion, Perception/Command-related skills and grounded gun-fu techniques, subject to official budgets and prerequisites.
+- **Potential connections:** Unknown handlers, instructors, other trainees and corporate/defense technicians; *none is identified, loyal, reachable or guaranteed at creation*. Contacts still require selection in Step 4.
+- **Potential complications:** Memory gaps, traces of his GHOST training recognized by others, a past case linked to synthetic manufacturing. These are hooks to investigate, not decisions made for the player or proof of his origin.
+- **Rules guardrail:** GHOST grants no extra actions, free implants, bonus attributes, special damage or exemption from normal injury, armor or ammo rules. Every combatant gets two actions and one reaction; Logan's mastery will be reflected in the skills, techniques, abilities, gear and progression the player chooses.
+
+## Creation decisions ledger
+
+| # | Decision | Confirmed choice |
+|---|---|---|
+| 1–7 | Identity and initial appearance | Logan Brown; age 27; lean and wiry; 5'11"; blond; medium swept-back hair; amber eyes |
+| 8 | Facial hair | Clean-shaven |
+| 9 | Distinguishing appearance | Beautifully smooth skin and glistening bright eyes |
+| 10 | Clothing aesthetic | Street Hunter + Corporate Professional; tailored tactical duster |
+| 11 | Complexion | Light |
+| 12 | Palette | Black and gray, dark-red inner coat detailing |
+| 13 | Signature accessory | Wrist console |
+| 14 | Facial structure | Sharp and handsome |
+| 15 | Clothes beneath coat | Urban Professional: fitted dark-gray turtleneck, black tactical trousers, low-profile harness |
+| 16 | Footwear | Urban smart boots |
+| 17 | Coat cut | Combat-cut, knee-length, split back, articulated panels |
+| 18 | Voice | Quiet/cold normally; smooth/charismatic when relaxed |
+| 19 | Demeanor | Relaxed but dangerous + cold and calculating |
+| 20 | Former background | GHOST, unidentified organization, recruitment at 17, intensive combat and command simulations |
+| 21 | Release timeline | Unknown due to fragmented memories |
+| 22 | Retrieval career motive | Search for GHOST; access to military/synthetic technology and records; growing interest in complex cases; regards violent 'defects' as glitches/errors for now |
+
+## Pending, not assumed
+- **Next:** Decision 23, the district where Logan currently lives or bases his work.
+- Later identity/history: retrieval license specifics, a meaningful real relationship, a person negatively affected by his work, specialty contact and complication, and other relevant story choices.
+- Attributes: seven attributes start at 1, distribute +6, max 3 at creation; **nothing allocated**.
+- Skills: 22 ranks; **nothing allocated**. Investigation 2+, one firearm 1+, one Forensics/Streetwise/Bureaucracy 1+ by finalization.
+- Two Standard noncombat abilities; two equipped close-combat techniques; two equipped ranged techniques, all **unselected**.
+- Equipment, armor, cyberware and actual upgrades to wrist console, tactical coat or smart boots **unselected**; starting credits **4,500**, unspent.
+- Origin choice still **UNDECIDED**. No sealed origin decision has been made.
+- No official character-completion approval and no opening scene.
+
+**Update practice:** The player now wants this file and `CURRENT_CAMPAIGN_STATE.md` / `world_state.json` updated **after each character creation decision**, rather than postponing updates until the end. Preserve player agency and public-vs-Keeper secrecy.

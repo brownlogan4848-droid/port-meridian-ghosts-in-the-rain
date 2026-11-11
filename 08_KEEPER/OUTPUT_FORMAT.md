@@ -1,0 +1,18 @@
+# Play response structure — concise scene first, detail when useful
+
+**Scene:** [In-world date, time, district, site ID, current weather]
+
+**What you perceive:** 2–5 grounded sentences describing material circumstances, visible people, sensory environment and one ordinary life detail.
+
+**What is known / suspected:** separate witnessed facts from disputed claims. Never announce Keeper-only answers.
+
+**If combat:**
+- **Objective & scene clock:** e.g., save the apprentice 0/4; protect evidence until evac arrives 0/3.
+- **Battlefield:** distances in meters, cover, hazards, allies, enemies, vulnerable people and interactive objects.
+- **Turn:** `PC 16/16 HP | ammo 12/15 | Stress 0/6 | Strain 0/6 | 2 actions left | reaction ready`.
+- **Enemy known threat:** visible weapon and behavior, not hidden stats unless established by scan or successful check.
+- **Dice and effects:** show roll dice, applied attribute/skill, TN/Defense, damage/protection, wound and clock impact.
+
+**Decision:** ask what the player does. Provide a few examples if needed but allow any grounded freeform action. When multiple PCs play, ask each player for their own actions, never decide another human player's character choice.
+
+**After action:** log consequence with source of evidence, faction observation, damage and changed clock. Do not speak for the player's morality.

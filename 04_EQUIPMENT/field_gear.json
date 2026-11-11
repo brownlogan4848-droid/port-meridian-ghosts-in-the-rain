@@ -1,0 +1,290 @@
+[
+  {
+    "id": "G01",
+    "category": "Evidence",
+    "name": "Analog Chain Kit",
+    "tier": "LQ",
+    "cost": 250,
+    "effect": "paper bags, tamper seals, photos, labels",
+    "consumable": false
+  },
+  {
+    "id": "G02",
+    "category": "Evidence",
+    "name": "Signal Record Box",
+    "tier": "ST",
+    "cost": 780,
+    "effect": "records local radio and timestamp fragments",
+    "consumable": false
+  },
+  {
+    "id": "G03",
+    "category": "Evidence",
+    "name": "Microtrace Case",
+    "tier": "RA",
+    "cost": 1450,
+    "effect": "field collection of fibers, coolant and residue",
+    "consumable": false
+  },
+  {
+    "id": "G04",
+    "category": "Evidence",
+    "name": "Mobile Forensic Rig",
+    "tier": "EX",
+    "cost": 7000,
+    "effect": "field comparison with known material databases, not instant identity",
+    "consumable": false
+  },
+  {
+    "id": "G05",
+    "category": "Medical",
+    "name": "Pocket Clot Pack",
+    "tier": "LQ",
+    "cost": 125,
+    "effect": "one stabilization consumable",
+    "consumable": true
+  },
+  {
+    "id": "G06",
+    "category": "Medical",
+    "name": "Auto-Splint",
+    "tier": "ST",
+    "cost": 530,
+    "effect": "supports one severe wound during evacuation",
+    "consumable": false
+  },
+  {
+    "id": "G07",
+    "category": "Medical",
+    "name": "Surgical Field Tray",
+    "tier": "RA",
+    "cost": 2400,
+    "effect": "grants +2 Medicine when powered and sterile",
+    "consumable": false
+  },
+  {
+    "id": "G08",
+    "category": "Medical",
+    "name": "Mobile Trauma Pod",
+    "tier": "EX",
+    "cost": 9800,
+    "effect": "field treatment with power and trained operator",
+    "consumable": false
+  },
+  {
+    "id": "G09",
+    "category": "Engineering",
+    "name": "Multi-Key Driver",
+    "tier": "LQ",
+    "cost": 100,
+    "effect": "basic mechanical repair tool",
+    "consumable": false
+  },
+  {
+    "id": "G10",
+    "category": "Engineering",
+    "name": "Portable Solder Patch",
+    "tier": "ST",
+    "cost": 350,
+    "effect": "local electric repair in dry access",
+    "consumable": false
+  },
+  {
+    "id": "G11",
+    "category": "Engineering",
+    "name": "Seal-Test Probe",
+    "tier": "RA",
+    "cost": 1750,
+    "effect": "detects floodgate and line pressure faults",
+    "consumable": false
+  },
+  {
+    "id": "G12",
+    "category": "Engineering",
+    "name": "Micro-Mill Case",
+    "tier": "EX",
+    "cost": 5600,
+    "effect": "precision machine repair, portable but heavy",
+    "consumable": false
+  },
+  {
+    "id": "G13",
+    "category": "Intrusion",
+    "name": "Wired Tap Clip",
+    "tier": "LQ",
+    "cost": 210,
+    "effect": "physical network contact with exposed port",
+    "consumable": false
+  },
+  {
+    "id": "G14",
+    "category": "Intrusion",
+    "name": "Credential Emulator",
+    "tier": "ST",
+    "cost": 1100,
+    "effect": "spoofs low-grade local service credentials",
+    "consumable": false
+  },
+  {
+    "id": "G15",
+    "category": "Intrusion",
+    "name": "Caged Relay Case",
+    "tier": "RA",
+    "cost": 3900,
+    "effect": "isolated corporate terminal capture",
+    "consumable": false
+  },
+  {
+    "id": "G16",
+    "category": "Intrusion",
+    "name": "Licensed Forensic Bridge",
+    "tier": "EX",
+    "cost": 8900,
+    "effect": "records legal acquisition logs if used properly",
+    "consumable": false
+  },
+  {
+    "id": "G17",
+    "category": "Survival",
+    "name": "Breather Mask",
+    "tier": "LQ",
+    "cost": 80,
+    "effect": "filters street dust, not industrial poison",
+    "consumable": false
+  },
+  {
+    "id": "G18",
+    "category": "Survival",
+    "name": "Storm Waders",
+    "tier": "ST",
+    "cost": 450,
+    "effect": "safe wading in shallow cold floodwater",
+    "consumable": false
+  },
+  {
+    "id": "G19",
+    "category": "Survival",
+    "name": "Thermal Tent",
+    "tier": "RA",
+    "cost": 1350,
+    "effect": "portable warming shelter for two",
+    "consumable": false
+  },
+  {
+    "id": "G20",
+    "category": "Survival",
+    "name": "Saltwater Rescue Pack",
+    "tier": "EX",
+    "cost": 3400,
+    "effect": "rope, float, signal beacon, cold-suit",
+    "consumable": false
+  },
+  {
+    "id": "G21",
+    "category": "Security",
+    "name": "Door Wedge",
+    "tier": "LQ",
+    "cost": 65,
+    "effect": "holds a conventional door briefly",
+    "consumable": false
+  },
+  {
+    "id": "G22",
+    "category": "Security",
+    "name": "Signal Jammer Local",
+    "tier": "ST",
+    "cost": 1350,
+    "effect": "jams short-range local link, including your own",
+    "consumable": false
+  },
+  {
+    "id": "G23",
+    "category": "Security",
+    "name": "Portable Ballistic Screen",
+    "tier": "RA",
+    "cost": 2200,
+    "effect": "deploy light cover for one guarded spot",
+    "consumable": false
+  },
+  {
+    "id": "G24",
+    "category": "Security",
+    "name": "Armored Evidence Trunk",
+    "tier": "EX",
+    "cost": 4800,
+    "effect": "heavy cover for records, hard to carry",
+    "consumable": false
+  },
+  {
+    "id": "G25",
+    "category": "Social",
+    "name": "Paper ID Wallet",
+    "tier": "LQ",
+    "cost": 95,
+    "effect": "keeps verifiable physical documents",
+    "consumable": false
+  },
+  {
+    "id": "G26",
+    "category": "Social",
+    "name": "Interpreter Earset",
+    "tier": "ST",
+    "cost": 410,
+    "effect": "public-language translation with delay",
+    "consumable": false
+  },
+  {
+    "id": "G27",
+    "category": "Social",
+    "name": "Witness Privacy Hood",
+    "tier": "RA",
+    "cost": 920,
+    "effect": "blocks facial cameras, not persons physically present",
+    "consumable": false
+  },
+  {
+    "id": "G28",
+    "category": "Social",
+    "name": "Portable Legal Notary",
+    "tier": "EX",
+    "cost": 3300,
+    "effect": "auditable signatures, does not create citizenship",
+    "consumable": false
+  },
+  {
+    "id": "G29",
+    "category": "Mobility",
+    "name": "Fiber Rope Reel",
+    "tier": "LQ",
+    "cost": 170,
+    "effect": "12m line, climbing needs anchors",
+    "consumable": false
+  },
+  {
+    "id": "G30",
+    "category": "Mobility",
+    "name": "Companion Scout Drone",
+    "tier": "ST",
+    "cost": 1350,
+    "effect": "10min local camera feed, zero weapons",
+    "consumable": false
+  },
+  {
+    "id": "G31",
+    "category": "Mobility",
+    "name": "Cargo Walker",
+    "tier": "RA",
+    "cost": 2500,
+    "effect": "quiet two-wheel powered aid carrying heavy case",
+    "consumable": false
+  },
+  {
+    "id": "G32",
+    "category": "Mobility",
+    "name": "Storm-Track Scooter",
+    "tier": "EX",
+    "cost": 4300,
+    "effect": "street transport with exposed rider",
+    "consumable": false
+  }
+]

@@ -1,0 +1,425 @@
+[
+  {
+    "id": "M01",
+    "name": "Witness Dot",
+    "slot": "optic",
+    "tier": "LQ",
+    "effect": "+1 accuracy inside 20m",
+    "drawback": "-1 to hit beyond 20m",
+    "cost": 100
+  },
+  {
+    "id": "M02",
+    "name": "Service Reflex",
+    "slot": "optic",
+    "tier": "ST",
+    "effect": "+1 accuracy within effective range",
+    "drawback": "Reflections may reveal shooter",
+    "cost": 250
+  },
+  {
+    "id": "M03",
+    "name": "Parallax 2x",
+    "slot": "optic",
+    "tier": "ST",
+    "effect": "ignore -1 range penalty when aimed",
+    "drawback": "Cannot assist point-blank",
+    "cost": 500
+  },
+  {
+    "id": "M04",
+    "name": "Longline 4x",
+    "slot": "optic",
+    "tier": "RA",
+    "effect": "ignore -2 extreme lighting penalty at 50m+ with clear sightline",
+    "drawback": "-1 point-blank",
+    "cost": 1300
+  },
+  {
+    "id": "M05",
+    "name": "Thermal Sight",
+    "slot": "optic",
+    "tier": "RA",
+    "effect": "see warm silhouettes through light smoke, not walls",
+    "drawback": "Heat decoys and steam still obstruct",
+    "cost": 1800
+  },
+  {
+    "id": "M06",
+    "name": "Cold-Logic Glass",
+    "slot": "optic",
+    "tier": "EX",
+    "effect": "recognize one known synthetic AR impostor per scene if optics are calibrated",
+    "drawback": "Digital provenance remains traceable",
+    "cost": 5400
+  },
+  {
+    "id": "M07",
+    "name": "Clip-on Camera",
+    "slot": "optic",
+    "tier": "LQ",
+    "effect": "record weapon-facing view for evidence",
+    "drawback": "Recording can expose user",
+    "cost": 90
+  },
+  {
+    "id": "M08",
+    "name": "Forensic Witness Rail",
+    "slot": "optic",
+    "tier": "RA",
+    "effect": "capture a timestamped muzzle-view record on Attack",
+    "drawback": "Loss of device destroys local proof",
+    "cost": 1200
+  },
+  {
+    "id": "M09",
+    "name": "Low-Flash Hood",
+    "slot": "barrel",
+    "tier": "ST",
+    "effect": "halve muzzle flash visibility at night",
+    "drawback": "+1 maintenance interval cost",
+    "cost": 350
+  },
+  {
+    "id": "M10",
+    "name": "Subsonic Suppressor",
+    "slot": "barrel",
+    "tier": "ST",
+    "effect": "reduce sound range, -1 damage",
+    "drawback": "Heat builds; not silent",
+    "cost": 750
+  },
+  {
+    "id": "M11",
+    "name": "Baffle Crown",
+    "slot": "barrel",
+    "tier": "RA",
+    "effect": "reduce sound range without damage loss",
+    "drawback": "Requires specialized rounds",
+    "cost": 1400
+  },
+  {
+    "id": "M12",
+    "name": "Ported Compensator",
+    "slot": "barrel",
+    "tier": "ST",
+    "effect": "ignore -1 recoil on burst",
+    "drawback": "Audible side blast",
+    "cost": 400
+  },
+  {
+    "id": "M13",
+    "name": "Counterweight Shroud",
+    "slot": "barrel",
+    "tier": "LQ",
+    "effect": "ignore -1 first-shot movement penalty",
+    "drawback": "+1 bulk",
+    "cost": 150
+  },
+  {
+    "id": "M14",
+    "name": "Precision Lining",
+    "slot": "barrel",
+    "tier": "RA",
+    "effect": "+1 accuracy at 40m+ with aimed shot",
+    "drawback": "Degrades in salt water",
+    "cost": 1250
+  },
+  {
+    "id": "M15",
+    "name": "Storm Seal",
+    "slot": "barrel",
+    "tier": "RA",
+    "effect": "negate one environmental weapon jam per scene",
+    "drawback": "Costs a repair service after salt exposure",
+    "cost": 1000
+  },
+  {
+    "id": "M16",
+    "name": "Quick-Breach Choke",
+    "slot": "barrel",
+    "tier": "ST",
+    "effect": "+2 damage to doors/cover integrity, not bodies",
+    "drawback": "-1 effective range vs people",
+    "cost": 470
+  },
+  {
+    "id": "M17",
+    "name": "Muzzle ID Scrubber",
+    "slot": "barrel",
+    "tier": "EX",
+    "effect": "makes toolmark identification harder by one step",
+    "drawback": "Still traceable by brass, cameras and ammunition lot",
+    "cost": 5100
+  },
+  {
+    "id": "M18",
+    "name": "Rough-Tape Grip",
+    "slot": "grip",
+    "tier": "LQ",
+    "effect": "+1 to grip-retention check when wet",
+    "drawback": "Less concealable",
+    "cost": 75
+  },
+  {
+    "id": "M19",
+    "name": "Countertension Grip",
+    "slot": "grip",
+    "tier": "ST",
+    "effect": "+1 to one Might check resisting disarm per scene",
+    "drawback": "Extra bulk",
+    "cost": 260
+  },
+  {
+    "id": "M20",
+    "name": "Low-Print Frame",
+    "slot": "grip",
+    "tier": "RA",
+    "effect": "reduces fingerprint transfer to grip",
+    "drawback": "Trace still possible via DNA/serial",
+    "cost": 850
+  },
+  {
+    "id": "M21",
+    "name": "Shock-isolated Stock",
+    "slot": "grip",
+    "tier": "RA",
+    "effect": "reduce 1 Strain from sustained shooting per fight if augmented",
+    "drawback": "+1 bulk",
+    "cost": 920
+  },
+  {
+    "id": "M22",
+    "name": "Folding Stock",
+    "slot": "grip",
+    "tier": "ST",
+    "effect": "ignore rifle point-blank penalty when stock folded",
+    "drawback": "Effective range -10m while folded",
+    "cost": 550
+  },
+  {
+    "id": "M23",
+    "name": "Haptic Link",
+    "slot": "grip",
+    "tier": "RA",
+    "effect": "+1 accuracy on aimed shot if linked to implant",
+    "drawback": "Hackable local wireless pairing",
+    "cost": 1400
+  },
+  {
+    "id": "M24",
+    "name": "Heritage Match Grip",
+    "slot": "grip",
+    "tier": "EX",
+    "effect": "+2 to maintain Hold/weapon retention in close combat",
+    "drawback": "Replacement costly",
+    "cost": 4200
+  },
+  {
+    "id": "M25",
+    "name": "Underbarrel Light",
+    "slot": "under",
+    "tier": "LQ",
+    "effect": "remove -1 low-light penalty up to 15m",
+    "drawback": "Light exposes location",
+    "cost": 140
+  },
+  {
+    "id": "M26",
+    "name": "Dual-Spectrum Light",
+    "slot": "under",
+    "tier": "ST",
+    "effect": "remove -2 darkness penalty up to 20m",
+    "drawback": "Not useful in opaque smoke",
+    "cost": 600
+  },
+  {
+    "id": "M27",
+    "name": "Fiberline Launcher",
+    "slot": "under",
+    "tier": "RA",
+    "effect": "fire tether up to 12m to fixed point via Interact",
+    "drawback": "No free Move or grapple",
+    "cost": 1700
+  },
+  {
+    "id": "M28",
+    "name": "Utility Cutter",
+    "slot": "under",
+    "tier": "ST",
+    "effect": "use Interact to cut a weak chain or cable",
+    "drawback": "Not a melee bonus attack",
+    "cost": 450
+  },
+  {
+    "id": "M29",
+    "name": "Pulse Rangefinder",
+    "slot": "under",
+    "tier": "RA",
+    "effect": "+1 aimed attack at 50m+ in clear sight",
+    "drawback": "Can be jammed",
+    "cost": 1350
+  },
+  {
+    "id": "M30",
+    "name": "Riot-Mesh Shield",
+    "slot": "under",
+    "tier": "RA",
+    "effect": "+1 cover Defense when braced at fixed position",
+    "drawback": "Cannot Sprint while deployed",
+    "cost": 2150
+  },
+  {
+    "id": "M31",
+    "name": "Waterproof Housing",
+    "slot": "under",
+    "tier": "ST",
+    "effect": "operates in standing water without typical electric failure",
+    "drawback": "Adds 1 bulk",
+    "cost": 800
+  },
+  {
+    "id": "M32",
+    "name": "Analog Compass",
+    "slot": "under",
+    "tier": "LQ",
+    "effect": "keeps bearing under spoofed local maps",
+    "drawback": "No direct attack bonus",
+    "cost": 120
+  },
+  {
+    "id": "M33",
+    "name": "Armor-Piercing Batch",
+    "slot": "ammo",
+    "tier": "RA",
+    "effect": "ignore 1 personal Protection, once per hit",
+    "drawback": "Restricted; adds forensic trace; -1 ammo stock",
+    "cost": 1900
+  },
+  {
+    "id": "M34",
+    "name": "Soft-Capture Rounds",
+    "slot": "ammo",
+    "tier": "ST",
+    "effect": "declared nonlethal attacks stop at Down",
+    "drawback": "Lower damage -1, still medically risky",
+    "cost": 410
+  },
+  {
+    "id": "M35",
+    "name": "Frangible Wards",
+    "slot": "ammo",
+    "tier": "ST",
+    "effect": "reduce overpenetration hazard around civilians",
+    "drawback": "Damage -1 vs armored",
+    "cost": 360
+  },
+  {
+    "id": "M36",
+    "name": "Stormproof Casing",
+    "slot": "ammo",
+    "tier": "ST",
+    "effect": "first wet-environment misfire ignored per fight",
+    "drawback": "Costly replenishment",
+    "cost": 300
+  },
+  {
+    "id": "M37",
+    "name": "Trace-Dye Shells",
+    "slot": "ammo",
+    "tier": "LQ",
+    "effect": "mark hit target for forensic follow-up",
+    "drawback": "Easy to identify owner",
+    "cost": 90
+  },
+  {
+    "id": "M38",
+    "name": "Quiet-Load Pack",
+    "slot": "ammo",
+    "tier": "RA",
+    "effect": "reduce audible reach with compatible barrel",
+    "drawback": "Damage -1; limited supply",
+    "cost": 980
+  },
+  {
+    "id": "M39",
+    "name": "Breach Slugs",
+    "slot": "ammo",
+    "tier": "RA",
+    "effect": "+2 damage to simple doors or light cover",
+    "drawback": "No bonus vs persons",
+    "cost": 710
+  },
+  {
+    "id": "M40",
+    "name": "Ceramic Core Rounds",
+    "slot": "ammo",
+    "tier": "RA",
+    "effect": "+1 damage vs synthetic composite armor, never vs people merely classed synth",
+    "drawback": "Rare and tightly controlled",
+    "cost": 1750
+  },
+  {
+    "id": "M41",
+    "name": "Low-Flash Match",
+    "slot": "ammo",
+    "tier": "EX",
+    "effect": "no visible muzzle bloom in normal darkness",
+    "drawback": "Ballistics still identifiable",
+    "cost": 4300
+  },
+  {
+    "id": "M42",
+    "name": "Panic Button Link",
+    "slot": "internal",
+    "tier": "LQ",
+    "effect": "broadcast a distress ping as part of Interact",
+    "drawback": "Can reveal position",
+    "cost": 60
+  },
+  {
+    "id": "M43",
+    "name": "Secure Ownership Lock",
+    "slot": "internal",
+    "tier": "ST",
+    "effect": "blocks casual unauthorized trigger operation",
+    "drawback": "Can obstruct emergency lending",
+    "cost": 650
+  },
+  {
+    "id": "M44",
+    "name": "Repair Ledger Tag",
+    "slot": "internal",
+    "tier": "ST",
+    "effect": "produces tamper-evident maintenance records",
+    "drawback": "Law enforcement can subpoena",
+    "cost": 400
+  },
+  {
+    "id": "M45",
+    "name": "Fail-Safe Heat Sensor",
+    "slot": "internal",
+    "tier": "RA",
+    "effect": "warn one round before gun overheat lockup",
+    "drawback": "Can fail if physically smashed",
+    "cost": 1350
+  },
+  {
+    "id": "M46",
+    "name": "Quoin Signature Core",
+    "slot": "internal",
+    "tier": "EX",
+    "effect": "tamper-evident fire log useful as verified evidence",
+    "drawback": "Owner/location auditable by court",
+    "cost": 5200
+  },
+  {
+    "id": "M47",
+    "name": "Concealment Panel",
+    "slot": "internal",
+    "tier": "RA",
+    "effect": "hide a maintenance ID from casual viewing, not forensic scan",
+    "drawback": "Requires professional installation and can be prosecuted",
+    "cost": 1150
+  }
+]

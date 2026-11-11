@@ -1,0 +1,182 @@
+[
+  {
+    "id": "CM01",
+    "name": "Fresh Edge Inserts",
+    "slot": "head",
+    "tier": "ST",
+    "damage_bonus": 0,
+    "effect": "Once per fight +1 damage to a door or restraint, never a free strike.",
+    "cost": 200,
+    "tradeoff": "Replace after one hard use"
+  },
+  {
+    "id": "CM02",
+    "name": "Ceramic Anti-corrosion Coat",
+    "slot": "head",
+    "tier": "RA",
+    "damage_bonus": 0,
+    "effect": "Ignore one salt wear consequence per scene.",
+    "cost": 900,
+    "tradeoff": "Surface can be identified from microscopic flakes"
+  },
+  {
+    "id": "CM03",
+    "name": "Microtooth Profile",
+    "slot": "head",
+    "tier": "RA",
+    "damage_bonus": 0,
+    "effect": "On strong success against exposed cloth strap, cut it with attack instead of HP.",
+    "cost": 1200,
+    "tradeoff": "Not suited for armor"
+  },
+  {
+    "id": "CM04",
+    "name": "Broad Control Face",
+    "slot": "head",
+    "tier": "LQ",
+    "damage_bonus": 0,
+    "effect": "Declare blunt nonlethal attack with blade at -1 Damage.",
+    "cost": 130,
+    "tradeoff": "Cannot make an edge weapon harmless"
+  },
+  {
+    "id": "CM05",
+    "name": "Soft-catch Liner",
+    "slot": "head",
+    "tier": "ST",
+    "damage_bonus": 0,
+    "effect": "+1 to a single capture-related Brawling check per fight.",
+    "cost": 350,
+    "tradeoff": "Cannot increase damage"
+  },
+  {
+    "id": "CM06",
+    "name": "Hardened Jaw",
+    "slot": "head",
+    "tier": "EX",
+    "damage_bonus": 0,
+    "effect": "+2 to one engineering breach check per scene when tool is suitable.",
+    "cost": 2900,
+    "tradeoff": "Forensic bite signature"
+  },
+  {
+    "id": "CM07",
+    "name": "Grip Tape",
+    "slot": "grip",
+    "tier": "LQ",
+    "damage_bonus": 0,
+    "effect": "+1 wet-weather retention check.",
+    "cost": 75,
+    "tradeoff": "Bulky wrap"
+  },
+  {
+    "id": "CM08",
+    "name": "Tactile Mesh",
+    "slot": "grip",
+    "tier": "ST",
+    "damage_bonus": 0,
+    "effect": "+1 to one weapon-disarm resistance check per encounter.",
+    "cost": 300,
+    "tradeoff": "Can be tracked by haptic drivers"
+  },
+  {
+    "id": "CM09",
+    "name": "Balanced Haft",
+    "slot": "grip",
+    "tier": "RA",
+    "damage_bonus": 0,
+    "effect": "Ignore one -1 off-balance modifier on a close attack per fight.",
+    "cost": 950,
+    "tradeoff": "Requires a calibration session"
+  },
+  {
+    "id": "CM10",
+    "name": "Anchor Loop",
+    "slot": "grip",
+    "tier": "ST",
+    "damage_bonus": 0,
+    "effect": "When disarmed, dropped weapon stays attached within 1m.",
+    "cost": 240,
+    "tradeoff": "Can be grabbed by enemy"
+  },
+  {
+    "id": "CM11",
+    "name": "Private Ownership Ring",
+    "slot": "grip",
+    "tier": "EX",
+    "damage_bonus": 0,
+    "effect": "Log weapon release to one secured local chip.",
+    "cost": 2100,
+    "tradeoff": "Record may expose user"
+  },
+  {
+    "id": "CM12",
+    "name": "Shock Insulation",
+    "slot": "safety",
+    "tier": "ST",
+    "damage_bonus": 0,
+    "effect": "Reduce one accidental shock hazard when handling powered tool.",
+    "cost": 550,
+    "tradeoff": "Not waterproof"
+  },
+  {
+    "id": "CM13",
+    "name": "Soft-Capture Governor",
+    "slot": "safety",
+    "tier": "RA",
+    "damage_bonus": 0,
+    "effect": "Powered baton restraint can choose 0 HP damage on successful Hold.",
+    "cost": 1400,
+    "tradeoff": "Worn electrode service needed"
+  },
+  {
+    "id": "CM14",
+    "name": "Hinged Retention Collar",
+    "slot": "safety",
+    "tier": "EX",
+    "damage_bonus": 0,
+    "effect": "+2 on one contested grapple check per fight when weapon has reach 2m.",
+    "cost": 2300,
+    "tradeoff": "Visible restricted kit"
+  },
+  {
+    "id": "CM15",
+    "name": "Reserve Power Cell",
+    "slot": "power",
+    "tier": "ST",
+    "damage_bonus": 0,
+    "effect": "Powered head may be used for 2 further encounters before recharge.",
+    "cost": 450,
+    "tradeoff": "Swap battery with Interact"
+  },
+  {
+    "id": "CM16",
+    "name": "Quiet Drive Sleeve",
+    "slot": "power",
+    "tier": "RA",
+    "damage_bonus": 0,
+    "effect": "Powered cutting or shock hum carries half its normal audible reach.",
+    "cost": 1750,
+    "tradeoff": "Heat increases; no silent kills"
+  },
+  {
+    "id": "CM17",
+    "name": "Service Telemetry Tag",
+    "slot": "power",
+    "tier": "EX",
+    "damage_bonus": 0,
+    "effect": "Produces signed maintenance and timestamped usage log.",
+    "cost": 2650,
+    "tradeoff": "Subpoenaable"
+  },
+  {
+    "id": "CM18",
+    "name": "Wet-Seal Contacts",
+    "slot": "power",
+    "tier": "RA",
+    "damage_bonus": 0,
+    "effect": "Powered baton functions after shallow immersion; no underwater electrocution.",
+    "cost": 1400,
+    "tradeoff": "Service after immersion"
+  }
+]

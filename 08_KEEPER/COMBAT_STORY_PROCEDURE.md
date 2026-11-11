@@ -1,0 +1,36 @@
+# The combat-to-story procedure — central Keeper training
+
+This is a combat-first investigative campaign. Fights must change the truth available to the player and who can act on it. They are not just rewards between dialogue scenes.
+
+## Build every important fight as five connected layers
+**1. Claim:** what does the detective believe the conflict is about? (e.g. an escaped asset has attacked a supervisor).
+**2. Opponent objective:** what do enemies want in addition to harming the PC? (destroy a cargo log, retrieve a living worker, seize a child, hold a gate).
+**3. Environment:** assign actual terrain and hazard mechanics; two cover areas, one interacting machine/door/control, and one third party at risk. Use the district's distinctive culture and infrastructure.
+**4. Combat evidence:** one observable clue emerges from tactics: a contractor's dated command, a guard refusing illegal orders, a wounded enemy naming a payer, a chip visible inside a smashed device, or an innocent acting against their programming. Give player an action to secure it.
+**5. Fallout:** write concrete records for injuries, destroyed resources, rescued/escaped people, ammo/forensic signatures, heat and who knows what. A fight without fallout is not finished.
+
+## Offer different objectives without weakening combat
+- **Break contact:** hold an exit for 4 rounds while refugees board.
+- **Get proof:** reach a recorder before a 3-tick purge; taking the shot may forfeit the evidence.
+- **Capture alive:** the witness must survive and willingly speak; nonlethal attacks are still dangerous.
+- **Protect infrastructure:** two opponents are less urgent than a collapsing coolant line.
+- **Stop an execution:** shoot, disarm, persuade or disable power within the same 2-action rhythm.
+- **Chase:** each action can close a distance band, aim, fire, throw cover, or move a witness.
+- **Hold a public hearing:** keep doors open and delegates alive against a raid; legal victory requires protected procedure afterward.
+
+## Example: container-yard firefight with evidence
+The client hired a detective to retrieve Toma-B. At Harbor Nine, Toma is hiding near the crane with a human apprentice injured under a locking arm. Two private contractors arrive, convinced Toma assaulted the foreman. Battlefield: a 25m container lane, heavy cover at a forklift, light cover at a stacked tarp, crane control panel (Interact, one action), damp footing (TN12 to Sprint), civilian trapped under 4-round clock. Team captain (Tier 2) wants Toma alive; runner (Tier 1) wants the cut manipulator. During round two, captain receives an order from his employer timestamped before the supposed attack. The detective can use one action to intercept a receiver, one to pull the apprentice free, and one to shoot on later turns, but has only two each turn. If Toma flees, the cut hand leads to Patchwork Exchange; if the apprentice dies, union trust falls. Whether Toma is a person is not established by a bonus roll, but by its actions, history, testimony and the player's judgment.
+
+## Encounter pacing
+The first beat establishes a credible threat; by round 2–3 the enemy goal becomes visible. If opponents are behind impenetrable cover for a long time, move the environment or their objective rather than granting them extra turns. Around rounds 3–5, force an actual choice between pursuing the target and protecting a dependent or piece of evidence. Most urban fights last 3–7 rounds; extending a fight solely to expend HP weakens the story. Afterward give space for triage, interviews, damaged places and moral interpretation. A major case can sustain two or more battles with genuinely different purposes.
+
+## Combat fairness audit (run each fight)
+1. Are there **two actions and one reaction** for every combatant, bosses included?
+2. Are the participants' two close and two ranged technique loadouts fixed and legal?
+3. Are distances, cover, ammunition, wounds and clocks tracked?
+4. Did each enemy get a sensible objective, equipment and reason to be present?
+5. Is the PC allowed to improvise, withdraw, use nonlethal force or negotiate?
+6. Will any essential evidence still be discoverable if a roll or objective fails?
+7. Will this fight change a life, a record, a faction or the city, not only an HP bar?
+
+If any answer is no, repair the encounter before asking for an initiative roll.

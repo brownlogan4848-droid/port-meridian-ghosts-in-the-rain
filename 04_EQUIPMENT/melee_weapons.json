@@ -1,0 +1,182 @@
+[
+  {
+    "id": "C01",
+    "name": "Barehanded",
+    "skill": "Brawling",
+    "damage": 2,
+    "accuracy": 0,
+    "reach_m": 1,
+    "standard_price": 0,
+    "role": "Unarmed strike; can grapple or choose to punch. No concealment issues but injury risk to striker.",
+    "allowed_slots": []
+  },
+  {
+    "id": "C02",
+    "name": "Bayline Folding Knife",
+    "skill": "Blades",
+    "damage": 3,
+    "accuracy": 0,
+    "reach_m": 1,
+    "standard_price": 320,
+    "role": "Utility blade; concealment easy, common dock evidence pattern.",
+    "allowed_slots": [
+      "grip",
+      "safety",
+      "head"
+    ]
+  },
+  {
+    "id": "C03",
+    "name": "Civic Shock Baton",
+    "skill": "Brawling",
+    "damage": 3,
+    "accuracy": 0,
+    "reach_m": 1,
+    "standard_price": 680,
+    "role": "Powered compliance baton; nonlethal mode available but not harmless.",
+    "allowed_slots": [
+      "grip",
+      "safety",
+      "head",
+      "power"
+    ]
+  },
+  {
+    "id": "C04",
+    "name": "Quay Impact Rod",
+    "skill": "Brawling",
+    "damage": 4,
+    "accuracy": 0,
+    "reach_m": 2,
+    "standard_price": 550,
+    "role": "Telescoping baton; +1 bulk when extended, reaches 2m.",
+    "allowed_slots": [
+      "grip",
+      "safety",
+      "head"
+    ]
+  },
+  {
+    "id": "C05",
+    "name": "Graft Utility Hatchet",
+    "skill": "Blades",
+    "damage": 5,
+    "accuracy": -1,
+    "reach_m": 1,
+    "standard_price": 470,
+    "role": "Effective on hinges and weak doors, unmistakably threatening when drawn.",
+    "allowed_slots": [
+      "grip",
+      "safety",
+      "head"
+    ]
+  },
+  {
+    "id": "C06",
+    "name": "Kestrel Counterknife",
+    "skill": "Blades",
+    "damage": 4,
+    "accuracy": 1,
+    "reach_m": 1,
+    "standard_price": 1100,
+    "role": "Balanced close-retention edge with traceable composite coating.",
+    "allowed_slots": [
+      "grip",
+      "safety",
+      "head"
+    ]
+  },
+  {
+    "id": "C07",
+    "name": "Morrow Composite Sabre",
+    "skill": "Blades",
+    "damage": 6,
+    "accuracy": -1,
+    "reach_m": 2,
+    "standard_price": 2200,
+    "role": "Short defensive sabre; requires space and is hard to carry in public.",
+    "allowed_slots": [
+      "grip",
+      "safety",
+      "head"
+    ]
+  },
+  {
+    "id": "C08",
+    "name": "Seraph Restraint Staff",
+    "skill": "Brawling",
+    "damage": 4,
+    "accuracy": 0,
+    "reach_m": 2,
+    "standard_price": 2800,
+    "role": "Powered telescoping capture staff, blunt and controlled, awkward in tight car.",
+    "allowed_slots": [
+      "grip",
+      "safety",
+      "head",
+      "power"
+    ]
+  },
+  {
+    "id": "C09",
+    "name": "Bastion Rescue Shears",
+    "skill": "Blades",
+    "damage": 6,
+    "accuracy": -2,
+    "reach_m": 1,
+    "standard_price": 3100,
+    "role": "Industrial powered cutter; legal utility tool, severe injury risk.",
+    "allowed_slots": [
+      "grip",
+      "safety",
+      "head",
+      "power"
+    ]
+  },
+  {
+    "id": "C10",
+    "name": "Glassline Microedge",
+    "skill": "Blades",
+    "damage": 5,
+    "accuracy": 1,
+    "reach_m": 1,
+    "standard_price": 4900,
+    "role": "Rare micro-serrated blade; expensive calibration and strong forensic signature.",
+    "allowed_slots": [
+      "grip",
+      "safety",
+      "head",
+      "power"
+    ]
+  },
+  {
+    "id": "C11",
+    "name": "Dovetail Capture Gloves",
+    "skill": "Brawling",
+    "damage": 3,
+    "accuracy": 1,
+    "reach_m": 1,
+    "standard_price": 1450,
+    "role": "Paired sealed tactical gloves with conductive restraint contacts.",
+    "allowed_slots": [
+      "grip",
+      "safety",
+      "head"
+    ]
+  },
+  {
+    "id": "C12",
+    "name": "Porter Breach Bar",
+    "skill": "Brawling",
+    "damage": 5,
+    "accuracy": -2,
+    "reach_m": 2,
+    "standard_price": 780,
+    "role": "Heavy leveraged tool for doors and keeping opponents away; two hands.",
+    "allowed_slots": [
+      "grip",
+      "safety",
+      "head"
+    ]
+  }
+]

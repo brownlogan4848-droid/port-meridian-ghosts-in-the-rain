@@ -1,0 +1,569 @@
+[
+  {
+    "id": "W01",
+    "name": "Kestrel 9",
+    "category": "Pistol",
+    "skill": "Sidearms",
+    "damage": 4,
+    "accuracy": 0,
+    "effective_m": 20,
+    "max_m": 50,
+    "capacity": 15,
+    "reload_actions": 1,
+    "compatible_slots": [
+      "optic",
+      "barrel",
+      "grip",
+      "ammo"
+    ],
+    "base_cost": 850,
+    "identity": "Reliable polymer service pistol; standard carry for investigators"
+  },
+  {
+    "id": "W02",
+    "name": "Vanta 11",
+    "category": "Pistol",
+    "skill": "Sidearms",
+    "damage": 5,
+    "accuracy": -1,
+    "effective_m": 18,
+    "max_m": 40,
+    "capacity": 10,
+    "reload_actions": 1,
+    "compatible_slots": [
+      "optic",
+      "barrel",
+      "grip",
+      "ammo"
+    ],
+    "base_cost": 1100,
+    "identity": "Hard-hitting compact, demanding recoil"
+  },
+  {
+    "id": "W03",
+    "name": "Civic 6",
+    "category": "Pistol",
+    "skill": "Sidearms",
+    "damage": 3,
+    "accuracy": 1,
+    "effective_m": 16,
+    "max_m": 35,
+    "capacity": 18,
+    "reload_actions": 1,
+    "compatible_slots": [
+      "optic",
+      "barrel",
+      "grip",
+      "ammo"
+    ],
+    "base_cost": 750,
+    "identity": "Light urban carry, easy to conceal"
+  },
+  {
+    "id": "W04",
+    "name": "Ardent PX",
+    "category": "Pistol",
+    "skill": "Sidearms",
+    "damage": 5,
+    "accuracy": 0,
+    "effective_m": 25,
+    "max_m": 55,
+    "capacity": 12,
+    "reload_actions": 1,
+    "compatible_slots": [
+      "optic",
+      "barrel",
+      "grip",
+      "ammo"
+    ],
+    "base_cost": 1800,
+    "identity": "Police preference with smart holster pairing"
+  },
+  {
+    "id": "W05",
+    "name": "Lace MkII",
+    "category": "Pistol",
+    "skill": "Sidearms",
+    "damage": 4,
+    "accuracy": 1,
+    "effective_m": 22,
+    "max_m": 45,
+    "capacity": 10,
+    "reload_actions": 1,
+    "compatible_slots": [
+      "optic",
+      "barrel",
+      "grip",
+      "ammo"
+    ],
+    "base_cost": 2200,
+    "identity": "Precision slide and measured trigger"
+  },
+  {
+    "id": "W06",
+    "name": "Torrent 50",
+    "category": "Pistol",
+    "skill": "Sidearms",
+    "damage": 7,
+    "accuracy": -2,
+    "effective_m": 15,
+    "max_m": 30,
+    "capacity": 6,
+    "reload_actions": 1,
+    "compatible_slots": [
+      "optic",
+      "barrel",
+      "grip",
+      "ammo"
+    ],
+    "base_cost": 2600,
+    "identity": "Specialized hand cannon; heavy report"
+  },
+  {
+    "id": "W07",
+    "name": "Mori Whisper",
+    "category": "Pistol",
+    "skill": "Sidearms",
+    "damage": 3,
+    "accuracy": 0,
+    "effective_m": 15,
+    "max_m": 30,
+    "capacity": 13,
+    "reload_actions": 1,
+    "compatible_slots": [
+      "barrel",
+      "grip",
+      "ammo"
+    ],
+    "base_cost": 1200,
+    "identity": "Compact subsonic specialist, low-flash"
+  },
+  {
+    "id": "W08",
+    "name": "Ashline Service",
+    "category": "Pistol",
+    "skill": "Sidearms",
+    "damage": 4,
+    "accuracy": 0,
+    "effective_m": 20,
+    "max_m": 40,
+    "capacity": 8,
+    "reload_actions": 1,
+    "compatible_slots": [
+      "barrel",
+      "grip",
+      "ammo"
+    ],
+    "base_cost": 400,
+    "identity": "Surplus repairable sidearm; easy parts"
+  },
+  {
+    "id": "W09",
+    "name": "Keel MP",
+    "category": "SMG",
+    "skill": "Longarms",
+    "damage": 4,
+    "accuracy": 1,
+    "effective_m": 28,
+    "max_m": 70,
+    "capacity": 28,
+    "reload_actions": 1,
+    "compatible_slots": [
+      "optic",
+      "barrel",
+      "grip",
+      "ammo"
+    ],
+    "base_cost": 1700,
+    "identity": "Short weapon with stable controllable pattern"
+  },
+  {
+    "id": "W10",
+    "name": "Aster C9",
+    "category": "SMG",
+    "skill": "Longarms",
+    "damage": 5,
+    "accuracy": 0,
+    "effective_m": 32,
+    "max_m": 75,
+    "capacity": 25,
+    "reload_actions": 1,
+    "compatible_slots": [
+      "optic",
+      "barrel",
+      "grip",
+      "ammo"
+    ],
+    "base_cost": 2300,
+    "identity": "Corporate compact automatic weapon"
+  },
+  {
+    "id": "W11",
+    "name": "Pilgrim 22",
+    "category": "SMG",
+    "skill": "Longarms",
+    "damage": 4,
+    "accuracy": 0,
+    "effective_m": 25,
+    "max_m": 60,
+    "capacity": 32,
+    "reload_actions": 1,
+    "compatible_slots": [
+      "optic",
+      "barrel",
+      "grip",
+      "ammo"
+    ],
+    "base_cost": 1600,
+    "identity": "Dock-carried folding stock"
+  },
+  {
+    "id": "W12",
+    "name": "Liminal PDW",
+    "category": "SMG",
+    "skill": "Longarms",
+    "damage": 5,
+    "accuracy": 1,
+    "effective_m": 35,
+    "max_m": 90,
+    "capacity": 24,
+    "reload_actions": 1,
+    "compatible_slots": [
+      "optic",
+      "barrel",
+      "grip",
+      "ammo"
+    ],
+    "base_cost": 3100,
+    "identity": "Bodyguard longarm with short sightline"
+  },
+  {
+    "id": "W13",
+    "name": "Tide 3",
+    "category": "SMG",
+    "skill": "Longarms",
+    "damage": 3,
+    "accuracy": 1,
+    "effective_m": 22,
+    "max_m": 50,
+    "capacity": 40,
+    "reload_actions": 1,
+    "compatible_slots": [
+      "optic",
+      "barrel",
+      "grip",
+      "ammo"
+    ],
+    "base_cost": 1300,
+    "identity": "Low-pressure security pattern"
+  },
+  {
+    "id": "W14",
+    "name": "Quoin 8",
+    "category": "SMG",
+    "skill": "Longarms",
+    "damage": 5,
+    "accuracy": -1,
+    "effective_m": 30,
+    "max_m": 70,
+    "capacity": 36,
+    "reload_actions": 1,
+    "compatible_slots": [
+      "optic",
+      "barrel",
+      "grip",
+      "ammo"
+    ],
+    "base_cost": 1900,
+    "identity": "Rapid cycling but difficult maintenance"
+  },
+  {
+    "id": "W15",
+    "name": "Northstar AR",
+    "category": "Rifle",
+    "skill": "Longarms",
+    "damage": 6,
+    "accuracy": 0,
+    "effective_m": 90,
+    "max_m": 220,
+    "capacity": 30,
+    "reload_actions": 1,
+    "compatible_slots": [
+      "optic",
+      "barrel",
+      "grip",
+      "under",
+      "ammo"
+    ],
+    "base_cost": 3200,
+    "identity": "Ordinary precision service rifle"
+  },
+  {
+    "id": "W16",
+    "name": "Siltway M2",
+    "category": "Rifle",
+    "skill": "Longarms",
+    "damage": 5,
+    "accuracy": 1,
+    "effective_m": 80,
+    "max_m": 180,
+    "capacity": 30,
+    "reload_actions": 1,
+    "compatible_slots": [
+      "optic",
+      "barrel",
+      "grip",
+      "under",
+      "ammo"
+    ],
+    "base_cost": 2800,
+    "identity": "Dock rescue patrol carbine"
+  },
+  {
+    "id": "W17",
+    "name": "Morrow DMR",
+    "category": "Rifle",
+    "skill": "Longarms",
+    "damage": 7,
+    "accuracy": -1,
+    "effective_m": 140,
+    "max_m": 330,
+    "capacity": 15,
+    "reload_actions": 1,
+    "compatible_slots": [
+      "optic",
+      "barrel",
+      "grip",
+      "under",
+      "ammo"
+    ],
+    "base_cost": 5100,
+    "identity": "Semi-auto marksman platform"
+  },
+  {
+    "id": "W18",
+    "name": "Harlow X4",
+    "category": "Rifle",
+    "skill": "Longarms",
+    "damage": 6,
+    "accuracy": 1,
+    "effective_m": 110,
+    "max_m": 260,
+    "capacity": 24,
+    "reload_actions": 1,
+    "compatible_slots": [
+      "optic",
+      "barrel",
+      "grip",
+      "under",
+      "ammo"
+    ],
+    "base_cost": 5900,
+    "identity": "Precise rare receiver with heat needs"
+  },
+  {
+    "id": "W19",
+    "name": "Dawn Scout",
+    "category": "Rifle",
+    "skill": "Longarms",
+    "damage": 5,
+    "accuracy": 1,
+    "effective_m": 100,
+    "max_m": 230,
+    "capacity": 20,
+    "reload_actions": 1,
+    "compatible_slots": [
+      "optic",
+      "barrel",
+      "grip",
+      "under",
+      "ammo"
+    ],
+    "base_cost": 3500,
+    "identity": "Lightweight folding reconnaissance rifle"
+  },
+  {
+    "id": "W20",
+    "name": "Ridge Longline",
+    "category": "Rifle",
+    "skill": "Longarms",
+    "damage": 8,
+    "accuracy": -2,
+    "effective_m": 200,
+    "max_m": 500,
+    "capacity": 8,
+    "reload_actions": 2,
+    "compatible_slots": [
+      "optic",
+      "barrel",
+      "grip",
+      "under",
+      "ammo"
+    ],
+    "base_cost": 6200,
+    "identity": "Heavy precision rifle, slow reload"
+  },
+  {
+    "id": "W21",
+    "name": "Skiff BR",
+    "category": "Rifle",
+    "skill": "Longarms",
+    "damage": 7,
+    "accuracy": 0,
+    "effective_m": 110,
+    "max_m": 280,
+    "capacity": 20,
+    "reload_actions": 1,
+    "compatible_slots": [
+      "optic",
+      "barrel",
+      "grip",
+      "under",
+      "ammo"
+    ],
+    "base_cost": 4300,
+    "identity": "Salt-resistant battle rifle"
+  },
+  {
+    "id": "W22",
+    "name": "Blackbay 45",
+    "category": "Rifle",
+    "skill": "Longarms",
+    "damage": 6,
+    "accuracy": 0,
+    "effective_m": 80,
+    "max_m": 200,
+    "capacity": 36,
+    "reload_actions": 1,
+    "compatible_slots": [
+      "optic",
+      "barrel",
+      "grip",
+      "under",
+      "ammo"
+    ],
+    "base_cost": 3800,
+    "identity": "Police contract weapon, easy tracing"
+  },
+  {
+    "id": "W23",
+    "name": "Dockhammer 12",
+    "category": "Shotgun",
+    "skill": "Longarms",
+    "damage": 8,
+    "accuracy": -1,
+    "effective_m": 12,
+    "max_m": 26,
+    "capacity": 6,
+    "reload_actions": 2,
+    "compatible_slots": [
+      "optic",
+      "barrel",
+      "grip",
+      "ammo"
+    ],
+    "base_cost": 1400,
+    "identity": "Tight shell spread, two action tube refill"
+  },
+  {
+    "id": "W24",
+    "name": "Rainmaker 8",
+    "category": "Shotgun",
+    "skill": "Longarms",
+    "damage": 7,
+    "accuracy": 0,
+    "effective_m": 18,
+    "max_m": 35,
+    "capacity": 8,
+    "reload_actions": 1,
+    "compatible_slots": [
+      "optic",
+      "barrel",
+      "grip",
+      "ammo"
+    ],
+    "base_cost": 2600,
+    "identity": "Magazine-fed tactical shotgun"
+  },
+  {
+    "id": "W25",
+    "name": "Hushline 20",
+    "category": "Shotgun",
+    "skill": "Longarms",
+    "damage": 6,
+    "accuracy": 1,
+    "effective_m": 20,
+    "max_m": 40,
+    "capacity": 5,
+    "reload_actions": 2,
+    "compatible_slots": [
+      "optic",
+      "barrel",
+      "grip",
+      "ammo"
+    ],
+    "base_cost": 2400,
+    "identity": "Low-recoil narrow corridor gun"
+  },
+  {
+    "id": "W26",
+    "name": "Breaker CQ",
+    "category": "Shotgun",
+    "skill": "Longarms",
+    "damage": 9,
+    "accuracy": -2,
+    "effective_m": 10,
+    "max_m": 22,
+    "capacity": 4,
+    "reload_actions": 2,
+    "compatible_slots": [
+      "barrel",
+      "grip",
+      "ammo"
+    ],
+    "base_cost": 2300,
+    "identity": "Doors and armor shells but massive report"
+  },
+  {
+    "id": "W27",
+    "name": "Bastion M60",
+    "category": "Heavy",
+    "skill": "Heavy Weapons",
+    "damage": 8,
+    "accuracy": -1,
+    "effective_m": 95,
+    "max_m": 190,
+    "capacity": 45,
+    "reload_actions": 2,
+    "compatible_slots": [
+      "optic",
+      "barrel",
+      "grip",
+      "under",
+      "ammo"
+    ],
+    "base_cost": 7800,
+    "identity": "Support weapon requires brace or mount to avoid -2"
+  },
+  {
+    "id": "W28",
+    "name": "Seawall 32",
+    "category": "Heavy",
+    "skill": "Heavy Weapons",
+    "damage": 9,
+    "accuracy": -2,
+    "effective_m": 60,
+    "max_m": 110,
+    "capacity": 20,
+    "reload_actions": 2,
+    "compatible_slots": [
+      "optic",
+      "barrel",
+      "grip",
+      "under",
+      "ammo"
+    ],
+    "base_cost": 9900,
+    "identity": "Short-range anti-materiel platform, too bulky for casual carry"
+  }
+]
