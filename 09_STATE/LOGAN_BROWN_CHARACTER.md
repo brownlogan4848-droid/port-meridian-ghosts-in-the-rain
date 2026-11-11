@@ -1,6 +1,6 @@
 # Logan Brown — character creation ledger (player-facing)
 
-**Status:** Stage 2/9, attribute allocation beginning after completed identity/background decisions. **Next:** Decision 38, allocate the next part of Logan's remaining four attribute bonus points. **Session:** not started; no rolls, XP, purchases or encounters. This document is the authoritative readable record of **player-confirmed** character choices. Do not infer the organization behind GHOST, Logan's true biological origin, or the reason for his release.
+**Status:** Stage 2/9, attribute allocation beginning after completed identity/background decisions. **Next:** Decision 39, allocate the remaining two attribute bonus points. **Session:** not started; no rolls, XP, purchases or encounters. This document is the authoritative readable record of **player-confirmed** character choices. Do not infer the organization behind GHOST, Logan's true biological origin, or the reason for his release.
 
 ## Identity and appearance — confirmed
 
@@ -165,7 +165,7 @@ As he encountered more cases, he began noticing that so-called Replicant 'defect
 ### Decision 37 — Primary attribute: Agility 3
 **Player-confirmed:** Logan's primary starting attribute is **Agility**. It rises from **1 to 3**, costing **2 of the 6 bonus attribute points**. This is the character-creation maximum, and applies to the usual 3d6 checks governed by Agility (including trained firearm accuracy). GHOST training and the existing Exquisite implant do not grant any further unchosen statistic adjustment.
 
-**Current provisional attribute allocation** (Stage 2 is not finished):
+**Attribute allocation immediately after Decision 37** (historical snapshot; see Decision 38 for the current allocation):
 
 | Attribute | Confirmed score |
 |---|---:|
@@ -179,6 +179,24 @@ As he encountered more cases, he began noticing that so-called Replicant 'defect
 | **Total allocated so far** | **9 / eventual 13** |
 
 **Budget:** 2 bonus points spent; **4 unspent**. The remaining six attributes are still exactly 1 and cannot exceed 3 at creation. Do not assign any other attribute points without another player decision. Final HP, Defense and Guard depend on finishing attributes and later Evasion skill selection; provisional calculations must not be mistaken for finalized sheet statistics.
+
+### Decision 38 — Secondary attribute: Perception 3
+**Player-confirmed:** Raise **Perception from 1 to 3**, spending **2 additional bonus attribute points**. **Agility remains 3**, untouched; Might, Endurance, Logic, Nerve and Presence each remain **1**. This supports Logan's alertness, initiative awareness and perception-driven investigative checks under ordinary 3d6 rules. It does not provide extra combat actions, automatic evidence, or enhanced implant effects.
+
+**Current provisional attribute allocation (after Decision 38):**
+
+| Attribute | Score |
+|---|---:|
+| Might | 1 |
+| **Agility** | **3** |
+| Endurance | 1 |
+| **Perception** | **3** |
+| Logic | 1 |
+| Nerve | 1 |
+| Presence | 1 |
+| **Total allocated** | **11 / eventual 13** |
+
+**Budget validation:** All seven attributes have base 1 (7 points). Exactly **4 of 6 bonus points spent** (Agility +2, Perception +2), with **2 still unallocated**; final target total is **13**. All scores obey creation maximum **3**. No other attribute, skills or derived stats are finalized by this decision. **Decision 39** allocates the remaining two attribute bonus points, one meaningful decision.
 
 ## Creation decisions ledger
 
@@ -214,12 +232,13 @@ As he encountered more cases, he began noticing that so-called Replicant 'defect
 | 34 | Implant maintenance access | **Specialist cyberware technician arranged through Johns**, his trusted black-market dealer friend; technician identity, exact scope and prices still undecided |
 | 35 | Maintenance payment arrangement | **Credits and Professional Favors**, case-by-case negotiated paid parts/labor and occasional mutually accepted professional assistance; no rate, debt or outstanding favor presumed |
 | 36 | Inherited implant ownership and starting resources | **Unverified Legal Ownership**: Logan possesses installed Exquisite hardware, but cannot independently verify legal title; no purchase price, debt, creditor or GHOST link is presumed; 4,500 credits intact |
-| 37 | Primary attribute | **Agility 3** (raised from 1, spending 2 of 6 bonus attribute points); other six attributes remain 1; 4 bonus points unspent |
+| 37 | Primary attribute | **Agility 3** (raised from 1, spending 2 of 6 bonus attribute points); other six attributes remain 1 at that point; 4 bonus points unspent after D37 |
+| 38 | Secondary attribute | **Perception 3** (raised from 1, spending 2 more bonus attribute points); Agility 3 unchanged, five other attributes 1; 2 of 6 bonus points remain |
 
 ## Pending, not assumed
-- **Next:** Decision 38, allocate Logan's next attribute point(s). **Agility 3**, all six other attributes **1**, **4 of 6 bonus points remain**; creation maximum 3. Inherited GHOST system remains EX, occupying 2/4 slots, with unverified legal title and no starting purchase charge.
+- **Next:** Decision 39, allocate the final **2 attribute bonus points**. **Agility 3 and Perception 3** are confirmed; Might, Endurance, Logic, Nerve and Presence remain 1. Inherited GHOST system remains EX, occupying 2/4 slots, with unverified legal title and no starting purchase charge.
 - Later identity/history: remaining optional contact details and story choices only when relevant; Stage 2 attributes are next. Legal title and GHOST origins are genuine unresolved mysteries. Johns remains a friend and arms dealer; the escaped Replicant is unresolved; badge issuance and implant origin remain unknown.
-- Attributes: **Agility 3 confirmed**, Might/Endurance/Perception/Logic/Nerve/Presence all **1**; total currently 9 of required 13, **2/6 bonus points spent and 4/6 unspent**. Attribute allocation not final.
+- Attributes: **Agility 3 and Perception 3 confirmed**, Might/Endurance/Logic/Nerve/Presence all **1**; total **11 of required 13**, **4/6 bonus points spent and 2/6 unspent**. Attribute allocation not final.
 - Skills: 22 ranks; **nothing allocated**. Investigation 2+, one firearm 1+, one Forensics/Streetwise/Bureaucracy 1+ by finalization.
 - Two Standard noncombat abilities; two equipped close-combat techniques; two equipped ranged techniques, all **unselected**.
 - Equipment, armor, additional cyberware, and actual upgrades to wrist console, tactical coat or smart boots **unselected**; the installed EX GHOST palmar system and bounded Reflex Twin-Strike +1 Strain rule are established, with maintenance accessed through Johns and paid by negotiated credits/favors when agreed. **Unverified legal ownership** produces no initial purchase cost or debt. Starting credits **4,500**, unspent.
