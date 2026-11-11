@@ -16,7 +16,7 @@
     "stress": 0,
     "strain": 0,
     "inventory": [],
-    "character_creation_step": "1: decisions confirmed through Decision 28 (unidentified Replicant escaped past retrieval); next Decision 29 personal complication",
+    "character_creation_step": "1: decisions through Decision 29 (installed GHOST palmar cyberware); next Decision 30 choose primary implant function",
     "recorded_age": 27,
     "physique": "lean and wiry",
     "height": "5'11\"",
@@ -66,7 +66,7 @@
       "current_belief": "He presently interprets dangerous synthetic incidents as glitches/errors; not an objective diagnosis or fixed moral conclusion"
     },
     "home_district": "Halo Stack",
-    "character_creation_last_confirmed_decision": 28,
+    "character_creation_last_confirmed_decision": 29,
     "residence_type": "Detective's Loft",
     "residence_description": "Private home and investigation workspace in Halo Stack; exact building, financing, facilities and security not yet determined",
     "residence_building_id": null,
@@ -135,6 +135,40 @@
         "combat_bonus_granted": false,
         "ongoing_hook": true,
         "reference": "05_CHARACTERS/RECURRING_CAST.md"
+      }
+    ],
+    "personal_complication": {
+      "type": "GHOST palmar cyberware",
+      "summary": "Historically granted integrated bilateral implant embedded beneath both palms extending along fingers; blends with normal hands",
+      "physical_presence": "installed",
+      "open_questions": [
+        "grantor, manufacturer, precise installation history",
+        "mechanical capabilities and activation status",
+        "maintenance/repair/firmware restrictions",
+        "legal/forensic signature",
+        "possible connection to GHOST program"
+      ],
+      "pending_mechanical_effect": true,
+      "no_forced_drawback": "No tracking, malware, lethal failsafe or spontaneous malfunctions without later earned evidence or explicit selection"
+    },
+    "installed_cyberware": [
+      {
+        "id": "GHOST-PALMAR-D29",
+        "name": "GHOST Palmar Implant",
+        "status": "physically installed; function not yet selected",
+        "position": "subdermal bilateral palms and fingers",
+        "appearance": "seamlessly blends with natural-looking hands",
+        "category": "custom; see Decision 30",
+        "tier": null,
+        "implant_slots": null,
+        "minimum_required_slots": 1,
+        "active_mechanical_effect": null,
+        "resource_cost": null,
+        "maintenance_effect": null,
+        "acquisition": "historically granted; grantor unknown",
+        "starting_credits_spent": 0,
+        "budget_reconciliation_pending": true,
+        "reference": "04_EQUIPMENT/CYBERWARE_AND_GEAR.md"
       }
     ]
   },

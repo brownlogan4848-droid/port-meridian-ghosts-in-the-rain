@@ -4,6 +4,13 @@ Implants are ultrafine medical engineering, not brass gears, glowing steam cylin
 
 Cyberware changes available techniques or one check, never adds actions. Corporate servicing can be legally dangerous; independent mechanics preserve autonomy at a cost.
 
+## Pending custom character implant: GHOST palmar system (Logan Brown)
+**Established in character creation Decision 29:** Logan has one seamlessly integrated bilateral implant system beneath both palms with filaments extending along his fingers. Its name is **GHOST Palmar Implant**; this does not confirm its manufacturer, original sponsor, purpose or a specific faction. The device is installed, visually unobtrusive and not a detachable glove or equipment attachment.
+
+**As of Decision 29, its function is UNDEFINED.** No free attack bonuses, initiative, extra attacks, action reduction, invisible weapons, electrocution, remote hacking, untraceable fingerprints, cyberware immunities or other effects are available by description alone. This is not a new 25th shop entry yet. The next creation decision will identify its **one primary functional direction** before a bounded rules profile can be written.
+
+**Reconciliation required before play:** Count the paired system as **one integrated piece of cyberware**, occupying at least **one implant slot** (and **two** if finalized as Rare or Exquisite), under the total **four-slot safety cap**. Once selected, settle tier and one focused mechanical effect/usage limits, explicit action or passive timing, Strain, compatibility and maintenance cost or limitation; balance a historic grant fairly against normal starting resources, without retroactively charging an unknown prior purchase or awarding unbudgeted powers. The ordinary **4,500 credits** remain unspent at this intermediate step. No player origin, GHOST affiliations or involuntary failsafe is thereby revealed.
+
 ## 24 cyberware versions
 
 | ID | Device | Tier | Slots | Cost | Grounded benefit | Limitation |

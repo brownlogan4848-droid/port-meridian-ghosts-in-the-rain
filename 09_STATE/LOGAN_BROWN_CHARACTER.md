@@ -1,6 +1,6 @@
 # Logan Brown — character creation ledger (player-facing)
 
-**Status:** Stage 1/9, identity and professional background in progress. **Next:** Decision 29, a personal complication that follows Logan outside his cases. **Session:** not started; no rolls, XP, purchases or encounters. This document is the authoritative readable record of **player-confirmed** character choices. Do not infer the organization behind GHOST, Logan's true biological origin, or the reason for his release.
+**Status:** Stage 1/9, identity and professional background in progress. **Next:** Decision 30, the primary function of Logan's GHOST palmar implant. **Session:** not started; no rolls, XP, purchases or encounters. This document is the authoritative readable record of **player-confirmed** character choices. Do not infer the organization behind GHOST, Logan's true biological origin, or the reason for his release.
 
 ## Identity and appearance — confirmed
 
@@ -47,7 +47,7 @@ As he encountered more cases, he began noticing that so-called Replicant 'defect
 - **Narrative strengths:** Prior combat conditioning, gun handling, simulated squad command and professional tactical instincts. A strong foundation for later allocating Brawling, Sidearms, Evasion, Perception/Command-related skills and grounded gun-fu techniques, subject to official budgets and prerequisites.
 - **Potential connections:** Unknown handlers, instructors, other trainees and corporate/defense technicians; *none is identified, loyal, reachable or guaranteed at creation*. Contacts still require selection in Step 4.
 - **Potential complications:** Memory gaps, traces of his GHOST training recognized by others, a past case linked to synthetic manufacturing. These are hooks to investigate, not decisions made for the player or proof of his origin.
-- **Rules guardrail:** GHOST grants no extra actions, free implants, bonus attributes, special damage or exemption from normal injury, armor or ammo rules. Every combatant gets two actions and one reaction; Logan's mastery will be reflected in the skills, techniques, abilities, gear and progression the player chooses.
+- **Rules guardrail:** GHOST grants no extra actions, automatic bonus attributes, unallocated active cyberware benefits, special damage or exemption from normal injury, armor or ammo rules. Decision 29 establishes an already-installed, historically granted palmar implant as a physical fact, **not yet an unlocked mechanical upgrade**; its eventual function, tier, implant slots, restrictions and any character-creation budget adjustments must follow the cyberware rules. Every combatant gets two actions and one reaction; Logan's mastery will be reflected in chosen skills, techniques, abilities, gear and progression.
 
 ### Decision 23 — home district
 **Halo Stack.** Logan's home is in the city's vertically segregated research and advanced-technology district. His precise housing, funding, office arrangement, security and clearance are **not yet selected**; residing here does not imply privileged corporate access.
@@ -81,6 +81,15 @@ As he encountered more cases, he began noticing that so-called Replicant 'defect
 
 **Keeper pointer:** `05_CHARACTERS/RECURRING_CAST.md` lists the unresolved synthetic with a continuity placeholder. Its actions and beliefs emerge through play; synthetic personhood is not negated by danger or violence.
 
+### Decision 29 — GHOST palmar implants (personal complication)
+**Player-confirmed physical fact:** Logan was **granted a GHOST-designated cyberware implant system** embedded beneath the skin of **both palms**, with fine cybernetic structures extending along his **fingers**. It blends seamlessly with his natural-looking hands: no exposed mechanical plates or obviously prosthetic fingers. Treat it as **one paired/bilateral integrated implant system**, not an automatic entitlement to two separate enhanced devices.
+
+**Personal complication:** He has permanent, unusual cyberware in the very hands he uses for firearms, close combat, evidence handling and day-to-day contact. Its long-term servicing requirements, proprietary interfaces, repair access, legal classification, and whether inspection could reveal clues about his lost history are questions for later choices or discoveries. **Do not assume** it contains tracking, remote control, a lethal failsafe, a hidden recording system, or any particular weakness or benefit without player choice and evidence.
+
+**What remains unknown:** The true grantor, manufacturer, installation date and procedure; its connection (if any) to the unknown GHOST program rather than simply bearing that name; its firmware and exact capabilities; its quality tier and fitted slot count. Logan knows the implants are present, but the story must not invent his missing memories or determine whether he is human or synthetic.
+
+**Rules guardrail:** Installed physical cyberware is confirmed, but **no gameplay effect is active or selected yet**. Decision 30 chooses its primary function; final implant slot usage (minimum one of the four safe slots), tier, resources/Strain, functional limitations, and starting-equipment budget treatment must be reconciled under `04_EQUIPMENT/CYBERWARE_AND_GEAR.md` before gameplay. The historical grant does not reduce the 4,500 starting credits on its own, but it does not award unbudgeted combat bonuses, extra actions or hidden powers. Do not add a charge or side effect merely because its name is GHOST.
+
 ## Creation decisions ledger
 
 | # | Decision | Confirmed choice |
@@ -107,14 +116,15 @@ As he encountered more cases, he began noticing that so-called Replicant 'defect
 | 26 | First memory of badge | Found a fully functional and registered Specialist badge among his belongings after GHOST memory fragmentation; cannot remember applying or receiving it |
 | 27 | Trusted relationship | **Johns**, male black-market weapons dealer and genuine friend; regularly calls to check on Logan and report new weapons, ammunition, modifications and ballistic suits |
 | 28 | Past adversarial encounter | An unidentified dangerous Replicant fought Logan during a retrieval and escaped; it remembers the encounter and his combat tactics; motives, identity and injuries undecided |
+| 29 | Personal complication / cyberware | **GHOST palmar implant**, granted in the past: seamlessly embedded under both palms and extending along fingers; actual function, drawback, tier and installed-system slots pending |
 
 ## Pending, not assumed
-- **Next:** Decision 29, a personal complication or weakness that can create consequences outside individual retrieval cases. Loft building, financing, detailed facilities and security still unselected.
-- Later identity/history: personal complication (Decision 29), any additional specialty contact and remaining choices. Johns remains a friend and arms dealer. A prior dangerous synthetic escape is established but no harm, revenge motive or current case is presumed. Badge issuance remains unresolved.
+- **Next:** Decision 30, the GHOST palmar system's primary function; later define its specific mechanical benefit, slot count/tier, maintenance obligations or other drawback. Loft building, financing, detailed facilities and security remain unselected.
+- Later identity/history: cyberware effect and complication details (starting Decision 30), any additional specialty contact and remaining choices. Johns remains a friend and arms dealer; the escaped Replicant is unresolved; badge issuance and implant origin remain unknown.
 - Attributes: seven attributes start at 1, distribute +6, max 3 at creation; **nothing allocated**.
 - Skills: 22 ranks; **nothing allocated**. Investigation 2+, one firearm 1+, one Forensics/Streetwise/Bureaucracy 1+ by finalization.
 - Two Standard noncombat abilities; two equipped close-combat techniques; two equipped ranged techniques, all **unselected**.
-- Equipment, armor, cyberware and actual upgrades to wrist console, tactical coat or smart boots **unselected**; starting credits **4,500**, unspent.
+- Equipment, armor, **mechanically active cyberware functions**, and actual upgrades to wrist console, tactical coat or smart boots **unselected**; GHOST palmar hardware is already present as a background fact with active mechanics pending. Starting credits **4,500**, unspent.
 - Origin choice still **UNDECIDED**. No sealed origin decision has been made.
 - No official character-completion approval and no opening scene.
 
