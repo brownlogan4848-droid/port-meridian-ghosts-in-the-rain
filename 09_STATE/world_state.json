@@ -16,7 +16,7 @@
     "stress": 0,
     "strain": 0,
     "inventory": [],
-    "character_creation_step": "1: decisions through Decision 32 (EX GHOST Reflex Twin-Strike chosen); next Decision 33 automatic trigger Strain/activation cost",
+    "character_creation_step": "1: decisions through Decision 33 (Efficient Reflex auto-trigger +1 Strain, EX 2 slots); next Decision 34 maintenance access",
     "recorded_age": 27,
     "physique": "lean and wiry",
     "height": "5'11\"",
@@ -66,7 +66,7 @@
       "current_belief": "He presently interprets dangerous synthetic incidents as glitches/errors; not an objective diagnosis or fixed moral conclusion"
     },
     "home_district": "Halo Stack",
-    "character_creation_last_confirmed_decision": 32,
+    "character_creation_last_confirmed_decision": 33,
     "residence_type": "Detective's Loft",
     "residence_description": "Private home and investigation workspace in Halo Stack; exact building, financing, facilities and security not yet determined",
     "residence_building_id": null,
@@ -143,7 +143,7 @@
       "physical_presence": "installed",
       "open_questions": [
         "grantor, manufacturer, precise installation history",
-        "automatic Reflex Twin-Strike Strain/activation accounting (signature mechanics chosen)",
+        "maintenance and inherited starting-resource balance (Efficient Reflex +1 Strain automatic trigger confirmed)",
         "maintenance/repair/firmware restrictions",
         "legal/forensic signature",
         "possible connection to GHOST program"
@@ -155,7 +155,7 @@
       {
         "id": "GHOST-PALMAR-D29",
         "name": "GHOST Palmar Implant — Ghost Adaptive Combat System",
-        "status": "installed EX system; Reflex Twin-Strike defined; activation/Strain cost pending",
+        "status": "Exquisite installed implant; signature +1 Strain auto-trigger confirmed, maintenance and start balance pending",
         "position": "subdermal bilateral palms and fingers",
         "appearance": "seamlessly blends with natural-looking hands",
         "category": "integrated gun-fu and close-quarter tactile combat feedback",
@@ -163,7 +163,7 @@
         "implant_slots": 2,
         "minimum_required_slots": 2,
         "active_mechanical_effect": null,
-        "resource_cost": null,
+        "resource_cost": "1 Strain per executed qualifying Reflex Twin-Strike; no activation action",
         "maintenance_effect": null,
         "acquisition": "historically granted; grantor unknown",
         "starting_credits_spent": 0,
@@ -186,7 +186,7 @@
         ],
         "one_mode_per_use": true,
         "current_quality_tier": "Exquisite",
-        "usage_frequency": "automatic on each qualifying natural doubles-or-triples hit, limited by pending Strain rules",
+        "usage_frequency": "automatic on each eligible matched-dice successful Attack while active, within core 0–6 Strain limits",
         "universal_limits": [
           "two actions and one reaction only",
           "-2 second Attack penalty remains",
@@ -208,14 +208,18 @@
           "no_second_attack_penalty_waiver": true,
           "no_extra_target_beyond_two": true,
           "no_dual_technique_stack": true,
-          "trigger_frequency": "every qualifying hit while functional and within pending Strain constraints; no separate once-per-combat limit adopted",
+          "trigger_frequency": "automatic on every qualifying successful matching-pair Attack while operational, no independent per-combat cap, respecting Strain shutoff",
           "natural_18_and_3": "normal critical success/complication rules apply; triple dice do not cause three contacts",
-          "strain_cost": null,
-          "activation_overhead": null,
+          "strain_cost": 1,
+          "activation_overhead": "none; automatic on qualifying hit while active",
           "maintenance_cost": null,
-          "resource_balance": "pending",
+          "resource_balance": "maintenance and inherited Exquisite starting balance pending",
           "mechanically_enabled_for_play": false,
-          "reference": "04_EQUIPMENT/CYBERWARE_AND_GEAR.md"
+          "reference": "04_EQUIPMENT/CYBERWARE_AND_GEAR.md",
+          "strain_cap": 6,
+          "penalty_at_strain_4_or_5": "-2 to implant-based checks under core 3d6 rules",
+          "shutdown_at_strain_6": "active power stops upon reaching Strain 6, after the triggering action resolves; restore via core cooling/maintenance procedure",
+          "strain_charge_timing": "after one physically legal and executed reflex follow-up, even if second target is not hit or armor negates damage; no Strain if original Attack misses or follow-up cannot execute"
         }
       }
     ],
