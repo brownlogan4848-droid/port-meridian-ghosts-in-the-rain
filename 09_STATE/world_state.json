@@ -16,7 +16,7 @@
     "stress": 0,
     "strain": 0,
     "inventory": [],
-    "character_creation_step": "4: skills completed through Decision 41 (22/22 ranks; Evasion 3, Defense 17, Guard 9); next Decision 42 specialty contact",
+    "character_creation_step": "5: Decision 42 civic forensic AI specialty contact dedicated to Logan via wrist console; existing GHOST complication preserved; next Decision 43 first Standard noncombat ability",
     "recorded_age": 27,
     "physique": "lean and wiry",
     "height": "5'11\"",
@@ -36,7 +36,7 @@
     "outerwear": "knee-length tailored combat-cut duster; split back; articulated panels; tactical lining; accessory slots (mechanics unassigned)",
     "underlayers": "fitted dark gray turtleneck; black tactical trousers; low-profile equipment harness",
     "footwear": "urban smart boots (cosmetic until features purchased)",
-    "signature_accessory": "wrist console (features and tier unassigned)",
+    "signature_accessory": "sleek wrist console (dedicated interface to assigned civic-forensic AI confirmed; other features/tier/gear bonuses unselected)",
     "voice": "quiet, cold and measured normally; smooth, confident and charismatic when relaxed",
     "demeanor": "relaxed but dangerous; cold, calculating and observant",
     "background_name": "GHOST",
@@ -66,7 +66,7 @@
       "current_belief": "He presently interprets dangerous synthetic incidents as glitches/errors; not an objective diagnosis or fixed moral conclusion"
     },
     "home_district": "Halo Stack",
-    "character_creation_last_confirmed_decision": 41,
+    "character_creation_last_confirmed_decision": 42,
     "residence_type": "Detective's Loft",
     "residence_description": "Private home and investigation workspace in Halo Stack; exact building, financing, facilities and security not yet determined",
     "residence_building_id": null,
@@ -117,6 +117,22 @@
         "reference": "05_CHARACTERS/RECURRING_CAST.md",
         "g_host_cyberware_maintenance_referral": "Connects Logan to an unnamed specialist cyberware technician whom Johns trusts; not assumed to personally service implants; fees, exact technical competence and availability unresolved",
         "g_host_cyberware_payment_terms": "Johns refers Logan; actual technician quotes are negotiated using credits and occasional freely agreed investigative/professional favors; no debt or free servicing assumed"
+      },
+      {
+        "id": "CIVIC-FORENSIC-AI-D42",
+        "name": "Unnamed Civic Forensic Assistant AI",
+        "kind": "AI-based civic forensic records assistant",
+        "pronouns": "she/her",
+        "assigned_specifically_to": "Logan Brown",
+        "relationship": "dedicated specialty contact for civic records and forensic procedures",
+        "communications": "direct conversation through Logan's existing wrist console",
+        "skills_and_knowledge": "procedural civic evidence help and analysis of legally accessible material; specific permissions bounded",
+        "location": null,
+        "issuing_agency": "unknown",
+        "reason_for_assignment": "unknown; no connection to GHOST or S-RED inferred",
+        "inventory_or_access": "no unearned restricted databases, spyware, hardware upgrade or forensic omniscience",
+        "npc_agency": "distinct AI conversational character; response/action bounded by role, evidence and legitimate procedures",
+        "reference": "05_CHARACTERS/RECURRING_CAST.md"
       }
     ],
     "past_retrieval_encounters": [
@@ -276,7 +292,7 @@
     "implant_slots_total_safe": 4,
     "implant_slots_occupied": 2,
     "implant_slots_available": 2,
-    "character_creation_stage": 4,
+    "character_creation_stage": 5,
     "attributes": {
       "Might": 2,
       "Agility": 3,
@@ -308,7 +324,56 @@
     "skill_ranks_total": 22,
     "skill_ranks_spent": 22,
     "skill_ranks_remaining": 0,
-    "skills_finalized": true
+    "skills_finalized": true,
+    "specialty_contact": {
+      "id": "CIVIC-FORENSIC-AI-D42",
+      "choice": "Civic Forensic Assistant (option C)",
+      "type": "dedicated assigned civic-forensic records artificial intelligence",
+      "assigned_to": "Logan Brown",
+      "she_her": true,
+      "character_role": "civic forensic assistant / AI records clerk",
+      "access_interface": "Logan's existing wrist console",
+      "interface_capability": "two-way communication with assigned AI subject to ordinary communications conditions",
+      "assignment_source": "UNDECIDED",
+      "legal_access_scope": "authorized civic records and evidence procedures; can guide lawful requests; no blanket restricted records access",
+      "practical_assistance": [
+        "explain filing and civic evidence procedures",
+        "guide legal record petitions",
+        "help organize evidence Logan has lawfully collected or is authorized to share",
+        "identify record provenance and chain-of-custody requirements",
+        "compare accessible timestamps and documentary details",
+        "converse about investigation leads grounded in evidence"
+      ],
+      "forbidden_auto_effects": [
+        "unlimited or sealed databases",
+        "secret GHOST or credential-issuer knowledge",
+        "auto-hacking, surveillance or evidence creation",
+        "free combat action or reaction",
+        "automatic skill rank, bonus or equipment upgrade",
+        "automatic case solution",
+        "autonomous control of GHOST implant"
+      ],
+      "identity_name": null,
+      "voice": null,
+      "appearance": null,
+      "personality": null,
+      "workshop_or_server_location": null,
+      "price_or_subscription": "no new charge established",
+      "reference": "05_CHARACTERS/RECURRING_CAST.md"
+    },
+    "wrist_console_contact_link": {
+      "contact_id": "CIVIC-FORENSIC-AI-D42",
+      "mode": "AI civic-forensic assistant communications",
+      "selected": true,
+      "standalone_upgrade_purchased": false,
+      "extra_hardware_abilities_selected": false,
+      "new_credit_cost": 0,
+      "other_console_specs": "unselected"
+    },
+    "specialty_contact_selected": true,
+    "noncombat_abilities_selected": [],
+    "noncombat_abilities_total": 2,
+    "noncombat_abilities_remaining": 2
   },
   "story_axes": {
     "concordance_mandate": 1,
@@ -776,6 +841,20 @@
         "historical combat confrontation only; current hostility unconfirmed"
       ],
       "notes": "No assumption of revenge, guilt, injuries, death or case activation. Synthetic has an independent inner life and agency."
+    },
+    {
+      "id": "CIVIC-FORENSIC-AI-D42",
+      "name": "Unnamed Civic Forensic Assistant AI",
+      "character": "Logan Brown",
+      "relation": "assigned specialty contact (civic-forensic AI accessible through wrist console)",
+      "baseline": "dedicated access to guidance about civic records, forensic paperwork and authorized evidence handling; no auto access to restricted information",
+      "trust": "assignment established; deeper relationship and personal motives not yet defined",
+      "status": "assigned; can contact via wrist console when communications allow",
+      "last_contact": null,
+      "current_location": null,
+      "outstanding_favors": [],
+      "known_hostilities": [],
+      "notes": "D42 confirmed: player describes 'her' as an AI system specially assigned to Logan and available through his wrist console. This replaces the generic human-clerk interpretation of Civic Forensic Assistant option C. No name, creator, sponsor, GHOST tie, enhanced console purchase or unlimited database authority established."
     }
   ],
   "session_events": [],

@@ -131,6 +131,11 @@ Cyberware changes available techniques or one check, never adds actions. Corpora
 | G31 | Mobility | Cargo Walker | RA | 2500 | quiet two-wheel powered aid carrying heavy case |
 | G32 | Mobility | Storm-Track Scooter | EX | 4300 | street transport with exposed rider |
 
+## Logan Brown's wrist-console civic AI contact (Decision 42)
+**Player-confirmed narrative interface, not new gear purchase:** Logan's existing sleek wrist console can connect him conversationally with **a female-presenting Civic Forensic Assistant AI specifically assigned to Logan**. This is his Stage 4 specialty contact, defined in `09_STATE/LOGAN_BROWN_CHARACTER.md` and `05_CHARACTERS/RECURRING_CAST.md`. The interface is usable when communications reasonably permit and grants access to her **procedural assistance and legitimate forensic/civic records guidance**, not general city surveillance or unrestricted government/corporate files.
+
+**Economic/mechanical guardrails:** No wrist-console tier, manufacturer, sensor hardware, hacking package, stealth capability, special battery, AI compute module, new implant, service subscription, starting credit deduction, new action/reaction or numerical equipment bonus is selected by this contact. All those optional capabilities stay pending equipment allocation. If a specific legal records query, device hack or professional forensic procedure is attempted, use existing credentials, evidence, tools, skill prerequisites and in-world permissions as usual. No automatic GHOST/S-RED issuer connection or private origin disclosure.
+
 ## Armor and limits
 | Armor | Tier | Protection | Credits | Burden |
 |---|---|---:|---:|---|

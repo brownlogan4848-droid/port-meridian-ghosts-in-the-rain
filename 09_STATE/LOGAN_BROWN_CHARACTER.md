@@ -1,6 +1,6 @@
 # Logan Brown — character creation ledger (player-facing)
 
-**Status:** Stage 3/9 trained skills complete, all 22 skill ranks assigned. **Next:** Decision 42, Stage 4/9 specialty contact selection. **Session:** not started; no rolls, XP, purchases or encounters. This document is the authoritative readable record of **player-confirmed** character choices. Do not infer the organization behind GHOST, Logan's true biological origin, or the reason for his release.
+**Status:** Stage 3/9 trained skills complete, all 22 skill ranks assigned. **Next:** Decision 43, Stage 5/9 first Standard noncombat ability selection. **Session:** not started; no rolls, XP, purchases or encounters. This document is the authoritative readable record of **player-confirmed** character choices. Do not infer the organization behind GHOST, Logan's true biological origin, or the reason for his release.
 
 ## Identity and appearance — confirmed
 
@@ -25,7 +25,7 @@
 - **Coat:** Tailored black-and-charcoal combat-cut duster, approximately knee-length, split back, articulated panels, discreet reinforced seams and tactical lining. Black and gray exterior with dark red accents on inner outlines/seams. Designed with accessory slots, but actual storage, armor, mod slots and costs are **not yet assigned**.
 - **Underlayers:** Fitted dark-gray turtleneck, black tactical trousers and a low-profile equipment harness.
 - **Boots:** Sleek urban smart boots with subtly embedded electronics. Any active features must be purchased/selected later.
-- **Signature accessory:** Sleek wrist console. Actual communications, hacking, sensors, power and quality tier have **not yet been chosen or paid for**.
+- **Signature accessory:** Sleek wrist console. **Decision 42 confirms it as Logan's communication interface with his assigned civic-forensics AI assistant**, with no added game-stat bonus or charged hardware upgrade. The console's other communications, hacking, sensors, power and quality tier remain **unselected and unpurchased**.
 
 ## Decision 20 — professional background: GHOST
 
@@ -263,6 +263,19 @@ As he encountered more cases, he began noticing that so-called Replicant 'defect
 
 **Next:** With Stage 3 now completed, **Decision 42 begins Stage 4/9, choosing a specialty contact** under `03_PLAYER/CHARACTER_CREATION.md`. Logan already has Johns as an established genuine friend and GHOST-related complication; do not rewrite Johns or manufacture an additional weakness while choosing the contact.
 
+### Decision 42 — Civic Forensic Assistant: assigned AI through wrist console
+**Player-confirmed:** Choose official **Civic Forensic Assistant (option C)** as Logan's specialty contact, with the player's defining customization: she is **an artificial-intelligence civic records / forensic assistance system specifically assigned to Logan**, and **he can communicate with her through his sleek wrist console**. The contact is an AI *fulfilling the civic records clerk assistance role*, not an additional human clerk the Keeper must invent. Her feminine presentation/pronouns (she/her) are established by the player's description. **Her personal name, voice, appearance, operating location, AI architecture, provenance, issuing authority and assignment reason are not yet established.** Do not invent a relationship between this assignment, Logan's unexplained S-RED credential or GHOST.
+
+**Function in play:** The assigned assistant is a **recurring interactive character/contact**, reachable via the wrist console when reasonable communications are available. The player may address her directly, ask her to explain official filing/evidence procedures, help Logan identify appropriate civic records offices or lawful requests, review and organize **documents/evidence Logan actually possesses or is authorized to share**, check the procedural chain of custody, assist with timestamp/source comparisons and guide him through legitimate documentary leads. Her responses must be grounded in established case information and evidence, and her assistance can point toward meaningful investigative decisions rather than announcing unknown culprits or solving cases without play.
+
+**Access and limits:** **Dedicated assignment means a personalized support contact, NOT unlimited civic database privileges.** Access to sealed/privileged/corporate/private records, live feeds, police databases, synthetic personal histories or GHOST files still requires jurisdiction, explicit permission, legal petition or a separately legitimate investigation method. She has no automatic hacking, warrant, remote camera access, instant forensic result, unearned clues, bonus actions/reactions, combat targeting, or independent resolution of professional checks. Logan retains agency over questions, investigative actions and evidence sharing. Don't silently grant her invented clearance, surveillance, access to Logan's private memories or control over his cyberware. Treat her as a character with boundaries and an independent, consistent conversational presentation, not a passive omniscient search engine; don't predetermine personhood or secret allegiances.
+
+**Wrist-console/equipment accounting:** This choice establishes **only the existing console's access channel to this assigned contact**. It does not select or pay for an upgrade, a broader communication/sensor suite, subscription, hacking firmware, computer hardware quality tier or additional implant. The previously established **4,500 starting credits** remain unspent. If external signals are blocked in a future scene, honor established communication conditions, without inventing recurring malfunctions or surveillance consequences now.
+
+**Stage 4 complication:** Logan's **already-confirmed GHOST palmar implant, incomplete legal title and unresolved origin** remain his player-approved personal complication; no new debt, additional imposed weakness, institutional enemy or secret obligation is added by selecting this contact.
+
+**Next:** Decision 43 begins Stage 5/9. Choose the **first of two Standard noncombat abilities** from `01_RULES/QUALITY_TIERS_AND_TECHNIQUES.md`, one meaningful decision at a time. All 22 skill ranks, HP 16, Defense 17, Guard 9, Exquisite GHOST 2/4 slots, 1 Strain/Twin-Strike and two-action/one-reaction economy remain unchanged.
+
 ## Creation decisions ledger
 
 | # | Decision | Confirmed choice |
@@ -302,14 +315,15 @@ As he encountered more cases, he began noticing that so-called Replicant 'defect
 | 39 | Final attribute allocation | **Might 2, Endurance 2** (+1 to each); Agility 3, Perception 3, Logic/Nerve/Presence 1 unchanged; 13-point total finalized, 6/6 bonus points spent, Health 16 |
 | 40 | Four Expert trained skill purchases | **Sidearms 3, Brawling 3, Investigation 3, Forensics 3**; 12/22 ranks spent at that point, all retriever requirements fulfilled |
 | 41 | Final seven skill purchases | **Evasion 3, Stealth 1, Intrusion 1, Vehicles 2, Streetwise 1, Empathy 1, Deception 1**; 10 ranks purchased, **22/22 spent; 0 remain**, Defense 17 and Guard 9 |
+| 42 | Specialty contact | **Civic Forensic Assistant AI assigned specifically to Logan**, female-presenting/she-her; communicates through his wrist console; helps with civic evidence procedures and authorized records only; identity/issuer unknown |
 
 ## Pending, not assumed
-- **Next:** Decision 42, Stage 4 specialty contact choice. **All 22/22 skill training ranks are spent**, with 11 trained skills confirmed. Johns and the Exquisite GHOST implant remain established; no new affiliation or origin has been decided.
-- Later identity/history: Stage 4 specialty contact next; John's established relationship and GHOST complications remain as previously recorded. Legal title and GHOST origins are genuine unresolved mysteries. Johns remains a friend and arms dealer; the escaped Replicant is unresolved; badge issuance and implant origin remain unknown.
+- **Next:** Decision 43, Stage 5/9: select Logan's first of **two Standard noncombat abilities**. Stage 4's specialty contact is a **dedicated female-presenting civic forensic AI accessible via wrist console**, while his existing GHOST implant remains the chosen complication. All 22/22 skill ranks spent, with 11 trained skills confirmed; no origins or new institutional ties are inferred.
+- Later identity/history: Stage 5 noncombat abilities next; Johns and the specialist technician remain as previously recorded. The civic AI's identity, issuing authority and personality remain open, as do GHOST mysteries. Legal title and GHOST origins are genuine unresolved mysteries. Johns remains a friend and arms dealer; the escaped Replicant is unresolved; badge issuance and implant origin remain unknown.
 - Attributes: **FINAL** Might 2, Agility 3, Endurance 2, Perception 3, Logic 1, Nerve 1, Presence 1. Total **13/13**, **6/6 bonus points spent**, Health **16**. Current Defense **17**, Guard **9** with Evasion 3; Health **16**.
 - Skills **FINAL:** Sidearms 3, Brawling 3, Investigation 3, Forensics 3, **Evasion 3**, Stealth 1, Intrusion 1, Vehicles 2, Streetwise 1, Empathy 1, Deception 1. **22/22 training ranks spent; 0 remain**, all other 12 official skills rank 0; creation maximum rank 3. All licensed retriever prerequisites satisfied.
-- Two Standard noncombat abilities; two equipped close-combat techniques; two equipped ranged techniques, all **unselected**.
-- Equipment, armor, additional cyberware, and actual upgrades to wrist console, tactical coat or smart boots **unselected**; the installed EX GHOST palmar system and bounded Reflex Twin-Strike +1 Strain rule are established, with maintenance accessed through Johns and paid by negotiated credits/favors when agreed. **Unverified legal ownership** produces no initial purchase cost or debt. Starting credits **4,500**, unspent.
+- Two Standard noncombat abilities and two equipped close-combat/two ranged techniques remain **unselected**. Decision 42's AI contact is **not** an extra skill, ability, combat action or equipped technique.
+- Equipment, armor, additional cyberware, and actual upgrades to wrist console, tactical coat or smart boots **unselected**; the wrist console's basic contact channel to Logan's assigned civic-forensics AI is **confirmed**, but no new hardware statistics or purchase price are assigned; the installed EX GHOST palmar system and bounded Reflex Twin-Strike +1 Strain rule are established, with maintenance accessed through Johns and paid by negotiated credits/favors when agreed. **Unverified legal ownership** produces no initial purchase cost or debt. Starting credits **4,500**, unspent.
 - Origin choice still **UNDECIDED**. No sealed origin decision has been made.
 - No official character-completion approval and no opening scene.
 
