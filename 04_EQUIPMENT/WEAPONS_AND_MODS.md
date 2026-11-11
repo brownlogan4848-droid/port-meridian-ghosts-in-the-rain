@@ -9,6 +9,9 @@ Weapons are advanced **ballistic** instruments, not magical rayguns. The chassis
 
 **Attachments** can be installed in downtime with Engineering TN12; licensed service usually succeeds automatically for fee, illegal Rare/Exquisite work TN14/16. Failure costs parts or advances suspicion, not an arbitrary explosion. Repair and reload respect the two-action system.
 
+## Logan's one-of-one player-selected Exquisite specialist sidearm
+`LOGAN_NOCTURNE_15_SIGNATURE_PISTOL.md` records the one-off pistol Logan and Johns jointly built **before the campaign**. The user explicitly locked **Exquisite quality, damage 4, accuracy +1, 15-round capacity**. It is **not** a ninth mass-market pistol and is not added to `weapons.json` as a publicly purchaseable standardized frame. Working name **NOCTURNE-15** and proposed retained grip details are customizable; final equipment activation depends on the user's Decision 51 starting-resource accounting. Standard market benchmark: Kestrel 9 ST 850 × EX6 = **5,100 cr minimum**, beyond the ordinary 4,500-cr starting allowance; no cash deduction or free exception is assumed before player approval. It provides no free GHOST proc, bullet, extra action or manufacturer-origin reveal.
+
 ## 28 standard-frame weapons
 
 | ID | Weapon | Class | Damage | Accuracy | Effective/max m | Magazine | Reload actions | ST price | Role |
