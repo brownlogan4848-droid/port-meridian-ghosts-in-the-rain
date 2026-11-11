@@ -16,7 +16,7 @@
     "stress": 0,
     "strain": 0,
     "inventory": [],
-    "character_creation_step": "1: background and motivation recorded through Decision 22; next Decision 23 home/working district",
+    "character_creation_step": "1: decisions confirmed through Decision 23 (home district Halo Stack); next Decision 24 residence type",
     "recorded_age": 27,
     "physique": "lean and wiry",
     "height": "5'11\"",
@@ -65,8 +65,8 @@
       "evolving_interest": "Cases have grown more complicated; their causes and outcomes increasingly intrigue Logan",
       "current_belief": "He presently interprets dangerous synthetic incidents as glitches/errors; not an objective diagnosis or fixed moral conclusion"
     },
-    "home_district": null,
-    "character_creation_last_confirmed_decision": 22
+    "home_district": "Halo Stack",
+    "character_creation_last_confirmed_decision": 23
   },
   "story_axes": {
     "concordance_mandate": 1,
