@@ -171,7 +171,7 @@
         "status": "owned, available"
       }
     ],
-    "character_creation_step": "Stage 9: D65 Option C saved: Detective's Loft at Slateglass Annex, Upper Halo Stack near Trellis Tower; descriptive location only. D66 occupancy/tenure and financial obligations next. No campaign session.",
+    "character_creation_step": "Stage 9: D66 Option B saved. Logan legally and personally owns the established Slateglass Annex Detective's Loft as a pre-campaign asset. Financial obligations and financing remain undecided. Next D67 property encumbrance/financing status. No session begun.",
     "recorded_age": 27,
     "physique": "lean and wiry",
     "height": "5'11\"",
@@ -235,7 +235,7 @@
       "current_belief": "He presently interprets dangerous synthetic incidents as glitches/errors; not an objective diagnosis or fixed moral conclusion"
     },
     "home_district": "Halo Stack",
-    "character_creation_last_confirmed_decision": 65,
+    "character_creation_last_confirmed_decision": 66,
     "residence_type": "Detective's Loft",
     "residence_description": "Private Detective's Loft and investigation workspace in the independent Slateglass Annex residential stack in Upper Halo Stack near Trellis Tower. Sleek corporate architecture, panoramic high-rise city views and enclosed pedestrian connections nearby are descriptive only; no functional upgrades or legal access privileges.",
     "residence_building_id": "SLATEGLASS-ANNEX-UPPER-HALO-STACK",
@@ -1044,7 +1044,7 @@
       "escaped Replicant knowledge"
     ],
     "case_board_status": "PENDING_STAGE_9_SIGNING",
-    "case_board_next_step": "Decision 66: select legal occupancy/tenure and any ordinary rent/financing status for Logan's Slateglass Annex Detective's Loft; no unpaid debt, grant, equipment or monthly cost assumed until choice.",
+    "case_board_next_step": "Decision 67: determine whether the personally owned Slateglass Annex Detective's Loft is paid off, financed with a known obligation, or subject to protected/unknown encumbrance status; do not assume amounts, debt, creditor or backstory without choice.",
     "g_host_return_hook": {
       "status": "LOCKED_FUTURE_ATTEMPT_NOT_TRIGGERED",
       "actor": "unidentified entity or organization that actually ran Logan's GHOST training",
@@ -1121,13 +1121,39 @@
       "status": "LOCATION_SELECTED",
       "specific_unit": null,
       "street_number": null,
-      "tenure": "UNDECIDED_D66",
+      "tenure": "PERSONALLY_OWNED",
       "rent": null,
-      "ownership": null,
+      "ownership": "Logan Brown, personal legal owner",
       "security_features": [],
       "facility_upgrades": [],
       "mechanical_bonus": false,
-      "credits_spent": 0
+      "credits_spent": 0,
+      "ownership_decision": 66,
+      "financing_status": "UNDECIDED_D67",
+      "encumbrances_status": "UNDECIDED_D67",
+      "owner_of_record": "Logan Brown under established civilian legal identity"
+    },
+    "residence_ownership": {
+      "decision": 66,
+      "option": "B",
+      "tenure": "PERSONALLY_OWNED",
+      "legal_owner": "Logan Brown",
+      "property": "Detective's Loft",
+      "building": "Slateglass Annex",
+      "district": "Halo Stack",
+      "established_pre_campaign_asset": true,
+      "registered_under_existing_civilian_identity": true,
+      "financing_status": "UNDECIDED_D67",
+      "outstanding_mortgage": null,
+      "outstanding_lien": null,
+      "known_property_debt": null,
+      "deed_date": null,
+      "acquisition_history": null,
+      "property_valuation": null,
+      "starting_equipment_credit_cost": 0,
+      "additional_property_privileges": [],
+      "security_upgrades_assumed": false,
+      "source": "Player-confirmed Decision 66 Option B"
     }
   },
   "story_axes": {
