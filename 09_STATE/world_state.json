@@ -16,7 +16,7 @@
     "stress": 0,
     "strain": 0,
     "inventory": [],
-    "character_creation_step": "5: Decision 43 Analog Archivist (Standard, verify paper provenance once per case without network); one Standard ability remains, next Decision 44",
+    "character_creation_step": "5: D44 Street Index (ST) confirmed, Analog Archivist (ST) preserved; 2/2 noncombat abilities complete; next D45 first Standard close-combat technique",
     "recorded_age": 27,
     "physique": "lean and wiry",
     "height": "5'11\"",
@@ -66,7 +66,7 @@
       "current_belief": "He presently interprets dangerous synthetic incidents as glitches/errors; not an objective diagnosis or fixed moral conclusion"
     },
     "home_district": "Halo Stack",
-    "character_creation_last_confirmed_decision": 43,
+    "character_creation_last_confirmed_decision": 44,
     "residence_type": "Detective's Loft",
     "residence_description": "Private home and investigation workspace in Halo Stack; exact building, financing, facilities and security not yet determined",
     "residence_building_id": null,
@@ -387,10 +387,30 @@
         "no_extra_action_or_bonus": true,
         "no_credit_cost": true,
         "reference": "01_RULES/QUALITY_TIERS_AND_TECHNIQUES.md"
+      },
+      {
+        "id": "STREET-INDEX-ST-D44",
+        "name": "Street Index",
+        "tier": "Standard",
+        "tier_code": "ST",
+        "exact_standard_effect": "once per scene +2 to Streetwise for hidden service routes",
+        "scope": "apply +2 only to eligible Streetwise checks to discover hidden service routes, with normal roll/access/modifier rules; cannot invent routes or automatically grant legal/physical access",
+        "skill": "Streetwise",
+        "trained_skill_rank": 1,
+        "modifier": 2,
+        "frequency": "once per scene",
+        "uses_expended_by_scene": {},
+        "uses_spent_current_scene": 0,
+        "no_scene_started": true,
+        "not_an_equipment_or_AI_feature": true,
+        "no_extra_action_or_bonus_beyond_rule": true,
+        "no_credit_cost": true,
+        "reference": "01_RULES/QUALITY_TIERS_AND_TECHNIQUES.md"
       }
     ],
     "noncombat_abilities_total": 2,
-    "noncombat_abilities_remaining": 1
+    "noncombat_abilities_remaining": 0,
+    "noncombat_abilities_finalized": true
   },
   "story_axes": {
     "concordance_mandate": 1,

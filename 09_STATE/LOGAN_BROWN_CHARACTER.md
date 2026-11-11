@@ -1,6 +1,6 @@
 # Logan Brown — character creation ledger (player-facing)
 
-**Status:** Stage 3/9 trained skills complete, all 22 skill ranks assigned. **Next:** Decision 44, Stage 5/9 second Standard noncombat ability selection. **Session:** not started; no rolls, XP, purchases or encounters. This document is the authoritative readable record of **player-confirmed** character choices. Do not infer the organization behind GHOST, Logan's true biological origin, or the reason for his release.
+**Status:** Stage 3/9 trained skills complete, all 22 skill ranks assigned. **Next:** Decision 45, Stage 5/9 first Standard close-combat technique selection. **Session:** not started; no rolls, XP, purchases or encounters. This document is the authoritative readable record of **player-confirmed** character choices. Do not infer the organization behind GHOST, Logan's true biological origin, or the reason for his release.
 
 ## Identity and appearance — confirmed
 
@@ -289,6 +289,17 @@ As he encountered more cases, he began noticing that so-called Replicant 'defect
 
 **Next Decision 44:** Choose the **second Standard noncombat ability** (1 of 2 slots remains); do not assign it without the player's choice.
 
+### Decision 44 — Street Index, second Standard noncombat ability
+**Player-confirmed:** Logan selects **Street Index (Standard / ST)** as his **second of two starting noncombat abilities**. Both Standard starting ability slots are now filled: **Analog Archivist (ST)** and **Street Index (ST)**.
+
+**Exact published Standard effect** (`01_RULES/QUALITY_TIERS_AND_TECHNIQUES.md`): **"once per scene +2 to Streetwise for hidden service routes"**. Once in each scene, Logan can apply a **+2 modifier to a relevant Streetwise check specifically to discover hidden service routes**. This is not a blanket bonus on all Streetwise checks, does not fabricate a route where none exists, and does not establish access/permissions to a restricted route or auto-succeed if he cannot reasonably search. Use the normal 3d6 + applicable attribute + trained Streetwise **rank 1** + this +2 effect, with existing situational modifier caps and other core rules respected.
+
+**Usage tracking:** This ability is **once per scene**, reset for a new scene; no scene/session has begun and **0 uses have been expended**. The ability does not grant an independent bonus action, free movement, secret route map, guaranteed infiltration, technological access, new skill ranks or equipment. No starting credits are spent on either Standard ability.
+
+**Preservation:** Analog Archivist remains once per case for provenance of an actual paper record without network access; the assigned civic-forensic AI assistant remains reachable through Logan's wrist console within ordinary communication/legal restrictions. All confirmed core attributes (13/13), trained skill ranks (22/22), HP 16, Defense 17, Guard 9, GHOST Exquisite tier (2/4 implant slots), automatic Reflex Twin-Strike **+1 Strain per executed follow-up**, and two-action/one-reaction economy remain intact. Starting credits **4,500**, unspent. All unresolved origin, badge issuance, implant legal ownership, AI-assignment and technician mysteries remain unsettled.
+
+**Decision 45 next:** Choose the **first Standard close-combat technique** from the official `01_RULES/QUALITY_TIERS_AND_TECHNIQUES.md` list. Logan has **two close-combat technique slots** and **two ranged technique slots**, none equipped yet; only one technique may trigger from one attack, and the GHOST reflex follows the existing bounded automatic trigger rather than adding a new action.
+
 ## Creation decisions ledger
 
 | # | Decision | Confirmed choice |
@@ -329,14 +340,15 @@ As he encountered more cases, he began noticing that so-called Replicant 'defect
 | 40 | Four Expert trained skill purchases | **Sidearms 3, Brawling 3, Investigation 3, Forensics 3**; 12/22 ranks spent at that point, all retriever requirements fulfilled |
 | 41 | Final seven skill purchases | **Evasion 3, Stealth 1, Intrusion 1, Vehicles 2, Streetwise 1, Empathy 1, Deception 1**; 10 ranks purchased, **22/22 spent; 0 remain**, Defense 17 and Guard 9 |
 | 42 | Specialty contact | **Civic Forensic Assistant AI assigned specifically to Logan**, female-presenting/she-her; communicates through his wrist console; helps with civic evidence procedures and authorized records only; identity/issuer unknown |
-| 43 | First Standard noncombat ability | **Analog Archivist (ST)**: once per case verify a paper provenance without network access; 1/2 starting noncombat abilities selected, 1 remains |
+| 43 | First Standard noncombat ability | **Analog Archivist (ST)**: once per case verify a paper provenance without network access; 1/2 starting noncombat abilities selected at that point |
+| 44 | Second Standard noncombat ability | **Street Index (ST)**: once per scene +2 to Streetwise for hidden service routes; **2/2 starting abilities selected**, zero remaining |
 
 ## Pending, not assumed
-- **Next:** Decision 44, Stage 5/9: choose the **second Standard noncombat ability**. Decision 43 confirmed **Analog Archivist (ST)**, usable **once per case** to verify a paper's provenance without network access; no case/use has begun. Civic forensic AI via wrist console and GHOST complication persist. All skill ranks remain 22/22; no origins or ties were inferred.
-- Later identity/history: Stage 5 second noncombat ability next; Johns and the specialist technician remain as previously recorded. The civic AI's identity, issuing authority and personality remain open, as do GHOST mysteries. Legal title and GHOST origins are genuine unresolved mysteries. Johns remains a friend and arms dealer; the escaped Replicant is unresolved; badge issuance and implant origin remain unknown.
+- **Next:** Decision 45, Stage 5/9: choose Logan's **first Standard close-combat technique** (2 close and 2 ranged technique slots remain unselected). **Both Standard noncombat abilities are confirmed:** Analog Archivist (once per case authenticate paper provenance without network) and Street Index (once per scene +2 Streetwise for hidden service routes). No uses expended; no case/session started. AI contact, GHOST complication and 22/22 spent skill ranks preserved.
+- Later identity/history: Stage 5 close- and ranged-combat technique choices next; Johns and the specialist technician remain as previously recorded. The civic AI's identity, issuing authority and personality remain open, as do GHOST mysteries. Legal title and GHOST origins are genuine unresolved mysteries. Johns remains a friend and arms dealer; the escaped Replicant is unresolved; badge issuance and implant origin remain unknown.
 - Attributes: **FINAL** Might 2, Agility 3, Endurance 2, Perception 3, Logic 1, Nerve 1, Presence 1. Total **13/13**, **6/6 bonus points spent**, Health **16**. Current Defense **17**, Guard **9** with Evasion 3; Health **16**.
 - Skills **FINAL:** Sidearms 3, Brawling 3, Investigation 3, Forensics 3, **Evasion 3**, Stealth 1, Intrusion 1, Vehicles 2, Streetwise 1, Empathy 1, Deception 1. **22/22 training ranks spent; 0 remain**, all other 12 official skills rank 0; creation maximum rank 3. All licensed retriever prerequisites satisfied.
-- **One Standard noncombat ability selected: Analog Archivist (ST)**; **one Standard noncombat ability remains**. Two equipped close-combat/two ranged techniques still **unselected**. Decision 42's AI contact is not an extra ability, combat action or equipped technique.
+- **Both Standard noncombat abilities selected: Analog Archivist (ST) and Street Index (ST)**, each with its own once-per-case or once-per-scene constraint. Two equipped close-combat/two ranged techniques still **unselected**. Decision 42's AI contact is not an extra ability, combat action or equipped technique.
 - Equipment, armor, additional cyberware, and actual upgrades to wrist console, tactical coat or smart boots **unselected**; the wrist console's basic contact channel to Logan's assigned civic-forensics AI is **confirmed**, but no new hardware statistics or purchase price are assigned; the installed EX GHOST palmar system and bounded Reflex Twin-Strike +1 Strain rule are established, with maintenance accessed through Johns and paid by negotiated credits/favors when agreed. **Unverified legal ownership** produces no initial purchase cost or debt. Starting credits **4,500**, unspent.
 - Origin choice still **UNDECIDED**. No sealed origin decision has been made.
 - No official character-completion approval and no opening scene.
