@@ -3,7 +3,7 @@
   "in_world_datetime": null,
   "primary_pc": {
     "name": "Logan Brown",
-    "origin": "UNDECIDED",
+    "origin": "SYNTHETIC",
     "origin_card_sealed": false,
     "character_creation_complete": false,
     "credits_before_purchases": 275,
@@ -168,7 +168,7 @@
         "status": "owned, available"
       }
     ],
-    "character_creation_step": "8: Stage 7 ethical orientation complete D58-D60. D60 professional Replicant hunting focus, intervention if drawn in or sees harm, avoids police/corporate except Replicant case. Decision 61 choose optional origin A definitely human, B definitely synthetic, C uncertain sealed. NO origin selection or card; campaign not started.",
+    "character_creation_step": "9: Stage 8 complete B TRUE SYNTHETIC fixed, player knows, Logan human-registered and unaware. Decision 62 Stage 9 S-RED license expiration/renewal status next. No case board signed or session started.",
     "recorded_age": 27,
     "physique": "lean and wiry",
     "height": "5'11\"",
@@ -218,7 +218,7 @@
       "current_belief": "He presently interprets dangerous synthetic incidents as glitches/errors; not an objective diagnosis or fixed moral conclusion"
     },
     "home_district": "Halo Stack",
-    "character_creation_last_confirmed_decision": 60,
+    "character_creation_last_confirmed_decision": 61,
     "residence_type": "Detective's Loft",
     "residence_description": "Private home and investigation workspace in Halo Stack; exact building, financing, facilities and security not yet determined",
     "residence_building_id": null,
@@ -450,7 +450,7 @@
     "implant_slots_total_safe": 4,
     "implant_slots_occupied": 2,
     "implant_slots_available": 2,
-    "character_creation_stage": 8,
+    "character_creation_stage": 9,
     "attributes": {
       "Might": 2,
       "Agility": 3,
@@ -996,7 +996,29 @@
       "institutional_reputation_modifiers_added": 0,
       "any_individual_contract_decision": "player controlled in play"
     },
-    "optional_origin_choice_status": "NOT_SELECTED_D61"
+    "optional_origin_choice_status": "CONFIRMED_D61_OPTION_B_SYNTHETIC_FIXED",
+    "origin_choice": "B",
+    "origin_truth_locked": true,
+    "origin_locked_at_decision": 61,
+    "origin_known_to_player": true,
+    "origin_revealed_to_character": false,
+    "character_self_understanding": "HUMAN",
+    "official_registered_identity": "HUMAN",
+    "origin_C_private_draw_applicable": false,
+    "origin_continuity_record": "08_KEEPER/LOGAN_BROWN_ORIGIN_LOCK_D61.md",
+    "origin_unknown_details": [
+      "manufacturer",
+      "model",
+      "activation date",
+      "true memory history",
+      "GHOST origins",
+      "badge issuer",
+      "Johns knowledge",
+      "civic AI knowledge",
+      "escaped Replicant knowledge"
+    ],
+    "case_board_status": "PENDING_STAGE_9_SIGNING",
+    "case_board_next_step": "Decision 62 S-RED expiration/renewal record status; do not invent exact date"
   },
   "story_axes": {
     "concordance_mandate": 1,
