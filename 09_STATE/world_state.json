@@ -22,7 +22,7 @@
     "stress": 0,
     "strain": 0,
     "inventory": [],
-    "character_creation_step": "6: D45-D48 technique slots confirmed; post-D48 rules correction: full technique plus automatic half-normal-damage GHOST contact; Split-Frame shot and immediate resisted TN14 Grounded throw same action. D49 equipment selection next.",
+    "character_creation_step": "6: D49 custom GHOST Hunter equipment shopping approach confirmed; zero purchases, credits 4500; next D50 primary Sidearms pistol choice and approved purchase",
     "recorded_age": 27,
     "physique": "lean and wiry",
     "height": "5'11\"",
@@ -72,7 +72,7 @@
       "current_belief": "He presently interprets dangerous synthetic incidents as glitches/errors; not an objective diagnosis or fixed moral conclusion"
     },
     "home_district": "Halo Stack",
-    "character_creation_last_confirmed_decision": 48,
+    "character_creation_last_confirmed_decision": 49,
     "residence_type": "Detective's Loft",
     "residence_description": "Private home and investigation workspace in Halo Stack; exact building, financing, facilities and security not yet determined",
     "residence_building_id": null,
@@ -557,7 +557,16 @@
       },
       "next_decision": 49,
       "reference": "01_RULES/GUN_FU_AND_CLOSE_QUARTERS_TECHNIQUES.md"
-    }
+    },
+    "equipment_approach": "CUSTOM_GHOST_HUNTER",
+    "equipment_approach_confirmed": true,
+    "equipment_starting_budget": 4500,
+    "equipment_credits_spent": 0,
+    "equipment_credits_remaining": 4500,
+    "equipment_purchase_history": [],
+    "primary_firearm_selected": null,
+    "primary_firearm_purchased": false,
+    "equipment_selection_step": "Decision 50: primary firearm and frame quality, purchase only on explicit confirmation"
   },
   "story_axes": {
     "concordance_mandate": 1,
