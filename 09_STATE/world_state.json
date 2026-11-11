@@ -16,7 +16,7 @@
     "stress": 0,
     "strain": 0,
     "inventory": [],
-    "character_creation_step": "1: decisions through Decision 35 (GHOST maintenance credits + negotiated professional favors); next Decision 36 inherited Exquisite implant starting-resource treatment",
+    "character_creation_step": "2: background confirmed through Decision 36 (GHOST implant unverified legal title; zero initial credit deduction); next Decision 37 first primary attribute",
     "recorded_age": 27,
     "physique": "lean and wiry",
     "height": "5'11\"",
@@ -66,7 +66,7 @@
       "current_belief": "He presently interprets dangerous synthetic incidents as glitches/errors; not an objective diagnosis or fixed moral conclusion"
     },
     "home_district": "Halo Stack",
-    "character_creation_last_confirmed_decision": 35,
+    "character_creation_last_confirmed_decision": 36,
     "residence_type": "Detective's Loft",
     "residence_description": "Private home and investigation workspace in Halo Stack; exact building, financing, facilities and security not yet determined",
     "residence_building_id": null,
@@ -145,7 +145,7 @@
       "physical_presence": "installed",
       "open_questions": [
         "grantor, manufacturer, precise installation history",
-        "inherited Exquisite starting-resource treatment pending; maintenance payment model credits + voluntary professional favors confirmed",
+        "legal title and ultimate implant grantor unverified; no initial credits charged, maintenance terms as negotiated",
         "exact service scope, repair limits and proprietary firmware requirements (technician accessible via Johns)",
         "legal/forensic signature",
         "possible connection to GHOST program"
@@ -157,7 +157,7 @@
       {
         "id": "GHOST-PALMAR-D29",
         "name": "GHOST Palmar Implant — Ghost Adaptive Combat System",
-        "status": "EX implanted GHOST twin-strike; John-arranged specialist maintenance via credits and negotiated professional favors; inherited start balance pending",
+        "status": "EX already-installed GHOST Adaptive Combat System with Reflex Twin-Strike; legal title unverified; no initial credit price; creation incomplete",
         "position": "subdermal bilateral palms and fingers",
         "appearance": "seamlessly blends with natural-looking hands",
         "category": "integrated gun-fu and close-quarter tactile combat feedback",
@@ -167,9 +167,9 @@
         "active_mechanical_effect": null,
         "resource_cost": "1 Strain per executed qualifying Reflex Twin-Strike; no activation action",
         "maintenance_effect": null,
-        "acquisition": "historically granted; grantor unknown",
+        "acquisition": "pre-existing historically granted implant, already installed; legal title unverifiable; actual grantor unknown",
         "starting_credits_spent": 0,
-        "budget_reconciliation_pending": true,
+        "budget_reconciliation_pending": false,
         "reference": "04_EQUIPMENT/CYBERWARE_AND_GEAR.md",
         "primary_function": "Ghost Adaptive Combat System",
         "operating_modes": [
@@ -215,7 +215,7 @@
           "strain_cost": 1,
           "activation_overhead": "none; automatic on qualifying hit while active",
           "maintenance_cost": null,
-          "resource_balance": "EX implant starting-resource treatment pending Decision 36; paid maintenance via negotiated credits and favors established without charges",
+          "resource_balance": "Decision 36 completed: unverified legal title, no starting credits charged or assumed lien; ongoing services negotiated credits/favors",
           "mechanically_enabled_for_play": false,
           "reference": "04_EQUIPMENT/CYBERWARE_AND_GEAR.md",
           "strain_cap": 6,
@@ -254,12 +254,41 @@
             "no_guaranteed_discounts_or_free_services": true,
             "no_automatic_cases": true
           }
-        }
+        },
+        "legal_ownership": {
+          "selection": "Unverified Legal Ownership",
+          "physical_possession": "Logan Brown already implanted with this system",
+          "documented_legal_title": "cannot be independently verified via ordinary records",
+          "actual_owner": "UNDETERMINED; no owner or contrary claim established",
+          "original_grantor": "unknown",
+          "stolen_status": "not established",
+          "creditor_or_lien": "none established",
+          "active_legal_action": false,
+          "automatic_criminality": false,
+          "GHOST_connection": "unconfirmed; cannot infer from records",
+          "starting_credit_deduction": 0,
+          "initial_equipment_valuation": "not liquid starting cash; transfer and legal title would require subsequent in-world evidence",
+          "no_auto_alerts": true
+        },
+        "resource_treatment": "Inherited pre-existing EX implant; no starting purchase charge, debt, lien, new creditor or confirmed legal ownership; 2 of 4 implant slots and existing Strain/mechanical restrictions remain"
       }
     ],
     "implant_slots_total_safe": 4,
     "implant_slots_occupied": 2,
-    "implant_slots_available": 2
+    "implant_slots_available": 2,
+    "character_creation_stage": 2,
+    "attributes": {
+      "Might": 1,
+      "Agility": 1,
+      "Endurance": 1,
+      "Perception": 1,
+      "Logic": 1,
+      "Nerve": 1,
+      "Presence": 1
+    },
+    "attribute_bonus_points_available": 6,
+    "attribute_bonus_points_spent": 0,
+    "attributes_finalized": false
   },
   "story_axes": {
     "concordance_mandate": 1,

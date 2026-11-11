@@ -54,7 +54,16 @@ Cyberware changes available techniques or one check, never adds actions. Corpora
 
 **Service transaction protocol:** Quote costs, parts availability, diagnostic limitations and time; offer credits, a voluntary favor or an agreed mix. Accept or reject terms in-play. Only after mutual agreement should a specific owed favor, price, delivery deadline or legal exposure enter `09_STATE/world_state.json`. Johns may coordinate the introduction, but is not bound to provide free equipment, subsidize service, or command the technician. The technician retains independent agency and informed consent.
 
-**No charges incurred at Decision 35:** No price, debtor, credit reduction, upfront retainer, accepted favor or warranty is created. Logan still has **4,500 starting credits** before purchases, and core Strain Recover remains unchanged. The historical **Exquisite** implantation's initial resource/balance treatment is a separate choice in **Decision 36**; do not silently equate its market example prices to a debt.
+**No charges incurred at Decision 35:** No price, debtor, credit reduction, upfront retainer, accepted favor or warranty is created. Logan still has **4,500 starting credits** before purchases, and core Strain Recover remains unchanged. **Decision 36 confirms** that legal title cannot be verified and the pre-existing implant is not charged as a starting purchase; do not silently equate market example prices to a debt.
+
+### Decision 36 — Unverified Legal Ownership: inherited Exquisite implant
+**Confirmed physical/legal status:** Logan already has the Exquisite GHOST Adaptive Combat System implanted in both palms and fingers, yet **his legal title to it is not independently verifiable through ordinary documentation**. This is a legitimate *uncertainty*, not a finding that someone else owns it, that it was stolen or pawned, or that any specific company or GHOST organization supplied it.
+
+**Starting-resource rule:** Do **not** deduct a purchase price from Logan's **4,500 starting credits** for this already-installed background implant. Do **not** create an assumed creditor, debt, legal claimant, serial-number warrant, hidden tracker or value redeemable as starting cash. The **EX tier**, **2 of 4 occupied implant slots**, bounded **Reflex Twin-Strike** on a matching-pair hit, **+1 Strain per executed automatic follow-up**, normal Strain shutdown, ammo accounting and **two-action/one-reaction** limits are unchanged. Starting-price reconciliation is **resolved**; routine service quotes and actual expenses remain event-dependent and separately negotiated through Johns' specialist under Decision 35.
+
+**Legal/forensic adjudication:** Credential verification of Logan's S-RED badge does not settle title to this unusual cyberware. If an actual authorized inspection or property dispute arises in play, require credible evidence, applicable jurisdiction, procedures and informed choices. Never decide an owner, theft, implanted surveillance, institutional link or Logan's biological origin merely because registry documentation is missing. Transfer/resale of surgically implanted hardware is not automatic and must be resolved through real downtime/legal conditions rather than credited upfront.
+
+**Transition:** Stage 1 identity and starting background are now confirmed through Decision 36. **Decision 37 begins Stage 2: primary attribute allocation** under `03_PLAYER/CHARACTER_CREATION.md`. No attributes have been selected yet.
 
 ## 24 cyberware versions
 

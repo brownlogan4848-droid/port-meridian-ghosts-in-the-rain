@@ -1,6 +1,6 @@
 # Logan Brown — character creation ledger (player-facing)
 
-**Status:** Stage 1/9, identity and professional background in progress. **Next:** Decision 36, decide how Logan's inherited Exquisite implant is counted against starting resources. **Session:** not started; no rolls, XP, purchases or encounters. This document is the authoritative readable record of **player-confirmed** character choices. Do not infer the organization behind GHOST, Logan's true biological origin, or the reason for his release.
+**Status:** Stage 2/9, attribute allocation beginning after completed identity/background decisions. **Next:** Decision 37, choose Logan's first primary attribute. **Session:** not started; no rolls, XP, purchases or encounters. This document is the authoritative readable record of **player-confirmed** character choices. Do not infer the organization behind GHOST, Logan's true biological origin, or the reason for his release.
 
 ## Identity and appearance — confirmed
 
@@ -149,7 +149,18 @@ As he encountered more cases, he began noticing that so-called Replicant 'defect
 
 **No invented obligation:** No specific price, advance retainer, recurring fixed fee, debt, accepted favor, equipment upgrade, private information access, or free service is being established by Decision 35. **Starting credits remain 4,500, unspent.** Routine combat Strain cooling continues under core Recover rules, unaffected by whether a paid appointment is scheduled.
 
-**Still unresolved:** The technician's identity and exact service capabilities, GHOST hardware provenance, and the economic handling of the already-implanted Exquisite system at character creation. **Decision 36 will establish the latter, one choice at a time.**
+**Still unresolved:** The technician's identity, precise service abilities and GHOST hardware provenance. **Decision 36 confirms legal title cannot independently be verified and no purchase/debt is presumed.**
+
+### Decision 36 — Unverified Legal Ownership: Exquisite GHOST implant
+**Player-confirmed:** Logan **physically possesses and has already been implanted with** the Exquisite GHOST Adaptive Combat System, but **legal ownership/title is not independently verifiable through ordinary records**. This is a gap in documentation, **not proof** that someone else owns it, that it was stolen, that a lien or outstanding debt exists, or that GHOST issued it. The installer, manufacturer, sponsoring authority, timing and meaning of any missing registry records remain unknown.
+
+**Starting-resource treatment:** The hardware is a pre-existing installed background asset. **No purchase price is charged against the starting 4,500 credits**, no creditor or offset is generated, and no ownership claim is adjudicated at creation. Two of four safe implant slots are occupied; the automatic GHOST Reflex Twin-Strike follows the existing 3d6, ammunition, reduced damage, +1 Strain, two-action/one-reaction and shutdown rules. The installed system cannot be treated as extra starting money or a documented cash asset merely from its high tier; the question of transfer/resale/title would require actual legal and physical circumstances during play, not automatic liquidation.
+
+**Possible legal consequences, evidence-dependent:** Ordinary badge checks cannot resolve the implant's ownership. A lawful forensic or service inspection might expose *documentary discrepancies* if someone has a legitimate reason to investigate; such inspection does not inherently prove the identity of GHOST, a violation of law, a tracking system, a medical condition, or Logan's true origin. No surveillance alert, search warrant, investigation, lien, punishment or reputation change starts automatically.
+
+**Remaining background mysteries:** All GHOST program and badge issuance details, the escaped Replicant's motives and location, Johns's technician's identity and capability, and Logan's biological origin remain open. Maintenance uses the existing negotiated credits-and-professional-favors arrangement; no fees/favors are owed yet.
+
+**Stage transition:** Decision 37 begins Stage 2 character creation: allocate Logan's first primary attribute under the seven-stat, six-bonus-point, maximum-three and total-thirteen rules. No attribute has yet been chosen.
 
 ## Creation decisions ledger
 
@@ -184,14 +195,15 @@ As he encountered more cases, he began noticing that so-called Replicant 'defect
 | 33 | Activation and Strain | **Efficient Reflex System**: automatic Twin-Strike without separate activation action, **+1 Strain per executed trigger**, normal 4+ penalty and 6 Strain shutdown, no additional actions/reactions |
 | 34 | Implant maintenance access | **Specialist cyberware technician arranged through Johns**, his trusted black-market dealer friend; technician identity, exact scope and prices still undecided |
 | 35 | Maintenance payment arrangement | **Credits and Professional Favors**, case-by-case negotiated paid parts/labor and occasional mutually accepted professional assistance; no rate, debt or outstanding favor presumed |
+| 36 | Inherited implant ownership and starting resources | **Unverified Legal Ownership**: Logan possesses installed Exquisite hardware, but cannot independently verify legal title; no purchase price, debt, creditor or GHOST link is presumed; 4,500 credits intact |
 
 ## Pending, not assumed
-- **Next:** Decision 36, choose how the historically granted Exquisite GHOST implant is treated in Logan's 4,500-credit starting resource balance. Service is paid through credits and negotiated favors; no price/debt/favor has been incurred. Exquisite system occupies 2/4 safe slots.
-- Later identity/history: inherited Exquisite implant resource-balance decision (Decision 36), any additional specialty contact and remaining choices. Johns remains a friend and arms dealer; the escaped Replicant is unresolved; badge issuance and implant origin remain unknown.
+- **Next:** Decision 37, first primary attribute allocation (Stage 2/9). The inherited implant is already installed with unverified legal title; no initial deduction, creditor, lien or confirmed ownership claim. Starting credits 4,500 remain unspent; Exquisite system occupies 2/4 safe implant slots.
+- Later identity/history: remaining optional contact details and story choices only when relevant; Stage 2 attributes are next. Legal title and GHOST origins are genuine unresolved mysteries. Johns remains a friend and arms dealer; the escaped Replicant is unresolved; badge issuance and implant origin remain unknown.
 - Attributes: seven attributes start at 1, distribute +6, max 3 at creation; **nothing allocated**.
 - Skills: 22 ranks; **nothing allocated**. Investigation 2+, one firearm 1+, one Forensics/Streetwise/Bureaucracy 1+ by finalization.
 - Two Standard noncombat abilities; two equipped close-combat techniques; two equipped ranged techniques, all **unselected**.
-- Equipment, armor, **finalized cyberware bonuses**, and actual upgrades to wrist console, tactical coat or smart boots **unselected**; the GHOST palmar system's dual combat-feedback purpose, Exquisite grade and matching-pair twin-strike signature are chosen, with Efficient Reflex +1 Strain per executed trigger; a service technician is arranged through Johns; payment by negotiated credits/favors is established, while any actual charges and inherited implant starting-resource accounting remain pending. Starting credits **4,500**, unspent.
+- Equipment, armor, additional cyberware, and actual upgrades to wrist console, tactical coat or smart boots **unselected**; the installed EX GHOST palmar system and bounded Reflex Twin-Strike +1 Strain rule are established, with maintenance accessed through Johns and paid by negotiated credits/favors when agreed. **Unverified legal ownership** produces no initial purchase cost or debt. Starting credits **4,500**, unspent.
 - Origin choice still **UNDECIDED**. No sealed origin decision has been made.
 - No official character-completion approval and no opening scene.
 
