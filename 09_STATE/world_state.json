@@ -16,7 +16,7 @@
     "stress": 0,
     "strain": 0,
     "inventory": [],
-    "character_creation_step": "1: decisions through Decision 33 (Efficient Reflex auto-trigger +1 Strain, EX 2 slots); next Decision 34 maintenance access",
+    "character_creation_step": "1: decisions through Decision 34 (Johns-arranged specialist technician for EX GHOST); next Decision 35 payment terms",
     "recorded_age": 27,
     "physique": "lean and wiry",
     "height": "5'11\"",
@@ -66,7 +66,7 @@
       "current_belief": "He presently interprets dangerous synthetic incidents as glitches/errors; not an objective diagnosis or fixed moral conclusion"
     },
     "home_district": "Halo Stack",
-    "character_creation_last_confirmed_decision": 33,
+    "character_creation_last_confirmed_decision": 34,
     "residence_type": "Detective's Loft",
     "residence_description": "Private home and investigation workspace in Halo Stack; exact building, financing, facilities and security not yet determined",
     "residence_building_id": null,
@@ -114,7 +114,8 @@
         "history_and_organizational_ties": "not established",
         "allegiance": "individual with own motives; no automatic favors, discounts or combat support",
         "knowledge_of_GHOST": "not established",
-        "reference": "05_CHARACTERS/RECURRING_CAST.md"
+        "reference": "05_CHARACTERS/RECURRING_CAST.md",
+        "g_host_cyberware_maintenance_referral": "Connects Logan to an unnamed specialist cyberware technician whom Johns trusts; not assumed to personally service implants; fees, exact technical competence and availability unresolved"
       }
     ],
     "past_retrieval_encounters": [
@@ -143,8 +144,8 @@
       "physical_presence": "installed",
       "open_questions": [
         "grantor, manufacturer, precise installation history",
-        "maintenance and inherited starting-resource balance (Efficient Reflex +1 Strain automatic trigger confirmed)",
-        "maintenance/repair/firmware restrictions",
+        "maintenance payment terms and inherited starting-resource balance (Johns-arranged technician confirmed; Efficient Reflex +1 Strain)",
+        "exact service scope, repair limits and proprietary firmware requirements (technician accessible via Johns)",
         "legal/forensic signature",
         "possible connection to GHOST program"
       ],
@@ -155,7 +156,7 @@
       {
         "id": "GHOST-PALMAR-D29",
         "name": "GHOST Palmar Implant — Ghost Adaptive Combat System",
-        "status": "Exquisite installed implant; signature +1 Strain auto-trigger confirmed, maintenance and start balance pending",
+        "status": "Exquisite implanted twin-strike; maintenance access via Johns' specialist confirmed; fees and start balance pending",
         "position": "subdermal bilateral palms and fingers",
         "appearance": "seamlessly blends with natural-looking hands",
         "category": "integrated gun-fu and close-quarter tactile combat feedback",
@@ -213,13 +214,31 @@
           "strain_cost": 1,
           "activation_overhead": "none; automatic on qualifying hit while active",
           "maintenance_cost": null,
-          "resource_balance": "maintenance and inherited Exquisite starting balance pending",
+          "resource_balance": "maintenance contact via Johns confirmed; costs and inherited Exquisite starting balance pending",
           "mechanically_enabled_for_play": false,
           "reference": "04_EQUIPMENT/CYBERWARE_AND_GEAR.md",
           "strain_cap": 6,
           "penalty_at_strain_4_or_5": "-2 to implant-based checks under core 3d6 rules",
           "shutdown_at_strain_6": "active power stops upon reaching Strain 6, after the triggering action resolves; restore via core cooling/maintenance procedure",
           "strain_charge_timing": "after one physically legal and executed reflex follow-up, even if second target is not hit or armor negates damage; no Strain if original Attack misses or follow-up cannot execute"
+        },
+        "maintenance_contact": {
+          "access_via": "Johns",
+          "service_provider": "unnamed specialist cyberware technician trusted by Johns",
+          "arrangement": "Johns coordinates an introduction/service access; Johns is not himself established as implant technician",
+          "service_scope": "routine GHOST implant diagnostic/maintenance access; advanced proprietary repair ability not guaranteed",
+          "technician_identity": "undecided",
+          "workshop_location": null,
+          "frequency": null,
+          "service_fees": null,
+          "payment_structure": null,
+          "component_source": "unselected",
+          "hidden_knowledge_about_GHOST": "none confirmed",
+          "guarantees": "none: no free service, discounts, upgrades, guaranteed spare parts or unrestricted repair",
+          "references": [
+            "05_CHARACTERS/RECURRING_CAST.md",
+            "04_EQUIPMENT/CYBERWARE_AND_GEAR.md"
+          ]
         }
       }
     ],
@@ -676,7 +695,7 @@
       "current_location": null,
       "outstanding_favors": [],
       "known_hostilities": [],
-      "notes": "Weapon dealer, black-market seller. No initial specific inventory, discounts, debts, or criminal affiliations preselected."
+      "notes": "Weapon dealer, black-market seller. No initial specific inventory, discounts, debts, or criminal affiliations preselected. Confirmed D34: Johns arranges GHOST implant service access via a trusted specialist technician; price and technician identity pending."
     },
     {
       "id": "UNIDENTIFIED-ESCAPED-REPLICANT-D28",

@@ -38,7 +38,16 @@ Cyberware changes available techniques or one check, never adds actions. Corpora
 - **4–5 Strain:** The existing core **-2 penalty on implant-based checks** applies; no exemption is created by Exquisite quality.
 - **At 6 Strain:** If the system reaches 6 from a Twin-Strike, resolve that action fully, then active cyberware **shuts down**. If already at 6 when an Attack occurs, no Twin-Strike follows, though a regular Attack remains legal. Follow the usual Recover/cold-pack/safe-power-down/maintenance rules; there is **no free automatic reset**.
 - **Frequency:** No new once-per-scene or once-per-combat gate. Every qualifying Attack can trigger while operational. Its existing **two-slot Exquisite requirement**, damage cap, two-action/one-reaction economy, second-Attack -2 and ammo/cover/range rules remain unchanged.
-- **Unresolved:** Decision 34 concerns **who provides routine maintenance**. Exact service cost, liabilities, origins, factory identity and how the inherited hardware fits the initial 4,500-credit build must be settled separately. Do not invent additional drawbacks.
+- **Decision 34 maintenance access confirmed:** A specialist cyberware technician trusted by Johns is reachable through **Johns**, who serves as intermediary, not necessarily surgeon or engineer. The technician's identity, actual capabilities, location, exact service expenses, liabilities, factory origins and inherited-system starting-budget treatment remain unresolved. Do not invent extra drawbacks.
+
+### Decision 34 — Maintenance via Johns' trusted specialist
+**Confirmed access route:** Johns, Logan's already-established genuine friend and black-market arms dealer, arranges appointments or introductions to a **specialist cyberware technician whom Johns trusts** for the Exquisite bilateral GHOST palmar system. This does not identify the technician, establish secret GHOST contacts, or prove they have proprietary schematics or unlimited repair capabilities.
+
+**Service boundaries:** A competent technician can be approached for regular inspection, calibration, diagnostics and appropriately resourced repair attempts; extraordinary intervention needs sufficient tools, parts, downtime, consent, and possibly further evidence. There is **no guaranteed free repair, special cyberware upgrade, open-ended availability, automatic confidentiality, or technician knowledge of Logan's missing history**. Johns is the referral and coordination contact, not automatically the operator.
+
+**Unresolved financial terms:** Service price, frequency, contract/barter arrangement, parts and any inherited-implant starting-budget adjustment are **not selected**. Do not spend credits or create debts at this step. Ordinary *combat* Strain cooling through the already-defined Recover/cold-pack/safe-power-down rules remains available without having to visit this specialist, and the 4+ penalty/6 shutdown remain unchanged.
+
+**Next Decision 35:** How Logan pays for ongoing specialist maintenance. The **Exquisite** status, **2/4 occupied implant slots**, **1 Strain on each executed automatic matched-dice Reflex Twin-Strike**, and standard **two actions/one reaction** are immutable confirmed choices.
 
 ## 24 cyberware versions
 
