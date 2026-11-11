@@ -73,7 +73,10 @@
           "N15-MAG-03",
           "N15-MAG-04"
         ],
-        "ammunition_type": "standard pistol"
+        "ammunition_type": "standard pistol",
+        "registration_status": "UNREGISTERED_CUSTOM",
+        "government_issued_serial_number": null,
+        "forensic_identifiers": "Personal witness marks from Logan and Johns under grip, plus ordinary individual toolmarks, ballistic evidence and witnesses as lawfully established."
       },
       {
         "id": "NOCTURNE-15-SPARE-MAGAZINES-D52",
@@ -168,7 +171,7 @@
         "status": "owned, available"
       }
     ],
-    "character_creation_step": "9: D63 Option B confirmed. Independent civilian and professional lawful carry authorization for NOCTURNE-15, subject to normal city and restricted-site limitations. No serial or weapon-registration record assumed. D64 is firearm serial and registration/traceability; no session begun.",
+    "character_creation_step": "Stage 9: D64 Option C confirmed. NOCTURNE-15 is an unregistered privately built firearm with no government-issued serial; ordinary forensic traceability and possible legal complications. D63 independent carry authorization stays valid but is not a registration exemption. Next D65: Halo Stack Detective's Loft building/address specifics; no session.",
     "recorded_age": 27,
     "physique": "lean and wiry",
     "height": "5'11\"",
@@ -232,7 +235,7 @@
       "current_belief": "He presently interprets dangerous synthetic incidents as glitches/errors; not an objective diagnosis or fixed moral conclusion"
     },
     "home_district": "Halo Stack",
-    "character_creation_last_confirmed_decision": 63,
+    "character_creation_last_confirmed_decision": 64,
     "residence_type": "Detective's Loft",
     "residence_description": "Private home and investigation workspace in Halo Stack; exact building, financing, facilities and security not yet determined",
     "residence_building_id": null,
@@ -946,7 +949,10 @@
         "loose_rounds": 0,
         "total_rounds": 60
       },
-      "last_confirmed_ammo_decision": 52
+      "last_confirmed_ammo_decision": 52,
+      "registration_status": "UNREGISTERED_CUSTOM",
+      "government_issued_serial_number": null,
+      "forensic_traceable": true
     },
     "primary_firearm_purchased": true,
     "equipment_selection_step": "COMPLETE at Decision 57; 275 credits retained without further starting-equipment purchases. Reopen only on explicit player request.",
@@ -1038,7 +1044,7 @@
       "escaped Replicant knowledge"
     ],
     "case_board_status": "PENDING_STAGE_9_SIGNING",
-    "case_board_next_step": "Decision 64: choose NOCTURNE-15 serial, registration and traceability status; avoid inventing serial numbers or hidden sponsors",
+    "case_board_next_step": "Decision 65: select fictional Halo Stack Detective's Loft location/building/address, leaving unknown tenancy/security/financial upgrades unresolved until chosen.",
     "g_host_return_hook": {
       "status": "LOCKED_FUTURE_ATTEMPT_NOT_TRIGGERED",
       "actor": "unidentified entity or organization that actually ran Logan's GHOST training",
@@ -1069,12 +1075,36 @@
       "permit_number": null,
       "permit_expiration": null,
       "permit_issuer": null,
-      "weapon_registration_status": "UNDECIDED_D64",
+      "weapon_registration_status": "UNREGISTERED_CUSTOM_D64",
       "weapon_serial_number": null,
       "free_holster_or_gear": false,
       "additional_credits_charged": 0,
       "additional_actions_or_bonuses": false,
       "source": "Player-confirmed Decision 63 Option B"
+    },
+    "firearm_registration": {
+      "decision": 64,
+      "choice": "C",
+      "type": "privately built one-of-one custom pistol",
+      "weapon_id": "LOGAN-NOCTURNE-15-UNIQUE",
+      "name": "NOCTURNE-15",
+      "registry_status": "UNREGISTERED",
+      "government_issued_serial_number": null,
+      "official_registration_record": false,
+      "physical_identifiers": [
+        "small distinct personal witness mark made by Logan under removable side grip panel",
+        "small distinct personal witness mark made by Johns under removable side grip panel",
+        "ordinary firearm toolmarks and ammunition/ballistic evidence may be compared if evidence exists"
+      ],
+      "untraceable": false,
+      "forensic_traceability": "Possible using authenticated physical comparisons, lawfully acquired evidence and conventional records; no automatic identity revelation.",
+      "civilian_and_professional_carry_permit_still_valid": true,
+      "permit_does_not_exempt_unregistered_weapon": true,
+      "possible_legal_consequence": "Unregistered weapon status may cause an in-world legal complication if identified; no automatic arrest, heat or enforcement action at creation.",
+      "automatic_criminal_heat": 0,
+      "starting_fees_assessed": 0,
+      "other_status_changes": false,
+      "source": "Player-confirmed Decision 64 Option C"
     }
   },
   "story_axes": {
