@@ -168,7 +168,7 @@
         "status": "owned, available"
       }
     ],
-    "character_creation_step": "7: Decision 57 finalized Stage 6 custom equipment shopping with 275 unspent credits, no equipment/inventory change. Next Decision 58: Stage 7 ethical orientation, first player choice is which kinds of violence Logan considers unacceptable; no value selected yet.",
+    "character_creation_step": "7: D58 Logan's violence boundary selected (harm threats, job interference, crossed personal line), others ethics pending. Next D59 question of machine rights; Stage 8 origin UNDECIDED. Campaign not started.",
     "recorded_age": 27,
     "physique": "lean and wiry",
     "height": "5'11\"",
@@ -218,7 +218,7 @@
       "current_belief": "He presently interprets dangerous synthetic incidents as glitches/errors; not an objective diagnosis or fixed moral conclusion"
     },
     "home_district": "Halo Stack",
-    "character_creation_last_confirmed_decision": 57,
+    "character_creation_last_confirmed_decision": 58,
     "residence_type": "Detective's Loft",
     "residence_description": "Private home and investigation workspace in Halo Stack; exact building, financing, facilities and security not yet determined",
     "residence_building_id": null,
@@ -948,8 +948,26 @@
     "equipment_shopping_complete": true,
     "equipment_shopping_finalized_at_decision": 57,
     "equipment_shopping_closed_with_credits": 275,
-    "ethical_orientation_status": "NOT_SELECTED",
-    "ethical_orientation_next_prompt": "Decision 58: What kinds of violence, if any, does Logan consider unacceptable? Player defines or declines, no forced morality."
+    "ethical_orientation_status": "VIOLENCE_BOUNDARY_CONFIRMED_STAGE_7_IN_PROGRESS",
+    "ethical_orientation_next_prompt": "Decision 59: What would persuade Logan that a machine deserves rights?",
+    "violence_ethic": {
+      "player_verbatim": "Logan only hurts those who seek to harm him,  get in the way of him doing his Job and when they've crossed a line he can't accept.",
+      "status": "CONFIRMED_D58",
+      "grounds": [
+        "seeks to harm Logan",
+        "gets in the way of Logan doing his job",
+        "crosses a personally unacceptable line"
+      ],
+      "automatic_attack": false,
+      "player_controls_response": true,
+      "lethality_policy": "NOT_SELECTED",
+      "precise_line": "NOT_SPECIFIED",
+      "degree_of_obstruction": "NOT_SPECIFIED",
+      "synthetic_personhood_stance": "NOT_SELECTED",
+      "game_modifiers": 0
+    },
+    "ethical_orientation_machine_rights_status": "NOT_SELECTED",
+    "ethical_orientation_contract_refusal_status": "NOT_SELECTED"
   },
   "story_axes": {
     "concordance_mandate": 1,
