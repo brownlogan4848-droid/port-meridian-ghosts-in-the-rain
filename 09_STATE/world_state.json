@@ -16,7 +16,7 @@
     "stress": 0,
     "strain": 0,
     "inventory": [],
-    "character_creation_step": "1: decisions confirmed through Decision 24 (Detective's Loft in Halo Stack); next Decision 25 professional license/operating status",
+    "character_creation_step": "1: decisions confirmed through Decision 25 (Specialist Hunter S-RED); next Decision 26 first remembered credential issuance",
     "recorded_age": 27,
     "physique": "lean and wiry",
     "height": "5'11\"",
@@ -66,11 +66,35 @@
       "current_belief": "He presently interprets dangerous synthetic incidents as glitches/errors; not an objective diagnosis or fixed moral conclusion"
     },
     "home_district": "Halo Stack",
-    "character_creation_last_confirmed_decision": 24,
+    "character_creation_last_confirmed_decision": 25,
     "residence_type": "Detective's Loft",
     "residence_description": "Private home and investigation workspace in Halo Stack; exact building, financing, facilities and security not yet determined",
     "residence_building_id": null,
-    "residence_functional_upgrades": []
+    "residence_functional_upgrades": [],
+    "professional_license": {
+      "type": "Specialist Hunter",
+      "endorsement": "S-RED / Directive 14-R Specialist Hazard Response Endorsement",
+      "status": "registered; credential recognized",
+      "badge": "black-glass credential with crimson circuit-lattice and prominent SPECIALIST inscription",
+      "routine_verification": "limited protected registry pseudonym, endorsement validity and current incident authority; personal history shielded",
+      "privileges": [
+        "documented synthetic hazard-cordon priority within incident scope",
+        "up to 30-minute logged authorized active-scene evidence preservation hold",
+        "priority dispatch/deconfliction requests",
+        "expedited targeted synthetic-service records petitions with case reference",
+        "proportionate high-risk restraint under lawful warrant/contract"
+      ],
+      "limitations": [
+        "not a police commission",
+        "no blanket access to private premises, corporate labs or sealed records",
+        "use logged and independently reviewable",
+        "no automatic social compliance",
+        "no bonus combat actions or equipment",
+        "issuer/sponsor and connection to GHOST unknown"
+      ],
+      "issuance_memory": "pending Decision 26",
+      "legal_reference": "02_WORLD/SPECIALIST_CREDENTIAL.md"
+    }
   },
   "story_axes": {
     "concordance_mandate": 1,

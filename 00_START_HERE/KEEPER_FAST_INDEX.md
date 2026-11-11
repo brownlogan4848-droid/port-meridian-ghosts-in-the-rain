@@ -16,7 +16,7 @@ Port Meridian is **not** Vesper, Detroit, Night City or Los Angeles. Original se
 - Mechanics and dice: `01_RULES/CORE_3D6.md`; combat loop `COMBAT.md`; ambiguous rulings `TACTICAL_EDGE_CASES.md`.
 - Quality/skills: `01_RULES/QUALITY_TIERS_AND_TECHNIQUES.md`.
 - Physical gear: `04_EQUIPMENT/weapons.json`, `attachments.json`, `melee_weapons.json`, `melee_attachments.json`, `cyberware.json`, `field_gear.json`; vehicle models and kits in `VEHICLES_AND_PURSUIT_KITS.md`.
-- Setting overview: `02_WORLD/CITY_BIBLE.md`; history `HISTORY_AND_POWER.md`; living transport/economy `LIVING_CITY_OPERATIONS.md`.
+- Setting overview: `02_WORLD/CITY_BIBLE.md`; history `HISTORY_AND_POWER.md`; living transport/economy `LIVING_CITY_OPERATIONS.md`; **Logan's red S-RED Specialist badge and legal limits:** `02_WORLD/SPECIALIST_CREDENTIAL.md`.
 - Personhood theme: `02_WORLD/EMERGENT_PERSONHOOD.md`. **No Soul Points, no awakening signal.**
 - Location code: CR Crownline, TI Tidehook, SC Saint Coil, LM Lantern Mile, GR The Graft, HS Halo Stack, AS Ashborough, BW Breakwater. Each has 11 sites; location ID = prefix + two digits.
 - Cases by theme: `07_CASES/CASE_NETWORK.md`. Full truth is in numbered Keeper dossiers; no case is a mandatory quest marker.

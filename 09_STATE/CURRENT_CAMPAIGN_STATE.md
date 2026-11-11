@@ -1,6 +1,6 @@
 # CURRENT CAMPAIGN STATE — character creation, no session begun
 
-**Status:** Stage 1/9 in progress; appearance complete, professional background and motivation selected. Decisions 23–24 confirmed: Logan lives in **Halo Stack**, in a **Detective's Loft** combining a private residence and investigation workspace. Next **Decision 25: professional license/operating status**. The campaign has not started. **No dice rolled, combat initiated, case discovered or contract accepted.**
+**Status:** Stage 1/9 in progress; appearance complete, professional background and motivation selected. Decisions 23–24 confirmed: Logan lives in **Halo Stack**, in a **Detective's Loft** combining a private residence and investigation workspace. Decision 25 confirmed: Logan holds a protected-record **S-RED Specialist Hunter** endorsement and carries a red illuminated **SPECIALIST** credential. Next **Decision 26: first remembered badge issuance/activation**. The campaign has not started. **No dice rolled, combat initiated, case discovered or contract accepted.**
 
 **Player character:** Logan Brown; official recorded age 27; registered human (true origin UNDECIDED). Lean/wiry, 5'11", light complexion, very smooth skin, striking handsome facial structure, bright amber eyes, medium-length swept-back blond hair, clean-shaven. Voice quiet/cold/controlled, smooth and charismatic when relaxed; demeanor relaxed but dangerous, observant and calculating. Black/gray clothing with dark red trim; tailored knee-length combat-cut tactical duster with accessory slots/lining, dark gray fitted turtleneck, black tactical pants and low-profile harness, urban smart boots, wrist console. **All equipment functions and armor effects are unpurchased/unassigned.**
 
@@ -8,7 +8,9 @@
 
 **Reason for hunting Replicants:** To trace GHOST through military and synthetic technology networks and get access to corporate facilities, files, specialists and people he might recognize. Increasingly complex synthetic retrieval cases interest him. He currently interprets some lethal synthetic behavior as glitches/errors; this is his belief, not a setting truth or fixed ideology.
 
-**Source of complete player-facing character details:** `09_STATE/LOGAN_BROWN_CHARACTER.md`, including numbered decisions 1–24. Do not replace any player choice with an invented backstory; do not decide his origin or the identity of GHOST. The player has explicitly requested **updates to all character-state references with each subsequent creation choice**.
+**License/authority:** Uncommon Specialist Hazard Response Endorsement under Directive 14-R; routine credential checks shield personal history, the red badge is instantly recognizable as an exceptional retrieval operative, and targeted hazard-scene priority/evidence preservation requests are possible. Use `02_WORLD/SPECIALIST_CREDENTIAL.md` for strict conditions and limits. No automatic corporate clearance, deference, unlimited record access or extra actions. Issuer history, GHOST ties and full origin remain unresolved.
+
+**Source of complete player-facing character details:** `09_STATE/LOGAN_BROWN_CHARACTER.md`, including numbered decisions 1–25. Do not replace any player choice with an invented backstory; do not decide his origin or the identity of GHOST. The player has explicitly requested **updates to all character-state references with each subsequent creation choice**.
 
 **In-world date/time:** Undecided. **Current PC location:** Not yet established; **home district:** Halo Stack. **Residence:** Detective's Loft, private home and investigation workspace. Specific building, financing, facilities and security remain undecided. **Current case(s):** none. **Last scene/action:** none.
 

@@ -1,6 +1,6 @@
 # Logan Brown — character creation ledger (player-facing)
 
-**Status:** Stage 1/9, identity and professional background in progress. **Next:** Decision 25, Logan's professional licensing and operating status. **Session:** not started; no rolls, XP, purchases or encounters. This document is the authoritative readable record of **player-confirmed** character choices. Do not infer the organization behind GHOST, Logan's true biological origin, or the reason for his release.
+**Status:** Stage 1/9, identity and professional background in progress. **Next:** Decision 26, what Logan remembers about receiving his Specialist credential. **Session:** not started; no rolls, XP, purchases or encounters. This document is the authoritative readable record of **player-confirmed** character choices. Do not infer the organization behind GHOST, Logan's true biological origin, or the reason for his release.
 
 ## Identity and appearance — confirmed
 
@@ -55,6 +55,13 @@ As he encountered more cases, he began noticing that so-called Replicant 'defect
 ### Decision 24 — residence and professional workspace
 **Detective's Loft, Halo Stack.** Logan lives in a loft that also serves as his private investigation workspace. The site is an industrial-style adaptive-use home/work setting within Halo Stack; no specific address, landlord, ownership, financing, office furniture, armory, evidence storage, surveillance system, equipment mods or security capabilities are confirmed. Nothing is free merely because the space could accommodate it. The player will choose and pay for functional features under the game's rules.
 
+### Decision 25 — Specialist Hunter license, red badge
+**Player-confirmed:** Logan Brown is **registered as a Specialist Hunter**, not merely an ordinary independent retriever. His unmistakable black-glass badge has a red illuminated high-tech lattice and the single prominent legend **SPECIALIST**. People who recognize it know they are dealing with a trained high-risk synthetic hunter and understand the seriousness of his profession. His credential verification unusually shields his personal dossier from routine disclosure.
+
+**World-aligned legal interpretation:** This is the rare **S-RED Specialist Hazard Response Endorsement** under Directive 14-R, administered through the city's civic retrieval regime. It permits limited municipal hazard-cordon priority, 30-minute evidence preservation holds at an authorized active scene, targeted expedited records petitions, priority dispatch requests and high-risk restraint within lawful scope. It is logged and reviewable. It cannot automatically unlock sealed labs, private homes, unrelated records or GHOST files, give unrestricted surveillance, force witnesses to obey, erase accountability, or confer any combat statistic bonus. Public recognition can inspire fear, respect or hostility without determining anyone's behavior. Detailed procedure: `02_WORLD/SPECIALIST_CREDENTIAL.md`.
+
+**Unanswered:** How and why Logan was granted S-RED, who approved or underwrote his file, and whether the designation has any connection to GHOST. Do not resolve any of these just because the license exists. Badge device/visual credential is part of legal identification, not a purchased combat or hacking upgrade.
+
 ## Creation decisions ledger
 
 | # | Decision | Confirmed choice |
@@ -77,10 +84,11 @@ As he encountered more cases, he began noticing that so-called Replicant 'defect
 | 22 | Retrieval career motive | Search for GHOST; access to military/synthetic technology and records; growing interest in complex cases; regards violent 'defects' as glitches/errors for now |
 | 23 | Home district | **Halo Stack**, the vertically stratified technology/research district |
 | 24 | Residence | **Detective's Loft** in Halo Stack; one private residence and investigation workspace; building, tenure, cost, office facilities, equipment and security unselected |
+| 25 | Professional license | **Registered Specialist Hunter (S-RED)**; rare high-risk 14-R endorsement, red illuminated SPECIALIST badge, protected routine identity data and limited priority hazard-scene authority; not unrestricted access or extra combat actions |
 
 ## Pending, not assumed
-- **Next:** Decision 25, Logan's legal license/operating status as an independent Replicant hunter. Loft building, funding, detailed facilities and security still unselected.
-- Later identity/history: retrieval license specifics, a meaningful real relationship, a person negatively affected by his work, specialty contact and complication, and other relevant story choices.
+- **Next:** Decision 26, what Logan remembers about first receiving his Specialist badge and S-RED designation. Loft building, funding, detailed facilities and security still unselected.
+- Later identity/history: license origin/activation detail (Decision 26), a meaningful real relationship, a person negatively affected by his work, specialty contact and complication, and other relevant story choices.
 - Attributes: seven attributes start at 1, distribute +6, max 3 at creation; **nothing allocated**.
 - Skills: 22 ranks; **nothing allocated**. Investigation 2+, one firearm 1+, one Forensics/Streetwise/Bureaucracy 1+ by finalization.
 - Two Standard noncombat abilities; two equipped close-combat techniques; two equipped ranged techniques, all **unselected**.
