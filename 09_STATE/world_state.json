@@ -168,7 +168,7 @@
         "status": "owned, available"
       }
     ],
-    "character_creation_step": "9: D62 S-RED expiry/renewal PROTECTED_UNKNOWN but license active; GHOST training organization/entity confirmed true and abandoned Logan on streets with memory gap and false memories unknown to him; future recall attempt pending, no call yet. D63 firearm carry legality next, no session begun.",
+    "character_creation_step": "9: D63 Option B confirmed. Independent civilian and professional lawful carry authorization for NOCTURNE-15, subject to normal city and restricted-site limitations. No serial or weapon-registration record assumed. D64 is firearm serial and registration/traceability; no session begun.",
     "recorded_age": 27,
     "physique": "lean and wiry",
     "height": "5'11\"",
@@ -232,7 +232,7 @@
       "current_belief": "He presently interprets dangerous synthetic incidents as glitches/errors; not an objective diagnosis or fixed moral conclusion"
     },
     "home_district": "Halo Stack",
-    "character_creation_last_confirmed_decision": 62,
+    "character_creation_last_confirmed_decision": 63,
     "residence_type": "Detective's Loft",
     "residence_description": "Private home and investigation workspace in Halo Stack; exact building, financing, facilities and security not yet determined",
     "residence_building_id": null,
@@ -1038,7 +1038,7 @@
       "escaped Replicant knowledge"
     ],
     "case_board_status": "PENDING_STAGE_9_SIGNING",
-    "case_board_next_step": "Decision 63: confirm NOCTURNE-15 carry legality under active S-RED; no blanket restricted-site rights or free holster",
+    "case_board_next_step": "Decision 64: choose NOCTURNE-15 serial, registration and traceability status; avoid inventing serial numbers or hidden sponsors",
     "g_host_return_hook": {
       "status": "LOCKED_FUTURE_ATTEMPT_NOT_TRIGGERED",
       "actor": "unidentified entity or organization that actually ran Logan's GHOST training",
@@ -1053,7 +1053,29 @@
       "auto_control_of_implants_or_memories": false,
       "player_controls_response": true
     },
-    "case_board_license_expiration_status": "PROTECTED_UNKNOWN_CURRENTLY_ACTIVE"
+    "case_board_license_expiration_status": "PROTECTED_UNKNOWN_CURRENTLY_ACTIVE",
+    "firearm_carry_authorization": {
+      "decision": 63,
+      "selection": "B",
+      "status": "VALID",
+      "type": "independent personal civilian and professional firearm carry authorization",
+      "weapon_id": "LOGAN-NOCTURNE-15-UNIQUE",
+      "weapon_name": "NOCTURNE-15",
+      "carry_on_duty": true,
+      "carry_off_duty": true,
+      "subject_to_normal_city_law": true,
+      "restrictions": "Normal restricted places, posted private-property controls, location-specific weapons prohibitions, lawful use-of-force limits and oversight remain in force. No automatic authority to enter or draw/use a weapon.",
+      "s_red_separate_authority": true,
+      "permit_number": null,
+      "permit_expiration": null,
+      "permit_issuer": null,
+      "weapon_registration_status": "UNDECIDED_D64",
+      "weapon_serial_number": null,
+      "free_holster_or_gear": false,
+      "additional_credits_charged": 0,
+      "additional_actions_or_bonuses": false,
+      "source": "Player-confirmed Decision 63 Option B"
+    }
   },
   "story_axes": {
     "concordance_mandate": 1,
