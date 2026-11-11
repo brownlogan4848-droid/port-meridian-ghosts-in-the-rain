@@ -1,6 +1,6 @@
 # Logan Brown — character creation ledger (player-facing)
 
-**Status:** Stage 1/9, identity and professional background in progress. **Next:** Decision 28, someone who has been adversely affected by Logan's retrieval work. **Session:** not started; no rolls, XP, purchases or encounters. This document is the authoritative readable record of **player-confirmed** character choices. Do not infer the organization behind GHOST, Logan's true biological origin, or the reason for his release.
+**Status:** Stage 1/9, identity and professional background in progress. **Next:** Decision 29, a personal complication that follows Logan outside his cases. **Session:** not started; no rolls, XP, purchases or encounters. This document is the authoritative readable record of **player-confirmed** character choices. Do not infer the organization behind GHOST, Logan's true biological origin, or the reason for his release.
 
 ## Identity and appearance — confirmed
 
@@ -74,6 +74,13 @@ As he encountered more cases, he began noticing that so-called Replicant 'defect
 
 **Unselected details:** Johns's age, legal name, precise storefront location, shop name, inventory today, business affiliations, how they first met, and any debts or promised favors. The relationship does **not** establish any connection between Johns and GHOST.
 
+### Decision 28 — escaped synthetic from a previous retrieval
+**Player-confirmed:** During a past retrieval, Logan Brown fought a **dangerous Replicant**. The Replicant **escaped**, remembers Logan and their confrontation, and remembers the tactics Logan used during that fight. Neither party's fate has been resolved in play. The fact of escape does **not** establish guilt, morality, a bounty's validity or the reason for the original incident.
+
+**Unresolved:** The Replicant's name, appearance, model, pronouns, motives, current condition and location; the exact sequence and location of the confrontation; whether either combatant was wounded; whether the Replicant seeks revenge, avoidance, a second confrontation or contact for another reason; and the legal truth of the original retrieval. Do not invent a past injury, collateral death, tactical failure or mutual vendetta. Its memory may affect how it reacts **if they meet again**, but grants it no automatic mechanical advantage or omniscience. This encounter creates a **recurring character hook**, not an already-active case or present threat clock.
+
+**Keeper pointer:** `05_CHARACTERS/RECURRING_CAST.md` lists the unresolved synthetic with a continuity placeholder. Its actions and beliefs emerge through play; synthetic personhood is not negated by danger or violence.
+
 ## Creation decisions ledger
 
 | # | Decision | Confirmed choice |
@@ -99,10 +106,11 @@ As he encountered more cases, he began noticing that so-called Replicant 'defect
 | 25 | Professional license | **Registered Specialist Hunter (S-RED)**; rare high-risk 14-R endorsement, red illuminated SPECIALIST badge, protected routine identity data and limited priority hazard-scene authority; not unrestricted access or extra combat actions |
 | 26 | First memory of badge | Found a fully functional and registered Specialist badge among his belongings after GHOST memory fragmentation; cannot remember applying or receiving it |
 | 27 | Trusted relationship | **Johns**, male black-market weapons dealer and genuine friend; regularly calls to check on Logan and report new weapons, ammunition, modifications and ballistic suits |
+| 28 | Past adversarial encounter | An unidentified dangerous Replicant fought Logan during a retrieval and escaped; it remembers the encounter and his combat tactics; motives, identity and injuries undecided |
 
 ## Pending, not assumed
-- **Next:** Decision 28, a person who has been adversely affected by Logan's work, or the player's explicit choice that he knows of none. Loft building, financing, detailed facilities and security still unselected.
-- Later identity/history: a person negatively affected by his work (Decision 28), any additional specialty contact or complication, and other relevant story choices. Johns is a confirmed friend/arms dealer; the badge's issuance remains unresolved.
+- **Next:** Decision 29, a personal complication or weakness that can create consequences outside individual retrieval cases. Loft building, financing, detailed facilities and security still unselected.
+- Later identity/history: personal complication (Decision 29), any additional specialty contact and remaining choices. Johns remains a friend and arms dealer. A prior dangerous synthetic escape is established but no harm, revenge motive or current case is presumed. Badge issuance remains unresolved.
 - Attributes: seven attributes start at 1, distribute +6, max 3 at creation; **nothing allocated**.
 - Skills: 22 ranks; **nothing allocated**. Investigation 2+, one firearm 1+, one Forensics/Streetwise/Bureaucracy 1+ by finalization.
 - Two Standard noncombat abilities; two equipped close-combat techniques; two equipped ranged techniques, all **unselected**.

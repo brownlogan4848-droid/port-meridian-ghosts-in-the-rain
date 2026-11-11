@@ -16,7 +16,7 @@
     "stress": 0,
     "strain": 0,
     "inventory": [],
-    "character_creation_step": "1: decisions confirmed through Decision 27 (Johns, arms-dealer friend); next Decision 28 person affected by Logan's work",
+    "character_creation_step": "1: decisions confirmed through Decision 28 (unidentified Replicant escaped past retrieval); next Decision 29 personal complication",
     "recorded_age": 27,
     "physique": "lean and wiry",
     "height": "5'11\"",
@@ -66,7 +66,7 @@
       "current_belief": "He presently interprets dangerous synthetic incidents as glitches/errors; not an objective diagnosis or fixed moral conclusion"
     },
     "home_district": "Halo Stack",
-    "character_creation_last_confirmed_decision": 27,
+    "character_creation_last_confirmed_decision": 28,
     "residence_type": "Detective's Loft",
     "residence_description": "Private home and investigation workspace in Halo Stack; exact building, financing, facilities and security not yet determined",
     "residence_building_id": null,
@@ -114,6 +114,26 @@
         "history_and_organizational_ties": "not established",
         "allegiance": "individual with own motives; no automatic favors, discounts or combat support",
         "knowledge_of_GHOST": "not established",
+        "reference": "05_CHARACTERS/RECURRING_CAST.md"
+      }
+    ],
+    "past_retrieval_encounters": [
+      {
+        "id": "UNIDENTIFIED-ESCAPED-REPLICANT-D28",
+        "classification": "past retrieval; Replicant; dangerous in prior combat",
+        "outcome": "Logan fought the Replicant and it escaped",
+        "opponent_memory": "Remembers Logan, their confrontation and the tactics he used",
+        "identity": null,
+        "pronouns": null,
+        "model": null,
+        "current_location": null,
+        "current_intentions": "unknown",
+        "injuries": "unknown",
+        "guilt_or_justification": "undetermined; danger does not establish guilt",
+        "legal_contract_details": "unconfirmed",
+        "active_case": false,
+        "combat_bonus_granted": false,
+        "ongoing_hook": true,
         "reference": "05_CHARACTERS/RECURRING_CAST.md"
       }
     ]
@@ -568,6 +588,22 @@
       "outstanding_favors": [],
       "known_hostilities": [],
       "notes": "Weapon dealer, black-market seller. No initial specific inventory, discounts, debts, or criminal affiliations preselected."
+    },
+    {
+      "id": "UNIDENTIFIED-ESCAPED-REPLICANT-D28",
+      "name": "Unidentified escaped Replicant",
+      "character": "Logan Brown",
+      "relation": "prior combat adversary; no ongoing intent or attitude established",
+      "baseline": "Past retrieval confrontation, Replicant escaped, remembers Logan's tactics",
+      "trust": "unknown",
+      "status": "unlocated; unresolved",
+      "last_contact": null,
+      "current_location": null,
+      "outstanding_favors": [],
+      "known_hostilities": [
+        "historical combat confrontation only; current hostility unconfirmed"
+      ],
+      "notes": "No assumption of revenge, guilt, injuries, death or case activation. Synthetic has an independent inner life and agency."
     }
   ],
   "session_events": [],

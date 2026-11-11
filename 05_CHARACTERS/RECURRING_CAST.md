@@ -51,6 +51,13 @@ Long-serving grief companion whose original owner asked it to reenact another pe
 
 **Keeper rules:** Use actual catalog tiers (**Lower Quality, Standard, Rare, Exquisite**), prices, mod compatibility, ammo costs, armor ratings, supply and evidence consequences; **no free gear, default discounts, automatic rare-stock availability, extra actions or automatic combat assistance**. A stock alert is a playable lead or opportunity, not a forced shopping encounter. Keep a record of changes in their trust, shipments, threats and recent calls in `09_STATE/world_state.json`.
 
+## Unidentified escaped Replicant — Logan Brown's past retrieval opponent
+**Player-established facts:** Logan fought this dangerous Replicant during an earlier retrieval, but it **escaped**. It remembers Logan, the confrontation, and the tactics he used. Those facts may inform its future strategic decisions if they cross paths, but do not grant an automatic combat bonus, perfect intelligence or prewritten victory.
+
+**Keep unresolved:** No identity, model, sex/pronouns, injuries, prior crimes, exact scene, current whereabouts, personal belief or motive for any future contact is known. The Replicant need not be seeking revenge. The legality of the original contract and whether it had acted in self-defense remain open. Its emerging subjective life, attachments and responsibilities should be developed like any other person's, not as a caricature of a malfunctioning assassin.
+
+**Keeper guardrails:** Give this character goals and resources when credible evidence brings it into play. Do not place it on an existing case clock, declare a new hunt underway, determine a link to GHOST or adjudicate Logan's earlier actions without player-established detail. A rematch, negotiation, escape or alliance are possible consequences of actual play, never promised outcomes. Track any observations and developments in `09_STATE/world_state.json` under `UNIDENTIFIED-ESCAPED-REPLICANT-D28`.
+
 ## Additional persistent people
 - **Mae Jun** (human, 68): flood survivor; wants records and enforceable structural repair, not just an apology (07,21,47).
 - **Ivor Lenz** (human, 75): gate engineer, culpable and prepared to testify if kept alive (21,47).
