@@ -6,7 +6,7 @@
     "origin": "UNDECIDED",
     "origin_card_sealed": false,
     "character_creation_complete": false,
-    "credits_before_purchases": 735,
+    "credits_before_purchases": 525,
     "combat_actions_per_turn": 2,
     "combat_reactions_per_round": 1,
     "close_techniques_equipped": [
@@ -136,9 +136,24 @@
         "source": "04_EQUIPMENT/field_gear.json",
         "acquired_decision": 54,
         "status": "carried, unused"
+      },
+      {
+        "id": "G13",
+        "name": "Wired Tap Clip",
+        "category": "Intrusion",
+        "tier": "LQ",
+        "quality": "Lower Quality",
+        "cost_credits": 210,
+        "quantity": 1,
+        "consumable": false,
+        "effect": "physical network contact with exposed port",
+        "mechanics": "Provides a wired physical connection to an accessible exposed local network port when the port and connector are compatible; does not itself hack, bypass locks, grant credentials, scrape restricted data, grant an Intrusion skill modifier, make remote connections or override physical or legal restrictions. Normal Electronics or Intrusion checks and actions still apply.",
+        "source": "04_EQUIPMENT/field_gear.json",
+        "acquired_decision": 55,
+        "status": "owned, available, unused"
       }
     ],
-    "character_creation_step": "6: D54 one Pocket Clot Pack G05 LQ acquired for 125 credits, one stabilization consumable unused, 735 credits remain; D55 next single gear selection pending",
+    "character_creation_step": "6: D55 one G13 Wired Tap Clip (LQ) bought for 210 credits; allows physical connection to an exposed network port, no automatic hack. 525 credits remain; next D56 single gear purchase or finish shopping.",
     "recorded_age": 27,
     "physique": "lean and wiry",
     "height": "5'11\"",
@@ -188,7 +203,7 @@
       "current_belief": "He presently interprets dangerous synthetic incidents as glitches/errors; not an objective diagnosis or fixed moral conclusion"
     },
     "home_district": "Halo Stack",
-    "character_creation_last_confirmed_decision": 54,
+    "character_creation_last_confirmed_decision": 55,
     "residence_type": "Detective's Loft",
     "residence_description": "Private home and investigation workspace in Halo Stack; exact building, financing, facilities and security not yet determined",
     "residence_building_id": null,
@@ -677,8 +692,8 @@
     "equipment_approach": "CUSTOM_GHOST_HUNTER",
     "equipment_approach_confirmed": true,
     "equipment_starting_budget": 4500,
-    "equipment_credits_spent": 3765,
-    "equipment_credits_remaining": 735,
+    "equipment_credits_spent": 3975,
+    "equipment_credits_remaining": 525,
     "equipment_purchase_history": [
       {
         "decision": 51,
@@ -750,6 +765,23 @@
         "credits_after": 735,
         "one_use_consumable": true,
         "consumable_uses_remaining": 1,
+        "additional_items_bought": false,
+        "explicit_user_approval": true,
+        "source": "04_EQUIPMENT/field_gear.json"
+      },
+      {
+        "decision": 55,
+        "type": "official field gear purchase",
+        "item_id": "G13",
+        "item_name": "Wired Tap Clip",
+        "tier": "LQ",
+        "category": "Intrusion",
+        "quantity": 1,
+        "unit_price_credits": 210,
+        "total_price_credits": 210,
+        "credits_before": 735,
+        "credits_after": 525,
+        "consumable": false,
         "additional_items_bought": false,
         "explicit_user_approval": true,
         "source": "04_EQUIPMENT/field_gear.json"
@@ -865,7 +897,7 @@
       "last_confirmed_ammo_decision": 52
     },
     "primary_firearm_purchased": true,
-    "equipment_selection_step": "Decision 55: choose one next affordable field/investigative/security item or finish shopping with 735 credits, no automatic purchase",
+    "equipment_selection_step": "Decision 56: choose one next affordable field/evidence/security item or finish equipment shopping with 525 credits; no automatic purchase",
     "unique_signature_pistol_design_confirmed": true,
     "worn_armor": {
       "inventory_item_id": "ARMOR-ST-CUSTOM-LINING-D53",
