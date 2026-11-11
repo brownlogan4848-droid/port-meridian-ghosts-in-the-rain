@@ -7,14 +7,14 @@ Port Meridian is **not** Vesper, Detroit, Night City or Los Angeles. Original se
 2. `01_RULES/COMBAT.md` + `01_RULES/TACTICAL_EDGE_CASES.md` (**2 actions and 1 reaction**); `01_RULES/CORE_3D6.md` for checks and resources.
 3. `02_WORLD/locations.json` **one relevant site object** + `02_WORLD/districts/<district>.md` for street detail. `02_WORLD/LIVING_CITY_OPERATIONS.md` for culture/government; `02_WORLD/EMERGENT_PERSONHOOD.md` when playing synthetic subjectivity.
 4. `07_CASES/case_index.json` **only the relevant ID**, then `07_CASES/keeper/CASE_XX_*.md` only when the case is actually active. Use `07_CASES/CASE_BOARD_PLAYER.md` for public hooks. Case dossier now contains a **v2 deep play layer** including a battle clock.
-5. `05_CHARACTERS/ADVERSARIES.md`, `01_RULES/QUALITY_TIERS_AND_TECHNIQUES.md` when combat is imminent; `08_KEEPER/SCENE_PACK_01_HARBOR_NINE.md` for Case 01 first armed clash.
+5. `05_CHARACTERS/ADVERSARIES.md`, `01_RULES/QUALITY_TIERS_AND_TECHNIQUES.md`, and `01_RULES/GUN_FU_AND_CLOSE_QUARTERS_TECHNIQUES.md` when gun-fu, throws or combat technique selection is relevant; `08_KEEPER/SCENE_PACK_01_HARBOR_NINE.md` for Case 01 first armed clash.
 6. `06_FACTIONS/FACTION_BIBLE.md`, `08_KEEPER/CONSEQUENCE_ENGINE.md`, then `08_KEEPER/CAMPAIGN_SECRETS.md` only if macro-plot evidence is legitimately approached.
 
 **Do not reread all 50 case dossiers before every scene**; use the index and the active dossier. Do not print Keeper secrets in a player chat. A downloadable repository contains them, but the live narration must preserve discoveries.
 
 ## Instant lookup
 - Mechanics and dice: `01_RULES/CORE_3D6.md`; combat loop `COMBAT.md`; ambiguous rulings `TACTICAL_EDGE_CASES.md`.
-- Quality/skills: `01_RULES/QUALITY_TIERS_AND_TECHNIQUES.md`.
+- Quality/skills: `01_RULES/QUALITY_TIERS_AND_TECHNIQUES.md`; **20 new grounded gun-fu/throw/ranged maneuvers:** `01_RULES/GUN_FU_AND_CLOSE_QUARTERS_TECHNIQUES.md` (one technique per Attack; GHOST auto-rider mutually exclusive).
 - Physical gear: `04_EQUIPMENT/weapons.json`, `attachments.json`, `melee_weapons.json`, `melee_attachments.json`, `cyberware.json`, `field_gear.json`; vehicle models and kits in `VEHICLES_AND_PURSUIT_KITS.md`.
 - Setting overview: `02_WORLD/CITY_BIBLE.md`; history `HISTORY_AND_POWER.md`; living transport/economy `LIVING_CITY_OPERATIONS.md`; **Logan's red S-RED Specialist badge and legal limits:** `02_WORLD/SPECIALIST_CREDENTIAL.md`.
 - Personhood theme: `02_WORLD/EMERGENT_PERSONHOOD.md`. **No Soul Points, no awakening signal.**

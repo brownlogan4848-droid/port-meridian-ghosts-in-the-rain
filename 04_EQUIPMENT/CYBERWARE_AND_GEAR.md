@@ -4,6 +4,8 @@ Implants are ultrafine medical engineering, not brass gears, glowing steam cylin
 
 Cyberware changes available techniques or one check, never adds actions. Corporate servicing can be legally dangerous; independent mechanics preserve autonomy at a cost.
 
+**Gun-fu technique expansion:** `01_RULES/GUN_FU_AND_CLOSE_QUARTERS_TECHNIQUES.md` now contains additional Standard techniques for throws, retention and tactical shooting. These **are learned techniques, not additional implants, free GHOST modes or upgrades**, and do not occupy implant slots. Where an attack would trigger both a new technique rider and the already-confirmed automatic matching-dice Twin-Strike, the supplement's mutual-exclusion procedure implements the existing **one special attack-linked effect** rule. Implant quality, +1 Strain per executed Twin-Strike, 2/4 occupied slots and unverified legal ownership remain unchanged.
+
 ## Pending custom character implant: Ghost Adaptive Combat System (Logan Brown)
 **Established in character creation Decision 29:** Logan has one seamlessly integrated bilateral implant system beneath both palms with filaments extending along his fingers. Its name is **GHOST Palmar Implant**; this does not confirm its manufacturer, original sponsor, purpose or a specific faction. The device is installed, visually unobtrusive and not a detachable glove or equipment attachment.
 

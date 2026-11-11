@@ -16,7 +16,7 @@
     "stress": 0,
     "strain": 0,
     "inventory": [],
-    "character_creation_step": "5: D44 Street Index (ST) confirmed, Analog Archivist (ST) preserved; 2/2 noncombat abilities complete; next D45 first Standard close-combat technique",
+    "character_creation_step": "5: D44 Standard noncombat abilities complete; expanded 36-technique gun-fu catalog now available, no slots occupied; next D45 first Close technique",
     "recorded_age": 27,
     "physique": "lean and wiry",
     "height": "5'11\"",
@@ -410,7 +410,25 @@
     ],
     "noncombat_abilities_total": 2,
     "noncombat_abilities_remaining": 0,
-    "noncombat_abilities_finalized": true
+    "noncombat_abilities_finalized": true,
+    "combat_technique_catalog": {
+      "standard_official": "01_RULES/QUALITY_TIERS_AND_TECHNIQUES.md",
+      "added": "01_RULES/GUN_FU_AND_CLOSE_QUARTERS_TECHNIQUES.md",
+      "original_close": 8,
+      "original_ranged": 8,
+      "new_close": 10,
+      "new_ranged": 10,
+      "total_close": 18,
+      "total_ranged": 18,
+      "presently_eligible_close": 17,
+      "presently_eligible_ranged": 15,
+      "created_at_user_request": true,
+      "expansion_is_not_a_character_selection": true,
+      "equipped_close": 0,
+      "equipped_ranged": 0,
+      "next_decision": 45,
+      "compatibility": "GHOST Twin-Strike automatic matched-pair priority over incompatible attack technique riders; 2 actions+1 reaction unchanged"
+    }
   },
   "story_axes": {
     "concordance_mandate": 1,
