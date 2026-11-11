@@ -171,7 +171,7 @@
         "status": "owned, available"
       }
     ],
-    "character_creation_step": "Stage 9: D66 Option B saved. Logan legally and personally owns the established Slateglass Annex Detective's Loft as a pre-campaign asset. Financial obligations and financing remain undecided. Next D67 property encumbrance/financing status. No session begun.",
+    "character_creation_step": "Stage 9: D67 Option C confirmed. Logan legally owns Slateglass Annex loft; property finance and mortgage/encumbrance records protected, actual liabilities unestablished. No debt or payments assumed. D68 other known personal and non-property obligations next; no play started.",
     "recorded_age": 27,
     "physique": "lean and wiry",
     "height": "5'11\"",
@@ -235,7 +235,7 @@
       "current_belief": "He presently interprets dangerous synthetic incidents as glitches/errors; not an objective diagnosis or fixed moral conclusion"
     },
     "home_district": "Halo Stack",
-    "character_creation_last_confirmed_decision": 66,
+    "character_creation_last_confirmed_decision": 67,
     "residence_type": "Detective's Loft",
     "residence_description": "Private Detective's Loft and investigation workspace in the independent Slateglass Annex residential stack in Upper Halo Stack near Trellis Tower. Sleek corporate architecture, panoramic high-rise city views and enclosed pedestrian connections nearby are descriptive only; no functional upgrades or legal access privileges.",
     "residence_building_id": "SLATEGLASS-ANNEX-UPPER-HALO-STACK",
@@ -1044,7 +1044,7 @@
       "escaped Replicant knowledge"
     ],
     "case_board_status": "PENDING_STAGE_9_SIGNING",
-    "case_board_next_step": "Decision 67: determine whether the personally owned Slateglass Annex Detective's Loft is paid off, financed with a known obligation, or subject to protected/unknown encumbrance status; do not assume amounts, debt, creditor or backstory without choice.",
+    "case_board_next_step": "Decision 68: distinguish known personal and non-property debts/favors from the protected/unknown Slateglass Annex property financing; select which, if any, were previously established, without inventing obligations.",
     "g_host_return_hook": {
       "status": "LOCKED_FUTURE_ATTEMPT_NOT_TRIGGERED",
       "actor": "unidentified entity or organization that actually ran Logan's GHOST training",
@@ -1129,9 +1129,10 @@
       "mechanical_bonus": false,
       "credits_spent": 0,
       "ownership_decision": 66,
-      "financing_status": "UNDECIDED_D67",
-      "encumbrances_status": "UNDECIDED_D67",
-      "owner_of_record": "Logan Brown under established civilian legal identity"
+      "financing_status": "PROTECTED_UNKNOWN",
+      "encumbrances_status": "PROTECTED_UNKNOWN",
+      "owner_of_record": "Logan Brown under established civilian legal identity",
+      "financing_decision": 67
     },
     "residence_ownership": {
       "decision": 66,
@@ -1143,7 +1144,7 @@
       "district": "Halo Stack",
       "established_pre_campaign_asset": true,
       "registered_under_existing_civilian_identity": true,
-      "financing_status": "UNDECIDED_D67",
+      "financing_status": "PROTECTED_UNKNOWN",
       "outstanding_mortgage": null,
       "outstanding_lien": null,
       "known_property_debt": null,
@@ -1153,7 +1154,19 @@
       "starting_equipment_credit_cost": 0,
       "additional_property_privileges": [],
       "security_upgrades_assumed": false,
-      "source": "Player-confirmed Decision 66 Option B"
+      "source": "Player-confirmed Decision 66 Option B",
+      "encumbrances_status": "PROTECTED_UNKNOWN",
+      "financing_information_access": "Property financing and encumbrance records unusually restricted; details not available to Logan or routine inquiries; no presence or absence of mortgage/lien/debt decided.",
+      "financing_confirmed_decision": 67,
+      "financing_choice": "C",
+      "mortgage_status_truth": "UNDETERMINED",
+      "lien_status_truth": "UNDETERMINED",
+      "payment_schedule": null,
+      "lender": null,
+      "financial_record_is_protected": true,
+      "no_debt_assumed": true,
+      "no_paid_off_status_assumed": true,
+      "no_automatic_payment_or_liability": true
     }
   },
   "story_axes": {
