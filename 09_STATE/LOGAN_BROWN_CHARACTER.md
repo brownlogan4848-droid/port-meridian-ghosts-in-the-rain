@@ -1,6 +1,6 @@
 # Logan Brown — character creation ledger (player-facing)
 
-**Status:** Stage 1/9, identity and professional background in progress. **Next:** Decision 31, the current operating quality tier of Logan's Ghost Adaptive Combat System. **Session:** not started; no rolls, XP, purchases or encounters. This document is the authoritative readable record of **player-confirmed** character choices. Do not infer the organization behind GHOST, Logan's true biological origin, or the reason for his release.
+**Status:** Stage 1/9, identity and professional background in progress. **Next:** Decision 32, choose the implant's first bounded usable tactical benefit. **Session:** not started; no rolls, XP, purchases or encounters. This document is the authoritative readable record of **player-confirmed** character choices. Do not infer the organization behind GHOST, Logan's true biological origin, or the reason for his release.
 
 ## Identity and appearance — confirmed
 
@@ -86,7 +86,7 @@ As he encountered more cases, he began noticing that so-called Replicant 'defect
 
 **Personal complication:** He has permanent, unusual cyberware in the very hands he uses for firearms, close combat, evidence handling and day-to-day contact. Its long-term servicing requirements, proprietary interfaces, repair access, legal classification, and whether inspection could reveal clues about his lost history are questions for later choices or discoveries. **Do not assume** it contains tracking, remote control, a lethal failsafe, a hidden recording system, or any particular weakness or benefit without player choice and evidence.
 
-**What remains unknown:** The true grantor, manufacturer, installation date and procedure; its connection (if any) to the unknown GHOST program rather than simply bearing that name; its firmware and exact capabilities; its quality tier and fitted slot count. Logan knows the implants are present, but the story must not invent his missing memories or determine whether he is human or synthetic.
+**What remains unknown:** The true grantor, manufacturer, installation date and procedure; its connection (if any) to the unknown GHOST program rather than simply bearing that name; its firmware and exact capabilities; its precise functional limitations and final upkeep parameters. **The selected Exquisite tier and two-slot allocation are recorded in Decision 31.** Logan knows the implants are present, but the story must not invent his missing memories or determine whether he is human or synthetic.
 
 **Rules guardrail:** Installed physical cyberware is confirmed, but **no gameplay effect is active or selected yet**. Decision 30 chooses its primary function; final implant slot usage (minimum one of the four safe slots), tier, resources/Strain, functional limitations, and starting-equipment budget treatment must be reconciled under `04_EQUIPMENT/CYBERWARE_AND_GEAR.md` before gameplay. The historical grant does not reduce the 4,500 starting credits on its own, but it does not award unbudgeted combat bonuses, extra actions or hidden powers. Do not add a charge or side effect merely because its name is GHOST.
 
@@ -100,7 +100,14 @@ As he encountered more cases, he began noticing that so-called Replicant 'defect
 - **Normal action economy:** Still **two actions and one reaction per round**, and the normal **-2 on the second Attack in a turn**. Implant use never grants a free Attack, free move, free reaction, free reload, simultaneous melee-and-ranged Attack, or automatic cancellation of a combat penalty.
 - **Costs, limits and counterplay:** Must obey the existing four-slot implant ceiling, skill and technique prerequisites, the situational modifier cap, ammunition/handling rules, and any Strain, frequency, servicing or action conditions subsequently assigned. Damaged hands, restraint, incompatible weapons or interference can matter when justified. Do **not** invent a tracking chip, forced malfunction, kill switch or unknown controller as a default complication.
 
-**Still pending:** Decision 31 establishes the implant's **quality tier / current operating grade**. Only after that, specify its *one usable bounded benefit*, precise activation/cost, slots, maintenance tradeoff, and reconciliation with starting resources. Until these are settled, the implant is **physically present but grants no active numeric or technique effect**. Its source, installer, connection to GHOST, and Logan's true origin remain unresolved.
+**Still pending:** Decision 31 establishes the implant's **Exquisite quality tier / current operating grade** and reserves two implant slots. Next choose its *one usable bounded benefit*, then precise activation/cost, maintenance tradeoff, and reconciliation with starting resources. Until these are settled, the implant is **physically present but grants no active numeric or technique effect**. Its source, installer, connection to GHOST, and Logan's true origin remain unresolved.
+
+### Decision 31 — Exquisite GHOST operating quality
+**Player-confirmed:** Logan's installed **Ghost Adaptive Combat System** operates at **Exquisite (EX) quality**, the highest of the four official tiers. This is an advanced, fully integrated existing palmar implant, not an Exquisite upgrade purchased during creation.
+
+**Slot allocation:** The single bilateral system occupies **2 of Logan's 4 safe implant slots**. **2 slots remain** potentially available for later selections, subject to the normal implant-family and compatibility rules.
+
+**Not yet selected:** A specific numeric bonus, signature usable technique/effect, activation timing, frequency, Strain charge, maintenance risks, credit valuation or budget offsets. Exquisite is a **quality classification**, not itself a combat buff. Until the upcoming decisions settle these, no gameplay effect is active. The original starting **4,500 credits** are still unspent; final equipment balance is pending. No extra actions/reactions, second-Attack penalty exception, universal hit/damage increase, forced drawback or hidden origin revelation is created by this selection.
 
 ## Creation decisions ledger
 
@@ -129,15 +136,16 @@ As he encountered more cases, he began noticing that so-called Replicant 'defect
 | 27 | Trusted relationship | **Johns**, male black-market weapons dealer and genuine friend; regularly calls to check on Logan and report new weapons, ammunition, modifications and ballistic suits |
 | 28 | Past adversarial encounter | An unidentified dangerous Replicant fought Logan during a retrieval and escaped; it remembers the encounter and his combat tactics; motives, identity and injuries undecided |
 | 29 | Personal complication / cyberware | **GHOST palmar implant**, granted in the past: seamlessly embedded under both palms and extending along fingers; actual function, drawback, tier and installed-system slots pending |
-| 30 | Primary implant function | **Ghost Adaptive Combat System**: integrated gun-fu weapon-handling and touch-range close-combat feedback, mutually exclusive benefits per use; quality tier and usable numerical benefit pending |
+| 30 | Primary implant function | **Ghost Adaptive Combat System**: integrated gun-fu weapon-handling and touch-range close-combat feedback, mutually exclusive benefits per use; usable numerical benefit pending |
+| 31 | Implant operating tier | **Exquisite (EX)**; one bilateral implant occupies **2 of 4** safe implant slots, leaving **2**; precise effects, costs and maintenance pending |
 
 ## Pending, not assumed
-- **Next:** Decision 31, choose the Ghost Adaptive Combat System's current quality/operating tier (LQ, Standard, Rare, or Exquisite); determine bounded mechanical effect, slots, activation, and upkeep before gameplay. Loft building, financing, detailed facilities and security remain unselected.
-- Later identity/history: cyberware tier and effect details (starting Decision 31), any additional specialty contact and remaining choices. Johns remains a friend and arms dealer; the escaped Replicant is unresolved; badge issuance and implant origin remain unknown.
+- **Next:** Decision 32, select the GHOST system's first bounded signature tactical benefit within Exquisite rules. The system already occupies 2/4 implant slots; activation, usage limits, Strain, maintenance, credit balance and other equipment remain pending.
+- Later identity/history: cyberware benefit, activation, service and resource balance details (starting Decision 32), any additional specialty contact and remaining choices. Johns remains a friend and arms dealer; the escaped Replicant is unresolved; badge issuance and implant origin remain unknown.
 - Attributes: seven attributes start at 1, distribute +6, max 3 at creation; **nothing allocated**.
 - Skills: 22 ranks; **nothing allocated**. Investigation 2+, one firearm 1+, one Forensics/Streetwise/Bureaucracy 1+ by finalization.
 - Two Standard noncombat abilities; two equipped close-combat techniques; two equipped ranged techniques, all **unselected**.
-- Equipment, armor, **finalized cyberware bonuses**, and actual upgrades to wrist console, tactical coat or smart boots **unselected**; the GHOST palmar system's dual combat-feedback purpose is chosen, but its mechanical tier/effect remain pending. Starting credits **4,500**, unspent.
+- Equipment, armor, **finalized cyberware bonuses**, and actual upgrades to wrist console, tactical coat or smart boots **unselected**; the GHOST palmar system's dual combat-feedback purpose and Exquisite grade are chosen, but its usable mechanical effect remains pending. Starting credits **4,500**, unspent.
 - Origin choice still **UNDECIDED**. No sealed origin decision has been made.
 - No official character-completion approval and no opening scene.
 

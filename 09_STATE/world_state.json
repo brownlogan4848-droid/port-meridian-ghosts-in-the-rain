@@ -16,7 +16,7 @@
     "stress": 0,
     "strain": 0,
     "inventory": [],
-    "character_creation_step": "1: decisions through Decision 30 (Ghost Adaptive Combat System primary function confirmed); next Decision 31 implant operating tier",
+    "character_creation_step": "1: choices confirmed through Decision 31 (EX GHOST system uses 2 of 4 implant slots); next Decision 32 first bounded combat benefit",
     "recorded_age": 27,
     "physique": "lean and wiry",
     "height": "5'11\"",
@@ -66,7 +66,7 @@
       "current_belief": "He presently interprets dangerous synthetic incidents as glitches/errors; not an objective diagnosis or fixed moral conclusion"
     },
     "home_district": "Halo Stack",
-    "character_creation_last_confirmed_decision": 30,
+    "character_creation_last_confirmed_decision": 31,
     "residence_type": "Detective's Loft",
     "residence_description": "Private home and investigation workspace in Halo Stack; exact building, financing, facilities and security not yet determined",
     "residence_building_id": null,
@@ -143,7 +143,7 @@
       "physical_presence": "installed",
       "open_questions": [
         "grantor, manufacturer, precise installation history",
-        "quality tier, exact bounded mechanical benefit and activation costs",
+        "exact bounded mechanical benefit and activation costs (EX tier and two-slot requirement already confirmed)",
         "maintenance/repair/firmware restrictions",
         "legal/forensic signature",
         "possible connection to GHOST program"
@@ -155,13 +155,13 @@
       {
         "id": "GHOST-PALMAR-D29",
         "name": "GHOST Palmar Implant — Ghost Adaptive Combat System",
-        "status": "physically installed; primary function selected; numeric effects pending tier and balance",
+        "status": "installed; Exquisite operating grade confirmed; tactical effect not finalized",
         "position": "subdermal bilateral palms and fingers",
         "appearance": "seamlessly blends with natural-looking hands",
         "category": "integrated gun-fu and close-quarter tactile combat feedback",
-        "tier": null,
-        "implant_slots": null,
-        "minimum_required_slots": 1,
+        "tier": "EX",
+        "implant_slots": 2,
+        "minimum_required_slots": 2,
         "active_mechanical_effect": null,
         "resource_cost": null,
         "maintenance_effect": null,
@@ -185,7 +185,7 @@
           }
         ],
         "one_mode_per_use": true,
-        "current_quality_tier": null,
+        "current_quality_tier": "Exquisite",
         "usage_frequency": null,
         "universal_limits": [
           "two actions and one reaction only",
@@ -196,7 +196,10 @@
           "still subject to trained skills, technique slots, ammo, Strain, range, and situational modifier caps"
         ]
       }
-    ]
+    ],
+    "implant_slots_total_safe": 4,
+    "implant_slots_occupied": 2,
+    "implant_slots_available": 2
   },
   "story_axes": {
     "concordance_mandate": 1,
