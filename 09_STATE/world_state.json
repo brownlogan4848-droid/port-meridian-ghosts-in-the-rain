@@ -6,7 +6,7 @@
     "origin": "UNDECIDED",
     "origin_card_sealed": false,
     "character_creation_complete": false,
-    "credits_before_purchases": 525,
+    "credits_before_purchases": 275,
     "combat_actions_per_turn": 2,
     "combat_reactions_per_round": 1,
     "close_techniques_equipped": [
@@ -151,9 +151,24 @@
         "source": "04_EQUIPMENT/field_gear.json",
         "acquired_decision": 55,
         "status": "owned, available, unused"
+      },
+      {
+        "id": "G01",
+        "name": "Analog Chain Kit",
+        "category": "Evidence",
+        "tier": "LQ",
+        "quality": "Lower Quality",
+        "quantity": 1,
+        "cost_credits": 250,
+        "consumable": false,
+        "effect": "paper bags, tamper seals, photos, labels",
+        "mechanics": "Basic physical chain-of-custody/evidence-collection supplies: paper bags, tamper-evident seals, photographic documentation and labels. Records and secures actual collected evidence, subject to plausible access, handling and chain-of-custody procedures; does not automatically discover, authenticate or analyze evidence, create clues, grant a numerical Investigation/Forensics modifier, confer legal authority, waive rolls or prove provenance without the existing Analog Archivist rules.",
+        "source": "04_EQUIPMENT/field_gear.json",
+        "acquired_decision": 56,
+        "status": "owned, available"
       }
     ],
-    "character_creation_step": "6: D55 one G13 Wired Tap Clip (LQ) bought for 210 credits; allows physical connection to an exposed network port, no automatic hack. 525 credits remain; next D56 single gear purchase or finish shopping.",
+    "character_creation_step": "6: D56 bought one G01 Analog Chain Kit LQ for 250 credits, physical evidence bags/seals/photos/labels; 275 credits remain. D57 next single gear decision or finish equipment shopping; campaign not started.",
     "recorded_age": 27,
     "physique": "lean and wiry",
     "height": "5'11\"",
@@ -203,7 +218,7 @@
       "current_belief": "He presently interprets dangerous synthetic incidents as glitches/errors; not an objective diagnosis or fixed moral conclusion"
     },
     "home_district": "Halo Stack",
-    "character_creation_last_confirmed_decision": 55,
+    "character_creation_last_confirmed_decision": 56,
     "residence_type": "Detective's Loft",
     "residence_description": "Private home and investigation workspace in Halo Stack; exact building, financing, facilities and security not yet determined",
     "residence_building_id": null,
@@ -692,8 +707,8 @@
     "equipment_approach": "CUSTOM_GHOST_HUNTER",
     "equipment_approach_confirmed": true,
     "equipment_starting_budget": 4500,
-    "equipment_credits_spent": 3975,
-    "equipment_credits_remaining": 525,
+    "equipment_credits_spent": 4225,
+    "equipment_credits_remaining": 275,
     "equipment_purchase_history": [
       {
         "decision": 51,
@@ -781,6 +796,23 @@
         "total_price_credits": 210,
         "credits_before": 735,
         "credits_after": 525,
+        "consumable": false,
+        "additional_items_bought": false,
+        "explicit_user_approval": true,
+        "source": "04_EQUIPMENT/field_gear.json"
+      },
+      {
+        "decision": 56,
+        "type": "official field gear purchase",
+        "item_id": "G01",
+        "item_name": "Analog Chain Kit",
+        "category": "Evidence",
+        "tier": "LQ",
+        "quantity": 1,
+        "unit_price_credits": 250,
+        "total_price_credits": 250,
+        "credits_before": 525,
+        "credits_after": 275,
         "consumable": false,
         "additional_items_bought": false,
         "explicit_user_approval": true,
@@ -897,7 +929,7 @@
       "last_confirmed_ammo_decision": 52
     },
     "primary_firearm_purchased": true,
-    "equipment_selection_step": "Decision 56: choose one next affordable field/evidence/security item or finish equipment shopping with 525 credits; no automatic purchase",
+    "equipment_selection_step": "Decision 57: select one next affordable field/evidence/security item or explicitly finish equipment shopping with 275 credits. Do not purchase automatically.",
     "unique_signature_pistol_design_confirmed": true,
     "worn_armor": {
       "inventory_item_id": "ARMOR-ST-CUSTOM-LINING-D53",
