@@ -16,7 +16,7 @@
     "stress": 0,
     "strain": 0,
     "inventory": [],
-    "character_creation_step": "5: Decision 42 civic forensic AI specialty contact dedicated to Logan via wrist console; existing GHOST complication preserved; next Decision 43 first Standard noncombat ability",
+    "character_creation_step": "5: Decision 43 Analog Archivist (Standard, verify paper provenance once per case without network); one Standard ability remains, next Decision 44",
     "recorded_age": 27,
     "physique": "lean and wiry",
     "height": "5'11\"",
@@ -66,7 +66,7 @@
       "current_belief": "He presently interprets dangerous synthetic incidents as glitches/errors; not an objective diagnosis or fixed moral conclusion"
     },
     "home_district": "Halo Stack",
-    "character_creation_last_confirmed_decision": 42,
+    "character_creation_last_confirmed_decision": 43,
     "residence_type": "Detective's Loft",
     "residence_description": "Private home and investigation workspace in Halo Stack; exact building, financing, facilities and security not yet determined",
     "residence_building_id": null,
@@ -371,9 +371,26 @@
       "other_console_specs": "unselected"
     },
     "specialty_contact_selected": true,
-    "noncombat_abilities_selected": [],
+    "noncombat_abilities_selected": [
+      {
+        "id": "ANALOG-ARCHIVIST-ST-D43",
+        "name": "Analog Archivist",
+        "tier": "Standard",
+        "tier_code": "ST",
+        "exact_standard_effect": "once per case verify a paper provenance without network access",
+        "scope": "verify provenance of a physically accessible paper record using feasible evidence, independent of online access; no certification that every claim in document is true",
+        "frequency": "once per case",
+        "uses_expended_by_case": {},
+        "uses_spent_current_case": 0,
+        "no_session_started": true,
+        "not_an_equipment_or_AI_feature": true,
+        "no_extra_action_or_bonus": true,
+        "no_credit_cost": true,
+        "reference": "01_RULES/QUALITY_TIERS_AND_TECHNIQUES.md"
+      }
+    ],
     "noncombat_abilities_total": 2,
-    "noncombat_abilities_remaining": 2
+    "noncombat_abilities_remaining": 1
   },
   "story_axes": {
     "concordance_mandate": 1,

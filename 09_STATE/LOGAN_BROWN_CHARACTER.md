@@ -1,6 +1,6 @@
 # Logan Brown — character creation ledger (player-facing)
 
-**Status:** Stage 3/9 trained skills complete, all 22 skill ranks assigned. **Next:** Decision 43, Stage 5/9 first Standard noncombat ability selection. **Session:** not started; no rolls, XP, purchases or encounters. This document is the authoritative readable record of **player-confirmed** character choices. Do not infer the organization behind GHOST, Logan's true biological origin, or the reason for his release.
+**Status:** Stage 3/9 trained skills complete, all 22 skill ranks assigned. **Next:** Decision 44, Stage 5/9 second Standard noncombat ability selection. **Session:** not started; no rolls, XP, purchases or encounters. This document is the authoritative readable record of **player-confirmed** character choices. Do not infer the organization behind GHOST, Logan's true biological origin, or the reason for his release.
 
 ## Identity and appearance — confirmed
 
@@ -276,6 +276,19 @@ As he encountered more cases, he began noticing that so-called Replicant 'defect
 
 **Next:** Decision 43 begins Stage 5/9. Choose the **first of two Standard noncombat abilities** from `01_RULES/QUALITY_TIERS_AND_TECHNIQUES.md`, one meaningful decision at a time. All 22 skill ranks, HP 16, Defense 17, Guard 9, Exquisite GHOST 2/4 slots, 1 Strain/Twin-Strike and two-action/one-reaction economy remain unchanged.
 
+### Decision 43 — Analog Archivist, first Standard noncombat ability
+**Player-confirmed:** Select **Analog Archivist (Standard/ST)** as Logan's **first of two starting noncombat abilities**.
+
+**Exact published Standard effect** (`01_RULES/QUALITY_TIERS_AND_TECHNIQUES.md`): **"once per case verify a paper provenance without network access"**. Logan can use this ability once in a given case to authenticate or substantiate the **provenance** (origin/history of an accessible physical paper document) without needing electronic/network connectivity, provided the paper and relevant feasible physical evidence are actually available to inspect. This validates documentary provenance, **not the truth of every statement written on the paper**, nor the identity of a hidden conspirator. The rule does not create evidence, automatically overcome forgery without evidence, access restricted databases or remove the ordinary requirement to obtain/handle an item legitimately.
+
+**Keeper accounting:** Track Analog Archivist's **once-per-case use** against the case record when actually invoked in play; no case has started and **no use has been spent**. The ability's Standard-tier effect is already specified, and no additional arbitrary die bonus, cooldown, reroll, action, credit fee, equipment purchase, skill rank or implant power is granted. Physical inspection must still follow ordinary fictional access, time and action rules where relevant. No additional rule should be imposed unless supported by existing core rules.
+
+**Relationship with assigned AI:** The dedicated civic-forensic AI can assist Logan in understanding accessible records via the wrist console, but Analog Archivist is **Logan's separate learned ability** and functions **without network access**. It grants neither the AI nor Logan unlimited credentials, remote data collection or knowledge of undiscovered GHOST truths.
+
+**Preserved:** HP 16; Defense 17; Guard 9; attributes 13/13; skill ranks 22/22; Exquisite palmar GHOST 2/4 safe implant slots and automatic Reflex Twin-Strike **+1 Strain per executed follow-up**; standard two actions/one reaction; starting credits **4,500 unspent**; all unresolved origin, badge, ownership, technician and AI-assignment mysteries. No session or case has begun.
+
+**Next Decision 44:** Choose the **second Standard noncombat ability** (1 of 2 slots remains); do not assign it without the player's choice.
+
 ## Creation decisions ledger
 
 | # | Decision | Confirmed choice |
@@ -316,13 +329,14 @@ As he encountered more cases, he began noticing that so-called Replicant 'defect
 | 40 | Four Expert trained skill purchases | **Sidearms 3, Brawling 3, Investigation 3, Forensics 3**; 12/22 ranks spent at that point, all retriever requirements fulfilled |
 | 41 | Final seven skill purchases | **Evasion 3, Stealth 1, Intrusion 1, Vehicles 2, Streetwise 1, Empathy 1, Deception 1**; 10 ranks purchased, **22/22 spent; 0 remain**, Defense 17 and Guard 9 |
 | 42 | Specialty contact | **Civic Forensic Assistant AI assigned specifically to Logan**, female-presenting/she-her; communicates through his wrist console; helps with civic evidence procedures and authorized records only; identity/issuer unknown |
+| 43 | First Standard noncombat ability | **Analog Archivist (ST)**: once per case verify a paper provenance without network access; 1/2 starting noncombat abilities selected, 1 remains |
 
 ## Pending, not assumed
-- **Next:** Decision 43, Stage 5/9: select Logan's first of **two Standard noncombat abilities**. Stage 4's specialty contact is a **dedicated female-presenting civic forensic AI accessible via wrist console**, while his existing GHOST implant remains the chosen complication. All 22/22 skill ranks spent, with 11 trained skills confirmed; no origins or new institutional ties are inferred.
-- Later identity/history: Stage 5 noncombat abilities next; Johns and the specialist technician remain as previously recorded. The civic AI's identity, issuing authority and personality remain open, as do GHOST mysteries. Legal title and GHOST origins are genuine unresolved mysteries. Johns remains a friend and arms dealer; the escaped Replicant is unresolved; badge issuance and implant origin remain unknown.
+- **Next:** Decision 44, Stage 5/9: choose the **second Standard noncombat ability**. Decision 43 confirmed **Analog Archivist (ST)**, usable **once per case** to verify a paper's provenance without network access; no case/use has begun. Civic forensic AI via wrist console and GHOST complication persist. All skill ranks remain 22/22; no origins or ties were inferred.
+- Later identity/history: Stage 5 second noncombat ability next; Johns and the specialist technician remain as previously recorded. The civic AI's identity, issuing authority and personality remain open, as do GHOST mysteries. Legal title and GHOST origins are genuine unresolved mysteries. Johns remains a friend and arms dealer; the escaped Replicant is unresolved; badge issuance and implant origin remain unknown.
 - Attributes: **FINAL** Might 2, Agility 3, Endurance 2, Perception 3, Logic 1, Nerve 1, Presence 1. Total **13/13**, **6/6 bonus points spent**, Health **16**. Current Defense **17**, Guard **9** with Evasion 3; Health **16**.
 - Skills **FINAL:** Sidearms 3, Brawling 3, Investigation 3, Forensics 3, **Evasion 3**, Stealth 1, Intrusion 1, Vehicles 2, Streetwise 1, Empathy 1, Deception 1. **22/22 training ranks spent; 0 remain**, all other 12 official skills rank 0; creation maximum rank 3. All licensed retriever prerequisites satisfied.
-- Two Standard noncombat abilities and two equipped close-combat/two ranged techniques remain **unselected**. Decision 42's AI contact is **not** an extra skill, ability, combat action or equipped technique.
+- **One Standard noncombat ability selected: Analog Archivist (ST)**; **one Standard noncombat ability remains**. Two equipped close-combat/two ranged techniques still **unselected**. Decision 42's AI contact is not an extra ability, combat action or equipped technique.
 - Equipment, armor, additional cyberware, and actual upgrades to wrist console, tactical coat or smart boots **unselected**; the wrist console's basic contact channel to Logan's assigned civic-forensics AI is **confirmed**, but no new hardware statistics or purchase price are assigned; the installed EX GHOST palmar system and bounded Reflex Twin-Strike +1 Strain rule are established, with maintenance accessed through Johns and paid by negotiated credits/favors when agreed. **Unverified legal ownership** produces no initial purchase cost or debt. Starting credits **4,500**, unspent.
 - Origin choice still **UNDECIDED**. No sealed origin decision has been made.
 - No official character-completion approval and no opening scene.
