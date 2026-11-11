@@ -9,14 +9,20 @@
     "credits_before_purchases": 4500,
     "combat_actions_per_turn": 2,
     "combat_reactions_per_round": 1,
-    "close_techniques_equipped": [],
-    "ranged_techniques_equipped": [],
+    "close_techniques_equipped": [
+      "Duster-Line Wall Glide",
+      "Turnstile Leg Reap"
+    ],
+    "ranged_techniques_equipped": [
+      "Two-Silhouette Sweep",
+      "Split-Frame Shot-to-Throw"
+    ],
     "hp": 16,
     "wounds": [],
     "stress": 0,
     "strain": 0,
     "inventory": [],
-    "character_creation_step": "5: D44 Standard noncombat abilities complete; expanded 36-technique gun-fu catalog now available, no slots occupied; next D45 first Close technique",
+    "character_creation_step": "6: Decisions 45–48 confirmed in one batch: ST Close Duster-Line Wall Glide + Turnstile Leg Reap; ST Ranged Two-Silhouette Sweep + Split-Frame Shot-to-Throw; next D49 starting equipment selection",
     "recorded_age": 27,
     "physique": "lean and wiry",
     "height": "5'11\"",
@@ -66,7 +72,7 @@
       "current_belief": "He presently interprets dangerous synthetic incidents as glitches/errors; not an objective diagnosis or fixed moral conclusion"
     },
     "home_district": "Halo Stack",
-    "character_creation_last_confirmed_decision": 44,
+    "character_creation_last_confirmed_decision": 48,
     "residence_type": "Detective's Loft",
     "residence_description": "Private home and investigation workspace in Halo Stack; exact building, financing, facilities and security not yet determined",
     "residence_building_id": null,
@@ -292,7 +298,7 @@
     "implant_slots_total_safe": 4,
     "implant_slots_occupied": 2,
     "implant_slots_available": 2,
-    "character_creation_stage": 5,
+    "character_creation_stage": 6,
     "attributes": {
       "Might": 2,
       "Agility": 3,
@@ -424,11 +430,88 @@
       "presently_eligible_ranged": 15,
       "created_at_user_request": true,
       "expansion_is_not_a_character_selection": true,
-      "equipped_close": 0,
-      "equipped_ranged": 0,
-      "next_decision": 45,
+      "equipped_close": 2,
+      "equipped_ranged": 2,
+      "next_decision": 49,
       "compatibility": "GHOST Twin-Strike automatic matched-pair priority over incompatible attack technique riders; 2 actions+1 reaction unchanged"
-    }
+    },
+    "combat_techniques_detail": {
+      "quality": "Standard",
+      "reference": "01_RULES/GUN_FU_AND_CLOSE_QUARTERS_TECHNIQUES.md",
+      "close": [
+        {
+          "id": "GF-C13",
+          "name": "Duster-Line Wall Glide",
+          "category": "Close",
+          "decision": 45,
+          "skill": "Brawling",
+          "required_rank": 2,
+          "requires": "melee Attack; accessible cover within 1 m and a clear shift path",
+          "effect": "On hit, -1 melee damage; shift 1 m into existing adjacent cover if a clear path exists.",
+          "action": "1 Attack action",
+          "cost": "-1 damage on hit",
+          "counterplay": "Attack may miss; pre-roll defender reaction; cover and path must physically exist",
+          "tier": "ST",
+          "g_host_compatibility": "automatic GHOST Twin-Strike replaces this technique's attack-linked special effect when a legal matching-pair primary Attack hits"
+        },
+        {
+          "id": "GF-C10",
+          "name": "Turnstile Leg Reap",
+          "category": "Close",
+          "decision": 46,
+          "skill": "Brawling",
+          "required_rank": 2,
+          "requires": "melee Attack; stable footing and room for target to fall",
+          "effect": "Forfeit damage: knock target Grounded; it must use a Move action to stand, but can still fight or crawl.",
+          "action": "1 Attack action",
+          "cost": "forfeit hit damage",
+          "counterplay": "Attack may miss; pre-roll defender reaction; target still fights/crawls; can stand with Move action",
+          "tier": "ST",
+          "g_host_compatibility": "automatic GHOST Twin-Strike replaces this technique's attack-linked special effect when a legal matching-pair primary Attack hits"
+        }
+      ],
+      "ranged": [
+        {
+          "id": "GF-R10",
+          "name": "Two-Silhouette Sweep",
+          "category": "Ranged",
+          "decision": 47,
+          "skill": "Sidearms",
+          "required_rank": 3,
+          "requires": "held loaded firearm; two visible legal targets within 3 m of one another; 2 rounds available",
+          "effect": "One 3d6 roll at -2 vs both Defenses; two bullets spent; -1 weapon damage per hit, separate Protection.",
+          "action": "1 Attack action; no more than two targets",
+          "cost": "2 rounds; -2 Attack accuracy; -1 damage per hit",
+          "counterplay": "Independent Defense/cover/armor per target; reaction window for each defender; ammo and line of sight",
+          "tier": "ST",
+          "g_host_compatibility": "automatic GHOST Twin-Strike replaces this technique's attack-linked special effect when a legal matching-pair primary Attack hits"
+        },
+        {
+          "id": "GF-R11",
+          "name": "Split-Frame Shot-to-Throw",
+          "category": "Ranged",
+          "decision": 48,
+          "skill": "Sidearms + Brawling",
+          "required_rank": 3,
+          "requires": "Sidearms 3, Brawling 2; held loaded pistol; target within 0–2 m",
+          "effect": "On hit, -1 pistol damage; +1 on the next legal Brawling Attack against that same target this turn.",
+          "action": "1 Attack action; subsequent melee attack costs another Attack action",
+          "cost": "1 cartridge; -1 pistol damage on hit; subsequent Attack takes normal -2 second-Attack penalty if applicable",
+          "counterplay": "Attack may miss; target must remain reachable; normal reaction, armor, independent next Attack and end-of-turn expiration",
+          "tier": "ST",
+          "g_host_compatibility": "automatic GHOST Twin-Strike replaces this technique's attack-linked special effect when a legal matching-pair primary Attack hits"
+        }
+      ],
+      "one_technique_per_attack": true,
+      "max_close_equipped": 2,
+      "max_ranged_equipped": 2,
+      "combat_actions_per_turn": 2,
+      "combat_reactions_per_round": 1,
+      "ordinary_second_attack_penalty": -2,
+      "g_host_strain_per_executed_followup": 1,
+      "gear_purchases_from_technique_selection": 0
+    },
+    "combat_techniques_finalized": true
   },
   "story_axes": {
     "concordance_mandate": 1,

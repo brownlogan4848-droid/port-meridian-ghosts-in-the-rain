@@ -2,7 +2,7 @@
 
 **CANONICAL SUPPLEMENT.** Adds **10 Close** and **10 Ranged** techniques to the 8 Close / 8 Ranged techniques in `01_RULES/QUALITY_TIERS_AND_TECHNIQUES.md`. **36 total** techniques are now available in the campaign (18 Close and 18 Ranged). This is **training**, not 20 new cyberware powers. Human, synthetic, civilian and hostile characters may learn a technique on equal rules if they have the skills, tools, physical reach and justified training. The names evoke the rain-slick stairwells, security doors, ferry lanes and cramped apartments of Port Meridian.
 
-**Character-creation status:** Additions are available at **Standard tier** under the ordinary **2 equipped Close + 2 equipped Ranged** starting limit. They are **options**, not automatic grants. Logan Brown currently meets all 20 new techniques' prerequisites via Brawling 3, Sidearms 3, Forensics 3, Stealth 1; his actual equipped slots are **still empty until his Decision 45+ selections**. The 4 original techniques he does not qualify for (Edge-Line, Corridor Sweep, Escort Fire, Dead-Reckoning) remain restricted by their normal Blades/Longarms prerequisites.
+**Character-creation status:** Additions are available at **Standard tier** under the ordinary **2 equipped Close + 2 equipped Ranged** starting limit. They are **options**, not automatic grants. Logan Brown currently meets all 20 new techniques' prerequisites via Brawling 3, Sidearms 3, Forensics 3, Stealth 1; his current loadout is now **Duster-Line Wall Glide + Turnstile Leg Reap (Close)** and **Two-Silhouette Sweep + Split-Frame Shot-to-Throw (Ranged)**, chosen in **Decisions 45–48**. The authoritative live selection is always `09_STATE/world_state.json`. The 4 original techniques he does not qualify for (Edge-Line, Corridor Sweep, Escort Fire, Dead-Reckoning) remain restricted by their normal Blades/Longarms prerequisites.
 
 ## Authority and universal execution
 
@@ -71,6 +71,6 @@
 | Ammunition | One round per ordinary pistol shot, two for full Two-Silhouette Sweep; GHOST contact uses second round when executed |
 | Counterplay | Reaction before roll, target may move/escape/stand/regrip per stated costs; no guaranteed helplessness |
 | Story evidence | Bracing damage, tracks, casings, witnesses, broken objects and legitimate legal consequences remain |
-| Player agency | New catalog is opt-in; Logan's Decision 45 close slot remains **unselected** until confirmed |
+| Player agency | Catalog remains opt-in. Logan's selected Standard slots are recorded in his confirmed Decisions 45–48; no further equipment or techniques are assumed |
 
 **Keeper source order:** `01_RULES/COMBAT.md` → `01_RULES/TACTICAL_EDGE_CASES.md` → `01_RULES/QUALITY_TIERS_AND_TECHNIQUES.md` and this supplement → `04_EQUIPMENT/CYBERWARE_AND_GEAR.md` for Logan's exact D32–D36 implant rider → current state/character ledger. Never override the recorded player choices, and never promote a catalog move into an equipped technique without selection.
