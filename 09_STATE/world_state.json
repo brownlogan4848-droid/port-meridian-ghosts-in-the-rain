@@ -168,7 +168,7 @@
         "status": "owned, available"
       }
     ],
-    "character_creation_step": "6: D56 bought one G01 Analog Chain Kit LQ for 250 credits, physical evidence bags/seals/photos/labels; 275 credits remain. D57 next single gear decision or finish equipment shopping; campaign not started.",
+    "character_creation_step": "7: Decision 57 finalized Stage 6 custom equipment shopping with 275 unspent credits, no equipment/inventory change. Next Decision 58: Stage 7 ethical orientation, first player choice is which kinds of violence Logan considers unacceptable; no value selected yet.",
     "recorded_age": 27,
     "physique": "lean and wiry",
     "height": "5'11\"",
@@ -218,7 +218,7 @@
       "current_belief": "He presently interprets dangerous synthetic incidents as glitches/errors; not an objective diagnosis or fixed moral conclusion"
     },
     "home_district": "Halo Stack",
-    "character_creation_last_confirmed_decision": 56,
+    "character_creation_last_confirmed_decision": 57,
     "residence_type": "Detective's Loft",
     "residence_description": "Private home and investigation workspace in Halo Stack; exact building, financing, facilities and security not yet determined",
     "residence_building_id": null,
@@ -450,7 +450,7 @@
     "implant_slots_total_safe": 4,
     "implant_slots_occupied": 2,
     "implant_slots_available": 2,
-    "character_creation_stage": 6,
+    "character_creation_stage": 7,
     "attributes": {
       "Might": 2,
       "Agility": 3,
@@ -929,7 +929,7 @@
       "last_confirmed_ammo_decision": 52
     },
     "primary_firearm_purchased": true,
-    "equipment_selection_step": "Decision 57: select one next affordable field/evidence/security item or explicitly finish equipment shopping with 275 credits. Do not purchase automatically.",
+    "equipment_selection_step": "COMPLETE at Decision 57; 275 credits retained without further starting-equipment purchases. Reopen only on explicit player request.",
     "unique_signature_pistol_design_confirmed": true,
     "worn_armor": {
       "inventory_item_id": "ARMOR-ST-CUSTOM-LINING-D53",
@@ -944,7 +944,12 @@
       "source": "04_EQUIPMENT/CYBERWARE_AND_GEAR.md",
       "loss_of_protection_on_critical": true
     },
-    "total_armor_protection": 1
+    "total_armor_protection": 1,
+    "equipment_shopping_complete": true,
+    "equipment_shopping_finalized_at_decision": 57,
+    "equipment_shopping_closed_with_credits": 275,
+    "ethical_orientation_status": "NOT_SELECTED",
+    "ethical_orientation_next_prompt": "Decision 58: What kinds of violence, if any, does Logan consider unacceptable? Player defines or declines, no forced morality."
   },
   "story_axes": {
     "concordance_mandate": 1,
