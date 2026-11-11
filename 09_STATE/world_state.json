@@ -168,7 +168,7 @@
         "status": "owned, available"
       }
     ],
-    "character_creation_step": "9: Stage 8 complete B TRUE SYNTHETIC fixed, player knows, Logan human-registered and unaware. Decision 62 Stage 9 S-RED license expiration/renewal status next. No case board signed or session started.",
+    "character_creation_step": "9: D62 S-RED expiry/renewal PROTECTED_UNKNOWN but license active; GHOST training organization/entity confirmed true and abandoned Logan on streets with memory gap and false memories unknown to him; future recall attempt pending, no call yet. D63 firearm carry legality next, no session begun.",
     "recorded_age": 27,
     "physique": "lean and wiry",
     "height": "5'11\"",
@@ -194,7 +194,7 @@
     "background_name": "GHOST",
     "background": {
       "recruited_at_recorded_age": 17,
-      "recruiting_organization": "unknown and not remembered",
+      "recruiting_organization": "unidentified GHOST training entity; Logan remembers recruitment at 17, but autobiographical accuracy is uncertain",
       "recollections": [
         "years of brutal hand-to-hand combat and firearms training",
         "gun-fu, close-quarters fighting and military simulations",
@@ -202,14 +202,28 @@
         "excelled in those exercises",
         "last fragment is emerging onto Port Meridian streets"
       ],
-      "release_timeline": "unknown; memory fragmented",
+      "release_timeline": "UNKNOWN duration/date; entity left Logan to awaken on Port Meridian streets with a memory gap and unnoticed false memories",
       "unresolved": [
-        "organization identity and motives",
-        "true nature of squad members",
-        "other trainees and instructors",
-        "why and when released"
+        "trainer entity identity/mission/affiliations",
+        "reason for street release and future callback",
+        "which memories are false and how they were produced",
+        "exact recruitment history and veracity of remembered age 17",
+        "nature of Ghost squad members, instructors, other trainees and deployments",
+        "link if any to synthetic manufacture, S-RED credential, or GHOST palmar implant"
       ],
-      "mechanical_bonuses_granted": []
+      "mechanical_bonuses_granted": [],
+      "training_entity_existence": "CONFIRMED: an unidentified entity/organization overseeing GHOST actually trained Logan",
+      "training_entity_identity": "UNKNOWN",
+      "training_really_occurred": true,
+      "release_to_city_streets_confirmed": true,
+      "release_actor": "GHOST training entity",
+      "release_reason": "UNKNOWN",
+      "memory_gap_confirmed": true,
+      "false_autobiographical_memories_exist": true,
+      "false_memories_recognized_by_logan": false,
+      "which_memories_false": "UNKNOWN",
+      "memory_falsification_mechanism": "UNKNOWN",
+      "retained_skills_and_training_confirmed": true
     },
     "career_motivation": {
       "primary": "Searching for GHOST",
@@ -218,7 +232,7 @@
       "current_belief": "He presently interprets dangerous synthetic incidents as glitches/errors; not an objective diagnosis or fixed moral conclusion"
     },
     "home_district": "Halo Stack",
-    "character_creation_last_confirmed_decision": 61,
+    "character_creation_last_confirmed_decision": 62,
     "residence_type": "Detective's Loft",
     "residence_description": "Private home and investigation workspace in Halo Stack; exact building, financing, facilities and security not yet determined",
     "residence_building_id": null,
@@ -246,7 +260,13 @@
       ],
       "issuance_memory": "After the end of his fragmented GHOST memories, Logan discovered a functional, officially registered red SPECIALIST badge among his belongings; he does not remember applying for, receiving, or activating it.",
       "legal_reference": "02_WORLD/SPECIALIST_CREDENTIAL.md",
-      "issuance_truth": "UNKNOWN; no issuer, sponsor, timing or GHOST link confirmed"
+      "issuance_truth": "UNKNOWN; no issuer, sponsor, timing or GHOST link confirmed",
+      "expiration_record_status": "PROTECTED_UNKNOWN",
+      "expiration_date": null,
+      "renewal_date": null,
+      "renewal_period": null,
+      "expiration_information_access": "Not provided by routine verification; protected/unknown to Logan. Active validity continues until legitimately contradicted by future evidence or lawful process.",
+      "expiration_status_confirmed_decision": 62
     },
     "personal_contacts": [
       {
@@ -1018,7 +1038,22 @@
       "escaped Replicant knowledge"
     ],
     "case_board_status": "PENDING_STAGE_9_SIGNING",
-    "case_board_next_step": "Decision 62 S-RED expiration/renewal record status; do not invent exact date"
+    "case_board_next_step": "Decision 63: confirm NOCTURNE-15 carry legality under active S-RED; no blanket restricted-site rights or free holster",
+    "g_host_return_hook": {
+      "status": "LOCKED_FUTURE_ATTEMPT_NOT_TRIGGERED",
+      "actor": "unidentified entity or organization that actually ran Logan's GHOST training",
+      "player_established_decision": 62,
+      "will_attempt_contact_in_future_play": true,
+      "contact_attempt_occurred": false,
+      "contact_timing": "UNDEFINED",
+      "contact_method": "UNDEFINED",
+      "contact_purpose": "UNDEFINED",
+      "contact_authority": "UNDEFINED",
+      "forced_compliance": false,
+      "auto_control_of_implants_or_memories": false,
+      "player_controls_response": true
+    },
+    "case_board_license_expiration_status": "PROTECTED_UNKNOWN_CURRENTLY_ACTIVE"
   },
   "story_axes": {
     "concordance_mandate": 1,
