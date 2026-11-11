@@ -168,7 +168,7 @@
         "status": "owned, available"
       }
     ],
-    "character_creation_step": "7: D58 violence ethic set. D59 current Replicant glitch/error hypothesis with gradual evidence-driven potential questioning; player controls ultimate conclusion. Next D60 contract refusal, Stage 8 origin UNDECIDED. Campaign not started.",
+    "character_creation_step": "8: Stage 7 ethical orientation complete D58-D60. D60 professional Replicant hunting focus, intervention if drawn in or sees harm, avoids police/corporate except Replicant case. Decision 61 choose optional origin A definitely human, B definitely synthetic, C uncertain sealed. NO origin selection or card; campaign not started.",
     "recorded_age": 27,
     "physique": "lean and wiry",
     "height": "5'11\"",
@@ -218,7 +218,7 @@
       "current_belief": "He presently interprets dangerous synthetic incidents as glitches/errors; not an objective diagnosis or fixed moral conclusion"
     },
     "home_district": "Halo Stack",
-    "character_creation_last_confirmed_decision": 59,
+    "character_creation_last_confirmed_decision": 60,
     "residence_type": "Detective's Loft",
     "residence_description": "Private home and investigation workspace in Halo Stack; exact building, financing, facilities and security not yet determined",
     "residence_building_id": null,
@@ -450,7 +450,7 @@
     "implant_slots_total_safe": 4,
     "implant_slots_occupied": 2,
     "implant_slots_available": 2,
-    "character_creation_stage": 7,
+    "character_creation_stage": 8,
     "attributes": {
       "Might": 2,
       "Agility": 3,
@@ -948,8 +948,8 @@
     "equipment_shopping_complete": true,
     "equipment_shopping_finalized_at_decision": 57,
     "equipment_shopping_closed_with_credits": 275,
-    "ethical_orientation_status": "VIOLENCE_AND_REPLICANT_PERSPECTIVE_CONFIRMED_CONTRACTS_PENDING",
-    "ethical_orientation_next_prompt": "Decision 60: What kind of contract would Logan refuse?",
+    "ethical_orientation_status": "COMPLETE_D58_D59_D60",
+    "ethical_orientation_next_prompt": "COMPLETE; Decision 61 begins Stage 8 optional sealed origin (A human, B synthetic, C sealed uncertainty)",
     "violence_ethic": {
       "player_verbatim": "Logan only hurts those who seek to harm him,  get in the way of him doing his Job and when they've crossed a line he can't accept.",
       "status": "CONFIRMED_D58",
@@ -967,7 +967,7 @@
       "game_modifiers": 0
     },
     "ethical_orientation_machine_rights_status": "INITIAL_GLITCH_ERROR_BELIEF_CONFIRMED_FINAL_RIGHTS_POSITION_OPEN_D59",
-    "ethical_orientation_contract_refusal_status": "NOT_SELECTED",
+    "ethical_orientation_contract_refusal_status": "CONFIRMED_D60_REPLICANT_HUNTER_SCOPE_WITH_EXCEPTIONAL_INTERVENTION",
     "replicant_personhood_belief": {
       "status": "CONFIRMED_D59_INITIAL_VIEW_FINAL_OUTCOME_OPEN",
       "player_verbatim": "He believes they are glitches and errors but the more he experiences these cases and moments throughout the city, he will slowly start to question whether they are just errors and the more he discovers naturally about the replicants will help him decide overtime.",
@@ -981,7 +981,22 @@
       "no_skill_or_social_modifiers": true,
       "no_new_evidence_or_events_created": true,
       "replicant_individual_agency_preserved": true
-    }
+    },
+    "professional_contract_ethic": {
+      "status": "CONFIRMED_D60",
+      "player_verbatim": "Logan strictly deals with his Replicant hunter job. Only when he's dragged into something or notices someone being hurt, will he intervene. He doesn't like police and higher up corporate companies so he avoids dealing with them as well but will if it's a Replicant case he's working",
+      "usual_paid_scope": "Replicant hunter cases only; generally declines/avoids unrelated paid contracts",
+      "unplanned_involvement": "May choose to intervene if dragged into another matter or observes someone being hurt; no automatic contract, action or violence",
+      "police_attitude": "Dislikes police, generally avoids dealings",
+      "upper_corporate_attitude": "Dislikes higher-up corporate companies, generally avoids dealings",
+      "institutional_exception": "Will deal with police or major corporations if required by the Replicant case he is working",
+      "case_by_case_player_agency": true,
+      "automatic_intervention": false,
+      "automatic_contract_acceptance": false,
+      "institutional_reputation_modifiers_added": 0,
+      "any_individual_contract_decision": "player controlled in play"
+    },
+    "optional_origin_choice_status": "NOT_SELECTED_D61"
   },
   "story_axes": {
     "concordance_mandate": 1,
