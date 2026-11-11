@@ -16,7 +16,7 @@
     "stress": 0,
     "strain": 0,
     "inventory": [],
-    "character_creation_step": "2: background confirmed through Decision 36 (GHOST implant unverified legal title; zero initial credit deduction); next Decision 37 first primary attribute",
+    "character_creation_step": "2: Decision 37 Agility 3 confirmed (2/6 bonus points spent, 4 remain, all other attributes 1); next Decision 38 attribute allocation",
     "recorded_age": 27,
     "physique": "lean and wiry",
     "height": "5'11\"",
@@ -66,7 +66,7 @@
       "current_belief": "He presently interprets dangerous synthetic incidents as glitches/errors; not an objective diagnosis or fixed moral conclusion"
     },
     "home_district": "Halo Stack",
-    "character_creation_last_confirmed_decision": 36,
+    "character_creation_last_confirmed_decision": 37,
     "residence_type": "Detective's Loft",
     "residence_description": "Private home and investigation workspace in Halo Stack; exact building, financing, facilities and security not yet determined",
     "residence_building_id": null,
@@ -279,15 +279,15 @@
     "character_creation_stage": 2,
     "attributes": {
       "Might": 1,
-      "Agility": 1,
+      "Agility": 3,
       "Endurance": 1,
       "Perception": 1,
       "Logic": 1,
       "Nerve": 1,
       "Presence": 1
     },
-    "attribute_bonus_points_available": 6,
-    "attribute_bonus_points_spent": 0,
+    "attribute_bonus_points_available": 4,
+    "attribute_bonus_points_spent": 2,
     "attributes_finalized": false
   },
   "story_axes": {
