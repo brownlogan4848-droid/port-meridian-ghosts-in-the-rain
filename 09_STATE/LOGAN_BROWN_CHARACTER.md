@@ -1,6 +1,6 @@
 # Logan Brown — character creation ledger (player-facing)
 
-**Status:** Stage 2/9 attributes fully confirmed; Stage 3/9 trained skills next. **Next:** Decision 40, first trained skill choice. **Session:** not started; no rolls, XP, purchases or encounters. This document is the authoritative readable record of **player-confirmed** character choices. Do not infer the organization behind GHOST, Logan's true biological origin, or the reason for his release.
+**Status:** Stage 3/9 trained skill allocation in progress. **Next:** Decision 41, continue purchasing ranks from the remaining 10 trained-skill points. **Session:** not started; no rolls, XP, purchases or encounters. This document is the authoritative readable record of **player-confirmed** character choices. Do not infer the organization behind GHOST, Logan's true biological origin, or the reason for his release.
 
 ## Identity and appearance — confirmed
 
@@ -218,7 +218,24 @@ As he encountered more cases, he began noticing that so-called Replicant 'defect
 
 **Derived Health:** Official formula `12 + 2×Endurance` gives starting **Health/HP 16**. Defense `11 + Agility + Evasion` and Guard `3 + Agility + Evasion` (maximum Guard 10) are **not final** until Evasion skill ranks are selected; do not silently presume a permanent Evasion rank. No attribute bonuses from GHOST are added.
 
-**Next:** Decision 40 begins Stage 3 of 9 (trained skills): 22 skill ranks to assign, maximum rank 3 at creation; licensed retrieval requires **Investigation 2+**, **one firearm skill 1+**, and **Streetwise, Forensics or Bureaucracy 1+** by finalization. The player chooses each commitment.
+**Stage 3 began after Decision 39:** 22 rank points available originally, maximum rank 3 at creation; a retriever must have Investigation 2+, a firearm skill 1+, and at least one of Streetwise, Forensics or Bureaucracy 1+. Decision 40 below records the player's chosen expenditures.
+
+### Decision 40 — Four Expert skill purchases (A, B, C, G)
+**Player-confirmed:** Purchase all four skills identified as **A, B, C and G** in the preceding Decision 40 menu: **A Sidearms**, **B Brawling**, **C Investigation**, and **G Forensics**. Raise each skill from **untrained rank 0 to Expert rank 3**. This is one explicitly requested batch of four purchases, not the assistant choosing additional ranks.
+
+| Trained skill | Rank | Ranks spent | Scope |
+|---|---:|---:|---|
+| **Sidearms** | **3 · Expert** | 3 | Pistols, tactical shooting and eligible gun-fu firearm checks |
+| **Brawling** | **3 · Expert** | 3 | Striking, close combat, grappling, disarms and weapon retention |
+| **Investigation** | **3 · Expert** | 3 | Investigating crimes, leads and complex evidence patterns |
+| **Forensics** | **3 · Expert** | 3 | Physical trace analysis and evidence interpretation |
+| **TOTAL** | | **12/22** | **10 unspent** |
+
+**Requirements check:** Sidearms 3 meets the firearm 1+ requirement, Investigation 3 exceeds the Investigation 2+ requirement, and Forensics 3 meets the Streetwise/Forensics/Bureaucracy 1+ requirement. Every selected trained skill is at the official starting cap **3**. All other 19 skills remain **0 untrained**, not automatically purchased or upgraded. A trained skill enables eligible equipment/technique prerequisites but **does not automatically equip combat techniques**, purchase guns or accessories, or change implants.
+
+**Existing combat:** With Agility 3 + Sidearms 3, trained pistol Attacks get **+6** to the 3d6 attack total before situational/weapon modifiers. With Might 2 + Brawling 3, trained hand-to-hand Attacks get **+5** before modifiers. Evasion remains untrained rank 0; Defense `11 + Agility + Evasion` is currently **14**, Guard `3 + Agility + Evasion` is currently **6**, both subject to future Evasion training and normal restrictions. Health remains **16**. Two actions/one reaction and all GHOST Twin-Strike rules remain intact.
+
+**Next:** Decision 41 selects further skill rank spending from the **10 remaining**. Skill ranks use the training pool; physical equipment purchases later use the separate **4,500-credit** gear budget. No credits are spent on these four training allocations.
 
 ## Creation decisions ledger
 
@@ -257,12 +274,13 @@ As he encountered more cases, he began noticing that so-called Replicant 'defect
 | 37 | Primary attribute | **Agility 3** (raised from 1, spending 2 of 6 bonus attribute points); other six attributes remain 1 at that point; 4 bonus points unspent after D37 |
 | 38 | Secondary attribute | **Perception 3** (raised from 1, spending 2 more bonus attribute points); Agility 3 unchanged, five other attributes 1 at that point; 2 of 6 bonus points remained after D38 |
 | 39 | Final attribute allocation | **Might 2, Endurance 2** (+1 to each); Agility 3, Perception 3, Logic/Nerve/Presence 1 unchanged; 13-point total finalized, 6/6 bonus points spent, Health 16 |
+| 40 | Four Expert trained skill purchases | **Sidearms 3, Brawling 3, Investigation 3, Forensics 3**; 12/22 ranks spent, 10 remain; all three retriever requirements fulfilled |
 
 ## Pending, not assumed
-- **Next:** Decision 40, begin **Stage 3/9 trained skills**, selecting Logan's first trained specialty. **All seven attributes are finalized**. GHOST remains EX, occupying 2/4 implant slots, with unresolved legal title, no assumed purchase or hidden origin.
+- **Next:** Decision 41, purchase further trained skill ranks from the **10 remaining**. Sidearms, Brawling, Investigation and Forensics are each **Expert 3**, all other skills **0**. All three licensed-retriever skill requirements are now satisfied. GHOST remains EX with 2/4 slots, unverified legal title and no assumed purchase.
 - Later identity/history: remaining optional contact details and story choices only when relevant; Stage 3 trained skills are next. Legal title and GHOST origins are genuine unresolved mysteries. Johns remains a friend and arms dealer; the escaped Replicant is unresolved; badge issuance and implant origin remain unknown.
-- Attributes: **FINAL** Might 2, Agility 3, Endurance 2, Perception 3, Logic 1, Nerve 1, Presence 1. Total **13/13**, **6/6 bonus points spent**, Health **16**. Defense/Guard awaiting Evasion skills.
-- Skills: 22 ranks; **nothing allocated**. Investigation 2+, one firearm 1+, one Forensics/Streetwise/Bureaucracy 1+ by finalization.
+- Attributes: **FINAL** Might 2, Agility 3, Endurance 2, Perception 3, Logic 1, Nerve 1, Presence 1. Total **13/13**, **6/6 bonus points spent**, Health **16**. Current Defense **14**, Guard **6** with Evasion 0, both recalculate if Evasion ranks are purchased.
+- Skills: **Sidearms 3, Brawling 3, Investigation 3, Forensics 3** confirmed (12/22 training ranks spent; **10 remain**). Remaining 19 trained skills are at rank 0; official creation maximum rank 3. All minimum licensed-retriever skill prerequisites fulfilled.
 - Two Standard noncombat abilities; two equipped close-combat techniques; two equipped ranged techniques, all **unselected**.
 - Equipment, armor, additional cyberware, and actual upgrades to wrist console, tactical coat or smart boots **unselected**; the installed EX GHOST palmar system and bounded Reflex Twin-Strike +1 Strain rule are established, with maintenance accessed through Johns and paid by negotiated credits/favors when agreed. **Unverified legal ownership** produces no initial purchase cost or debt. Starting credits **4,500**, unspent.
 - Origin choice still **UNDECIDED**. No sealed origin decision has been made.

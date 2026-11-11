@@ -16,7 +16,7 @@
     "stress": 0,
     "strain": 0,
     "inventory": [],
-    "character_creation_step": "3: attribute total 13 finalized through Decision 39 (Might 2, Endurance 2, Agility 3, Perception 3, Logic/Nerve/Presence 1; HP 16); next Decision 40 first trained skill allocation",
+    "character_creation_step": "3: Decision 40 four Expert skills Sidearms/Brawling/Investigation/Forensics rank 3; 12 of 22 spent, 10 remaining; next Decision 41 skills",
     "recorded_age": 27,
     "physique": "lean and wiry",
     "height": "5'11\"",
@@ -66,7 +66,7 @@
       "current_belief": "He presently interprets dangerous synthetic incidents as glitches/errors; not an objective diagnosis or fixed moral conclusion"
     },
     "home_district": "Halo Stack",
-    "character_creation_last_confirmed_decision": 39,
+    "character_creation_last_confirmed_decision": 40,
     "residence_type": "Detective's Loft",
     "residence_description": "Private home and investigation workspace in Halo Stack; exact building, financing, facilities and security not yet determined",
     "residence_building_id": null,
@@ -290,12 +290,17 @@
     "attribute_bonus_points_spent": 6,
     "attributes_finalized": true,
     "health_max": 16,
-    "defense": null,
-    "guard": null,
-    "trained_skills": {},
+    "defense": 14,
+    "guard": 6,
+    "trained_skills": {
+      "Sidearms": 3,
+      "Brawling": 3,
+      "Investigation": 3,
+      "Forensics": 3
+    },
     "skill_ranks_total": 22,
-    "skill_ranks_spent": 0,
-    "skill_ranks_remaining": 22,
+    "skill_ranks_spent": 12,
+    "skill_ranks_remaining": 10,
     "skills_finalized": false
   },
   "story_axes": {
