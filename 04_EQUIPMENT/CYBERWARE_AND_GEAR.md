@@ -142,4 +142,6 @@ Cyberware changes available techniques or one check, never adds actions. Corpora
 | Seraph composite shell | RA | 3 | 6500 | -1 Agility on Sprint/climb; registered service |
 | Quoin articulate armor | EX | 3 | 18000 | no Stealth penalty while motionless; traceable and expensive |
 
+**Decision 53 Logan tailoring application:** The user paid **900 credits** for a **Standard concealed ballistic jacket mechanically equivalent**, customized as **Protection 1 lining sewn within Logan Brown's existing suit and charcoal duster**. The original item cost, armor rating, repair and armor-wear rules remain exactly unchanged; it is not an additional body armor piece or a free Stealth/concealment bonus. See `09_STATE/world_state.json` and Logan's Decision 53 ledger. No other character automatically acquires this item, but equivalent cosmetic tailoring at the same market base price may be considered where physically credible.
+
 Armor from implants and clothing is capped at Protection 4. Drug use or hormonal control cannot multiply actions, heal instantly, or make a person morally responsible for another’s abuse.

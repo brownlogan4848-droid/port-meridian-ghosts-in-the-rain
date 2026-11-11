@@ -6,7 +6,7 @@
     "origin": "UNDECIDED",
     "origin_card_sealed": false,
     "character_creation_complete": false,
-    "credits_before_purchases": 1760,
+    "credits_before_purchases": 860,
     "combat_actions_per_turn": 2,
     "combat_reactions_per_round": 1,
     "close_techniques_equipped": [
@@ -92,9 +92,37 @@
         "purchase_decision": 52,
         "cost_allocation_credits": 180,
         "note": "Fourth purchased magazine is inserted in NOCTURNE-15, not duplicated here. Exactly 60 rounds total: 15 inserted + 45 spare."
+      },
+      {
+        "id": "ARMOR-ST-CUSTOM-LINING-D53",
+        "name": "Concealed Ballistic Lining",
+        "classification": "Standard concealed ballistic jacket equivalent, permanently sewn into Logan's existing suit and charcoal tactical duster",
+        "category": "armor",
+        "tier": "ST",
+        "quality": "Standard",
+        "original_catalog_item": "Concealed ballistic jacket",
+        "catalog_price_credits": 900,
+        "protection": 1,
+        "concealed": true,
+        "integration": "sewn within existing outfit, not a separate visible jacket or second armor layer",
+        "appearance_preserved": true,
+        "stealth_modifier": 0,
+        "evasion_modifier": 0,
+        "agility_modifier": 0,
+        "defense_bonus": 0,
+        "actions_added": 0,
+        "stacking": "uses a single Protection 1 armor layer; does not stack with a concealed jacket of the same type, total armor from clothing/implants capped at Protection 4",
+        "burden": "normal under streetwear; no special penalty or additional Stealth benefit",
+        "armor_wear": "critical penetrating hit reduces armor Protection by 1 until repaired per 01_RULES/COMBAT.md",
+        "physical_limits": "still requires actual worn suit/duster, can be damaged, inspected or confiscated; no invulnerability, noise cancellation or anti-tracking",
+        "one_off_tailoring": "style/integration customization only; no bonus beyond Standard P1 catalog item",
+        "reference": "04_EQUIPMENT/CYBERWARE_AND_GEAR.md",
+        "acquired_decision": 53,
+        "charged_credits": 900,
+        "currently_worn": true
       }
     ],
-    "character_creation_step": "6: D52 4 loaded NOCTURNE-15 magazines bought (240 credits), 15 loaded in pistol, 3 spares with 45 rounds, 60 total, 1760 remaining; D53 armor selection next",
+    "character_creation_step": "6: D53 Standard concealed ballistic lining sewn within existing suit/duster purchased for 900 credits, Protection 1, no extra Stealth or Defense, 860 credits remain; D54 choose next field gear item",
     "recorded_age": 27,
     "physique": "lean and wiry",
     "height": "5'11\"",
@@ -144,7 +172,7 @@
       "current_belief": "He presently interprets dangerous synthetic incidents as glitches/errors; not an objective diagnosis or fixed moral conclusion"
     },
     "home_district": "Halo Stack",
-    "character_creation_last_confirmed_decision": 52,
+    "character_creation_last_confirmed_decision": 53,
     "residence_type": "Detective's Loft",
     "residence_description": "Private home and investigation workspace in Halo Stack; exact building, financing, facilities and security not yet determined",
     "residence_building_id": null,
@@ -633,8 +661,8 @@
     "equipment_approach": "CUSTOM_GHOST_HUNTER",
     "equipment_approach_confirmed": true,
     "equipment_starting_budget": 4500,
-    "equipment_credits_spent": 2740,
-    "equipment_credits_remaining": 1760,
+    "equipment_credits_spent": 3640,
+    "equipment_credits_remaining": 860,
     "equipment_purchase_history": [
       {
         "decision": 51,
@@ -673,6 +701,24 @@
         "loose_rounds": 0,
         "source": "04_EQUIPMENT/WEAPONS_AND_MODS.md",
         "explicit_user_approval": true
+      },
+      {
+        "decision": 53,
+        "item_id": "ARMOR-ST-CUSTOM-LINING-D53",
+        "item_name": "Concealed Ballistic Lining",
+        "type": "Standard Concealed Ballistic Jacket rules, styled as sewn-in lining",
+        "tier": "ST",
+        "protection": 1,
+        "unit_cost_credits": 900,
+        "quantity": 1,
+        "total_price_credits": 900,
+        "credits_before": 1760,
+        "credits_after": 860,
+        "requested_integration": "sewn inside Logan's existing suit and duster, visually concealed",
+        "additional_stealth_bonus": 0,
+        "duplicate_armor": false,
+        "player_confirmed": true,
+        "source": "04_EQUIPMENT/CYBERWARE_AND_GEAR.md"
       }
     ],
     "primary_firearm_selected": {
@@ -785,8 +831,22 @@
       "last_confirmed_ammo_decision": 52
     },
     "primary_firearm_purchased": true,
-    "equipment_selection_step": "Decision 53: select and approve protective armor/tailoring; no purchase until player approval",
-    "unique_signature_pistol_design_confirmed": true
+    "equipment_selection_step": "Decision 54: choose exactly one field/investigative/medical equipment item with remaining 860 credits; do not auto-buy",
+    "unique_signature_pistol_design_confirmed": true,
+    "worn_armor": {
+      "inventory_item_id": "ARMOR-ST-CUSTOM-LINING-D53",
+      "name": "Concealed Ballistic Lining",
+      "protection": 1,
+      "tier": "ST",
+      "integrated_into": "existing clothing and charcoal duster",
+      "stealth_modifier": 0,
+      "defense_bonus": 0,
+      "burden": "normal, concealed",
+      "worn": true,
+      "source": "04_EQUIPMENT/CYBERWARE_AND_GEAR.md",
+      "loss_of_protection_on_critical": true
+    },
+    "total_armor_protection": 1
   },
   "story_axes": {
     "concordance_mandate": 1,
