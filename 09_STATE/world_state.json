@@ -171,7 +171,7 @@
         "status": "owned, available"
       }
     ],
-    "character_creation_step": "Stage 9: D67 Option C confirmed. Logan legally owns Slateglass Annex loft; property finance and mortgage/encumbrance records protected, actual liabilities unestablished. No debt or payments assumed. D68 other known personal and non-property obligations next; no play started.",
+    "character_creation_step": "Stage 9: D68 Option A confirmed, no known outstanding non-property personal debts or unpaid favors. D67 owned Slateglass Annex finances remain protected/unknown. D69 professional client contact and case-intake method next, no session begun.",
     "recorded_age": 27,
     "physique": "lean and wiry",
     "height": "5'11\"",
@@ -235,7 +235,7 @@
       "current_belief": "He presently interprets dangerous synthetic incidents as glitches/errors; not an objective diagnosis or fixed moral conclusion"
     },
     "home_district": "Halo Stack",
-    "character_creation_last_confirmed_decision": 67,
+    "character_creation_last_confirmed_decision": 68,
     "residence_type": "Detective's Loft",
     "residence_description": "Private Detective's Loft and investigation workspace in the independent Slateglass Annex residential stack in Upper Halo Stack near Trellis Tower. Sleek corporate architecture, panoramic high-rise city views and enclosed pedestrian connections nearby are descriptive only; no functional upgrades or legal access privileges.",
     "residence_building_id": "SLATEGLASS-ANNEX-UPPER-HALO-STACK",
@@ -1044,7 +1044,7 @@
       "escaped Replicant knowledge"
     ],
     "case_board_status": "PENDING_STAGE_9_SIGNING",
-    "case_board_next_step": "Decision 68: distinguish known personal and non-property debts/favors from the protected/unknown Slateglass Annex property financing; select which, if any, were previously established, without inventing obligations.",
+    "case_board_next_step": "Decision 69: choose how prospective clients contact Logan and how professional case requests are received; preserve his assigned civic AI as an existing contact, no new device, authority or automated investigation perks.",
     "g_host_return_hook": {
       "status": "LOCKED_FUTURE_ATTEMPT_NOT_TRIGGERED",
       "actor": "unidentified entity or organization that actually ran Logan's GHOST training",
@@ -1167,6 +1167,24 @@
       "no_debt_assumed": true,
       "no_paid_off_status_assumed": true,
       "no_automatic_payment_or_liability": true
+    },
+    "personal_nonproperty_obligations": {
+      "decision": 68,
+      "choice": "A",
+      "status": "NO_KNOWN_OUTSTANDING_OBLIGATIONS",
+      "known_personal_debts": [],
+      "known_unpaid_favors": [],
+      "known_personal_ious": [],
+      "known_nonproperty_liabilities": [],
+      "debt_status_at_creation": "No known or established personal non-property debt or outstanding favor at campaign creation.",
+      "property_records_separate": "D67 Slateglass Annex mortgage/financing/encumbrances remain PROTECTED_UNKNOWN; no paid-off status, lien or debt truth is inferred.",
+      "future_obligations": "Only from actual player decisions and subsequent in-world events.",
+      "johns_status": "Friend and weapons dealer, no debt or owed favor established.",
+      "technician_service_status": "Potential future negotiated payment in credits/favors only, none owed now.",
+      "cost_credits": 0,
+      "automatic_enforcement": false,
+      "automatic_heat": 0,
+      "source": "Player-confirmed Decision 68 Option A"
     }
   },
   "story_axes": {
