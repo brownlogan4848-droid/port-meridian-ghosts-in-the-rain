@@ -1,6 +1,6 @@
 # Logan Brown — character creation ledger (player-facing)
 
-**Status:** Stage 1/9, identity and professional background in progress. **Next:** Decision 24, Logan's residence type in Halo Stack. **Session:** not started; no rolls, XP, purchases or encounters. This document is the authoritative readable record of **player-confirmed** character choices. Do not infer the organization behind GHOST, Logan's true biological origin, or the reason for his release.
+**Status:** Stage 1/9, identity and professional background in progress. **Next:** Decision 25, Logan's professional licensing and operating status. **Session:** not started; no rolls, XP, purchases or encounters. This document is the authoritative readable record of **player-confirmed** character choices. Do not infer the organization behind GHOST, Logan's true biological origin, or the reason for his release.
 
 ## Identity and appearance — confirmed
 
@@ -52,6 +52,9 @@ As he encountered more cases, he began noticing that so-called Replicant 'defect
 ### Decision 23 — home district
 **Halo Stack.** Logan's home is in the city's vertically segregated research and advanced-technology district. His precise housing, funding, office arrangement, security and clearance are **not yet selected**; residing here does not imply privileged corporate access.
 
+### Decision 24 — residence and professional workspace
+**Detective's Loft, Halo Stack.** Logan lives in a loft that also serves as his private investigation workspace. The site is an industrial-style adaptive-use home/work setting within Halo Stack; no specific address, landlord, ownership, financing, office furniture, armory, evidence storage, surveillance system, equipment mods or security capabilities are confirmed. Nothing is free merely because the space could accommodate it. The player will choose and pay for functional features under the game's rules.
+
 ## Creation decisions ledger
 
 | # | Decision | Confirmed choice |
@@ -72,10 +75,11 @@ As he encountered more cases, he began noticing that so-called Replicant 'defect
 | 20 | Former background | GHOST, unidentified organization, recruitment at 17, intensive combat and command simulations |
 | 21 | Release timeline | Unknown due to fragmented memories |
 | 22 | Retrieval career motive | Search for GHOST; access to military/synthetic technology and records; growing interest in complex cases; regards violent 'defects' as glitches/errors for now |
-| 23 | Home district | **Halo Stack**, the vertically stratified technology/research district; exact residence and work arrangement not yet selected |
+| 23 | Home district | **Halo Stack**, the vertically stratified technology/research district |
+| 24 | Residence | **Detective's Loft** in Halo Stack; one private residence and investigation workspace; building, tenure, cost, office facilities, equipment and security unselected |
 
 ## Pending, not assumed
-- **Next:** Decision 24, the type of residence Logan maintains in Halo Stack (office arrangement and specific amenities still unselected).
+- **Next:** Decision 25, Logan's legal license/operating status as an independent Replicant hunter. Loft building, funding, detailed facilities and security still unselected.
 - Later identity/history: retrieval license specifics, a meaningful real relationship, a person negatively affected by his work, specialty contact and complication, and other relevant story choices.
 - Attributes: seven attributes start at 1, distribute +6, max 3 at creation; **nothing allocated**.
 - Skills: 22 ranks; **nothing allocated**. Investigation 2+, one firearm 1+, one Forensics/Streetwise/Bureaucracy 1+ by finalization.
