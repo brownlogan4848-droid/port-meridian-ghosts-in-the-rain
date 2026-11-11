@@ -6,7 +6,7 @@
     "origin": "UNDECIDED",
     "origin_card_sealed": false,
     "character_creation_complete": false,
-    "credits_before_purchases": 860,
+    "credits_before_purchases": 735,
     "combat_actions_per_turn": 2,
     "combat_reactions_per_round": 1,
     "close_techniques_equipped": [
@@ -120,9 +120,25 @@
         "acquired_decision": 53,
         "charged_credits": 900,
         "currently_worn": true
+      },
+      {
+        "id": "G05",
+        "name": "Pocket Clot Pack",
+        "category": "Medical",
+        "tier": "LQ",
+        "quality": "Lower Quality",
+        "cost_credits": 125,
+        "quantity": 1,
+        "consumable": true,
+        "uses_remaining": 1,
+        "effect": "one stabilization consumable",
+        "mechanical_use": "One-use supply to support legal Stabilize/Medicine TN12 procedure; stops Bleed or prevents Down deterioration only on the normal legal Stabilize procedure, unless specifically established otherwise. Consumed when used; does not restore HP, end wound penalties automatically, revive a dead character, grant an extra action or waive the check.",
+        "source": "04_EQUIPMENT/field_gear.json",
+        "acquired_decision": 54,
+        "status": "carried, unused"
       }
     ],
-    "character_creation_step": "6: D53 Standard concealed ballistic lining sewn within existing suit/duster purchased for 900 credits, Protection 1, no extra Stealth or Defense, 860 credits remain; D54 choose next field gear item",
+    "character_creation_step": "6: D54 one Pocket Clot Pack G05 LQ acquired for 125 credits, one stabilization consumable unused, 735 credits remain; D55 next single gear selection pending",
     "recorded_age": 27,
     "physique": "lean and wiry",
     "height": "5'11\"",
@@ -172,7 +188,7 @@
       "current_belief": "He presently interprets dangerous synthetic incidents as glitches/errors; not an objective diagnosis or fixed moral conclusion"
     },
     "home_district": "Halo Stack",
-    "character_creation_last_confirmed_decision": 53,
+    "character_creation_last_confirmed_decision": 54,
     "residence_type": "Detective's Loft",
     "residence_description": "Private home and investigation workspace in Halo Stack; exact building, financing, facilities and security not yet determined",
     "residence_building_id": null,
@@ -661,8 +677,8 @@
     "equipment_approach": "CUSTOM_GHOST_HUNTER",
     "equipment_approach_confirmed": true,
     "equipment_starting_budget": 4500,
-    "equipment_credits_spent": 3640,
-    "equipment_credits_remaining": 860,
+    "equipment_credits_spent": 3765,
+    "equipment_credits_remaining": 735,
     "equipment_purchase_history": [
       {
         "decision": 51,
@@ -719,6 +735,24 @@
         "duplicate_armor": false,
         "player_confirmed": true,
         "source": "04_EQUIPMENT/CYBERWARE_AND_GEAR.md"
+      },
+      {
+        "decision": 54,
+        "type": "official field gear purchase",
+        "item_id": "G05",
+        "item_name": "Pocket Clot Pack",
+        "tier": "LQ",
+        "category": "Medical",
+        "quantity": 1,
+        "unit_price_credits": 125,
+        "total_price_credits": 125,
+        "credits_before": 860,
+        "credits_after": 735,
+        "one_use_consumable": true,
+        "consumable_uses_remaining": 1,
+        "additional_items_bought": false,
+        "explicit_user_approval": true,
+        "source": "04_EQUIPMENT/field_gear.json"
       }
     ],
     "primary_firearm_selected": {
@@ -831,7 +865,7 @@
       "last_confirmed_ammo_decision": 52
     },
     "primary_firearm_purchased": true,
-    "equipment_selection_step": "Decision 54: choose exactly one field/investigative/medical equipment item with remaining 860 credits; do not auto-buy",
+    "equipment_selection_step": "Decision 55: choose one next affordable field/investigative/security item or finish shopping with 735 credits, no automatic purchase",
     "unique_signature_pistol_design_confirmed": true,
     "worn_armor": {
       "inventory_item_id": "ARMOR-ST-CUSTOM-LINING-D53",
