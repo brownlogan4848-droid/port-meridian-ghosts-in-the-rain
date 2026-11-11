@@ -1,6 +1,6 @@
 # Logan Brown — character creation ledger (player-facing)
 
-**Status:** Stage 1/9, identity and professional background in progress. **Next:** Decision 27, one meaningful real personal relationship from Logan's life outside GHOST. **Session:** not started; no rolls, XP, purchases or encounters. This document is the authoritative readable record of **player-confirmed** character choices. Do not infer the organization behind GHOST, Logan's true biological origin, or the reason for his release.
+**Status:** Stage 1/9, identity and professional background in progress. **Next:** Decision 28, someone who has been adversely affected by Logan's retrieval work. **Session:** not started; no rolls, XP, purchases or encounters. This document is the authoritative readable record of **player-confirmed** character choices. Do not infer the organization behind GHOST, Logan's true biological origin, or the reason for his release.
 
 ## Identity and appearance — confirmed
 
@@ -67,6 +67,13 @@ As he encountered more cases, he began noticing that so-called Replicant 'defect
 
 **Unresolved:** Who put it among his belongings, how it was issued/registered, why the credential has protected records, and whether any of this is connected to his time in GHOST. The player has not chosen a canonical answer, and none should be asserted absent actual discoveries.
 
+### Decision 27 — Johns, black-market arms dealer and friend
+**Player-confirmed:** **Johns** is a man who deals in black-market weapons, ammunition, weapon modifications, armor and ballistic suits. He is **Logan's genuine friend**, not simply a merchant contact. Johns **calls Logan regularly to check on him**, and also contacts him when new weapons, ammunition types, modifications or protective suits arrive at his store. Logan can hear about new equipment through this relationship and pursue purchases or leads organically as stock changes.
+
+**Keeper implementation:** Johns is a living recurring NPC and a grounded path into Port Meridian's illicit procurement economy. His sales use the four quality tiers and the established weapons/armor/attachment, cost, licensing, traceability and availability rules. Their friendship is real, but does **not** create free equipment, guaranteed discounts, a limitless catalog, automatic criminal cooperation, or a combat ally on demand. Johns has his own choices, interests, vulnerabilities and opinions, and can face consequences from syndicates, authorities, or dangerous customers. Do not turn every friendly call into a hidden mission. Canonical NPC reference: `05_CHARACTERS/RECURRING_CAST.md`.
+
+**Unselected details:** Johns's age, legal name, precise storefront location, shop name, inventory today, business affiliations, how they first met, and any debts or promised favors. The relationship does **not** establish any connection between Johns and GHOST.
+
 ## Creation decisions ledger
 
 | # | Decision | Confirmed choice |
@@ -91,10 +98,11 @@ As he encountered more cases, he began noticing that so-called Replicant 'defect
 | 24 | Residence | **Detective's Loft** in Halo Stack; one private residence and investigation workspace; building, tenure, cost, office facilities, equipment and security unselected |
 | 25 | Professional license | **Registered Specialist Hunter (S-RED)**; rare high-risk 14-R endorsement, red illuminated SPECIALIST badge, protected routine identity data and limited priority hazard-scene authority; not unrestricted access or extra combat actions |
 | 26 | First memory of badge | Found a fully functional and registered Specialist badge among his belongings after GHOST memory fragmentation; cannot remember applying or receiving it |
+| 27 | Trusted relationship | **Johns**, male black-market weapons dealer and genuine friend; regularly calls to check on Logan and report new weapons, ammunition, modifications and ballistic suits |
 
 ## Pending, not assumed
-- **Next:** Decision 27, a meaningful real relationship in Logan's life outside GHOST; no relationship, loyalty or contact has been chosen yet. Loft building, funding, detailed facilities and security still unselected.
-- Later identity/history: a meaningful real relationship (Decision 27), a person negatively affected by his work, specialty contact and complication, and other relevant story choices. Badge issuance remains a genuine unresolved mystery.
+- **Next:** Decision 28, a person who has been adversely affected by Logan's work, or the player's explicit choice that he knows of none. Loft building, financing, detailed facilities and security still unselected.
+- Later identity/history: a person negatively affected by his work (Decision 28), any additional specialty contact or complication, and other relevant story choices. Johns is a confirmed friend/arms dealer; the badge's issuance remains unresolved.
 - Attributes: seven attributes start at 1, distribute +6, max 3 at creation; **nothing allocated**.
 - Skills: 22 ranks; **nothing allocated**. Investigation 2+, one firearm 1+, one Forensics/Streetwise/Bureaucracy 1+ by finalization.
 - Two Standard noncombat abilities; two equipped close-combat techniques; two equipped ranged techniques, all **unselected**.

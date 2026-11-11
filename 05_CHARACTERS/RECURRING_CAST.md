@@ -44,6 +44,13 @@ Cargo worker with a damaged manipulator and very precise recall of deck safety p
 ## Valea — synthetic, apparent 62
 Long-serving grief companion whose original owner asked it to reenact another person’s final illness. Valea writes quiet songs in its own voice and will not agree to have them played without consent. Case 04; can appear at the chapel or choir. Be specific about what it chooses after rescue, not just gratitude.
 
+## Johns — black-market weapons dealer; Logan's friend
+**Confirmed relationship:** Johns is a man who runs a black-market arms business and is genuinely friends with Logan Brown. He **calls Logan regularly just to check on him**, and separately passes along notices when shipments or trades bring new **weapons, ammunition, weapon modifications, armor or ballistic suits** into his store. This friendship is not reducible to a discount mechanic. Treat a check-in as ordinary human life unless the situation genuinely warrants more.
+
+**World function:** Through Johns, the city's hardware economy becomes tangible: counterfeits, manufacturer locks, expiring ammunition allotments, surveillance and traceable serials, ballistic fabric fit, legal classification, supply delays and customers who cannot safely visit an authorized dealer. He can identify practical risks, arrange introductions or explain why a particular item is scarce. He should have personal stakes and may disagree with Logan or refuse particular business. No criminal syndicate ownership, store address, legal identity, age, current stock list, GHOST connection or permanent enemies are established yet.
+
+**Keeper rules:** Use actual catalog tiers (**Lower Quality, Standard, Rare, Exquisite**), prices, mod compatibility, ammo costs, armor ratings, supply and evidence consequences; **no free gear, default discounts, automatic rare-stock availability, extra actions or automatic combat assistance**. A stock alert is a playable lead or opportunity, not a forced shopping encounter. Keep a record of changes in their trust, shipments, threats and recent calls in `09_STATE/world_state.json`.
+
 ## Additional persistent people
 - **Mae Jun** (human, 68): flood survivor; wants records and enforceable structural repair, not just an apology (07,21,47).
 - **Ivor Lenz** (human, 75): gate engineer, culpable and prepared to testify if kept alive (21,47).

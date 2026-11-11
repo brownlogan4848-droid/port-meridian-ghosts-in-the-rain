@@ -16,7 +16,7 @@
     "stress": 0,
     "strain": 0,
     "inventory": [],
-    "character_creation_step": "1: decisions confirmed through Decision 26 (badge already his); next Decision 27 meaningful personal relationship",
+    "character_creation_step": "1: decisions confirmed through Decision 27 (Johns, arms-dealer friend); next Decision 28 person affected by Logan's work",
     "recorded_age": 27,
     "physique": "lean and wiry",
     "height": "5'11\"",
@@ -66,7 +66,7 @@
       "current_belief": "He presently interprets dangerous synthetic incidents as glitches/errors; not an objective diagnosis or fixed moral conclusion"
     },
     "home_district": "Halo Stack",
-    "character_creation_last_confirmed_decision": 26,
+    "character_creation_last_confirmed_decision": 27,
     "residence_type": "Detective's Loft",
     "residence_description": "Private home and investigation workspace in Halo Stack; exact building, financing, facilities and security not yet determined",
     "residence_building_id": null,
@@ -95,7 +95,28 @@
       "issuance_memory": "After the end of his fragmented GHOST memories, Logan discovered a functional, officially registered red SPECIALIST badge among his belongings; he does not remember applying for, receiving, or activating it.",
       "legal_reference": "02_WORLD/SPECIALIST_CREDENTIAL.md",
       "issuance_truth": "UNKNOWN; no issuer, sponsor, timing or GHOST link confirmed"
-    }
+    },
+    "personal_contacts": [
+      {
+        "id": "JOHNS-ARMS-DEALER",
+        "name": "Johns",
+        "relationship": "genuine friend and black-market weapons dealer",
+        "sex": "man",
+        "contact_pattern": "calls Logan regularly to check in and notify him of new weapon, ammunition, modification, armor and ballistic-suit inventory",
+        "trades": [
+          "firearms",
+          "ammunition",
+          "weapon attachments and modifications",
+          "protective armor and ballistic suits"
+        ],
+        "storefront_location": null,
+        "current_inventory": "unselected; limited by equipment catalog, quality tiers, supply, illegality, and events",
+        "history_and_organizational_ties": "not established",
+        "allegiance": "individual with own motives; no automatic favors, discounts or combat support",
+        "knowledge_of_GHOST": "not established",
+        "reference": "05_CHARACTERS/RECURRING_CAST.md"
+      }
+    ]
   },
   "story_axes": {
     "concordance_mandate": 1,
@@ -533,7 +554,22 @@
     "F14": 0
   },
   "locations_changed": [],
-  "persistent_relationships": [],
+  "persistent_relationships": [
+    {
+      "id": "JOHNS-ARMS-DEALER",
+      "name": "Johns",
+      "character": "Logan Brown",
+      "relation": "friend",
+      "baseline": "mutual friendship, regular personal check-ins and inventory alerts",
+      "trust": "existing friendship; may evolve through play",
+      "status": "active",
+      "last_contact": null,
+      "current_location": null,
+      "outstanding_favors": [],
+      "known_hostilities": [],
+      "notes": "Weapon dealer, black-market seller. No initial specific inventory, discounts, debts, or criminal affiliations preselected."
+    }
+  ],
   "session_events": [],
   "reference_version": "2.0",
   "synthetic_personhood_observations": [],
