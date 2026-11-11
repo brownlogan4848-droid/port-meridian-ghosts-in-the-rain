@@ -168,7 +168,7 @@
         "status": "owned, available"
       }
     ],
-    "character_creation_step": "7: D58 Logan's violence boundary selected (harm threats, job interference, crossed personal line), others ethics pending. Next D59 question of machine rights; Stage 8 origin UNDECIDED. Campaign not started.",
+    "character_creation_step": "7: D58 violence ethic set. D59 current Replicant glitch/error hypothesis with gradual evidence-driven potential questioning; player controls ultimate conclusion. Next D60 contract refusal, Stage 8 origin UNDECIDED. Campaign not started.",
     "recorded_age": 27,
     "physique": "lean and wiry",
     "height": "5'11\"",
@@ -218,7 +218,7 @@
       "current_belief": "He presently interprets dangerous synthetic incidents as glitches/errors; not an objective diagnosis or fixed moral conclusion"
     },
     "home_district": "Halo Stack",
-    "character_creation_last_confirmed_decision": 58,
+    "character_creation_last_confirmed_decision": 59,
     "residence_type": "Detective's Loft",
     "residence_description": "Private home and investigation workspace in Halo Stack; exact building, financing, facilities and security not yet determined",
     "residence_building_id": null,
@@ -948,8 +948,8 @@
     "equipment_shopping_complete": true,
     "equipment_shopping_finalized_at_decision": 57,
     "equipment_shopping_closed_with_credits": 275,
-    "ethical_orientation_status": "VIOLENCE_BOUNDARY_CONFIRMED_STAGE_7_IN_PROGRESS",
-    "ethical_orientation_next_prompt": "Decision 59: What would persuade Logan that a machine deserves rights?",
+    "ethical_orientation_status": "VIOLENCE_AND_REPLICANT_PERSPECTIVE_CONFIRMED_CONTRACTS_PENDING",
+    "ethical_orientation_next_prompt": "Decision 60: What kind of contract would Logan refuse?",
     "violence_ethic": {
       "player_verbatim": "Logan only hurts those who seek to harm him,  get in the way of him doing his Job and when they've crossed a line he can't accept.",
       "status": "CONFIRMED_D58",
@@ -966,8 +966,22 @@
       "synthetic_personhood_stance": "NOT_SELECTED",
       "game_modifiers": 0
     },
-    "ethical_orientation_machine_rights_status": "NOT_SELECTED",
-    "ethical_orientation_contract_refusal_status": "NOT_SELECTED"
+    "ethical_orientation_machine_rights_status": "INITIAL_GLITCH_ERROR_BELIEF_CONFIRMED_FINAL_RIGHTS_POSITION_OPEN_D59",
+    "ethical_orientation_contract_refusal_status": "NOT_SELECTED",
+    "replicant_personhood_belief": {
+      "status": "CONFIRMED_D59_INITIAL_VIEW_FINAL_OUTCOME_OPEN",
+      "player_verbatim": "He believes they are glitches and errors but the more he experiences these cases and moments throughout the city, he will slowly start to question whether they are just errors and the more he discovers naturally about the replicants will help him decide overtime.",
+      "initial_interpretation": "Deviant/anomalous Replicant behavior is glitches or errors in synthetic systems",
+      "epistemic_status": "Logan's current hypothesis, not objective setting fact",
+      "openness": "Gradual reconsideration possible through personally experienced cases, moments and naturally discovered evidence around Port Meridian",
+      "progression": "Organic, evidence-informed, no fixed timeline, epiphany, scripted arc or automatic conversion",
+      "final_position_on_machine_rights": "UNDECIDED_BY_PLAYER",
+      "player_controls_conclusions": true,
+      "no_automatic_belief_change": true,
+      "no_skill_or_social_modifiers": true,
+      "no_new_evidence_or_events_created": true,
+      "replicant_individual_agency_preserved": true
+    }
   },
   "story_axes": {
     "concordance_mandate": 1,
