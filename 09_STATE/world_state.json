@@ -1,6 +1,6 @@
 {
   "campaign_status": "active",
-  "in_world_datetime": "2189-11-11T22:54:00",
+  "in_world_datetime": "2189-11-11T22:56:00",
   "primary_pc": {
     "name": "Logan Brown",
     "origin": "SYNTHETIC",
@@ -1386,7 +1386,7 @@
       "separate_explicit_start_instruction_received": true
     },
     "current_location_id": "SLATEGLASS-ANNEX-UPPER-HALO-STACK",
-    "current_location_description": "Lower exterior maintenance platform of Slateglass Annex, several levels beneath loft/concourse; stable after successful vault and ladder descent, above street"
+    "current_location_description": "Lower service mezzanine on exterior Slateglass Annex maintenance walkway near workers' transit access, above street, Upper Halo Stack"
   },
   "story_axes": {
     "concordance_mandate": 1,
@@ -2352,6 +2352,69 @@
         "case_09_pressure": 0
       },
       "immutable_starting_choices_preserved": true
+    },
+    {
+      "scene_id": "S01-005",
+      "session": 1,
+      "in_world_timestamp": "2189-11-11T22:56:00",
+      "pc_location_id": "SLATEGLASS-ANNEX-UPPER-HALO-STACK",
+      "player_action_exact": "My three d6 results: 5, 3, 6 (natural total 14). Logan keeps along the exterior and begins descending the platforms as he says to Anna \" fine then, let's see who's quicker then\"",
+      "event_type": "player_rolled_controlled_exterior_platform_descent_success",
+      "description": "Logan used his actual 5/3/6 natural 14, +Agility3 and untrained Athletics0 =17 vs TN14 and succeeded in a quick, grounded multi-platform exterior descent. Reached lower worker-level maintenance walkway near public transit connection over about two in-world minutes. Anna made bantering reply but petition not resolved, still due 23:02. No wounds, resources spent, secrets, combat or case pressure.",
+      "rolls": [
+        {
+          "purpose": "Rainy exterior multi-platform descent",
+          "source": "user supplied physically rolled dice",
+          "dice": [
+            5,
+            3,
+            6
+          ],
+          "natural_total": 14,
+          "attribute": 3,
+          "attribute_name": "Agility",
+          "skill": 0,
+          "skill_name": "Athletics (untrained)",
+          "modifiers": 0,
+          "total": 17,
+          "target": 14,
+          "margin": 3,
+          "result": "success",
+          "push_used": false,
+          "stress_cost": 0
+        }
+      ],
+      "combat": {
+        "rounds": 0,
+        "participants": [],
+        "objectives_completed": [],
+        "people_rescued_or_harmed": [],
+        "evidence_secured_or_lost": []
+      },
+      "world": {
+        "sites_changed": [],
+        "clocks_changed": [],
+        "faction_observers": [],
+        "reputation_changes": [],
+        "legal_consequences": []
+      },
+      "new_verified_evidence": [],
+      "new_disputed_claims": [],
+      "open_questions_and_next_pressure": [
+        "Logan may choose transit connection or another continued descent route. No destination explicitly selected.",
+        "Anna's first official reply due at 23:02; no earlier release granted."
+      ],
+      "changes": {
+        "in_world_datetime": "2189-11-11T22:56:00",
+        "scene_id": "S01-005",
+        "location": "Slateglass lower exterior worker-level maintenance walkway",
+        "HP": 16,
+        "Stress": 0,
+        "Strain": 0,
+        "case_09_pressure": 0,
+        "Anna_first_reply_due": "23:02"
+      },
+      "immutable_starting_choices_preserved": true
     }
   ],
   "reference_version": "2.0",
@@ -2372,16 +2435,16 @@
   },
   "active_session_number": 1,
   "current_scene": {
-    "scene_id": "S01-004",
+    "scene_id": "S01-005",
     "session": 1,
-    "status": "secure_lower_service_platform_continuing_descent",
+    "status": "descended_to_lower_maintenance_walkway_near_workers_transit_connection",
     "district": "Halo Stack",
-    "site_name": "Slateglass Annex lower exterior service maintenance platform",
+    "site_name": "Slateglass Annex lower worker-level exterior maintenance walkway",
     "site_id": "SLATEGLASS-ANNEX-UPPER-HALO-STACK",
     "near_keyed_site_id": "HS-02",
-    "time_local": "2189-11-11T22:54:00",
-    "weather": "Cold drizzle; exposed maintenance terraces and wet grating",
-    "location_basis": "Logan successfully landed on the grated service platform and descended one additional level by a securely fixed maintenance ladder. He remains in the Slateglass Annex lower exterior service access, not yet at street level or case scene.",
+    "time_local": "2189-11-11T22:56:00",
+    "weather": "Cold drizzle against exposed grating; steam from nearby ventilation ducts",
+    "location_basis": "Logan succeeded in a fast, realistic traversal of several successive anchored maintenance platforms. Now at lower service mezzanine adjacent to worker-level transit connections, still above ground and not at a named case scene.",
     "pc_action_committed": true,
     "combat_active": false,
     "active_case_ids": [
@@ -2389,28 +2452,29 @@
     ],
     "accepted_contracts": [],
     "hazard": {
-      "type": "multi-level exterior descent",
-      "status": "stable_footing_after_landing",
-      "current_position": "Lower maintenance platform on Slateglass Annex; secured ladder above, continuation routes downward",
+      "type": "exposed wet service terraces",
+      "status": "safe_for_now_at_lower_maintenance_walkway",
+      "current_position": "Stable lower maintenance walkway, near access down to public workers' transit concourse; city ground remains below",
       "safe_platform_reached": true,
       "HP_loss_so_far": 0,
       "next_action_required": false,
       "safe_alternative_possible": true,
       "unjustified_superhuman_movement": false,
       "last_completed_check": {
-        "purpose": "vault and roll onto grate",
+        "purpose": "fast exterior multi-platform descent segment",
         "player_roll_dice": [
-          6,
+          5,
           3,
-          4
+          6
         ],
-        "natural_total": 13,
+        "natural_total": 14,
         "attribute": "Agility",
         "attribute_modifier": 3,
         "skill": "Athletics",
         "skill_rank": 0,
-        "total": 16,
+        "total": 17,
         "target": 14,
+        "margin": 3,
         "result": "success",
         "player_push": false
       }
@@ -2418,7 +2482,7 @@
     "pending_anna_request_ids": [
       "ANNA-S01-C09-001"
     ],
-    "note": "Player supplied [6,3,4] as their 3d6: 13 natural + Agility3 + Athletics0 = 16 vs TN14, successful jump and secure landing. Logan then descended one additional normal fixed-ladder maintenance level. Recover chosen in optional action slot but character Stress/Strain both 0, so it has no mechanical benefit and consumes no noncombat resources. Anna says petition still pending, first substantive reply due 23:02 (8 in-world minutes remaining). Further hazardous jumps require fresh player-rolled 3d6; no autopilot to ground floor."
+    "note": "Player supplied [5,3,6] natural 14 + Agility3 + untrained Athletics0 = 17 vs TN14, successful controlled descent through multiple maintenance platforms over about two minutes; no damage. Anna's civic evidentiary petition remains pending, reply expected 23:02, now 6 in-world minutes away. Logan is near workers' transit connection, not yet street or Blue Stair; await his route/action."
   },
   "pending_ai_requests": [
     {
@@ -2487,7 +2551,7 @@
     "include_two_optional_combat_action_slots": true,
     "include_freeform_dialogue_field": true,
     "submission_policy": "only explicitly selected dice/techniques/actions/abilities/reaction/Push and typed dialogue are sent as a new user chat message; no automatic defaults, no free actions, no uncommitted state changes",
-    "user_interaction_state": "last submitted dice [6,3,4] successfully resolved; new D6 controls reset unset",
+    "user_interaction_state": "last supplied user dice [5,3,6] resolved to 17 vs TN14; next three D6 inputs reset unset",
     "dice_roll_pending": null
   }
 }
