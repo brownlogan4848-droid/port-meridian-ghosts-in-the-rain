@@ -1,4 +1,12 @@
 # CURRENT CAMPAIGN STATE — Session 1 active; Case 09, Anna petition pending, exterior descent hazard
+## SESSION 1 — PARKOUR TEST PENDING PUSH (22:53, Nov 11, 2189)
+
+**Logan's exact new action:** “Logan runs, jumping over the rail, tucking and rolling onto the grated service platform.” At last saved location he was hanging by a maintenance rib, so interpret this as regaining the brace and making a committed physical leap/vault toward the nearby grated platform; he has NOT automatically landed. Rolled natural **3d6 [4,2,4]=10 + Agility3 + untrained Athletics0 = 13 vs TN14**, missing by **1**. **STOP for the player to elect an optional official Push: +2 to become 15, costing +1 Stress; or accept failed check with physical complication and no spent Stress.** Do not choose for him or reroll. No injury or platform arrival adjudicated yet, no time advance at the decision instant. Store authoritative dice and conditional in `world_state.current_scene.hazard.parkour_check_pending`.
+
+**Anna:** Official case-specific S-RED petition ANNA-S01-C09-001 still pending first response at **23:02**, up to 3 released entries maximum, authorizations not granted. **Vitals:** HP16/16 Stress0/6 Strain0/6, 275 credits, ammo15+45, case09 pressure0/6, no combat. Await Push decision. Do not modify permanent character sheet for pending roll.
+
+---
+
 ## SESSION 1 — ANNA'S EVIDENCE DISPATCH & EXTERIOR DESCENT (22:53, Nov 11, 2189)
 
 **New long-term canon expressly requested by player:** Logan can delegate case-specific lawful evidence petitions to his existing wrist-console AI **Anna**, including transmission of a **limited authenticated S-RED verification attestation** with Logan's permission. She handles official requests while he continues his investigation. Formal request uses the canonical **ANNA R-EDP v1** natural 3d6 timing/packet table (`01_RULES/ANNA_REMOTE_CASEWORK.md`, machine table `.json`). **One official casework turn is 5 minutes**; prepared already-authorized field packets use one 6-second combat round. One active official casework petition and one queued. Her service grants NO extra combat actions, no new Standard noncombat ability slot, no upgrade or credits; an independent custodian controls evidence access. All rules, cast, credential, Keeper indices and permanent character ledger have received explicit long-term update. The permanent sheet's original D42 pre-name text remains documented as historical, with a new overriding canon update at the top.
