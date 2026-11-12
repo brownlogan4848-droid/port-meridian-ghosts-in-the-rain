@@ -1,4 +1,16 @@
 # CURRENT CAMPAIGN STATE — Session 1 active; Case 09, Anna petition pending, exterior descent hazard
+## SESSION 1 — FIRST BLUE STAIR PUBLIC PERIMETER SURVEY (23:21, Nov 11, 2189)
+
+**Player declared:** “Action 1: Stabilize; Action 2: Interact; Ask Anna for casework assistance. Logan looks around the scene as he begins taking in all of the information he can and looking for oddities.”
+
+**Adjudication:** Stabilize applies Medicine TN12 with supplies to **Bleed/Down deterioration**, not treatment of an untreated minor left-rib injury, so there is no eligible stabilization effect/check and the **one-use Pocket Clot Pack G05 remains unused**. Wound remains, **-1 physical checks**, HP11/16. Interact was a careful public-side visual survey outside municipal incident tape: Logan sees **dark discoloration on steps beside a drainage seam inside the cordon**, not yet proven blood, crime evidence, blood-pattern direction or provenance; note the **unidentified silver-umbrella bystander** lingering and looking twice at taped landing, **orange-clad transit cleaner** pausing with lit inspection trolley, **municipal attendant** answering pedestrian question by cordon. No identities, suspect/witness designation, CCTV, off-limits search or murder revelation manufactured. Crucial core clue in Case09 remains available through genuine later scene examination and can never be gated out by failed die alone.
+
+**Anna:** Brief support and procedural assessment is free; she offers to prepare a **case-specific formal access or focused custodial request** if Logan expressly directs it. Do NOT transmit a new official petition, impose a new latency roll or grant cordon access absent his instruction. Existing official petition responded with two metadata/procedure entries (not source footage); no new records. **Case09 pressure 0/6**, no combat or provocation.
+
+**Current:** S01-008 at public entry of The Blue Stair SC-10, **23:21**. HP11/16, rib wound, Defense17 Guard9 Armor P1 Stress0 Strain0, NOCTURNE15+45, credits275; Street Index and Analog Archivist both still available. Mandatory always-on player companion at last block with exactly 3 unset D6 controls, all four equipped selectable techniques, two action slots, reaction and support controls, freeform and Submit; never Keeper-roll dice. Await Logan's follow-up inspection, social approach or precise Anna instructions.
+
+---
+
 ## SESSION 1 — FALL INJURY, PLAYER RECOVERY, BLUE STAIR ARRIVAL (23:20, Nov 11, 2189)
 
 **Exact user action:** “I decline to Push the current Athletics check. Resolve its full failure consequence. My three d6 results: 6, 5, 6 (natural total 17). Logan kicks off a nearby wall as he falls and rolls into a landing as he stands and continues forward to the crime scene and take a look around for anyone nearby of notice.”
