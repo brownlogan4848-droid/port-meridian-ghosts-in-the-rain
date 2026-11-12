@@ -1,6 +1,6 @@
 {
   "campaign_status": "active",
-  "in_world_datetime": "2189-11-11T23:21:00",
+  "in_world_datetime": "2189-11-11T23:22:00",
   "primary_pc": {
     "name": "Logan Brown",
     "origin": "SYNTHETIC",
@@ -1946,10 +1946,18 @@
           "contract_accepted": false,
           "warrant_obtained": false,
           "case_pressure_advanced": false
+        },
+        {
+          "time": "2189-11-11T23:22:00",
+          "type": "player_directed_formal_SC10_cordon_access_petition",
+          "description": "Logan instructed Anna to submit formal S-RED access request, declared intent to enter scene later and approached woman under silver umbrella first. New dispatch pending player's natural3d6; site approval not granted; no cordon crossed.",
+          "contract_accepted": false,
+          "warrant_obtained": false,
+          "case_pressure_advanced": false
         }
       ],
       "pending_anna_request_ids": [
-        "ANNA-S01-C09-001"
+        "ANNA-S01-C09-002"
       ]
     }
   },
@@ -2670,6 +2678,48 @@
         "case_pressure": 0
       },
       "immutable_starting_choices_preserved": true
+    },
+    {
+      "scene_id": "S01-009",
+      "session": 1,
+      "in_world_timestamp": "2189-11-11T23:22:00",
+      "pc_location_id": "SC-10",
+      "player_action_exact": "Action 1: Move. Logan steps forward as he says to Anna \"submit the formal request but I'm going in anyways. I gotta things to question and look at but other than that .. I'm going in\" Logan heads to the woman under the umbrella and says \"gotta love the rainy nights\"",
+      "event_type": "SC10_player_moves_to_umbrella_woman_and_Anna_submits_formal_access_petition",
+      "description": "Anna transmitted player-authorized narrowly-scoped site-access petition under S-RED for SC-10; independent decision pending and player natural3d6 still owed for service timing. Logan moved to publicly accessible area near unknown woman with silver umbrella, exchanged greeting and heard guarded answer. Not inside cordon; woman not yet identified/linked to incident. No forced check or roll for ordinary opening speech, no case pressure.",
+      "rolls": [],
+      "combat": {
+        "rounds": 0,
+        "participants": [],
+        "objectives_completed": [],
+        "people_rescued_or_harmed": [],
+        "evidence_secured_or_lost": []
+      },
+      "world": {
+        "sites_changed": [],
+        "clocks_changed": [],
+        "faction_observers": [],
+        "reputation_changes": [],
+        "legal_consequences": [
+          "S-RED site access request transmitted; no authority conferred by submission alone."
+        ]
+      },
+      "new_verified_evidence": [],
+      "new_disputed_claims": [],
+      "open_questions_and_next_pressure": [
+        "Player's natural3d6 for Anna's access request response timer, not for social encounter.",
+        "Woman under umbrella may respond to Logan's next words or actions; identity not known.",
+        "Public cordon still controlled by municipal attendant; Logan said he intends entry, but did not physically cross barrier yet."
+      ],
+      "changes": {
+        "scene_id": "S01-009",
+        "time": "2189-11-11T23:22:00",
+        "anna_request_id": "ANNA-S01-C09-002",
+        "anna_status": "submitted_awaiting_player_3d6_dispatch_roll",
+        "HP": 11,
+        "case_pressure": 0
+      },
+      "immutable_starting_choices_preserved": true
     }
   ],
   "reference_version": "2.0",
@@ -2690,16 +2740,16 @@
   },
   "active_session_number": 1,
   "current_scene": {
-    "scene_id": "S01-008",
+    "scene_id": "S01-009",
     "session": 1,
-    "status": "public_perimeter_observation_three_unidentified_people_and_cordon_stain_unverified",
+    "status": "at_silver_umbrella_woman_dialogue_open_site_access_Anna_dispatch_roll_pending",
     "district": "Saint Coil",
     "site_name": "The Blue Stair public entrance beside municipal cordon",
     "site_id": "SC-10",
     "near_keyed_site_id": "SC-10",
-    "time_local": "2189-11-11T23:21:00",
+    "time_local": "2189-11-11T23:22:00",
     "weather": "Late-night rain, slick illuminated bridge steps and wind across the channel",
-    "location_basis": "Logan is on the public side of SC-10 Blue Stair. He attempted Stabilize without any Bleed/Down state (not a legitimate therapeutic use), then Interacted by conducting a careful publicly accessible visual survey from outside the cordon. Anna offered procedural casework aid, but no new formal dispatch scope/permission has been selected, no dice rolled or records requested.",
+    "location_basis": "Player moved from public viewing position directly to woman under silver umbrella on publicly accessible approach. No crossing of municipal barrier has occurred; formal site access request was transmitted by Anna at player's express order and awaits player-supplied 3d6 for delivery timing.",
     "pc_action_committed": true,
     "combat_active": false,
     "active_case_ids": [
@@ -2719,7 +2769,7 @@
         {
           "id": "SC10-OBS2",
           "name": "Unidentified person with silver umbrella",
-          "description": "Unidentified adult with silver umbrella, lingering near entrance, twice watching the cordoned steps, avoiding departing flow",
+          "description": "Adult woman perhaps early thirties, charcoal coat with rain-darkened cuffs, holding a silver umbrella. She responded to Logan's greeting with a guarded remark. Name and connection to incident unknown.",
           "identity_known": false,
           "relationship_to_case": "unknown"
         },
@@ -2731,13 +2781,13 @@
           "relationship_to_case": "unknown"
         }
       ],
-      "environment": "Rain streaks the blue-lit footbridge and drain; public crossing open, a small incident step landing is cordoned. Public-side visual survey reveals dark discoloration near step/drain seam but cannot yet establish whether it is blood, direction of injury, timing or contamination. Cordon remains controlled by municipal attendant.",
+      "environment": "Public passage remains open; municipal attendant still at tape; dark discoloration beyond incident barrier remains unverified. Logan and unidentified umbrella woman are conversing on the public approach.",
       "force_or_threat": "No combat or confirmed threatening person visible, no arbitrary armed ambush triggered."
     },
     "hazard": {
       "type": "minor fall injury",
       "status": "stable; physical checks penalized -1 until treatment",
-      "current_position": "Stable public pedestrian approach, outside cordoned section of The Blue Stair",
+      "current_position": "Public side of SC-10 Blue Stair, speaking with woman under silver umbrella. No barrier entry or physical danger added.",
       "safe_platform_reached": true,
       "HP_loss_so_far": 5,
       "unjustified_superhuman_movement": false,
@@ -2762,8 +2812,10 @@
       },
       "note": "Minor left rib/flank wound remains untreated -1 physical checks; no bleeding or Down status. G05 Pocket Clot Pack not expended and no medicine roll requested. Any direct forensic sample/examination beyond cordon needs lawful access or stated physical approach, investigation evidence earned by actual activity."
     },
-    "pending_anna_request_ids": [],
-    "note": "User chose Stabilize and Interact, asked Anna for assistance, and looked for oddities. Stabilize has no applicable Bleed/Down state so no treatment, no HP, no supply expenditure, no user 3d6 needed. Interact produced public-side grounded observations of possible discoloration inside cordon, silver umbrella observer, transit cleaner, municipal attendant. No blood pattern analysis, identified witness, suspect, core clue or threat certified. Anna can help prepare lawful cordon-access/custodian request on Logan's direction, requiring normal player-rolled dispatch if an official new petition is authorized. 23:21, case09 0/6; no combat."
+    "pending_anna_request_ids": [
+      "ANNA-S01-C09-002"
+    ],
+    "note": "Logan ordered formal S-RED site access request, announced intention to go into crime scene but chose to first Move to woman under umbrella. Anna submitted request at 23:22, must wait for user's three 3d6 to establish official response latency; no legal access yet. Conversation: Logan 'gotta love the rainy nights'; woman 'Depends on what you're trying to wash away... You don't look like you're here for the view.' No woman's identity or link established. Case pressure0, HP11, minor wound. Await Logan dialogue and/or Anna user dice."
   },
   "pending_ai_requests": [
     {
@@ -2828,6 +2880,35 @@
       "ready_notification_policy": "Anna may announce short status freely while Logan keeps acting. Read detailed packet via ordinary action/time when needed.",
       "next_reply_owed": "No new fixed automated response; Logan may direct Anna to queue a focused petition based on newly obtained source authority or on-site case reference.",
       "first_reply_received_at": "2189-11-11T23:02:00"
+    },
+    {
+      "request_id": "ANNA-S01-C09-002",
+      "case_id": "09",
+      "mode": "official_casework",
+      "protocol": "ANNA_R_EDP_V1",
+      "source_office": "Meridian Civic Police site safety/incident-scene coordination",
+      "requested_records": [
+        "Logan Brown S-RED Specialist access approval to municipal incident cordon at SC-10 The Blue Stair",
+        "Named on-site safety lead and permitted evidence inspection process"
+      ],
+      "authorization_basis": "S-RED Directive 14-R limited hazard-site priority for documented alleged synthetic threat, pending incident-envelope verification; no warrant, no police power and no automatic independent archive access.",
+      "credential_proof": {
+        "type": "reuse existing audited limited S-RED attestation or repeat narrow lawful status if requested",
+        "status": "scope-approved_by_Logan_for_formal_request",
+        "privacy": "only active credential category, incident envelope, protected pseudonym"
+      },
+      "requested_at": "2189-11-11T23:22:00",
+      "status": "submitted_awaiting_player_3d6_dispatch_roll",
+      "roll_dice": null,
+      "roll_total": null,
+      "turns_to_first_reply": null,
+      "turn_length_seconds": 300,
+      "first_reply_due_at": null,
+      "packet_entry_cap": null,
+      "access_decision": "pending_independent_site_lead_authorization",
+      "entries_delivered": [],
+      "custody_or_access_limits": "A formal site-access request is submitted, but Anna must receive the player's natural 3d6 to determine first response ETA and max releasable entries; no right to cross emergency cordon before safety lead's decision. The on-site guard may be asked directly.",
+      "next_reply_owed": "Player's three dice for new Anna official R-EDP dispatch; 3–18 selects response window, not authorization"
     }
   ],
   "companion_tracker": {
@@ -2852,7 +2933,7 @@
     "include_two_optional_combat_action_slots": true,
     "include_freeform_dialogue_field": true,
     "submission_policy": "only explicitly selected dice/techniques/actions/abilities/reaction/Push and typed dialogue are sent as a new user chat message; no automatic defaults, no free actions, no uncommitted state changes",
-    "user_interaction_state": "User [6,5,6] physical dice processed as recovery 19 vs TN16; first fall full impact HP -5 and one minor wound; now at Blue Stair with no pending new roll",
-    "dice_roll_pending": null
+    "user_interaction_state": "Player Move and Anna request committed, woman answered; need player's own 3d6 for Anna dispatch timing. No check for ordinary greeting.",
+    "dice_roll_pending": "Anna official site-access petition ANNA-S01-C09-002: natural 3d6 without modifiers, determines 1–4 five-minute turns and max releasable entries, no approval implied"
   }
 }
