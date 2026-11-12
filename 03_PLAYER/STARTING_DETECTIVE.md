@@ -1,5 +1,7 @@
 # Starting detective sheet — unassigned until player creation
 
+**GENERIC BLANK TEMPLATE ONLY (not Logan Brown's current character).** Logan's nine-stage creation and D1–D74 choices are already complete, signed and stored in `09_STATE/LOGAN_BROWN_CHARACTER.md` and `09_STATE/world_state.json`. Do not use the fields below to overwrite his approved sheet. Reserve this template for additional new PCs.
+
 **Name:** [PLAYER CHOOSES] · **Identity status:** human-presenting, origin unresolved unless player seals choice · **Occupation:** licensed synthetic fugitive/private recovery investigator · **Home district:** [PLAYER CHOOSES] · **Motivation:** [PLAYER CHOOSES]
 
 **Attributes:** Might 1 / Agility 1 / Endurance 1 / Perception 1 / Logic 1 / Nerve 1 / Presence 1 plus 6 allocated points (max 3 each).
