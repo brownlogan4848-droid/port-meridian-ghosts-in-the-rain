@@ -1,6 +1,6 @@
 {
   "campaign_status": "active",
-  "in_world_datetime": "2189-11-11T23:24:00",
+  "in_world_datetime": "2189-11-11T23:24:30",
   "primary_pc": {
     "name": "Logan Brown",
     "origin": "SYNTHETIC",
@@ -1935,6 +1935,15 @@
           "quality": "Directly observed behavioral pattern with uncertain interpretation; human/synthetic origin UNVERIFIED",
           "accepted": false,
           "verified": false
+        },
+        {
+          "source": "Logan's repeat behavioral observation during voluntary responses to coerced baseline phrases at Blue Stair, 23:24:30",
+          "time_learned": "2189-11-11T23:24:30",
+          "title": "Repeated hospital-facing infant cue and oppression reaction",
+          "summary": "Under tense questioning, woman repeatedly glanced hospital-ward during baby/infant phrases, delayed speech there, and responded with hard stare/grip to machine oppression. She volunteered she could explain why she waits near hospital if Logan stops threatening her. Unconfirmed link to hospital, origin or case.",
+          "quality": "Direct observation; no independently authenticated identity or crime facts",
+          "accepted": false,
+          "verified": false
         }
       ],
       "verified_evidence": [],
@@ -2951,6 +2960,71 @@
         "Anna_due": "23:32"
       },
       "immutable_starting_choices_preserved": true
+    },
+    {
+      "scene_id": "S01-011",
+      "session": 1,
+      "in_world_timestamp": "2189-11-11T23:24:30",
+      "pc_location_id": "SC-10",
+      "player_action_exact": "My three d6 results: 6, 6, 6 (natural total 18). Logan says back to the attendant as he quickly looks his way and says \"you know what I am...now leave us alone\" Logan looks back to the woman as he says to her \"now, repeat after me or you're being taken in for refusing to cooperate with a specialist\" Logan stands and looks her in her eyes as he says each phrase back to her and awaits her response for each one as he closely checks for tells and signs",
+      "event_type": "natural18_critical_social_pressure_limited_concession_no_forced_detention",
+      "description": "User [6,6,6] natural18 + Presence1 + Intimidation0 =19 vs TN18, critical. Attendant withdrew a few steps but stayed vigilant, requesting holstered gun. Unnamed woman voluntarily repeated several offered phrases to challenge coercive questioning; hospital/infant cues evoked hospital glance and machine-oppression cues evoked firm fixed stare/grip. She states she may discuss why at hospital if not threatened. She can refuse, does not lose consent; threatened detention for refusing speech has no S-RED authority. No verified species or culprit, no combat. Anna still due23:32.",
+      "rolls": [
+        {
+          "purpose": "Exceptional social pressure: limited concession during threatened baseline questioning",
+          "source": "player entered natural3d6",
+          "dice": [
+            6,
+            6,
+            6
+          ],
+          "natural_total": 18,
+          "attribute_name": "Presence",
+          "attribute": 1,
+          "skill_name": "Intimidation (untrained)",
+          "skill": 0,
+          "total": 19,
+          "target": 18,
+          "margin": 1,
+          "result": "critical limited concession, no coercive legal entitlement",
+          "critical": true,
+          "push_used": false
+        }
+      ],
+      "combat": {
+        "rounds": 0,
+        "participants": [],
+        "objectives_completed": [],
+        "people_rescued_or_harmed": [],
+        "evidence_secured_or_lost": []
+      },
+      "world": {
+        "sites_changed": [],
+        "clocks_changed": [],
+        "faction_observers": [
+          "Municipal attendant witnessed coercive Specialist threat and holstered gun approach"
+        ],
+        "reputation_changes": [],
+        "legal_consequences": [
+          "No authority exists to detain woman just for declining phrases; attendant has warned user and remains observant, no official complaint lodged yet."
+        ]
+      },
+      "new_verified_evidence": [],
+      "new_disputed_claims": [],
+      "open_questions_and_next_pressure": [
+        "Woman offers to discuss why she is waiting by hospital if addressed without further threats; player controls words.",
+        "Municipal attendant maintains watch of public crossing; weapon remains holstered.",
+        "Anna site-access first response due23:32, not earlier; still no access to incident cordon."
+      ],
+      "changes": {
+        "scene_id": "S01-011",
+        "time": "2189-11-11T23:24:30",
+        "HP": 11,
+        "case09pressure": 0,
+        "Anna_due": "23:32",
+        "social_check": "natural18 critical, 19 vs18"
+      },
+      "immutable_starting_choices_preserved": true
     }
   ],
   "reference_version": "2.0",
@@ -2971,16 +3045,16 @@
   },
   "active_session_number": 1,
   "current_scene": {
-    "scene_id": "S01-010",
+    "scene_id": "S01-011",
     "session": 1,
-    "status": "strong_behavioral_observation_baseline_completed_security_tense",
+    "status": "critical_social_pressure_attendant_gives_space_woman_voluntary_baseline_responses",
     "district": "Saint Coil",
     "site_name": "The Blue Stair public entrance beside municipal cordon",
     "site_id": "SC-10",
     "near_keyed_site_id": "SC-10",
-    "time_local": "2189-11-11T23:24:00",
+    "time_local": "2189-11-11T23:24:30",
     "weather": "Late-night rain, slick illuminated bridge steps and wind across the channel",
-    "location_basis": "Player moved from public viewing position directly to woman under silver umbrella on publicly accessible approach. No crossing of municipal barrier has occurred; formal site access request was transmitted by Anna at player's express order and awaits player-supplied 3d6 for delivery timing.",
+    "location_basis": "Logan remains in public crossing by the cordon speaking closely to unidentified silver-umbrella woman. Municipal attendant withdrew several steps after Logan asserted Specialist authority; still watches and can intervene. No cordon access granted, no detainment performed, gun remains holstered.",
     "pc_action_committed": true,
     "combat_active": false,
     "active_case_ids": [
@@ -2993,14 +3067,14 @@
         {
           "id": "SC10-OBS1",
           "name": "Unidentified municipal barrier attendant",
-          "description": "Municipal cordon attendant now several steps closer, holding radio, ordered Logan to keep hands visible and step away from woman. No pistol drawn, no formal detention or combat initiated.",
+          "description": "Municipal attendant gave Logan several steps of space after firm Specialist assertion, but explicitly warned to keep weapon holstered; stayed within eyesight by taped landing, radio lowered, still protective of public passage.",
           "identity_known": false,
           "relationship_to_case": "unknown"
         },
         {
           "id": "SC10-OBS2",
           "name": "Unidentified person with silver umbrella",
-          "description": "Unidentified silver umbrella woman, still personally unidentified, remains in conversation but wary. Her initial backward movement followed Logan's hand near weapon, not phrase content. On mention of crying infant, she glanced quickly toward hospital-side entrance. On phrase about machine and boot, tightened grip before verbal response. She refuses alpha/beta categories, challenges Logan's prejudice and demands he move hand away from gun before talking further. No synthetic/human origin confirmed.",
+          "description": "Unidentified silver umbrella woman answered phrases voluntarily to challenge Logan's coercive testing despite his detention threat; her attention consistently glanced at hospital approach on newborn/baby phrases, while dehumanizing machine metaphor elicited firm stare/grip and slower repetition. She states she might discuss why she is waiting near hospital but will end conversation on any further threat. Origin, culpability, identity, witness status, tie to hospital remain unverified.",
           "identity_known": false,
           "relationship_to_case": "unknown"
         },
@@ -3013,12 +3087,12 @@
         }
       ],
       "environment": "Open public Blue Stair passage beside police tape; rain and witnesses; guarded conversation has attracted municipal attendant's attention.",
-      "force_or_threat": "Raised security concern: municipal attendant holds radio and directly orders Logan to show hands/step away; woman's cooperation conditional on hand away from weapon. No weapon drawn, no combat or arrest yet. Player has full agency on next action."
+      "force_or_threat": "Tense but no current combat: attendant stepped away and did not call reinforcements; woman is firm about boundaries. Logan's alleged power to detain someone merely for refusing phrases is not supported by S-RED law and must not become valid through 3d6. Future physical coercion may have consequences."
     },
     "hazard": {
       "type": "minor fall injury",
       "status": "stable; physical checks penalized -1 until treatment",
-      "current_position": "Public-side Blue Stair, close to unidentified umbrella woman, hand near holstered NOCTURNE-15. Cordon attendant within shouting distance with radio ready.",
+      "current_position": "Public side of Blue Stair near unnamed silver umbrella woman; municipal attendant several steps back, observing. NOCTURNE-15 holstered.",
       "safe_platform_reached": true,
       "HP_loss_so_far": 5,
       "unjustified_superhuman_movement": false,
@@ -3046,7 +3120,7 @@
     "pending_anna_request_ids": [
       "ANNA-S01-C09-002"
     ],
-    "note": "Player entered actual 3d6 [5,6,6] natural17 + Perception3+Empathy1=21 vs TN14, STRONG success margin7. No natural18 crit; matching pair does not trigger GHOST on social check. Logan stepped closer, repeated more emotionally charged baseline lines, leaned in, hand remains NEAR holstered weapon (not drawn). Woman stepped half pace back, looked toward hospital-side access when hearing about baby, tightened umbrella grip for machine metaphor, strongly opposed dehumanization and requested Logan move hand away gun; no confirmed species/identity. Municipal attendant stepped closer with radio, ordered visible hands and retreat, no combat. Anna noted behavioral interpretations and nearby hospital interest only. Official Anna site access still first reply due 23:32; case pressure remains 0. User chooses response.",
+    "note": "User actual natural 18 [6,6,6] applied to one meaningful social Intimidation challenge: Presence1 + untrained Intimidation0 => 19 vs exceptional TN18, natural18 critical. The attendant backs off a few steps but maintains visual watch and warns weapon stay holstered; woman voluntarily echoes phrases to refute accusation, no legal detention granted. Repeat behavioral pattern: hospital/infant evokes glance toward hospital, machine oppression evokes deliberate fixed gaze and tight grip. Critical benefit is de-escalation room for conversation/voluntary test despite hostility, not person's true identity. She offers conditional opening about why waiting at hospital; threatens to end conversation if coerced again. No force, no weapons drawn, no HP/resource changes; formal Anna site petition remains due23:32; case pressure0.",
     "baseline_check_pending": {
       "purpose": "Notice observable behavioral inconsistencies in woman's response to Logan's improvised phrases, not determine synthetic/human identity",
       "status": "resolved_success_strong",
@@ -3071,6 +3145,25 @@
       "push_used": false,
       "resolved_at": "2189-11-11T23:24:00",
       "observation": "Initial retreat tracked gun hand; infant phrase elicited quick glance at hospital-side approach; boots-on-machine phrase elicited tightened grip. Woman did not echo alpha/beta categories and challenged premise. Interpretation uncertain, species unconfirmed."
+    },
+    "social_check_last_completed": {
+      "purpose": "Social pressure against municipal attendant and bystander during baseline-demand confrontation; limited de-escalation/voluntary statements rather than forced questioning",
+      "dice": [
+        6,
+        6,
+        6
+      ],
+      "natural_total": 18,
+      "attribute": "Presence",
+      "attribute_modifier": 1,
+      "skill": "Intimidation",
+      "skill_rank": 0,
+      "total": 19,
+      "target": 18,
+      "result": "critical_success_limited_concession",
+      "critical_natural18": true,
+      "consequence": "Attendant permits short conversation while watching, woman elects to repeat phrases rather than submit to claimed legal authority",
+      "limits": "Does not compel speech, establish legal grounds for detention, prove synthetic identity or remove consent."
     }
   },
   "pending_ai_requests": [
@@ -3194,7 +3287,7 @@
     "include_two_optional_combat_action_slots": true,
     "include_freeform_dialogue_field": true,
     "submission_policy": "only explicitly selected dice/techniques/actions/abilities/reaction/Push and typed dialogue are sent as a new user chat message; no automatic defaults, no free actions, no uncommitted state changes",
-    "user_interaction_state": "Perception+Empathy baseline roll user [5,6,6] resolved 21 vs TN14 strong; new dice blank. Gun remains holstered; attendant radio and verbal warning, no combat.",
+    "user_interaction_state": "Player social [6,6,6] applied 19 vsTN18 critical limited concession; fresh dice unset. No pending roll. Woman conversation open, attending security watches, Anna due23:32.",
     "dice_roll_pending": null
   }
 }
