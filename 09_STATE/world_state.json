@@ -175,7 +175,7 @@
         "status": "owned, available"
       }
     ],
-    "character_creation_step": "Stage 9: D73 Option D confirms the one D72 personal artifact is the SAME owned NOCTURNE-15; maker/manufacture arrival is sealed Keeper truth, Logan and Johns have incomplete/false recollections, no new pistol or attachments. D74 opening case-board status next; no session.",
+    "character_creation_step": "Stage 9 D74 Option C confirmed. Private personal note to investigate past, no accepted/active case, clue or evidence; final character review ready, case board still unsigned, campaign not started.",
     "recorded_age": 27,
     "physique": "lean and wiry",
     "height": "5'11\"",
@@ -239,7 +239,7 @@
       "current_belief": "He presently interprets dangerous synthetic incidents as glitches/errors; not an objective diagnosis or fixed moral conclusion"
     },
     "home_district": "Halo Stack",
-    "character_creation_last_confirmed_decision": 73,
+    "character_creation_last_confirmed_decision": 74,
     "residence_type": "Detective's Loft",
     "residence_description": "Private Detective's Loft and investigation workspace in the independent Slateglass Annex residential stack in Upper Halo Stack near Trellis Tower. Sleek corporate architecture, panoramic high-rise city views and enclosed pedestrian connections nearby are descriptive only; no functional upgrades or legal access privileges.",
     "residence_building_id": "SLATEGLASS-ANNEX-UPPER-HALO-STACK",
@@ -1056,8 +1056,8 @@
       "civic AI knowledge",
       "escaped Replicant knowledge"
     ],
-    "case_board_status": "PENDING_STAGE_9_SIGNING",
-    "case_board_next_step": "Decision 74: set opening case-board and case-acceptance status, with no active case, clues, pressure changes or opening scene unless and until separately approved.",
+    "case_board_status": "PENDING_FINAL_CHARACTER_REVIEW_UNSIGNED",
+    "case_board_next_step": "Final character review: present canonical player-facing sheet and out-of-character Keeper-only secrets clearly partitioned; invite explicit approval to sign case board. Do not begin any session until separately explicitly requested.",
     "g_host_return_hook": {
       "status": "LOCKED_FUTURE_ATTEMPT_NOT_TRIGGERED",
       "actor": "unidentified entity or organization that actually ran Logan's GHOST training",
@@ -1323,6 +1323,32 @@
       "new_mechanical_mods": 0,
       "no_character_or_NPC_premature_discovery": true,
       "source": "Player-confirmed Decision 73 Option D"
+    },
+    "opening_case_board_decision": {
+      "decision": 74,
+      "choice": "C",
+      "status": "PRIVATE_PERSONAL_INVESTIGATION_NOTE_ONLY",
+      "note_title": "Investigate my past",
+      "note_text": "At some point, consider looking into the missing parts of my past.",
+      "note_author": "Logan Brown",
+      "note_scope": "Private personal reminder, not an active case or professional assignment",
+      "subject": "Logan's own unresolved history, without any predetermined particular clue or evidence",
+      "detail_level": "GENERAL_INTENTION_ONLY",
+      "privacy": "PRIVATE",
+      "player_agency": "Logan may decide if, when, or how to pursue it, or not pursue it",
+      "active_case_created": false,
+      "active_case_accepted": false,
+      "unaccepted_client_inquiry_created": false,
+      "actionable_lead_created": false,
+      "clues_or_witnesses_created": false,
+      "new_evidence_collected": false,
+      "knowledge_of_synthetic_origin_granted": false,
+      "knowledge_of_nocturne_maker_origin_granted": false,
+      "GHOST_contact_triggered": false,
+      "pressure_clock_advanced": false,
+      "narrative_new_equipment": false,
+      "starting_credit_cost": 0,
+      "source": "Player-confirmed Decision 74 Option C"
     }
   },
   "story_axes": {
