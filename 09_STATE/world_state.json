@@ -1,6 +1,6 @@
 {
   "campaign_status": "active",
-  "in_world_datetime": "2189-11-12T00:25:00",
+  "in_world_datetime": "2189-11-12T07:12:00",
   "primary_pc": {
     "name": "Logan Brown",
     "origin": "SYNTHETIC",
@@ -1402,8 +1402,8 @@
       "mechanical_readiness_audited": true,
       "separate_explicit_start_instruction_received": true
     },
-    "current_location_id": "SC-10",
-    "current_location_description": "The Blue Stair, Saint Coil, open public approach/landing beside cordoned section of reported stabbing scene"
+    "current_location_id": "Slateglass Annex",
+    "current_location_description": "Privately owned Detective's Loft in Slateglass Annex, Upper Halo Stack, near Trellis Tower; morning inside bedroom."
   },
   "story_axes": {
     "concordance_mandate": 1,
@@ -3739,6 +3739,53 @@
         "home_arrival": false
       },
       "immutable_starting_choices_preserved": true
+    },
+    {
+      "scene_id": "S01-027",
+      "session": 1,
+      "in_world_timestamp": "2189-11-12T07:12:00",
+      "pc_location_id": "Slateglass Annex",
+      "player_action_exact": "Logan reaches up a hand and brushes the hair from her face as he says \"for once...I won't argue with the evidence at hand\" Logan stands with Nell as he lifts her up and pulls her close and they kiss under the neon soaked sky. We cut over to them entering Logan's home as they passionately kiss and bounce off the walls together as they try to make their way to his bed. Logan begins throwing his clothes away and in the process he throws his wrist console down onto the couch where it turns on and begins displaying the warning screen but neither pay attention in this moment as they finally arrive to the bed and we can pan away the camera and don't have to go into detail but they obviously have sex as the night fades into morning.",
+      "event_type": "consensual_intimacy_fade_to_black_overnight_at_Logan_loft_morning",
+      "description": "Logan and Nell kiss on rainy upper Halo Stack public footway, travel to Logan's owned Slateglass Annex detective loft, enter and share voluntary adult intimate night offscreen. Wrist console tossed onto couch briefly re-displays privately stored legacy POSSIBLE SYNTHETIC baseline warning unseen by both, retains recording. Cut to morning 07:12 Nov12 in bedroom; Nell greets Logan and asks if he is okay. No confirmed origin, scene evidence, player dialogue in morning, new wound, automatic healing, expense or case pressure change. Conditional Blue Stair supervised visual access remains unexercised.",
+      "rolls": [],
+      "combat": {
+        "rounds": 0,
+        "participants": [],
+        "objectives_completed": [],
+        "people_rescued_or_harmed": [],
+        "evidence_secured_or_lost": []
+      },
+      "world": {
+        "sites_changed": [
+          {
+            "site": "Slateglass Annex",
+            "change": "Nell admitted as invited voluntary overnight guest; no permanent access or home modification"
+          }
+        ],
+        "clocks_changed": [],
+        "faction_observers": [],
+        "reputation_changes": [],
+        "legal_consequences": []
+      },
+      "new_verified_evidence": [],
+      "new_disputed_claims": [],
+      "open_questions_and_next_pressure": [
+        "Nell asks Logan if he is alright on morning after; user decides his reply.",
+        "Prior Blue Stair conditional scene permission may require on-site recoordination after elapsed night; not an unrestricted warrant.",
+        "Nell's true origin remains unverified; Anna legacy screening warning is private and not followed."
+      ],
+      "changes": {
+        "scene_id": "S01-027",
+        "time": "2189-11-12T07:12:00",
+        "HP": 11,
+        "credits": 263,
+        "case_pressure": 0,
+        "wrist_console_location": "living_room_couch",
+        "Nell_visiting": "voluntary_overnight_guest",
+        "wound_status": "untreated"
+      },
+      "immutable_starting_choices_preserved": true
     }
   ],
   "reference_version": "2.0",
@@ -3759,16 +3806,16 @@
   },
   "active_session_number": 1,
   "current_scene": {
-    "scene_id": "S01-026",
+    "scene_id": "S01-027",
     "session": 1,
-    "status": "Street_Index_strong_success_shortcut_Logan_Nell_minor_tumble_together",
+    "status": "morning_after_consensual_private_night_at_Logans_Slateglass_Annex_loft",
     "district": "Halo Stack",
-    "site_name": "Lower Halo Stack freight viaduct public/service path junction",
+    "site_name": "Logan Brown's privately owned Detective's Loft, Slateglass Annex",
     "site_id": null,
     "near_keyed_site_id": "HS-02",
-    "time_local": "2189-11-12T00:25:00",
-    "weather": "Late-night rain, slick illuminated bridge steps and wind across the channel",
-    "location_basis": "Logan made Street Index check with physically entered dice [6,5,6] natural17 + Perception3 Streetwise1 Street Index2 => total23 vs TN12, strong success margin11; found lawful public foot-access upper shortcut. Logan and Nell run hand-in-hand through route toward Slateglass Annex, speak of city/routine and feelings. Both stumble together at slick paving, Nell falls atop Logan, neither suffers new injury. They are on open public pedestrian service walkway in Upper Halo Stack approach, NOT inside his loft yet.",
+    "time_local": "2189-11-12T07:12:00",
+    "weather": "Morning light through clearing rain, distant mist around upper towers",
+    "location_basis": "Logan brushed rain-wet hair from Nell's face and kissed her. Both stood, mutually embraced, travelled to Logan's personally owned Detective's Loft in Slateglass Annex Upper Halo Stack near Trellis Tower, entered his private home and voluntarily shared an intimate night; scene fades to black. During entry Logan tossed wrist console onto couch, it briefly showed stored legacy possible-synthetic screening flag, unnoticed by both; no record transmission or automated apprehension. Morning 07:12 Nov 12, Logan awakening in bedroom and Nell at bedroom window. No action beyond user's declared time transition forced.",
     "pc_action_committed": true,
     "combat_active": false,
     "active_case_ids": [
@@ -3781,18 +3828,18 @@
         {
           "id": "SC10-OBS2",
           "name": "Woman calling herself Nell (identity unverified; silver umbrella)",
-          "description": "Nell self-reported first name, identity/origin unverified, running hand in hand with Logan on public-access pedestrian shortcut toward his home. She reacts warmly and with nervous humor to his expression of feeling drawn to her. Both slip onto damp paving together, Nell falls atop Logan then shifts her weight off existing injured ribs, asks whether she hurt him, shares she hasn't laughed like this in a long time. Has not entered Logan's home.",
+          "description": "Nell (self-provided first name only, true origin/identity UNVERIFIED), voluntary adult overnight guest in Logan's privately owned Slateglass Annex loft. Mutually romantic and intimate overnight, fade-to-black. Awake by bedroom window, regards skyline, thanks Logan warmly for good night, asks if he is alright. Awaits player response, has not accessed his protected records or private console.",
           "identity_known": false,
           "relationship_to_case": "unknown"
         }
       ],
-      "environment": "Lawfully signposted public pedestrian upper connection bypassing slower main ascent, running beside municipal utility corridor near Upper Halo Stack, with rain, stairs, safe ground, discarded ad panel, shallow drainage channel. Approximate approach to Slateglass Annex near Trellis Tower; no sealed utility rooms, locked private gates or unrestricted permissions. Wet pavement is slippery.",
-      "force_or_threat": "No enemies or combat. Minor stumble and brief fall, no renewed HP damage, no restricted access; Nell's affectionate response voluntary, no physical escalation implied or imposed."
+      "environment": "Morning 07:12 in spacious personally owned Detective's Loft in independent Slateglass Annex Upper Halo Stack, panoramic high-rise city view, bedroom curtains, living room couch, discarded damp clothes and folded silver umbrella by entrance. Existing furniture descriptions not upgrades or surveillance/security. Wrist console on couch, screen now dark, private Nell baseline flag still stored. Nearby landmark Trellis Tower HS-02.",
+      "force_or_threat": "No aggression or combat; mutually consenting adult overnight intimacy is offscreen. No origin test confirmation, legal arrest, violence or criminal incident."
     },
     "hazard": {
       "type": "minor fall injury",
       "status": "stable; physical checks penalized -1 until treatment",
-      "current_position": "On wet public pedestrian walkway toward Upper Halo Stack/Slateglass Annex, Logan on ground with Nell partially above him following shallow slip. Existing left rib injury sore, no new damage, -1 applicable physical checks.",
+      "current_position": "Logan in bedroom of owned Slateglass Annex Detective's Loft, waking near Nell. Previously injured left ribs remain untreated, HP11 and -1 relevant physical checks; overnight rest alone does not heal.",
       "safe_platform_reached": true,
       "HP_loss_so_far": 5,
       "unjustified_superhuman_movement": false,
@@ -3820,7 +3867,7 @@
     "pending_anna_request_ids": [
       "ANNA-S01-C09-002"
     ],
-    "note": "Player submitted actual 3d6 6,5,6, natural17, +6 =23 vs TN12 (success margin11); Street Index route discovery strongly succeeds, validates accessible public foot connection, not special bypass rights. Street Index expended S01-025 only. Logan and Nell run hand-in-hand, he confesses she stirred unfamiliar desire to show her his world. Nell reciprocates warmth without prescribing Logan's next move. They stumble, Nell falls atop Logan; no new HP damage (existing rib pain), she asks if okay; scene pauses here, no arrival at loft yet. HP11 credits263 pressure0, 00:25.",
+    "note": "User supplied intimate kiss, nighttime trip home, consensual passion/sex fade-to-black, wrist console thrown onto couch and warning screen shown unnoticed, then morning time transition. Nell at bedroom window and greets Logan. No sexual details or explicit content, no forced player dialogue, no verified synthetic identity. 07:12 Nov12. Long overnight gap noted; unresolved case pressure remains0 pending material offscreen event, no inferred automatic penalty; conditional Blue Stair visual inspection still awaits site verification and may need recoordination after long delay if later pursued. Wrist console not damaged or accessed by Nell. HP11, rib -1, credits263, stress0, strain0. No die pending.",
     "baseline_check_pending": {
       "purpose": "Notice observable behavioral inconsistencies in woman's response to Logan's improvised phrases, not determine synthetic/human identity",
       "status": "resolved_success_strong",
@@ -3933,6 +3980,19 @@
       "result": "Accessible lawful public pedestrian hidden shortcut found",
       "resolved_at": "2189-11-12T00:25:00",
       "ability_spent": true
+    },
+    "private_intimacy": {
+      "night_started": "2189-11-12T00:39:00",
+      "morning": "2189-11-12T07:12:00",
+      "location": "Slateglass Annex, Logan's Detective's Loft",
+      "participants": [
+        "Logan Brown",
+        "Nell (self-reported name)"
+      ],
+      "consent": "mutual",
+      "presentation": "fade-to-black, no graphic details",
+      "relationship_status": "undefined; user controls Logan's commitments",
+      "origin_certification": "none"
     }
   },
   "pending_ai_requests": [
@@ -4066,7 +4126,7 @@
     "include_two_optional_combat_action_slots": true,
     "include_freeform_dialogue_field": true,
     "submission_policy": "only explicitly selected dice/techniques/actions/abilities/reaction/Push and typed dialogue are sent as a new user chat message; no automatic defaults, no free actions, no uncommitted state changes",
-    "user_interaction_state": "Street Index check resolved 6,5,6 natural17 +6=23 vs TN12, strong success. Now on public upper Halo Stack pedestrian shortcut with Nell atop Logan after low-energy stumble, no new HP loss. Await Logan reply/physical action, no dice pending.",
+    "user_interaction_state": "Morning 07:12 Nov12 in Logan's privately owned Slateglass Annex loft. Nell awake by window, says good morning and asks if Logan is okay. Legacy private screening record stored on wrist console on couch; no synthetic identity proven. No roll pending. HP11 credits263 pressure0.",
     "dice_roll_pending": null
   }
 }
