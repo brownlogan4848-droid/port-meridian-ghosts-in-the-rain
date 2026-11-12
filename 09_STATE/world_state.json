@@ -31,10 +31,7 @@
         "tier": "EX",
         "skill": "Sidearms",
         "owner": "Logan Brown",
-        "co_builders": [
-          "Logan Brown",
-          "Johns"
-        ],
+        "co_builders": [],
         "base_damage": 4,
         "accuracy": 1,
         "magazine_capacity": 15,
@@ -62,7 +59,7 @@
         "loose_ammunition": 0,
         "ready_to_fire": true,
         "source": "04_EQUIPMENT/LOGAN_NOCTURNE_15_SIGNATURE_PISTOL.md",
-        "note": "One inserted loaded standard 15-round magazine, plus three separately tracked loaded spare magazines with 45 total rounds. No loose cartridges, holster, armor or paid attachments.",
+        "note": "One inserted loaded standard 15-round magazine, plus three separately tracked loaded spare magazines with 45 total rounds. No loose cartridges, holster, armor or paid attachments. D73 clarifies: SAME pistol as sole personal artifact, originally with Logan at creation; later customized with Johns, not co-built from scratch. Existing paid mechanical attachments [] unchanged.",
         "extra_magazines": 3,
         "reserve_rounds_in_spare_magazines": 45,
         "inserted_magazine_id": "N15-MAG-01",
@@ -76,7 +73,14 @@
         "ammunition_type": "standard pistol",
         "registration_status": "UNREGISTERED_CUSTOM",
         "government_issued_serial_number": null,
-        "forensic_identifiers": "Personal witness marks from Logan and Johns under grip, plus ordinary individual toolmarks, ballistic evidence and witnesses as lawfully established."
+        "forensic_identifiers": "Personal witness marks from Logan and Johns under grip, plus ordinary individual toolmarks, ballistic evidence and witnesses as lawfully established.",
+        "co_customizers": [
+          "Logan Brown",
+          "Johns"
+        ],
+        "origin_provenance": "Accompanied Logan upon his manufacture; specifics and maker unknown; Logan thinks Johns provided it",
+        "also_personal_artifact_D72_D73": true,
+        "origin_knowledge_private": true
       },
       {
         "id": "NOCTURNE-15-SPARE-MAGAZINES-D52",
@@ -171,7 +175,7 @@
         "status": "owned, available"
       }
     ],
-    "character_creation_step": "Stage 9: D72 Option B confirmed: one physical personal, non-case artifact exists in Logan's possession; its identity, contents and origin remain unchosen. No active case evidence or formal chain-of-custody; G01 kit remains unchanged. D73 define the artifact's physical form; no campaign begun.",
+    "character_creation_step": "Stage 9: D73 Option D confirms the one D72 personal artifact is the SAME owned NOCTURNE-15; maker/manufacture arrival is sealed Keeper truth, Logan and Johns have incomplete/false recollections, no new pistol or attachments. D74 opening case-board status next; no session.",
     "recorded_age": 27,
     "physique": "lean and wiry",
     "height": "5'11\"",
@@ -235,7 +239,7 @@
       "current_belief": "He presently interprets dangerous synthetic incidents as glitches/errors; not an objective diagnosis or fixed moral conclusion"
     },
     "home_district": "Halo Stack",
-    "character_creation_last_confirmed_decision": 72,
+    "character_creation_last_confirmed_decision": 73,
     "residence_type": "Detective's Loft",
     "residence_description": "Private Detective's Loft and investigation workspace in the independent Slateglass Annex residential stack in Upper Halo Stack near Trellis Tower. Sleek corporate architecture, panoramic high-rise city views and enclosed pedestrian connections nearby are descriptive only; no functional upgrades or legal access privileges.",
     "residence_building_id": "SLATEGLASS-ANNEX-UPPER-HALO-STACK",
@@ -846,12 +850,9 @@
       "id": "LOGAN-NOCTURNE-15-UNIQUE",
       "name": "NOCTURNE-15",
       "name_status": "Working name NOCTURNE-15; cosmetic rename allowed without changing confirmed mechanics",
-      "classification": "one-of-one personal Exquisite specialist pistol, physically built pre-campaign with Johns",
+      "classification": "one-of-one personal Exquisite specialist pistol, already present at Logan's manufacture; pre-campaign hand-fitting/customization by Logan and Johns",
       "owner": "Logan Brown",
-      "joint_builders": [
-        "Logan Brown",
-        "Johns"
-      ],
+      "joint_builders": [],
       "narrative_pregame_ownership_confirmed": true,
       "game_inventory_activation": "ACTIVE_OWNED_UNLOADED",
       "category": "Pistol",
@@ -952,7 +953,19 @@
       "last_confirmed_ammo_decision": 52,
       "registration_status": "UNREGISTERED_CUSTOM",
       "government_issued_serial_number": null,
-      "forensic_traceable": true
+      "forensic_traceable": true,
+      "joint_customizers": [
+        "Logan Brown",
+        "Johns"
+      ],
+      "original_frame_maker": "UNKNOWN",
+      "arrived_with_logan_at_creation": true,
+      "original_provenance": "Player locked D73: accompanied Logan when manufactured by maker/machine; why and actual maker unknown",
+      "logan_belief": "Obtained NOCTURNE-15 from Johns; unaware weapon predates their known contact",
+      "johns_belief": "Together with Logan he customized an already-existing gun; does not know or recall its prehistory",
+      "d51_shared_craftsmanship_investment_reinterpretation": "2500 credit previously approved pre-campaign EX hand-fitting/customization/signature asset allocation, not literal purchase or initial build from scratch; no refund, new charge or debt",
+      "customization_attachments_narrative": "Johns recalls customization involving fittings/attachments, but no specific paid or functional attachment established; the approved intrinsic EX frame features and Hand-Fitted Retention Index are unchanged",
+      "keeper_provenance_lock_D73": true
     },
     "primary_firearm_purchased": true,
     "equipment_selection_step": "COMPLETE at Decision 57; 275 credits retained without further starting-equipment purchases. Reopen only on explicit player request.",
@@ -1044,7 +1057,7 @@
       "escaped Replicant knowledge"
     ],
     "case_board_status": "PENDING_STAGE_9_SIGNING",
-    "case_board_next_step": "Decision 73: define the type or physical form of Logan's one player-confirmed personal non-case artifact; do not assume its contents, origin, plot relevance or new powers.",
+    "case_board_next_step": "Decision 74: set opening case-board and case-acceptance status, with no active case, clues, pressure changes or opening scene unless and until separately approved.",
     "g_host_return_hook": {
       "status": "LOCKED_FUTURE_ATTEMPT_NOT_TRIGGERED",
       "actor": "unidentified entity or organization that actually ran Logan's GHOST training",
@@ -1247,37 +1260,69 @@
     "starting_evidence_status": {
       "decision": 72,
       "choice": "B",
-      "status": "ONE_PERSONAL_NONCASE_ARTIFACT_UNDEFINED",
+      "status": "ONE_PERSONAL_NONCASE_ARTIFACT_IDENTIFIED_AS_EXISTING_NOCTURNE_15",
       "active_case_evidence_count": 0,
       "professional_chain_of_custody_records_created": 0,
-      "pending_personal_artifact_count": 1,
+      "pending_personal_artifact_count": 0,
       "personal_artifact": {
-        "id": "LOGAN-PERSONAL-ARTIFACT-D72",
+        "id": "LOGAN-NOCTURNE-15-UNIQUE",
         "is_physical": true,
         "quantity": 1,
         "narrative_possession_confirmed": true,
         "category": "PERSONAL_NON_CASE_ARTIFACT",
-        "physical_form": "UNDECIDED_D73",
-        "description": null,
-        "contents": null,
-        "origin_or_provenance": "UNDECIDED",
-        "acquisition_history": "UNDECIDED",
-        "hidden_story_significance": "NOT_ESTABLISHED",
-        "relationship_to_GHOST": "NOT_ESTABLISHED",
-        "current_location": "UNSPECIFIED_IN_LOGAN_PERSONAL_POSSESSION",
+        "physical_form": "EX_NOCTURNE_15_PISTOL",
+        "description": "Logan Brown's already-owned one-of-one Exquisite NOCTURNE-15 custom pistol, previously recorded in the purchased equipment inventory; it is also his sole D72 personal artifact.",
+        "contents": "Existing normal weapon and approved ammunition; no additional hidden physical contents assumed",
+        "origin_or_provenance": "Player-locked objective truth: accompanied Logan when he was created by an unidentified maker or manufacturing system; the maker's identity and gun's own manufacture remain unknown",
+        "acquisition_history": "Already in Logan's possession at his creation, retained through his street reawakening; Logan falsely remembers obtaining it from Johns",
+        "hidden_story_significance": "Confirmed personal provenance link to Logan's creation ONLY; why it accompanied him and significance beyond that remain unresolved",
+        "relationship_to_GHOST": "UNDETERMINED; no automatic link to GHOST or implant",
+        "current_location": "IN_EXISTING_NOCTURNE_15_WEAPON_INVENTORY; Logan owns/possesses pistol",
         "owner_or_custodian": "Logan Brown",
         "case_evidence": false,
         "evidence_bagged": false,
         "chain_of_custody_established": false,
         "investigation_clue_awarded": false,
-        "mechanically_usable_equipment": false,
+        "mechanically_usable_equipment": true,
         "new_inventory_equipment_purchase": false,
-        "credit_cost": 0
+        "credit_cost": 0,
+        "existing_inventory_reference_id": "LOGAN-NOCTURNE-15-UNIQUE",
+        "already_existing_mechanical_equipment": true,
+        "cost_of_artifact_identification": 0,
+        "equipment_item_count_increment": 0,
+        "keeper_truth_sensitive": true,
+        "logan_belief": "He got the pistol from Johns, does not remember it accompanied him at creation",
+        "johns_belief": "Johns and Logan customized the already-existing pistol together; Johns does not know its true prior source"
       },
       "analog_chain_kit_unchanged": true,
       "active_cases_created": 0,
       "campaign_started": false,
-      "source": "Player-confirmed Decision 72 Option B"
+      "source": "Player-confirmed Decision 72 Option B",
+      "confirmed_personal_artifact_count": 1,
+      "artifact_identification_decision": 73,
+      "artifact_identification_option": "D",
+      "no_new_case_evidence": true,
+      "canonical_truth_recorded_D73": true
+    },
+    "weapon_provenance_lock_D73": {
+      "decision": 73,
+      "choice": "D",
+      "weapon_inventory_id": "LOGAN-NOCTURNE-15-UNIQUE",
+      "objective_truth": "Pistol was with Logan when his unknown maker/manufacturing system created him, and still with Logan when he woke/reappeared in Port Meridian.",
+      "logan_false_recollection": "Believes pistol came from Johns; does not remember early possession.",
+      "johns_recollection": "Believes he and Logan customized pistol together, including attachment-related work; does not know how pistol originally came to Logan.",
+      "original_gun_manufacturer": "UNDETERMINED",
+      "weapon_created_by_same_maker": "UNDETERMINED",
+      "why_weapon_given": "UNDETERMINED",
+      "relationship_to_GHOST": "UNDETERMINED",
+      "genuine_pre_campaign_customization": "Logan and Johns worked on gun's hand-fit and personal witness marks; exact mechanical additions unselected.",
+      "signature_investment_credits": 2500,
+      "original_build_coauthorship_superseded": true,
+      "new_weapon_count": 0,
+      "new_equipment_cost": 0,
+      "new_mechanical_mods": 0,
+      "no_character_or_NPC_premature_discovery": true,
+      "source": "Player-confirmed Decision 73 Option D"
     }
   },
   "story_axes": {
