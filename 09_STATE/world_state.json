@@ -1,6 +1,6 @@
 {
   "campaign_status": "active",
-  "in_world_datetime": "2189-11-11T22:56:06",
+  "in_world_datetime": "2189-11-11T23:20:00",
   "primary_pc": {
     "name": "Logan Brown",
     "origin": "SYNTHETIC",
@@ -17,8 +17,23 @@
       "Two-Silhouette Sweep",
       "Split-Frame Shot-to-Throw"
     ],
-    "hp": 16,
-    "wounds": [],
+    "hp": 11,
+    "wounds": [
+      {
+        "id": "WOUND-S01-001",
+        "type": "minor",
+        "body_site": "left ribs/flank",
+        "source": "S01-006 uncontrolled fall onto wall-mounted cable raceway",
+        "time_sustained": "2189-11-11T22:56:06",
+        "impact_raw": 6,
+        "armor_protection_applied": 1,
+        "hp_lost": 5,
+        "physical_check_penalty": -1,
+        "status": "untreated",
+        "requires": "appropriate medical treatment; penalty applies until treated",
+        "blood_loss": false
+      }
+    ],
     "stress": 0,
     "strain": 0,
     "inventory": [
@@ -1385,8 +1400,8 @@
       "mechanical_readiness_audited": true,
       "separate_explicit_start_instruction_received": true
     },
-    "current_location_id": "SLATEGLASS-ANNEX-UPPER-HALO-STACK",
-    "current_location_description": "Off lower Slateglass exterior maintenance walkway, falling toward fixed cable raceway; final impact/handhold unresolved pending optional Push"
+    "current_location_id": "SC-10",
+    "current_location_description": "The Blue Stair, Saint Coil, open public approach/landing beside cordoned section of reported stabbing scene"
   },
   "story_axes": {
     "concordance_mandate": 1,
@@ -1855,6 +1870,33 @@
           "title": "Retinal account and missing source material",
           "summary": "The allegation is grounded in a witness retinal recording whose apparent account changes under an alternate viewing angle; the publicly accessible summary does not provide authenticated original retinal source data, implant service logs or a complete chain of custody. Any technical conclusion requires additional evidence.",
           "quality": "Unverified case summary; access limitations confirmed",
+          "accepted": false,
+          "verified": false
+        },
+        {
+          "source": "Anna: official city casework index response at 23:02 via S-RED audited case-specific request",
+          "time_learned": "2189-11-11T23:02:00",
+          "title": "City records intake acknowledges restricted retinal material",
+          "summary": "The incident is indexed at SC-10; retinal material is restricted. The underlying recording and chain-of-custody details were NOT released.",
+          "quality": "Found: procedurally sourced index metadata only, not verified event evidence",
+          "accepted": false,
+          "verified": false
+        },
+        {
+          "source": "Anna: official civic records intake procedural response at 23:02",
+          "time_learned": "2189-11-11T23:02:00",
+          "title": "Official release and witness-contact process",
+          "summary": "Separate logged authorization is needed for protected recording/custody details; any witness interview requires consent or lawful coordination.",
+          "quality": "Found: public procedure, no underlying evidence",
+          "accepted": false,
+          "verified": false
+        },
+        {
+          "source": "Logan's direct unverified public observation of Blue Stair arrival",
+          "time_learned": "2189-11-11T23:20:00",
+          "title": "The Blue Stair pedestrian approaches",
+          "summary": "Public access across the court/hospital/transit channel; several ordinary bystanders and a cordoned section close to the reported incident location; persons unidentified until approached or credibly identified.",
+          "quality": "Observed site context, not a verified clue to the stabbing",
           "accepted": false,
           "verified": false
         }
@@ -2481,6 +2523,84 @@
         "Anna_due": "23:02"
       },
       "immutable_starting_choices_preserved": true
+    },
+    {
+      "scene_id": "S01-007",
+      "session": 1,
+      "in_world_timestamp": "2189-11-11T23:20:00",
+      "pc_location_id": "SC-10",
+      "player_action_exact": "I decline to Push the current Athletics check. Resolve its full failure consequence. My three d6 results: 6, 5, 6 (natural total 17). Logan kicks off a nearby wall as he falls and rolls into a landing as he stands and continues forward to the crime scene and take a look around for anyone nearby of notice",
+      "event_type": "full_fall_consequence_then_successful_user_wall_kick_recovery_and_SC10_arrival",
+      "description": "The user declined Push on prior 8 vs TN14. Full fall consequence was an uncontrolled impact onto fixed service cable raceway: 6 impact damage less existing Standard P1 lining = 5 HP lost, causing one minor left rib/flank wound and -1 physical checks until treated. Their new physically rolled [6,5,6]=17 + Agility3 + untrained Athletics0 - wound1 =19 vs TN16, successful wall-kick that prevented an additional fall and landed on lower service deck. Used ordinary public connections to travel to The Blue Stair, SC-10, arrival 23:20 without entering cordon or questioning witnesses. At 23:02 Anna's initial official request delivered 2 lawful metadata/procedure entries and no source footage or restricted records. Public site approach contains three visually distinct unidentified persons, no one presumed witness/attacker. No case clock tick.",
+      "rolls": [
+        {
+          "purpose": "Earlier failed jump: damage consequence after explicit no Push",
+          "dice": [
+            1,
+            2,
+            2
+          ],
+          "natural_total": 5,
+          "attribute": 3,
+          "skill": 0,
+          "total": 8,
+          "target": 14,
+          "result": "full failure, collision raw6 less armor P1 causes 5HP and one minor wound",
+          "push_declined": true
+        },
+        {
+          "purpose": "Kick off wall after cable-raceway impact and land by tuck-and-roll onto lower deck",
+          "source": "User physically entered all three D6 results",
+          "dice": [
+            6,
+            5,
+            6
+          ],
+          "natural_total": 17,
+          "attribute_name": "Agility",
+          "attribute": 3,
+          "skill_name": "Athletics (untrained)",
+          "skill": 0,
+          "wound_modifier": -1,
+          "total": 19,
+          "target": 16,
+          "result": "success - halt further fall on structural service deck; no additional damage",
+          "push_used": false
+        }
+      ],
+      "combat": {
+        "rounds": 0,
+        "participants": [],
+        "objectives_completed": [],
+        "people_rescued_or_harmed": [],
+        "evidence_secured_or_lost": []
+      },
+      "world": {
+        "sites_changed": [],
+        "clocks_changed": [],
+        "faction_observers": [],
+        "reputation_changes": [],
+        "legal_consequences": []
+      },
+      "new_verified_evidence": [],
+      "new_disputed_claims": [],
+      "open_questions_and_next_pressure": [
+        "At Blue Stair public approach, determine Logan's next action: ask attendant, approach umbrella person, question cleaner, inspect legally accessible surrounding evidence or seek access to cordoned portion.",
+        "Minor left-rib injury needs appropriate treatment and imposes -1 on physical checks until treated.",
+        "Anna released only official index/procedure; protected retinal footage unavailable without further authorization."
+      ],
+      "changes": {
+        "location": "SC-10 The Blue Stair",
+        "time": "2189-11-11T23:20:00",
+        "HP_from": 16,
+        "HP_to": 11,
+        "wound_id": "WOUND-S01-001",
+        "stress": 0,
+        "strain": 0,
+        "case09pressure": 0,
+        "Anna_initial_reply": "2 procedural entries at 23:02; restricted footage still withheld"
+      },
+      "immutable_starting_choices_preserved": true
     }
   ],
   "reference_version": "2.0",
@@ -2501,62 +2621,79 @@
   },
   "active_session_number": 1,
   "current_scene": {
-    "scene_id": "S01-006",
+    "scene_id": "S01-007",
     "session": 1,
-    "status": "immediate_fall_consequence_pending_optional_player_push",
-    "district": "Halo Stack",
-    "site_name": "Slateglass Annex lower exterior worker-level service infrastructure",
-    "site_id": "SLATEGLASS-ANNEX-UPPER-HALO-STACK",
-    "near_keyed_site_id": "HS-02",
-    "time_local": "2189-11-11T22:56:06",
-    "weather": "Cold rain, wet cable raceways, strong vertical drafting",
-    "location_basis": "Logan deliberately leapt off the lower maintenance walkway, seeking a physical wire/strut path downward. His user-supplied check is a failure. He has lost his secure foothold and is falling toward a fixed cable raceway below; impact/consequence awaits the official player Push decision.",
+    "status": "arrived_at_SC10_first_public_scene_observation",
+    "district": "Saint Coil",
+    "site_name": "The Blue Stair",
+    "site_id": "SC-10",
+    "near_keyed_site_id": "SC-10",
+    "time_local": "2189-11-11T23:20:00",
+    "weather": "Late-night rain, slick illuminated bridge steps and wind across the channel",
+    "location_basis": "Logan recovered from lower Slateglass deck using the player's natural 17 landing roll and then took ordinary lawful pedestrian/public-transit connections from Halo Stack to Saint Coil; no unowned vehicle, unapproved transit gadget or free transport pass was invented. The intervening route was safe, unopposed and took about 23 minutes from the accident. Arrival at publicly accessible edge of the Blue Stair. Did not enter cordoned evidence area, speak to any specific witness or inspect physical trace yet.",
     "pc_action_committed": true,
     "combat_active": false,
     "active_case_ids": [
       "09"
     ],
     "accepted_contracts": [],
+    "observer_layout": {
+      "player_visible": true,
+      "positions": [
+        {
+          "id": "SC10-OBS1",
+          "name": "Unidentified municipal barrier attendant",
+          "description": "An adult in a rain shell with a municipal operations patch standing near a temporary barrier, checking traffic through the open passage",
+          "identity_known": false,
+          "relationship_to_case": "unknown"
+        },
+        {
+          "id": "SC10-OBS2",
+          "name": "Unidentified person with silver umbrella",
+          "description": "Adult civilian under a silver umbrella, lingering near the bridge landing and repeatedly glancing at the barrier",
+          "identity_known": false,
+          "relationship_to_case": "unknown"
+        },
+        {
+          "id": "SC10-OBS3",
+          "name": "Unidentified transit cleaner",
+          "description": "Worker in transit orange tending a trolley and damp handrail at public stairs, with work gloves and a portable cleaning light",
+          "identity_known": false,
+          "relationship_to_case": "unknown"
+        }
+      ],
+      "environment": "The court/hospital/transit bridge remains passable on one side; a smaller taped segment at the reported incident landing is closed. The sealed section has not been examined and no mandatory case clue has been granted without an investigative action.",
+      "force_or_threat": "No combat or confirmed threatening person visible, no arbitrary armed ambush triggered."
+    },
     "hazard": {
-      "type": "dangerous_elevated_freefall",
-      "status": "uncontrolled_drop_awaiting_push_decision",
-      "current_position": "Off the worker-level maintenance walkway over a lower wall-mounted cable raceway. Logan has not caught a load-rated wire; not yet at street level.",
-      "safe_platform_reached": false,
-      "HP_loss_so_far": 0,
-      "next_action_required": true,
-      "safe_alternative_possible": "A nearby fixed cable raceway/maintenance strut can interrupt fall, with dangerous impact and potential injury; not a guaranteed safe zip-line or physics-breaking survival.",
+      "type": "minor fall injury",
+      "status": "stable; physical checks penalized -1 until treatment",
+      "current_position": "Public approach/landing at The Blue Stair, SC-10",
+      "safe_platform_reached": true,
+      "HP_loss_so_far": 5,
       "unjustified_superhuman_movement": false,
-      "parkour_check_pending": {
-        "purpose": "Leaping from lower workers' exterior maintenance walkway to catch wire/cable infrastructure while descending",
-        "status": "rolled_by_player_awaiting_push_before_consequence",
+      "last_completed_check": {
+        "purpose": "Kick off wall after cable-raceway impact and land by tuck-and-roll onto lower deck",
+        "source": "User physically entered all three D6 results",
         "dice": [
-          1,
-          2,
-          2
+          6,
+          5,
+          6
         ],
-        "natural_total": 5,
-        "attribute": "Agility",
-        "attribute_modifier": 3,
-        "skill": "Athletics",
-        "skill_rank": 0,
-        "situational_modifier": 0,
-        "total_without_push": 8,
-        "target": 14,
-        "margin": -6,
-        "player_push_declared": false,
-        "player_push_still_allowed": true,
-        "if_pushed_total": 10,
-        "if_pushed_margin": -4,
-        "stress_cost_if_pushed": 1,
-        "result_if_no_push": "Failure by 6, uncontrolled impact on fixed service raceway with significant physical damage/exposure; cannot reach street level automatically.",
-        "result_if_push": "Failure by 4, still no clean wire catch; a better desperate adjustment reduces the impending impact consequence, costing 1 Stress. Exact damage resolved after selection.",
-        "street_index": "Player invoked, but it only modifies Streetwise to discover hidden service routes; no Streetwise route check was attempted and ability not expended, no Athletics bonus."
+        "natural_total": 17,
+        "attribute_name": "Agility",
+        "attribute": 3,
+        "skill_name": "Athletics (untrained)",
+        "skill": 0,
+        "wound_modifier": -1,
+        "total": 19,
+        "target": 16,
+        "result": "success - halt further fall on structural service deck; no additional damage",
+        "push_used": false
       }
     },
-    "pending_anna_request_ids": [
-      "ANNA-S01-C09-001"
-    ],
-    "note": "IMPORTANT: The player's dice [1,2,2] natural5 + Agility3 + Athletics0 =8 vs TN14, a failed dangerous jumping check. Street Index was explicitly selected but does NOT modify Athletics and has NOT been spent; it only gives +2 Streetwise for hidden service routes. STOP before resolving impact because core 3d6 rule lets player Push +2/1 Stress AFTER rolling but before consequence; even pushed total10 fails TN14, though impact severity may be mitigated. No HP deducted yet, no extra dice rolled and no street arrival. Anna reply still due 23:02."
+    "pending_anna_request_ids": [],
+    "note": "Player explicitly declined Push for earlier 8 vs TN14 jump. Full impact raw6 minus armor P1 =5 HP, minor left-rib/flank wound -1 physical checks. New user roll [6,5,6]=17, +Agility3 +Athletics0 -minor wound1 =19 vs TN16, success; kick off wall and land on lower service deck, no second impact. Logan then used ordinary public route to SC-10 Blue Stair, arrives 23:20. Anna first reply at 23:02 granted only 2 procedural/index entries, original video/custody still withheld. At Blue Stair observable attendant/umbrella person/transit cleaner are unidentified, no verified crime scene evidence granted or forced NPC encounter. Case pressure remains 0; HP11. Player free to approach or inspect, wound may affect appropriate physical checks."
   },
   "pending_ai_requests": [
     {
@@ -2595,12 +2732,32 @@
       "turns_to_first_reply": 2,
       "first_reply_due_at": "2189-11-11T23:02:00",
       "packet_entry_cap": 3,
-      "status": "submitted_awaiting_custodian_response",
-      "access_decision": "pending_independent_authorization",
-      "entries_delivered": [],
-      "custody_or_access_limits": "A records custodian controls redactions and release; this roll establishes reply timing and maximum scope only, NOT approval, private log access, authenticated original footage or verified evidence.",
+      "status": "partial_procedural_response_delivered",
+      "access_decision": "partial_public_or_routine_metadata_only; original retinal capture and protected custody material pending separate authorization",
+      "entries_delivered": [
+        {
+          "entry_id": "ANNA-C09-001-E01",
+          "source": "Meridian Civic Police incident-evidence records intake, case-referenced index response",
+          "time_released": "2189-11-11T23:02:00",
+          "classification": "public/releasable incident index; no underlying recording",
+          "evidence_grade": "Found: official procedural metadata; not verified event evidence",
+          "summary": "Incident entry concerning an alleged stabbing at The Blue Stair, SC-10, exists in the intake index; attached retinal material is listed as restricted and has not been disclosed.",
+          "custody": "official source metadata obtained by auditable authorized petition; recording not in Logan's custody"
+        },
+        {
+          "entry_id": "ANNA-C09-001-E02",
+          "source": "Meridian Civic Police incident-evidence intake, public procedural response",
+          "time_released": "2189-11-11T23:02:00",
+          "classification": "releasable procedural guidance",
+          "evidence_grade": "Found: custody/access procedure, not an event clue",
+          "summary": "A protected source recording and fuller evidence-handling records require a logged release decision by the assigned evidence custodian. Witness interviews require consent or lawful coordination; Anna may help file a follow-up request.",
+          "custody": "official procedural document, signed release status as routine intake response"
+        }
+      ],
+      "custody_or_access_limits": "Only 2 of max 3 available source-tagged entries were actually released; no original retinal footage, protected custody history or private witness contact was provided. Independent custodian authorization still required.",
       "ready_notification_policy": "Anna may announce short status freely while Logan keeps acting. Read detailed packet via ordinary action/time when needed.",
-      "next_reply_owed": "23:02 first substantive response unless specific external official/custodian restriction is established in play"
+      "next_reply_owed": "No new fixed automated response; Logan may direct Anna to queue a focused petition based on newly obtained source authority or on-site case reference.",
+      "first_reply_received_at": "2189-11-11T23:02:00"
     }
   ],
   "companion_tracker": {
@@ -2625,7 +2782,7 @@
     "include_two_optional_combat_action_slots": true,
     "include_freeform_dialogue_field": true,
     "submission_policy": "only explicitly selected dice/techniques/actions/abilities/reaction/Push and typed dialogue are sent as a new user chat message; no automatic defaults, no free actions, no uncommitted state changes",
-    "user_interaction_state": "User supplied [1,2,2], natural5; Agility3 Athletics0=8 vs TN14; awaiting choice whether to Push for +2 at 1 Stress, still failure with reduced severity",
+    "user_interaction_state": "User [6,5,6] physical dice processed as recovery 19 vs TN16; first fall full impact HP -5 and one minor wound; now at Blue Stair with no pending new roll",
     "dice_roll_pending": null
   }
 }
