@@ -39,4 +39,20 @@ assert baton['standard_price']==680 and softcatch['cost']==1400
 assert softcatch['slot'] in baton['allowed_slots']
 assert 680+1400+75==2155
 print('OK: 12 close weapons, 18 compatible modular capture parts, correct baton example')
+# Active signed-character sanity test, without freezing earned post-start progression.
+state=json.loads((R/'09_STATE/world_state.json').read_text())
+pc=state['primary_pc']
+assert pc['combat_actions_per_turn']==2 and pc['combat_reactions_per_round']==1
+if state['campaign_status']=='not_started' and pc.get('character_creation_complete'):
+ assert pc['case_board_status'].startswith('SIGNED_')
+ assert pc['character_creation_last_confirmed_decision']==74
+ assert pc['origin']=='SYNTHETIC'
+ assert pc['equipment_credits_remaining']==275
+ assert len(pc['combat_techniques_detail']['close'])==2 and len(pc['combat_techniques_detail']['ranged'])==2
+ assert pc['installed_cyberware'][0]['signature_ability']['mechanically_enabled_for_play']
+ assert pc['starting_evidence_status']['personal_artifact']['id']=='LOGAN-NOCTURNE-15-UNIQUE'
+ assert pc['opening_case_board_decision']['choice']=='C'
+ assert not state['session_events'] and state['in_world_datetime'] is None
+ print('OK: signed Logan character and unstarted campaign baseline')
+
 print('OK: no rule test relies on extra actions or remote networks')
