@@ -1,6 +1,6 @@
 {
   "campaign_status": "active",
-  "in_world_datetime": "2189-11-11T23:29:00",
+  "in_world_datetime": "2189-11-11T23:30:00",
   "primary_pc": {
     "name": "Logan Brown",
     "origin": "SYNTHETIC",
@@ -3278,6 +3278,46 @@
         "Nell_name_verified": false
       },
       "immutable_starting_choices_preserved": true
+    },
+    {
+      "scene_id": "S01-017",
+      "session": 1,
+      "in_world_timestamp": "2189-11-11T23:30:00",
+      "pc_location_id": "SC-10",
+      "player_action_exact": "Logan says \"nells unique... I like it.\" Logan looks to the hospital entrance and says \"I got a few minutes, I can walk you in, maybe make it a little easier for you but I'll be fine. No need to waste anyone's time over me.\" Logan looks back to nell as he answers \"I don't know, really why... I just knew I wanted to come back and see you again\"",
+      "event_type": "Nell_accepts_companionship_for_public_hospital_inquiry",
+      "description": "Logan compliments Nell, offers help in public hospital lobby with overdue visitor, refuses attention for own untreated ribs and admits personal reason he returned. Nell warmly accepts accompaniment, asks him not to pressure hospital clerk with badge and is curious about his life. Both remain outside lobby doors awaiting Logan's decision to enter. No unauthorized patient information, scene permit, confession, or relationship guarantee.",
+      "rolls": [],
+      "combat": {
+        "rounds": 0,
+        "participants": [],
+        "objectives_completed": [],
+        "people_rescued_or_harmed": [],
+        "evidence_secured_or_lost": []
+      },
+      "world": {
+        "sites_changed": [],
+        "clocks_changed": [],
+        "faction_observers": [],
+        "reputation_changes": [],
+        "legal_consequences": []
+      },
+      "new_verified_evidence": [],
+      "new_disputed_claims": [],
+      "open_questions_and_next_pressure": [
+        "Logan may choose to enter hospital public lobby with Nell, ask how to help, or take another action.",
+        "Nell's expected contact remains unnamed and unverified; private hospital records not accessible absent consent/lawful process.",
+        "Anna official cordon-access response first due23:32, no approval yet."
+      ],
+      "changes": {
+        "scene_id": "S01-017",
+        "time": "2189-11-11T23:30:00",
+        "HP": 11,
+        "case_pressure": 0,
+        "Anna_due": "23:32",
+        "hospital_entered": false
+      },
+      "immutable_starting_choices_preserved": true
     }
   ],
   "reference_version": "2.0",
@@ -3298,16 +3338,16 @@
   },
   "active_session_number": 1,
   "current_scene": {
-    "scene_id": "S01-016",
+    "scene_id": "S01-017",
     "session": 1,
-    "status": "silver_umbrella_woman_offers_first_name_Nell_and_handshake",
+    "status": "Nell_accepts_Logan_offer_to_accompany_her_into_public_hospital_lobby",
     "district": "Saint Coil",
     "site_name": "The Blue Stair public entrance beside municipal cordon",
     "site_id": "SC-10",
     "near_keyed_site_id": "SC-10",
-    "time_local": "2189-11-11T23:29:00",
+    "time_local": "2189-11-11T23:30:00",
     "weather": "Late-night rain, slick illuminated bridge steps and wind across the channel",
-    "location_basis": "Logan stays on public hospital entrance canopy by umbrella woman, briefly raises shirt to look at existing left ribs bruise, explains fall and pending Anna authorization, extends hand to request her name. Woman voluntarily shakes his hand, offers name Nell only and questions why he returned. No medical treatment or hospital entry performed.",
+    "location_basis": "Logan remains on hospital public entrance canopy, warmly compliments Nell's first name, offers to walk her into public lobby and help her ask after late unnamed contact, but leaves own rib wound untreated. Nell accepts companionship and stops beside him at lobby doors. Neither Logan nor Nell has entered or requested confidential hospital information yet.",
     "pc_action_committed": true,
     "combat_active": false,
     "active_case_ids": [
@@ -3327,7 +3367,7 @@
         {
           "id": "SC10-OBS2",
           "name": "Woman calling herself Nell (identity unverified; silver umbrella)",
-          "description": "Silver-umbrella woman voluntarily offered first name 'Nell', no surname/identification. Apparent early 30s, dark damp shoulder-length hair, gray-green eyes, slightly uneven nose bridge, pale small mark near chin, slender build, repaired charcoal coat sleeve, black worn boots/dark trousers. Shook Logan's offered hand, noted rib bruise, says she may go inside and ask about her overdue contact, asks why Logan checked on her. Identity, human/synthetic origin, case involvement, visitor all unverified.",
+          "description": "Woman self-identifying as Nell, dark hair, gray-green eyes, charcoal coat, silver umbrella folded beneath hospital canopy. She responds to Logan's affection with guarded humor and warmth, accepts his offer to accompany her through public lobby, explicitly says she doesn't want him using Specialist badge to intimidate receptionist. She wants to learn whether unnamed overdue contact is okay. Actual identity, relationship, medical details and role in case not verified.",
           "identity_known": false,
           "relationship_to_case": "unknown"
         },
@@ -3339,13 +3379,13 @@
           "relationship_to_case": "unknown"
         }
       ],
-      "environment": "Public hospital entrance canopy in rain with lobby doors regularly opening, no expected contact has emerged visibly. Crime cordon remains across the bridge, no unauthorized access.",
-      "force_or_threat": "No physical or social conflict ongoing: Nell responds voluntarily and shows guarded curiosity. Gun remains holstered, no security confrontation."
+      "environment": "Canopy outside Saint Coil hospital public lobby with automatic doors and visible reception counter, signage for night clinic/emergency services. Nearby incident cordon still across Blue Stair bridge. Rain and vehicle noise continue; no entry to restricted hospital premises.",
+      "force_or_threat": "No conflict/initiative/weapon threats. Nell voluntarily consents to being accompanied on public lobby visit, not to coercive record access. Logan controls whether and when he enters."
     },
     "hazard": {
       "type": "minor fall injury",
       "status": "stable; physical checks penalized -1 until treatment",
-      "current_position": "Public hospital canopy, stationary in conversation with woman self-identifying as Nell. Minor left ribs/flank bruise visible briefly under shirt, skin intact, untreated, -1 physical checks.",
+      "current_position": "Hospital canopy outside open public lobby beside Nell; pistol holstered, untreated minor rib wound, no medical care received.",
       "safe_platform_reached": true,
       "HP_loss_so_far": 5,
       "unjustified_superhuman_movement": false,
@@ -3373,7 +3413,7 @@
     "pending_anna_request_ids": [
       "ANNA-S01-C09-002"
     ],
-    "note": "Logan showed existing bruise by lifting shirt, commented fall well deserved, said Anna handling site access, returned to see how woman was doing, offered handshake and asked name while taking in her physical appearance. Woman introduces herself only as 'Nell' with no proof, accepts handshake, comments on bruise and unexpected concern, says may ask hospital staff about person she waits for, questions Logan's motives. No nonconsensual touch, new check, treatment, HP restore or new case evidence; official Anna response due23:32, no approval. Case pressure0 HP11.",
+    "note": "Player compliments Nell's name, offers walk into hospital and aid with her overdue contact without badge coercion, says injury doesn't merit wasting care and admits he returned because wanted to see her again. Nell reciprocates with dry humor, accepts public accompaniment, asks not to intimidate desk, expresses interest in getting to know Logan. They remain at open automatic hospital doors, not yet entered or requested medical records. No new check, verified lead, new request, HP or wound recovery, case pressure; Anna SC-10 request due23:32.",
     "baseline_check_pending": {
       "purpose": "Notice observable behavioral inconsistencies in woman's response to Logan's improvised phrases, not determine synthetic/human identity",
       "status": "resolved_success_strong",
@@ -3554,7 +3594,7 @@
     "include_two_optional_combat_action_slots": true,
     "include_freeform_dialogue_field": true,
     "submission_policy": "only explicitly selected dice/techniques/actions/abilities/reaction/Push and typed dialogue are sent as a new user chat message; no automatic defaults, no free actions, no uncommitted state changes",
-    "user_interaction_state": "No roll pending; Nell asks why Logan returned. Woman's name Nell is self-reported, not verified. Anna request first reply due23:32.",
+    "user_interaction_state": "No roll pending. Nell accepted offer of company into public hospital lobby, awaits Logan's actual next action. Anna official site-access response due 23:32.",
     "dice_roll_pending": null
   }
 }
