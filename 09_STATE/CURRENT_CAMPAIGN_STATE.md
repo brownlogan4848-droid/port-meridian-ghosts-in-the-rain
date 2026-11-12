@@ -33,7 +33,7 @@ Logan used his existing wrist console, looked out over rainy Upper Halo Stack an
 
 ---
 
-## LIVE SESSION STATUS — authoritative after explicit campaign START
+## HISTORICAL SESSION 1 ACTIVATION CHECKPOINT — superseded by later entries above
 
 **Session:** 1, ACTIVE. **Scene:** S01-OPEN-001. **In-world local date/time:** Wednesday, November 11, 2189, 22:47. **District:** Upper Halo Stack. **Current location:** Logan Brown's personally owned Detective's Loft, Slateglass Annex near Trellis Tower (HS-02). **Weather:** cold, fine rain after a storm. **Position inside loft:** not more precisely established. **Player action:** pending; no action, dialogue, research, roll or combat selected for Logan.
 
