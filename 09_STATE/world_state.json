@@ -2720,6 +2720,61 @@
         "case_pressure": 0
       },
       "immutable_starting_choices_preserved": true
+    },
+    {
+      "scene_id": "S01-009",
+      "session": 1,
+      "in_world_timestamp": "2189-11-11T23:22:00",
+      "pc_location_id": "SC-10",
+      "player_action_exact": "My three d6 results for Anna's pending official access petition: 5, 6, 3 (natural total 14). Logan says lightly \"any reason you're so quick to the jump? I came to say hello, but yeah I'm here for the synthetic that went ahead malfunctioning. Anything you've seen or know? Seems you've been standing here for a while\"",
+      "event_type": "Anna_official_access_dispatch_resolved_and_public_social_exchange",
+      "description": "Player physically rolled Anna [5,6,3] natural14 => two five-minute official turns, first substantive city site-safety response expected 23:32, up to three source-tagged entries if lawful, no approval. Logan questioned umbrella woman; she said someone was hurt, she has heard differing public accounts, did not see a synthetic malfunction, is waiting for someone, challenges whether Logan already assumed a synthetic culprit. No name, identity, culpability, or witness status established.",
+      "rolls": [
+        {
+          "purpose": "Anna S-RED site-access official casework first response timer and packet cap",
+          "source": "user physically entered 3d6",
+          "dice": [
+            5,
+            6,
+            3
+          ],
+          "natural_total": 14,
+          "attribute": 0,
+          "skill": 0,
+          "total": 14,
+          "target": "Anna R-EDP band 13–15",
+          "result": "2 official five-minute turns, up to 3 lawful entries, first due 23:32, authorization pending"
+        }
+      ],
+      "combat": {
+        "rounds": 0,
+        "participants": [],
+        "objectives_completed": [],
+        "people_rescued_or_harmed": [],
+        "evidence_secured_or_lost": []
+      },
+      "world": {
+        "sites_changed": [],
+        "clocks_changed": [],
+        "faction_observers": [],
+        "reputation_changes": [],
+        "legal_consequences": []
+      },
+      "new_verified_evidence": [],
+      "new_disputed_claims": [],
+      "open_questions_and_next_pressure": [
+        "Woman asks whether Logan already concluded synthetic culprit; player controls response.",
+        "Anna site access petition response due 23:32 in-world; attendant controls physical cordon until valid authority established."
+      ],
+      "changes": {
+        "Anna_request": "ANNA-S01-C09-002",
+        "Anna_roll": 14,
+        "Anna_first_reply_due": "2189-11-11T23:32:00",
+        "Anna_packet_entry_cap": 3,
+        "case_pressure": 0,
+        "HP": 11
+      },
+      "immutable_starting_choices_preserved": true
     }
   ],
   "reference_version": "2.0",
@@ -2742,7 +2797,7 @@
   "current_scene": {
     "scene_id": "S01-009",
     "session": 1,
-    "status": "at_silver_umbrella_woman_dialogue_open_site_access_Anna_dispatch_roll_pending",
+    "status": "umbrella_woman_answered_guardedly_Anna_request_due_2332",
     "district": "Saint Coil",
     "site_name": "The Blue Stair public entrance beside municipal cordon",
     "site_id": "SC-10",
@@ -2769,7 +2824,7 @@
         {
           "id": "SC10-OBS2",
           "name": "Unidentified person with silver umbrella",
-          "description": "Adult woman perhaps early thirties, charcoal coat with rain-darkened cuffs, holding a silver umbrella. She responded to Logan's greeting with a guarded remark. Name and connection to incident unknown.",
+          "description": "Unidentified woman early thirties with silver umbrella, wet dark hair and charcoal coat. Waiting for an unnamed person; says she did not see a synthetic malfunction, is wary of the public narrative, asks Logan if he already decided it was synthetic. No identity or witness status established.",
           "identity_known": false,
           "relationship_to_case": "unknown"
         },
@@ -2815,7 +2870,7 @@
     "pending_anna_request_ids": [
       "ANNA-S01-C09-002"
     ],
-    "note": "Logan ordered formal S-RED site access request, announced intention to go into crime scene but chose to first Move to woman under umbrella. Anna submitted request at 23:22, must wait for user's three 3d6 to establish official response latency; no legal access yet. Conversation: Logan 'gotta love the rainy nights'; woman 'Depends on what you're trying to wash away... You don't look like you're here for the view.' No woman's identity or link established. Case pressure0, HP11, minor wound. Await Logan dialogue and/or Anna user dice."
+    "note": "User's actual Anna R-EDP natural3d6 [5,6,3]=14, no modifiers => 2 five-minute official turns from 23:22, first response 23:32 and maximum 3 legally releasable entries. No entry authorization yet. Unidentified umbrella woman answered Logan's question: knows somebody was hurt and hears claims, did not herself see a synthetic malfunction, waiting for someone, challenges presumption of synthetic attacker. She did NOT identify herself nor assert witnesshood; no social check required for conversational answer. Remain on public side, case09 0/6, HP11, no time advancement beyond 23:22 conversation, Anna background timer running."
   },
   "pending_ai_requests": [
     {
@@ -2898,17 +2953,22 @@
         "privacy": "only active credential category, incident envelope, protected pseudonym"
       },
       "requested_at": "2189-11-11T23:22:00",
-      "status": "submitted_awaiting_player_3d6_dispatch_roll",
-      "roll_dice": null,
-      "roll_total": null,
-      "turns_to_first_reply": null,
+      "status": "submitted_awaiting_custodian_response",
+      "roll_dice": [
+        5,
+        6,
+        3
+      ],
+      "roll_total": 14,
+      "turns_to_first_reply": 2,
       "turn_length_seconds": 300,
-      "first_reply_due_at": null,
-      "packet_entry_cap": null,
+      "first_reply_due_at": "2189-11-11T23:32:00",
+      "packet_entry_cap": 3,
       "access_decision": "pending_independent_site_lead_authorization",
       "entries_delivered": [],
       "custody_or_access_limits": "A formal site-access request is submitted, but Anna must receive the player's natural 3d6 to determine first response ETA and max releasable entries; no right to cross emergency cordon before safety lead's decision. The on-site guard may be asked directly.",
-      "next_reply_owed": "Player's three dice for new Anna official R-EDP dispatch; 3–18 selects response window, not authorization"
+      "next_reply_owed": "23:32 local first substantive site safety response, maximum 3 source-tagged releasable entries; decision independently controlled by site authority",
+      "dispatch_roll_origin": "player entered 5,6,3 natural14; no attributes/skills/push"
     }
   ],
   "companion_tracker": {
@@ -2933,7 +2993,7 @@
     "include_two_optional_combat_action_slots": true,
     "include_freeform_dialogue_field": true,
     "submission_policy": "only explicitly selected dice/techniques/actions/abilities/reaction/Push and typed dialogue are sent as a new user chat message; no automatic defaults, no free actions, no uncommitted state changes",
-    "user_interaction_state": "Player Move and Anna request committed, woman answered; need player's own 3d6 for Anna dispatch timing. No check for ordinary greeting.",
-    "dice_roll_pending": "Anna official site-access petition ANNA-S01-C09-002: natural 3d6 without modifiers, determines 1–4 five-minute turns and max releasable entries, no approval implied"
+    "user_interaction_state": "Player Anna dice 5,6,3 resolved natural14: first city site-access response due 23:32, at most 3 entries, authorization still pending. New dice controls reset unset.",
+    "dice_roll_pending": null
   }
 }
