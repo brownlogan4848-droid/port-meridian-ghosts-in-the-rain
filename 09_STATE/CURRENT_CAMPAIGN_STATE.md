@@ -1,4 +1,12 @@
 # CURRENT CAMPAIGN STATE — Session 1 active; Case 09, Anna petition pending, exterior descent hazard
+## SESSION 1 — LOGAN AND NELL ENTER NIGHT CAFE (23:35, Nov 11, 2189)
+
+**Exact user:** Logan clicks his wrist-console OFF, tells Nell "yeah, everythings alright", jokes Anna will survive alone, says he never has time for himself, walks with Nell into hospital café and says he will take whatever food, cannot remember last meal, asks how Nell feels about everything happening. **Preserve his explicit choice NOT to act on prior FAILED comparative baseline warning**. Nell playfully refers to Anna as mysterious woman and later admits apprehension over delayed unnamed contact, appreciates his company, asks what he does outside work. Both reach window booth at public hospital all-night café with sightline to lobby/entrance and receive menus; **NOTHING ORDERED, PURCHASED, CONSUMED**, no auto healing, no credits deducted. A hospital shuttle pulls in outside, but no confirmed contact. She still has not given person name or her verified identity. Logan's hidden S-RED badge and holstered NOCTURNE unchanged, no violence or legal threat. This is not a forced romance, merely welcome company; user owns all Logan feelings and further action beyond established comfort.
+
+**State** S01-022 at 23:35, public hospital café booth, HP11/16 untreated left ribs -1 physical, Stress0 Strain0, credits275, ammo15+45, Case09 pressure0/6. Anna official SC-10 conditional supervised VISUAL inspection reply remains in effect subject to on-site verification. Nell's legacy baseline FAILED screen remains private and NONCONFIRMATORY of human/synthetic origin, not a use-of-force order. No roll pending. Always append full companion last (3 blank D6, 2 action slots, 4 clickable combat technique buttons, optional reaction, Anna/Street Index/Analog Archivist, dialogue and functional Submit).
+
+---
+
 ## SESSION 1 — ANNA BASELINE FAILURE / LOGAN DISREGARDS WARNING (23:34, Nov 11, 2189)
 
 **User exact:** "Ask Anna for casework assistance. Logan looks down and lifts his console closer as he has Anna run the baseline tests through the database they've build of other baseline tests. For the keeper: The lady has failed the baseline test but Logan is not going to act on it for some unknown reason. He feels comfortable with Nell and is willing to push it aside when Anna finally confirms she failed the baseline tests and Logan's wrist console flashes the warning 'possible synthetic, act with extreme caution. Apprehend or terminate'".
