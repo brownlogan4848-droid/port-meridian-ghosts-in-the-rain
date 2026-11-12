@@ -1,6 +1,6 @@
 {
   "campaign_status": "active",
-  "in_world_datetime": "2189-11-12T07:24:20",
+  "in_world_datetime": "2189-11-12T07:24:25",
   "primary_pc": {
     "name": "Logan Brown",
     "origin": "SYNTHETIC",
@@ -617,7 +617,7 @@
         "uses_expended_by_scene": {
           "S01-025": true
         },
-        "uses_spent_current_scene": 1,
+        "uses_spent_current_scene": 0,
         "no_scene_started": false,
         "not_an_equipment_or_AI_feature": true,
         "no_extra_action_or_bonus_beyond_rule": true,
@@ -4100,6 +4100,56 @@
         "cover": "table +2, couch +2 separate unstackable, concrete wall +4 when applicable"
       },
       "immutable_starting_choices_preserved": true
+    },
+    {
+      "scene_id": "S01-033",
+      "session": 1,
+      "in_world_timestamp": "2189-11-12T07:24:25",
+      "pc_location_id": "Slateglass Annex",
+      "player_action_exact": "Use Street Index.\nAsk Anna for assistance.\nIn a second Logan says \"Anna, help find a way out here.....shit! I'll try to buy us some time. Nell, what ar-\" Logan stops as he quickly stands and yells out \"ALRIGHT, WAIT, WAIT! I'M COMING OUT. DON'T FUCKING SHOOT ME\" Logan looks back to Nell and says \"get behind cover. I'm so god damn stu-\" Logan stands and looks back down at Nell as he breathes out deeply \"just our right\" Logan begins making his way to the front door",
+      "event_type": "Logan_feigns_surrender_to_buy_time_Anna_service_exit_review_Street_Index_roll_pending",
+      "description": "Logan urgently asks Anna for building exit, shouts he'll come out and asks armed strangers not to shoot, tells Nell take cover and walks toward closed entry without opening it; Nell crouches behind flipped dining table and expresses trust with concern. Enemies briefly hold staged breaching kit and ask Logan to show hands/open slowly, no breach/attack. Anna consults incomplete lawful cached structural diagram noting old vertical service spine but cannot verify unit connection; eligible Street Index hidden service check pending 3d6+6 vs TN14 and ability reserved, not spent. No initiative, damage or secret Nell disclosure. Clock4/4 remains.",
+      "rolls": [],
+      "combat": {
+        "rounds": 0,
+        "participants": [],
+        "objectives_completed": [],
+        "people_rescued_or_harmed": [],
+        "evidence_secured_or_lost": []
+      },
+      "world": {
+        "sites_changed": [],
+        "clocks_changed": [],
+        "faction_observers": [
+          {
+            "faction": "F15",
+            "observed": "Logan claims he is about to come out; movement inside, door still closed",
+            "knowledge_limits": "No direct LOS; do not know Nell position or escape-plan query"
+          }
+        ],
+        "reputation_changes": [],
+        "legal_consequences": []
+      },
+      "new_verified_evidence": [],
+      "new_disputed_claims": [],
+      "open_questions_and_next_pressure": [
+        "Player to enter 3d6 to resolve Street Index TN14 at +6; no route verified yet.",
+        "Phenoms remain outside closed door while pressing slow-open compliance; player may change mind or act, hostile breach not yet begun.",
+        "Nell behind table, true synthetic nature still Keeper-only, Case09 untouched."
+      ],
+      "changes": {
+        "scene_id": "S01-033",
+        "time": "2189-11-12T07:24:25",
+        "HP": 11,
+        "credits": 263,
+        "case09_pressure": 0,
+        "phenom_clock": 4,
+        "combat_active": false,
+        "front_door": "closed",
+        "Street_Index": "reserved_pending_roll",
+        "Anna_help": "cached_map_only_no_bonus"
+      },
+      "immutable_starting_choices_preserved": true
     }
   ],
   "reference_version": "2.0",
@@ -4114,7 +4164,7 @@
       "started_at": "2189-11-12T07:12:00",
       "last_advanced_at": "2189-11-12T07:24:00",
       "location": "East annex private hallway outside closed Logan Brown loft door",
-      "phase": "demand_refused_entry_kit_staged_no_breach",
+      "phase": "surrender_feint_temporary_prebreach_standoff",
       "progression": [
         "armed team inbound",
         "arrived lower building concourse",
@@ -4122,7 +4172,7 @@
         "private hall and normal exits controlled",
         "declared capture attempt or physical breach"
       ],
-      "trigger_policy": "Already 4/4. Next escalation can be physical breach/hostile action, but use credible audible/visible warning, user response window, initiative using user-entered dice, two actions/one reaction, and no autohits. Do not treat precombat furniture repositioning as free actions after initiative.",
+      "trigger_policy": "No new clock advance on feint. Next hostile breach/movement requires time and cue, full combat rules; route check still pending user dice. Brief standoff can end if Logan stalls excessively.",
       "player_aware": true,
       "police_stand_down": true,
       "thread": "A01",
@@ -4157,16 +4207,16 @@
   },
   "active_session_number": 1,
   "current_scene": {
-    "scene_id": "S01-032",
+    "scene_id": "S01-033",
     "session": 1,
-    "status": "Logan_defensive_furniture_barricades_Nell_denies_locating_Phenoms_stage_breach_kit_outside_door",
+    "status": "Logan_stalls_Phenom_demand_Nell_takes_cover_Anna_offers_Street_Index_check_pending",
     "district": "Halo Stack",
     "site_name": "Logan Brown's privately owned Detective's Loft, Slateglass Annex",
     "site_id": null,
     "near_keyed_site_id": "HS-02",
-    "time_local": "2189-11-12T07:24:20",
+    "time_local": "2189-11-12T07:24:25",
     "weather": "Morning light through clearing rain, distant mist around upper towers",
-    "location_basis": "At 07:24:20 Logan, in personally owned Slateglass Annex detective loft, moved urgently from entry return wall to Nell near dining area by vaulting couch, overturned dining table toward entrance, kicked couch to an offset angle for improvised cover, and shouted a denial to armed unidentified demand through the still closed door. NOCTURNE-15 remains holstered. Anna answered with limits: no remotely verified identity or surveillance feed, no established outstanding monetary debt in available records, at least two distinct voices/footsteps and mechanical sounds in corridor. Nell said she did not disclose Logan's address and does NOT know actual count of people outside. Breaching kit is being positioned EXTERNALLY; no force initiated, no attack roll or breach.",
+    "location_basis": "Logan has moved from table/couch cover toward his own still-closed apartment entry and concrete side return, loudly claimed he would come out and asked unseen armed strangers not to shoot; has NOT opened the door, left apartment, exposed himself to gunfire or drawn pistol. Nell responds independently by crouching behind overturned dining table as requested. The outside operator has paused staging breaching equipment and ordered hands visible and door opened slowly, but has not breached or fired. Anna consults lawful cached general annex structural information and proposes possible older vertical service route WITHOUT establishing private access. Logan Street Index check awaiting player-owned 3d6.",
     "pc_action_committed": true,
     "combat_active": false,
     "active_case_ids": [
@@ -4179,7 +4229,7 @@
         {
           "id": "SC10-OBS2",
           "name": "Woman calling herself Nell (identity unverified; silver umbrella)",
-          "description": "Nell, user-named adult overnight guest, now standing several steps behind improvised flipped dining table beside Logan, visibly afraid of unknown armed demand for her. Says she does not know how many, she used 'they' because multiple voices are audible and group is after her, insists she did not give out his address. True synthetic identity, unique reproductive ability, sponsor/knowledge sealed from Logan. No combat actions or NPC secret disclosure.",
+          "description": "Nell, adult overnight guest with sealed true synthetic origin/gestational ability, crouches behind the previously overturned dining table for light cover, frightened. Says she trusts Logan but asks him not to open door to armed strangers. Does not disclose unknown pursuer number or actual biological details, does not follow him to entrance.",
           "identity_known": false,
           "relationship_to_case": "unknown"
         },
@@ -4191,13 +4241,13 @@
           "relationship_to_case": "F15 civilian information source; not an accomplice by default"
         }
       ],
-      "environment": "Inside loft: dining table flipped on side between Nell and entrance (light cover +2 when geometry applies, destructible approx 6HP), couch kicked into separate offset angle (light cover +2 for sightlines it blocks, ~6 HP). They do NOT stack cover values. Reinforced concrete entry return wall heavy cover +4 if attacker sightline goes through it; private door remains CLOSED with no shooting line of sight through it. Kitchen and bedroom hall remain accessible, no invented fortified security. Plates scattered and furniture scraped but no fatal/major apartment damage. Outside 3 F15 Phenoms in corridor and PH04 at exterior with no line of sight.",
-      "force_or_threat": "PH02 outside positions physical breaching equipment against exterior door frame but has NOT activated or completed breach. PH03 and PH01 outside issue verbal threats and one final warning; armed squad may imminently try entry. None visible to Logan through door. No attack or damage/HP loss/initiative/combat started. Municipal police and local authority remain non-intervention by player canon."
+      "environment": "07:24:25 in Slateglass Annex owned detective loft. Front door shut and intact; Logan approaching inside concrete return by entry, pistol holstered on body, wrist Anna console worn. Nell stays behind light-cover overturned table in lounge, angled couch also provides separate light cover; return wall is heavy cover. Anna private schematic shows general annex vertical service-infrastructure outline but no confirmed unit connection or ready-to-use exit. Outside PH02 suspended/held unused entry kit on threshold; PH03 near ~6m and PH01 by lift. No combat.",
+      "force_or_threat": "Precombat armed coercion and standoff. Phenom crew agrees to brief pause when Logan shouts he will come out, asks him to keep hands visible and open door slowly. No guarantee of safety, no hostage transfer or automatic surrender. No real exit discovered until user roll 3d6+6 vs TN14; no extra actions, no breach."
     },
     "hazard": {
       "type": "minor fall injury",
       "status": "stable; physical checks penalized -1 until treatment",
-      "current_position": "Logan at flipped-table/couch angle near Nell in lounge/dining area, several metres inside CLOSED front door. NOCTURNE holstered, Anna console worn. Untreated minor bruised left ribs HP11 and -1 relevant physical checks; exertion hurts but no added HP loss. PH03 outside about 6m from door, PH02 at threshold setting gear, PH01 toward lift junction; PH04 external.",
+      "current_position": "Logan inside private loft moving toward entry's concrete return, door CLOSED; wound untreated HP11/16 physical -1. Nell behind light-cover overturned table, NOCTURNE holstered, Anna wrist display on. Hostiles in hall beyond closed door no direct shooting LOS.",
       "safe_platform_reached": true,
       "HP_loss_so_far": 5,
       "unjustified_superhuman_movement": false,
@@ -4225,7 +4275,7 @@
     "pending_anna_request_ids": [
       "ANNA-S01-C09-002"
     ],
-    "note": "Player invokes Anna loudly from entry side wall, asks identity/why armed/any debts, then darts and vaults couch to Nell, flips dining table toward entry, angles couch for cover, shouts 'IT CONCERNS ME... MY FRIEND WENT HOME... I SUGGEST YOU DO THE SAME', asks Nell about 'they' and count. Anna truthfully cannot identify unknowns or access surveillance, hears several footfalls and voices, has NO established debts within existing cached records, hears metal object moved outside door. Nell says cannot count; her plural referred to multiple voices and those pursuing her, she denies having provided address. External squad verbal threats and kit placement; door STILL CLOSED, no breach or combat, cover table/couch each light(+2 only applicable), no stacking, concrete heavy(+4). No check needed for ordinary furniture rearrangement before initiative, actions physically took ~20secs and enemy used interval to prepare kit. NOCTURNE holstered, HP11, Case09 pressure0, credits263. Phenom stage4 demand/prebreach unchanged.",
+    "note": "Player used Street Index and requested Anna assistance to find escape, shouted 'I'M COMING OUT, DON'T SHOOT', told Nell behind cover, then moved towards closed entry without opening. Nell moves behind table, says she trusts him and wants door closed. Outside PH03/commander orders hands visible/open slowly, suspends breaching kit placement momentarily to see if he complies. Anna cannot identify hostiles or access secured cameras; compares lawful cached general annex structural map, finds an outline of legacy vertical service infrastructure but NO CONFIRMED physical unit connection, proposes difficult Streetwise hidden-service-route check. Pending player 3d6 + Perception3 + Streetwise1 + Street Index2 = +6 vs TN14, no injury modifier for nonphysical mental map recall, Street Index reserved not spent. Enemy remains staged with clock4/4, no initiative/attack/damage or magic route. HP11 credits263 case09 pressure0.",
     "baseline_check_pending": {
       "purpose": "Notice observable behavioral inconsistencies in woman's response to Logan's improvised phrases, not determine synthetic/human identity",
       "status": "resolved_success_strong",
@@ -4313,32 +4363,26 @@
       "physical_healing": false
     },
     "pending_check": {
-      "purpose": "Find usable lawful hidden service route shortcut toward Slateglass Annex, Upper Halo Stack",
-      "dice": [
-        6,
-        5,
-        6
-      ],
+      "scene_id": "S01-033",
+      "purpose": "Use Street Index to interpret general annex structural layout and identify a usable alternate accessible escape route avoiding controlled front corridor",
+      "actor": "Logan Brown",
       "attribute": "Perception",
       "attribute_modifier": 3,
       "skill": "Streetwise",
       "skill_rank": 1,
       "ability": "Street Index",
       "ability_bonus": 2,
+      "modifier_total": 6,
       "wound_modifier": 0,
-      "total_bonus": 6,
-      "TN": 12,
-      "critical_condition": "natural18",
-      "failure": "Use ordinary public ascent or spend more time investigating, no automatic hazard",
-      "success": "Identify feasible service shortcut and its actual accessibility limits, not instant authorized entrance",
-      "status": "resolved_strong_success",
-      "scene_id": "S01-025",
-      "natural_total": 17,
-      "total": 23,
-      "margin": 11,
-      "result": "Accessible lawful public pedestrian hidden shortcut found",
-      "resolved_at": "2189-11-12T00:25:00",
-      "ability_spent": true
+      "TN": 14,
+      "dice": "pending_user_3d6",
+      "status": "awaiting_player_three_dice",
+      "ability_status": "reserved_unexpended_until_resolved",
+      "success": "Locate credible usable connection plus realistic access conditions; no free movement/door unlock",
+      "failure": "No alternative accessible route identified under present time and map limitations; ordinary options remain; no automatic trap or death",
+      "push_available": "post-roll only, +2 for +1 Stress if user explicitly chooses",
+      "critical_natural": 18,
+      "complication_natural": 3
     },
     "private_intimacy": {
       "night_started": "2189-11-12T00:39:00",
@@ -4383,7 +4427,7 @@
       "codename": "GLASS_CRADLE",
       "clock_id": "PH-S01-GLASS-CRADLE",
       "phase": 4,
-      "phase_label": "last_verbal_demand_and_kit_staged_outside_no_breach",
+      "phase_label": "surrender_feint_pause_as_entry_kit_held_outside_closed_door",
       "first_arrival_at": "2189-11-12T07:14:00",
       "mission": "retrieve Nell alive",
       "location": "Upper east annex residential hall outside CLOSED Brown private loft door",
@@ -4393,10 +4437,10 @@
       "local_authorities_will_intervene": false,
       "operator_roster_ref": "08_KEEPER/PHENOMS_NELL_ASSET_RECOVERY.md",
       "positions_approx": {
-        "PH01": "east-lift intersection outside loft, giving closing verbal order",
-        "PH02": "outside loft entrance physically setting breaching kit, no ignition/activation",
-        "PH03": "~6m along private east corridor, demanding guest's surrender",
-        "PH04": "outside tower with transport, no LOS into apartment"
+        "PH01": "upper east lift junction outside loft, controlling corridor",
+        "PH02": "outside private door threshold, breach kit held/ready, not activated",
+        "PH03": "about 6m from closed door, ordering Logan to show hands and open slowly",
+        "PH04": "external vehicle area, no interior sightline"
       },
       "safety": "A deadly squad is not automatically all adjacent or shooting. Preserve sensory warning and counterplay.",
       "residential_tier_localized": true,
@@ -4406,8 +4450,8 @@
       "detectability": "Multiple clear outside voices, audible kit placement and explicit demand for Nell. Logan can infer armed danger but doesn't know faction identity or actual count.",
       "demand_at": "2189-11-12T07:24:00",
       "demand": "Logan Brown. We know you're inside. We need to speak with the woman who accompanied you home last night. Open the door. This does not concern you, Brown. Hand over your guest.",
-      "response_window": "Meaningful player action before any breach or hostile attack; no initiative until combat is triggered by an actual action.",
-      "last_warning_at": "2189-11-12T07:24:20"
+      "response_window": "Brief credible lull while squad considers Logan's promise to emerge; they have not seen him, door still closed, no surrender and no violence.",
+      "last_warning_at": "2189-11-12T07:24:25"
     },
     "breakfast": {
       "status": "finished_by_Logan_partially_eaten_by_Nell",
@@ -4464,6 +4508,16 @@
       "hostile_response": "breach kit externally positioned/ready but not fired or engaged",
       "wound": "rib -1 physical unchanged",
       "legal": "defense behind own private door, identity of outside group still unconfirmed to Logan"
+    },
+    "anna_escape_assessment": {
+      "requested_at": "2189-11-12T07:24:25",
+      "status": "cached_general_schematics_reviewed_unverified",
+      "source": "Existing general residential annex structural plan, not current security network",
+      "initial_known": "Main entry and common corridor/lift remain obvious egress; older service infrastructure runs vertically alongside eastern annex",
+      "missing": "Whether a private unit-level route is physically connected, accessible and passable is not established",
+      "valid_next_check": "Street Index Perception+Streetwise+2, user-entered 3d6+6 vs TN14",
+      "data_limit": "No real-time building camera, door lock bypass, unit blueprint, private floor security logs or magical escape guarantee",
+      "combat_help_bonus": 0
     }
   },
   "pending_ai_requests": [
@@ -4597,8 +4651,20 @@
     "include_two_optional_combat_action_slots": true,
     "include_freeform_dialogue_field": true,
     "submission_policy": "only explicitly selected dice/techniques/actions/abilities/reaction/Push and typed dialogue are sent as a new user chat message; no automatic defaults, no free actions, no uncommitted state changes",
-    "user_interaction_state": "07:24:20, NOCTURNE holstered, Logan near Nell behind overturned table and angled couch light cover +2 each only when blocking LOS (not stacked). Three armed unknowns outside closed loft door, one setting kit, no breach, no combat/initiative yet. Anna cannot identify them and reports no established debts; Nell says she doesn't know number. Await Logan's next action or response; user 3d6 once declared. HP11 credits263 pressure0.",
-    "dice_roll_pending": null
+    "user_interaction_state": "07:24:25. Logan has feigned willingness to exit and is approaching concrete entry return inside private loft; door CLOSED, NOCTURNE HOLSTERED. Nell crouches behind flipped table (+2 applicable cover). Phenoms outside hold breaching kit while ordering hands visible/door slowly opened. Street Index pending THREE user-supplied dice Perception3+Streetwise1+Street Index2=+6 vs TN14; Anna has only incomplete cached general building structural schematic, no guaranteed alternate exit. HP11 credits263 Phenom clock4/4, combat inactive, case09 pressure0.",
+    "dice_roll_pending": {
+      "scene_id": "S01-033",
+      "purpose": "Street Index find viable alternative egress from Slateglass Annex using Anna's incomplete general plan",
+      "actor": "Logan Brown",
+      "dice_count": 3,
+      "attribute": "Perception",
+      "skill": "Streetwise",
+      "total_modifier": 6,
+      "TN": 14,
+      "player_supplies_dice": true,
+      "ability": "Street Index",
+      "ability_use_status": "reserved_pending_roll"
+    }
   },
   "emergent_threads": {
     "A01": {
@@ -4621,8 +4687,8 @@
       "organization": "F15 Phenoms",
       "mission": "Recover Nell alive at all costs for unverified higher-elite patrons",
       "issued_at": "before_07:12_2189-11-12_exact_time_unknown",
-      "current_status": "outside_closed_loft_door_with_entry_kit_staged_after_Logan_refuses_handover_no_breach",
-      "current_time": "2189-11-12T07:24:20",
+      "current_status": "Logan_says_he_will_emerge_team_orders_hands_visible_briefly_holds_kit_no_entry",
+      "current_time": "2189-11-12T07:24:25",
       "building": "Slateglass Annex, Upper Halo Stack",
       "specific_unit_identified": true,
       "permission_to_enter_Logan_home": false,
@@ -4683,7 +4749,7 @@
           ],
           "actions_per_turn": 2,
           "reactions_per_round": 1,
-          "position": "private entry threshold OUTSIDE, breaching equipment positioned but inactive"
+          "position": "outside private closed door, breach kit held but not activated"
         },
         {
           "id": "PH-03",
@@ -4710,7 +4776,7 @@
           ],
           "actions_per_turn": 2,
           "reactions_per_round": 1,
-          "position": "east corridor ~6m from entry, no direct LOS"
+          "position": "~6m from closed private door issuing slow-open and hands-visible order"
         },
         {
           "id": "PH-04",
