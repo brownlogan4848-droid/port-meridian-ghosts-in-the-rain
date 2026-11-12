@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Port Meridian repository integrity test. No network or third-party modules."""
+"""Port Meridian repository integrity test. No network or third-party modules.\nSigned starting-sheet invariants apply only before play; earned campaign changes are legal.\n"""
 import json,pathlib,re,sys,collections
 root=pathlib.Path(__file__).resolve().parents[1]
 fail=[]
@@ -120,9 +120,48 @@ if state.get('campaign_status') == 'not_started':
    check(pc.get('facial_hair')=='clean-shaven' and pc.get('complexion','').startswith('light;'), 'Logan facial/skin details missing')
    check(pc.get('home_district') is None or pc['home_district'] in set(counts), 'Logan home district not canonical')
    check('Decision 22' in ledger and 'GHOST' in ledger and 'GHOST' in state_note, 'Character file, campaign summary out of sync')
-check(all(x.get('status')=='unknown' for x in state.get('case_status',{}).values()),'A case was marked discovered before play')
-check(state.get('synthetic_personhood_observations')==[],'Pre-session personhood observations should be empty')
+if state.get('campaign_status') == 'not_started':
+ check(all(x.get('status')=='unknown' for x in state.get('case_status',{}).values()),'A case was marked discovered before play')
+ check(state.get('synthetic_personhood_observations')==[],'Pre-session personhood observations should be empty')
+ check(state.get('in_world_datetime') is None, 'In-world time advanced before campaign start')
+ check(not state.get('active_scene_clocks'), 'Scene clock active before campaign start')
+
 check(len(state.get('district_heat',{}))==8,'State must track eight districts')
+# Finalized Logan creation baseline, enforced BEFORE first in-world start only.
+# Once play begins, HP, ammo, credits, wounds, cases, evidence and clocks may legitimately change.
+if state.get('campaign_status') == 'not_started' and pc.get('name') == 'Logan Brown' and pc.get('character_creation_complete'):
+ check(pc.get('character_creation_stage')==9, 'Logan final stage must be 9')
+ check(pc.get('character_creation_last_confirmed_decision')==74, 'Signed Logan must preserve D1-D74')
+ check(pc.get('case_board_status')=='SIGNED_CHARACTER_CREATION_COMPLETE_AWAITING_EXPLICIT_CAMPAIGN_START', 'Final approved case board is not signed')
+ approval=pc.get('final_character_review_approval',{})
+ check(approval.get('approved') and approval.get('case_board_signed') and not approval.get('campaign_start_authorized'), 'Signed review must not start campaign')
+ check(pc.get('origin')=='SYNTHETIC' and pc.get('origin_truth_locked') and not pc.get('origin_revealed_to_character'), 'D61 origin fixed but not yet known to Logan')
+ lock=pc.get('weapon_provenance_lock_D73',{})
+ check(lock.get('decision')==73 and 'created him' in lock.get('objective_truth',''), 'D73 NOCTURNE-15 manufacture-time provenance lost')
+ evidence=pc.get('starting_evidence_status',{})
+ check(evidence.get('personal_artifact',{}).get('id')=='LOGAN-NOCTURNE-15-UNIQUE' and evidence.get('active_case_evidence_count')==0, 'D72/D73 one existing weapon as artifact, not case evidence')
+ check(pc.get('opening_case_board_decision',{}).get('choice')=='C', 'D74 personal note decision changed')
+ check(pc.get('equipment_credits_remaining')==275 and pc.get('equipment_credits_spent')==4225, 'Starting equipment accounting changed after signoff')
+ check(pc.get('combat_actions_per_turn')==2 and pc.get('combat_reactions_per_round')==1, 'Action economy changed')
+ check(pc.get('hp')==16 and not pc.get('wounds') and pc.get('stress')==0 and pc.get('strain')==0, 'PC health/resources changed before play')
+ check(pc.get('defense')==17 and pc.get('guard')==9 and pc.get('total_armor_protection')==1, 'PC derived defense/protection changed')
+ check(pc.get('skill_ranks_spent')==22 and pc.get('skill_ranks_remaining')==0, 'Final trained skills changed')
+ check(len(pc.get('noncombat_abilities_selected',[]))==2, 'Noncombat ability slots incorrect')
+ tech=pc.get('combat_techniques_detail',{})
+ check(len(tech.get('close',[]))==2 and len(tech.get('ranged',[]))==2, 'Close/ranged combat loadout incorrect')
+ ghost=pc.get('installed_cyberware',[{}])[0]
+ strike=ghost.get('signature_ability',{})
+ check(ghost.get('tier')=='EX' and pc.get('implant_slots_occupied')==2, 'EX GHOST implant or slots changed')
+ check(strike.get('mechanically_enabled_for_play') is True and strike.get('co_resolves_with_one_equipped_technique') is True and strike.get('strain_cost')==1, 'GHOST Reflex Twin-Strike not ready with exact rules')
+ guns=[x for x in pc.get('inventory',[]) if x.get('id')=='LOGAN-NOCTURNE-15-UNIQUE']
+ gun=pc.get('primary_firearm_selected',{})
+ check(len(guns)==1 and len(pc.get('inventory',[]))==6, 'Weapon duplicated or equipment count changed')
+ check(gun.get('id')=='LOGAN-NOCTURNE-15-UNIQUE' and gun.get('base_damage')==4 and gun.get('base_accuracy')==1, 'NOCTURNE-15 signature stats changed')
+ check(gun.get('rounds_loaded')==15 and gun.get('reserve_rounds_in_spare_magazines')==45 and not gun.get('attachments_installed'), 'NOCTURNE-15 initial ammo/attachments changed')
+ check(pc.get('residence_ownership',{}).get('financing_status')=='PROTECTED_UNKNOWN', 'Slateglass financing prematurely resolved')
+ check(pc.get('historical_medical_records',{}).get('status')=='PROTECTED_UNKNOWN', 'Medical record secrecy prematurely resolved')
+ check(pc.get('personal_nonproperty_obligations',{}).get('choice')=='A', 'Known personal debts invented')
+
 # W17 name and CR-01 are unique to this original setting; no accidental use of another campaign's proper name.
 check('Vesper DMR' not in (root/'04_EQUIPMENT/WEAPONS_AND_MODS.md').read_text(),'Unwanted gun name overlap')
 check('Vesper Hall' not in (root/'02_WORLD/districts/CR_CROWNLINE.md').read_text(),'Unwanted site name overlap')
