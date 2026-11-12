@@ -90,16 +90,8 @@
   "anna_option": "Ask Anna / authorize casework",
   "combat_action_slots": 2,
   "combat_reactions": 1,
-  "current_unresolved_check": {
-    "purpose": "Exterior leap onto grated service platform",
-    "attribute": "Agility",
-    "attribute_value": 3,
-    "skill": "Athletics",
-    "skill_value": 0,
-    "TN": 14,
-    "requires_user_dice": true,
-    "preexisting_keeper_unresolved_roll_superseded": true
-  },
   "source_rule": "08_KEEPER/LIVE_COMPANION_TRACKER.md",
-  "primary_state": "09_STATE/world_state.json"
+  "primary_state": "09_STATE/world_state.json",
+  "dynamic_check_source": "world_state.current_scene for an actual active check; do not use this static config to create or repeat rolls",
+  "dynamic_resources_source": "world_state.primary_pc, world_state.case_status, world_state.pending_ai_requests"
 }
