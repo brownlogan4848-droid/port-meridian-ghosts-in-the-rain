@@ -1,6 +1,6 @@
 {
   "campaign_status": "active",
-  "in_world_datetime": "2189-11-11T23:32:00",
+  "in_world_datetime": "2189-11-11T23:33:00",
   "primary_pc": {
     "name": "Logan Brown",
     "origin": "SYNTHETIC",
@@ -3408,6 +3408,51 @@
         "Anna_status": "first reply received"
       },
       "immutable_starting_choices_preserved": true
+    },
+    {
+      "scene_id": "S01-020",
+      "session": 1,
+      "in_world_timestamp": "2189-11-11T23:33:00",
+      "pc_location_id": "SC-10",
+      "player_action_exact": "Logan says \"seems all of fall victim too lack of information.....however, I find it a little odd you've gone out of your way to wait out in the rain and you don't even know the name of this person......I don't know, each to their own but I'm kinda hungry at this point. Would you wanna go get something to eat?\" Logan looks down at his wrist console as he says to nell \"no, no luck for my friend either\"",
+      "event_type": "Nell_corrects_missing_contact_name_and_offers_hospital_cafe_meal",
+      "description": "Logan asks Nell to eat and erroneously says she doesn't know awaited person's name, plus claims Anna had no luck. Nell clarifies she knows name but won't yet disclose; agrees to possible meal in all-night public hospital cafe in sight of entrance, remains waiting. Anna privately corrects that site access IS conditionally approved for supervised visual inspection upon site S-RED verification. No one went into cafe, ordered food, entered cordon, or checked personal medical data; pressure0 HP11.",
+      "rolls": [],
+      "combat": {
+        "rounds": 0,
+        "participants": [],
+        "objectives_completed": [],
+        "people_rescued_or_harmed": [],
+        "evidence_secured_or_lost": []
+      },
+      "world": {
+        "sites_changed": [],
+        "clocks_changed": [],
+        "faction_observers": [],
+        "reputation_changes": [],
+        "legal_consequences": []
+      },
+      "new_verified_evidence": [],
+      "new_disputed_claims": [
+        {
+          "claim": "Nell knows awaited person's name but refused to give it to Logan",
+          "source": "Nell's voluntary statement",
+          "status": "Unverified self-report; contact identity still withheld"
+        }
+      ],
+      "open_questions_and_next_pressure": [
+        "Nell offers to share a meal at public hospital cafe while keeping entrance in view, user chooses whether to accept.",
+        "Anna's existing conditional supervised scene inspection requires on-site credential check and scene lead clearance, user can pursue later."
+      ],
+      "changes": {
+        "scene_id": "S01-020",
+        "time": "2189-11-11T23:33:00",
+        "HP": 11,
+        "case_pressure": 0,
+        "Anna_status": "conditional_access_unmodified",
+        "cafe_entered": false
+      },
+      "immutable_starting_choices_preserved": true
     }
   ],
   "reference_version": "2.0",
@@ -3428,16 +3473,16 @@
   },
   "active_session_number": 1,
   "current_scene": {
-    "scene_id": "S01-019",
+    "scene_id": "S01-020",
     "session": 1,
-    "status": "Nell_reception_inquiry_Anna_official_reply_received",
+    "status": "Nell_accepts_possible_hospital_cafe_meal_still_waiting_for_contact",
     "district": "Saint Coil",
     "site_name": "The Blue Stair public entrance beside municipal cordon",
     "site_id": "SC-10",
     "near_keyed_site_id": "SC-10",
-    "time_local": "2189-11-11T23:32:00",
+    "time_local": "2189-11-11T23:33:00",
     "weather": "Late-night rain, slick illuminated bridge steps and wind across the channel",
-    "location_basis": "Logan leaning against wall in public Saint Coil Hospital lobby, monitoring wrist console and listening to Nell and receptionist. No other Logan action. Anna official scene-access reply received at scheduled 23:32; no crossing of Blue Stair cordon.",
+    "location_basis": "Logan is in the public hospital lobby leaning near wall with Nell. He asked her to eat together, but has not entered cafe or ordered anything. Nell proposes hospital's public all-night cafe overlooking lobby entrance so she can keep waiting for unnamed contact. Weapon holstered, badge concealed; no crime scene entry.",
     "pc_action_committed": true,
     "combat_active": false,
     "active_case_ids": [
@@ -3457,7 +3502,7 @@
         {
           "id": "SC10-OBS2",
           "name": "Woman calling herself Nell (identity unverified; silver umbrella)",
-          "description": "Nell says expected unnamed visitor only told her they needed to speak to someone at the hospital; Nell did not know which department/staff. Reception offered no protected details. Nell returns to Logan and asks if his friend had better luck.",
+          "description": "Nell (self-reported first name, identity not authenticated) responds amused to Logan's food invitation, clarifies she does know the awaited person's name but chooses not to disclose it. Offers to eat together at all-night hospital cafe visible from public lobby entrance, staying nearby to watch for contact. Does not forget earlier threats but is open to knowing Logan; no committed relationship or departure yet.",
           "identity_known": false,
           "relationship_to_case": "unknown"
         },
@@ -3476,13 +3521,13 @@
           "relationship_to_case": "unknown"
         }
       ],
-      "environment": "Public hospital lobby with reception, waiting chairs, elevators; Logan at wall, Nell returning from desk. No restricted access.",
-      "force_or_threat": "No force, no security confrontation or combat. Logan badge voluntarily concealed, pistol holstered; Nell asks for benign assistance, receptionist insists on privacy requirements."
+      "environment": "Public Saint Coil hospital lobby, lifts and main entrance visible, hospital all-night public cafe beyond interior doors with sightline toward entrance. No restricted areas accessed and no private records requested.",
+      "force_or_threat": "No combat or threats. Nell voluntarily offers cafe meeting, Logan controls accepting or leaving; expected contact remains unnamed."
     },
     "hazard": {
       "type": "minor fall injury",
       "status": "stable; physical checks penalized -1 until treatment",
-      "current_position": "Public hospital lobby, leaning against wall, untreated rib injury. No wound care.",
+      "current_position": "Public hospital lobby near Nell, standing by wall. Existing untreated minor rib injury -1 physical checks. No food consumed or healing.",
       "safe_platform_reached": true,
       "HP_loss_so_far": 5,
       "unjustified_superhuman_movement": false,
@@ -3510,7 +3555,7 @@
     "pending_anna_request_ids": [
       "ANNA-S01-C09-002"
     ],
-    "note": "Logan watches Nell's unprivileged reception inquiry. Nell doesn't know unnamed visitor's department/staff. At 23:32 official Anna petition yields conditional supervised VISUAL scene inspection after mandatory on-site S-RED and safety lead verification; no permission to handle evidence. Case09 pressure0, HP11; no roll, combat, or player decision preempted.",
+    "note": "Logan remarks everyone lacks information, challenges Nell as if she does not know contact's name, invites her to eat, and tells her Anna had no luck. Nell corrects: she KNOWS the contact's name, but withheld it from Logan, and declines to leave hospital while waiting; she is open to meal at public hospital all-night cafe watching entrance, but no move/meal yet. Anna privately clarifies prior official request DID get conditional supervised visual inspection after site verification, so Logan's statement is inaccurate but not overwritten. Time23:33, HP11 pressure0, 1 official entry remains delivered, no new roll or permit.",
     "baseline_check_pending": {
       "purpose": "Notice observable behavioral inconsistencies in woman's response to Logan's improvised phrases, not determine synthetic/human identity",
       "status": "resolved_success_strong",
@@ -3711,7 +3756,7 @@
     "include_two_optional_combat_action_slots": true,
     "include_freeform_dialogue_field": true,
     "submission_policy": "only explicitly selected dice/techniques/actions/abilities/reaction/Push and typed dialogue are sent as a new user chat message; no automatic defaults, no free actions, no uncommitted state changes",
-    "user_interaction_state": "Anna's official first reply arrived 23:32 with conditional supervised visual scene access; Logan still in public hospital lobby and Nell asks about success. No pending roll.",
+    "user_interaction_state": "Nell offers public hospital cafe meal while she watches lobby for her unnamed contact; awaiting Logan acceptance/next action. Anna official conditional visual inspection remains available pending on-site verification. No new dice.",
     "dice_roll_pending": null
   }
 }
