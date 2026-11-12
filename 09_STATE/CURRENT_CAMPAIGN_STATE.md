@@ -1,4 +1,14 @@
 # CURRENT CAMPAIGN STATE — Session 1 active; Case 09, Anna petition pending, exterior descent hazard
+## SESSION 1 — ANNA FIRST RESPONSE AND NELL RECEPTION INQUIRY (23:32, November 11, 2189)
+
+**Player:** Logan leans against public hospital lobby wall, looks at wrist console, watches/listens Nell. Nell says unnamed contact only instructed her to wait outside after speaking to someone in hospital; she has no department or staff name. Receptionist gives general nonprivileged inquiry options, no private hospital data. Nell returns to Logan and asks if Anna had better luck.
+
+**Anna ANNA-S01-C09-002:** FIRST substantive official reply arrives at predetermined 23:32 (player [5,6,3]=14, two five-minute turns). ONE source-tagged Meridian Civic Police incident-scene coordination disposition entry (out of maximum three): conditional supervised VISUAL investigation access to SC-10 lower landing AFTER on-site S-RED reader verification and site safety lead signoff. No automatic permission to cross cordon, take samples, remove physical evidence, or access hospital private records. Request first reply fulfilled, no new Anna roll. Logan controls whether to return for verification. No verified forensic crime clue gained.
+
+**State:** S01-019, 23:32, public hospital lobby, HP11/16 untreated rib injury -1 physical, Stress0 Strain0, ammo15+45 holstered, credits275, Case09 pressure0/6. No rolls required. Always append full live companion as last block with three blank D6, 2 action selectors, four clickable techniques, optional reaction, Street Index, Analog Archivist, Anna and freeform Submit.
+
+---
+
 ## SESSION 1 — NELL AND LOGAN ENTER PUBLIC HOSPITAL LOBBY (23:31, Nov 11, 2189)
 
 **Exact player:** Logan laughs, says “I wasn't made for half assed work but I don't know what to make of you either,” walks into hospital alongside Nell, explains many people recognize his Specialist badge and what role it stands for, agrees “fine, I'll keep the badge hidden,” smiles and says “deal.” Nell smiles, comments that knowing a badge is not personally knowing someone, agrees. **Logan and Nell have now ENTERED only the PUBLIC hospital lobby**; no protected areas, clinical access or confidential data. Badge remains concealed, NOCTURNE holstered; wound untreated HP11/16, relevant physical −1.
