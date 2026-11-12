@@ -352,7 +352,7 @@
       {
         "id": "GHOST-PALMAR-D29",
         "name": "GHOST Palmar Implant — Ghost Adaptive Combat System",
-        "status": "EX already-installed GHOST Adaptive Combat System with Reflex Twin-Strike; legal title unverified; no initial credit price; creation incomplete",
+        "status": "EX already-installed GHOST Adaptive Combat System with Reflex Twin-Strike; character creation signed and combat mechanics ready for use ONLY once the player explicitly starts play; legal title unverified",
         "position": "subdermal bilateral palms and fingers",
         "appearance": "seamlessly blends with natural-looking hands",
         "category": "integrated gun-fu and close-quarter tactile combat feedback",
@@ -411,7 +411,7 @@
           "activation_overhead": "none; automatic on qualifying hit while active",
           "maintenance_cost": null,
           "resource_balance": "Decision 36 completed: unverified legal title, no starting credits charged or assumed lien; ongoing services negotiated credits/favors",
-          "mechanically_enabled_for_play": false,
+          "mechanically_enabled_for_play": true,
           "reference": "04_EQUIPMENT/CYBERWARE_AND_GEAR.md",
           "strain_cap": 6,
           "penalty_at_strain_4_or_5": "-2 to implant-based checks under core 3d6 rules",
@@ -422,7 +422,8 @@
           "guaranteed_same_target_extra_contact": true,
           "followup_ratio": 0.5,
           "followup_rounding": "floor, minimum raw damage 1",
-          "old_raw_damage_cap_superseded": 2
+          "old_raw_damage_cap_superseded": 2,
+          "activation_gate": "Mechanically authorized by final signed character sheet; actual use only during separately authorized gameplay and legal Attack triggers, not on signoff."
         },
         "maintenance_contact": {
           "access_via": "Johns",
@@ -1366,7 +1367,8 @@
       "changes_to_mystery_truth": 0,
       "in_world_datetime_advanced": false,
       "starting_case_created": false,
-      "signed_state": "SIGNED_CHARACTER_CREATION_COMPLETE_AWAITING_EXPLICIT_CAMPAIGN_START"
+      "signed_state": "SIGNED_CHARACTER_CREATION_COMPLETE_AWAITING_EXPLICIT_CAMPAIGN_START",
+      "mechanical_readiness_audited": true
     }
   },
   "story_axes": {
