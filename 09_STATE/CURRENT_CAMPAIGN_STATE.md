@@ -1,4 +1,10 @@
 # CURRENT CAMPAIGN STATE — Session 1 active; Case 09, Anna petition pending, exterior descent hazard
+## SESSION 1 — UMBRELLA WOMAN'S EARLY-ACCUSATION CLAIM (23:23, Nov 11, 2189)
+
+**Player exact words:** Logan to Anna: “yeah, well... I know a synthetic case when I work'em.” To unidentified silver-umbrella woman: “anything you feel the need to say besides telling me to go fuck myself?” She pushes back with guarded humor. Woman claims she personally saw scene tape put up and **heard** others asserting a synthetic perpetrator before she heard any explanation; this is **UNVERIFIED hearsay**, not eyewitness confirmation of the attack or objective timing. No names for speakers or for the person she awaits, identity and motive unknown. She challenges whether Logan wants investigation or confirmation. Anna suggests comparing chronology with actual incident log when available. No coercion, rolls, verified scene evidence, cordon crossing or pressure tick. Time **23:23**; HP11/16, Stress0, Strain0, rib wound -1 physical. Anna formal access request ANNA-S01-C09-002 still due 23:32, no approval.
+
+---
+
 ## SESSION 1 — ANNA DISPATCH ROLL AND UMBRELLA QUESTION (23:22, Nov 11, 2189)
 
 **Exact player input:** “My three d6 results for Anna's pending official access petition: 5, 6, 3 (natural total 14). Logan says lightly 'any reason you're so quick to the jump? I came to say hello, but yeah I'm here for the synthetic that went ahead malfunctioning. Anything you've seen or know? Seems you've been standing here for a while'.”
