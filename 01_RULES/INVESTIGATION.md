@@ -7,6 +7,9 @@
 
 **Evidence status:** Rumor (untested claim), Found (retrieved with a known source), Corroborated (independent witness/physical overlap), Contaminated (proven edit/handling flaw), Verified (solid chain of custody and independent check). Verified still can be incomplete and doesn't decide human/synthetic worth. Record origin, handler, time and contradictions.
 
+## Anna's remote casework and official evidence requests
+Logan's assigned wrist-console AI **Anna** can, at his request, file a case-specific petition, forward a limited audited digital proof of his active S-RED credential, and handle permissible procedural follow-up **asynchronously** while he investigates. Resolve one natural 3d6 service dispatch roll for first-response delay and **maximum** releasable item count, not for access authorization, clue truth or instant forensic proof. One official casework turn is **5 minutes**, prepared authorized field packets can be routed in **6-second combat rounds**. One active official request plus one queued; no repeated roll farming. See the canonical `ANNA_REMOTE_CASEWORK.md` and `.json`. Record status/ETA, source office, proof recipient, disclosure limits and provenance in `09_STATE`. A legitimate petition is not automatic Heat or instant evidence access. Site-specific mandatory clues are preserved even if Anna's request is denied.
+
 ## Battlefield forensics
 After a fight, collect ballistic traces, chemical residue, body-camera clips, weapon maintenance identifiers, spent magazines, broken restraints, bypass logs, environmental damage, handprints, witnesses' words and what attackers tried to destroy. Asking which weapons were used is more meaningful than asking only who won. Suppression fire may preserve a witness but damage a public archive. A player can use an action DURING combat to preserve a recorder, witness or physical artifact and change the case resolution. Enemy retreats may reveal a supplier, a transport route or a hidden employer.
 
