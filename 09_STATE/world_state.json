@@ -1,6 +1,6 @@
 {
   "campaign_status": "active",
-  "in_world_datetime": "2189-11-11T22:52:00",
+  "in_world_datetime": "2189-11-11T22:53:00",
   "primary_pc": {
     "name": "Logan Brown",
     "origin": "SYNTHETIC",
@@ -546,7 +546,20 @@
       "workshop_or_server_location": null,
       "price_or_subscription": "no new charge established",
       "reference": "05_CHARACTERS/RECURRING_CAST.md",
-      "name_source": "Player explicitly established the assigned wrist-console AI's name during first Session 1 interaction."
+      "name_source": "Player explicitly established the assigned wrist-console AI's name during first Session 1 interaction.",
+      "remote_casework_protocol": {
+        "id": "ANNA_R_EDP_V1",
+        "rule_file": "01_RULES/ANNA_REMOTE_CASEWORK.md",
+        "mechanical_table": "01_RULES/ANNA_REMOTE_CASEWORK.json",
+        "service_type": "lawful background records dispatch",
+        "official_turn_seconds": 300,
+        "field_packet_turn_seconds": 6,
+        "max_active_formal_requests": 1,
+        "max_queued_formal_requests": 1,
+        "not_noncombat_ability_slot": true,
+        "not_combatant": true,
+        "requires_logan_authorization": true
+      }
     },
     "wrist_console_contact_link": {
       "contact_id": "CIVIC-FORENSIC-AI-D42",
@@ -1373,7 +1386,7 @@
       "separate_explicit_start_instruction_received": true
     },
     "current_location_id": "SLATEGLASS-ANNEX-UPPER-HALO-STACK",
-    "current_location_description": "Slateglass Annex enclosed lift/pedestrian-access concourse, Upper Halo Stack, still near HS-02"
+    "current_location_description": "On exterior maintenance access below Slateglass Annex pedestrian concourse, hanging from a support rib over lower service terraces in rain; first descent not completed"
   },
   "story_axes": {
     "concordance_mandate": 1,
@@ -1856,7 +1869,19 @@
           "contract_accepted": false,
           "warrant_obtained": false,
           "case_pressure_advanced": false
+        },
+        {
+          "time": "2189-11-11T22:52:00",
+          "type": "lawful_remote_record_petition",
+          "description": "Logan instructed Anna to request incident evidence and send a digital S-RED credential proof if needed; limited authenticated attestation submitted to city incident-evidence intake. First response expected 23:02; no records yet granted.",
+          "request_id": "ANNA-S01-C09-001",
+          "contract_accepted": false,
+          "warrant_obtained": false,
+          "case_pressure_advanced": false
         }
+      ],
+      "pending_anna_request_ids": [
+        "ANNA-S01-C09-001"
       ]
     }
   },
@@ -1926,11 +1951,11 @@
       "baseline": "dedicated access to guidance about civic records, forensic paperwork and authorized evidence handling; no auto access to restricted information",
       "trust": "assignment established; deeper relationship and personal motives not yet defined",
       "status": "assigned; reachable via existing wrist console, first conversation now established",
-      "last_contact": "2189-11-11T22:48:00",
+      "last_contact": "2189-11-11T22:53:00",
       "current_location": null,
       "outstanding_favors": [],
       "known_hostilities": [],
-      "notes": "D42 confirmed: player describes 'her' as an AI system specially assigned to Logan and available through his wrist console. This replaces the generic human-clerk interpretation of Civic Forensic Assistant option C. No name, creator, sponsor, GHOST tie, enhanced console purchase or unlimited database authority established. Session 1: Logan himself called the AI Anna; this is now her canonical name. No new software, access privileges, GHOST history, voice profile or sponsor determined."
+      "notes": "D42 confirmed: player describes 'her' as an AI system specially assigned to Logan and available through his wrist console. This replaces the generic human-clerk interpretation of Civic Forensic Assistant option C. No name, creator, sponsor, GHOST tie, enhanced console purchase or unlimited database authority established. Session 1: Logan himself called the AI Anna; this is now her canonical name. No new software, access privileges, GHOST history, voice profile or sponsor determined. Session 1 new explicit service protocol ANNA_R_EDP_V1: player-authorized casework and limited badge attestation in background, legal custodian gates remain. First request C09 dispatched at 22:52; rolled 14, reply due 23:02, up to 3 lawful entries."
     }
   ],
   "session_events": [
@@ -2078,6 +2103,88 @@
         "contracts_accepted": 0
       },
       "immutable_starting_choices_preserved": true
+    },
+    {
+      "scene_id": "S01-003",
+      "session": 1,
+      "in_world_timestamp": "2189-11-11T22:53:00",
+      "pc_location_id": "SLATEGLASS-ANNEX-UPPER-HALO-STACK",
+      "player_action_exact": "Logan looks down over the high rise fall and looks for a spot to start dropping and descending in a blur of jumps, grabs and rolls as he says \"well, if you really do know me...it's that I don't waste time. Go ahead start getting the evidence drawn over to my wrist console. Let them know a hunter is requiring access and if need be, send a digi-scan of my badge over. You know I don't deal with those junkheads.\" Player explicitly requested new Anna asynchronous roll rule for response time/information volume, to be fixed across canonical rules, contact and state.",
+      "event_type": "Anna_R_EDP_protocol_adopted_and_civic_request_submitted_parkour_check",
+      "description": "Player explicitly expanded Anna's role to an asynchronous lawful evidence request/limited badge verification service. First Case 09 petition transmitted, official receipt pending. Logan attempted initial outdoor high-rise drop; first wet-metal Agility+Athletics roll failed and he caught an exposed rib, at real further fall risk. No damage yet, no complete descent.",
+      "rolls": [
+        {
+          "purpose": "Anna official remote evidence dispatch / first reply timing and maximum packet size",
+          "dice": [
+            5,
+            4,
+            5
+          ],
+          "natural_total": 14,
+          "attribute": 0,
+          "skill": 0,
+          "modifiers": 0,
+          "total": 14,
+          "target": "R-EDP band 13–15",
+          "result": "2 five-minute turns to first substantive reply, max 3 lawful items; custodian authorization pending",
+          "first_reply_due_at": "2189-11-11T23:02:00",
+          "request_id": "ANNA-S01-C09-001"
+        },
+        {
+          "purpose": "Logan first wet exterior descent segment, attempted leap/rail grab",
+          "dice": [
+            3,
+            4,
+            1
+          ],
+          "natural_total": 8,
+          "attribute": 3,
+          "skill": 0,
+          "skill_name": "Athletics (untrained)",
+          "modifiers": 0,
+          "total": 11,
+          "target": 14,
+          "result": "failure, precarious handhold on exposed support; no HP damage, next action required",
+          "push_possible_for_success": false
+        }
+      ],
+      "combat": {
+        "rounds": 0,
+        "participants": [],
+        "objectives_completed": [],
+        "people_rescued_or_harmed": [],
+        "evidence_secured_or_lost": []
+      },
+      "world": {
+        "sites_changed": [],
+        "clocks_changed": [],
+        "faction_observers": [],
+        "reputation_changes": [],
+        "legal_consequences": [
+          "Legitimate case-specific S-RED credential attestation audit-logged to city records intake; no violation or penalties established."
+        ]
+      },
+      "new_verified_evidence": [],
+      "new_disputed_claims": [],
+      "open_questions_and_next_pressure": [
+        "Logan must choose how to regain safe purchase from the first exterior service rib or another realistic descent route.",
+        "Anna expects first substantive official custodian reply at 23:02; up to 3 lawfully releasable sourced entries, potentially only status or denial."
+      ],
+      "changes": {
+        "new_protocol": "ANNA_R_EDP_V1",
+        "pending_request_id": "ANNA-S01-C09-001",
+        "request_first_reply_due": "2189-11-11T23:02:00",
+        "rolled_reply_turns": 2,
+        "rolled_max_record_entries": 3,
+        "scene_id": "S01-003",
+        "time": "2189-11-11T22:53:00",
+        "physical_status": "precarious_grip_over_drop",
+        "HP": 16,
+        "Stress": 0,
+        "Strain": 0,
+        "case_pressure": 0
+      },
+      "immutable_starting_choices_preserved": true
     }
   ],
   "reference_version": "2.0",
@@ -2098,22 +2205,80 @@
   },
   "active_session_number": 1,
   "current_scene": {
-    "scene_id": "S01-002",
+    "scene_id": "S01-003",
     "session": 1,
-    "status": "preliminary_inquiry_in_transit_decision",
+    "status": "first_exterior_descent_precarious_grip_Anna_dispatch_pending",
     "district": "Halo Stack",
-    "site_name": "Slateglass Annex lift and pedestrian-connection concourse",
+    "site_name": "Exterior maintenance access below Slateglass Annex pedestrian concourse",
     "site_id": "SLATEGLASS-ANNEX-UPPER-HALO-STACK",
     "near_keyed_site_id": "HS-02",
-    "time_local": "2189-11-11T22:52:00",
-    "weather": "cold drizzle outside; enclosed elevated pedestrian links",
-    "location_basis": "Logan has left his personally owned loft, gathering his established belongings, but has not yet specified a destination or transport mode.",
+    "time_local": "2189-11-11T22:53:00",
+    "weather": "cold drizzle, slick steel and strong air movement outside the elevated walkway",
+    "location_basis": "Logan deliberately began a physical high-rise descent; first attempted leap/grab failed, and he caught a nearby service rib rather than reaching a secure platform. No destination beyond descending has been selected.",
     "pc_action_committed": true,
     "combat_active": false,
     "active_case_ids": [
       "09"
     ],
     "accepted_contracts": [],
-    "note": "Case 09 selected for a player-initiated preliminary investigation, no contract, reward or employer agreed; Anna returned only public summaries, directions and lawful procedural guidance. Logan is at the Slateglass Annex exit/lift concourse. Await chosen destination; no roll required."
-  }
+    "hazard": {
+      "type": "dangerous_vertical_drop",
+      "status": "imminent_if_grip_lost",
+      "current_position": "Outside Annex, gripping exposed maintenance rib at the first descent segment; feet have no secure purchase",
+      "safe_platform_reached": false,
+      "HP_loss_so_far": 0,
+      "next_action_required": true,
+      "safe_alternative_possible": true,
+      "unjustified_superhuman_movement": false
+    },
+    "pending_anna_request_ids": [
+      "ANNA-S01-C09-001"
+    ],
+    "note": "Logan attempted high-rise wet-metal descent. First 3d6 [3,4,1]=8 + Agility3 + Athletics0 = 11 vs TN14; failed. Immediate non-damaging consequence: caught on maintenance rib, left dangling. Do NOT treat as completed descent or auto-inflict damage before the next player decision. Anna petition sent, roll [5,4,5]=14 => first response 23:02, up to 3 eligible entries, no authorization yet. No case pressure advancement. Await Logan's chosen way to secure a foothold."
+  },
+  "pending_ai_requests": [
+    {
+      "request_id": "ANNA-S01-C09-001",
+      "case_id": "09",
+      "mode": "official_casework",
+      "protocol": "ANNA_R_EDP_V1",
+      "source_office": "Meridian Civic Police incident-evidence records intake",
+      "requested_records": [
+        "original retinal capture or lawfully releasable redacted copy",
+        "public/releasable evidence index and chain-of-custody milestones",
+        "officially sanctioned witness contact/interview request procedure"
+      ],
+      "authorization_basis": "Active S-RED Directive 14-R targeted petition for a documented alleged synthetic attack (Case 09); Logan has no accepted client contract, no warrant and no automatic controlled-record access.",
+      "badge_proof": {
+        "type": "limited authenticated S-RED public verification attestation",
+        "status": "sent_as_logan_authorized",
+        "recipient": "Meridian Civic Police incident-evidence records intake",
+        "time_sent": "2189-11-11T22:52:00",
+        "contents": [
+          "active status",
+          "Specialist authority category",
+          "authenticated applicable incident envelope",
+          "protected registry pseudonym"
+        ],
+        "audit_log": true
+      },
+      "requested_at": "2189-11-11T22:52:00",
+      "roll_dice": [
+        5,
+        4,
+        5
+      ],
+      "roll_total": 14,
+      "turn_length_seconds": 300,
+      "turns_to_first_reply": 2,
+      "first_reply_due_at": "2189-11-11T23:02:00",
+      "packet_entry_cap": 3,
+      "status": "submitted_awaiting_custodian_response",
+      "access_decision": "pending_independent_authorization",
+      "entries_delivered": [],
+      "custody_or_access_limits": "A records custodian controls redactions and release; this roll establishes reply timing and maximum scope only, NOT approval, private log access, authenticated original footage or verified evidence.",
+      "ready_notification_policy": "Anna may announce short status freely while Logan keeps acting. Read detailed packet via ordinary action/time when needed.",
+      "next_reply_owed": "23:02 first substantive response unless specific external official/custodian restriction is established in play"
+    }
+  ]
 }
