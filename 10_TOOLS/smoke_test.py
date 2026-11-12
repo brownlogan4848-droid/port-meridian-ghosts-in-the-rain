@@ -70,3 +70,23 @@ assert next(b for b in bands if b['min']<=14<=b['max'])['turns']==2
 assert next(b for b in bands if b['min']<=14<=b['max'])['max_entries']==3
 print('OK: Anna R-EDP table covers natural 3d6, correct timing and rolled 14 result')
 print('OK: remote requests do not grant extra combat actions or unrestricted networks')
+
+# Mandatory player-rolled 3d6 interactive Logan companion (Session 1).
+tracker=json.loads((R/'08_KEEPER/LIVE_COMPANION_CONFIG.json').read_text())
+assert tracker['always_show_in_keeper_replies'] is True
+assert tracker['user_rolls_all_dice'] is True
+assert tracker['dice']['count']==3 and tracker['dice']['faces']==6
+assert tracker['dice']['initial']=='unset' and tracker['dice']['auto_roll'] is False
+assert tracker['submit']['omit_unselected'] and tracker['submit']['do_not_auto_apply_resources']
+assert tracker['combat_action_slots']==2 and tracker['combat_reactions']==1
+assert [t['id'] for t in tracker['equipped_techniques']['close']]==['GF-C13','GF-C10']
+assert [t['id'] for t in tracker['equipped_techniques']['ranged']]==['GF-R10','GF-R11']
+assert tracker['current_unresolved_check']['requires_user_dice'] is True
+assert len(tracker['noncombat_abilities'])==2
+assert state['companion_tracker']['enabled'] and state['companion_tracker']['player_rolls_all_new_dice']
+assert state['current_scene']['hazard']['parkour_check_pending']['player_roll_required']
+assert state['current_scene']['hazard']['parkour_check_pending']['d6_faces_received']==[]
+assert pc['combat_actions_per_turn']==2 and pc['combat_reactions_per_round']==1
+assert pc['stress']==0 and pc['hp']==16
+print('OK: Logan companion has 3 independent player dice, 4 exact techniques, 2 actions, and pending owner-rolled landing check')
+
