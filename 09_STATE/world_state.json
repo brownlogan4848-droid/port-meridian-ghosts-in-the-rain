@@ -5,7 +5,7 @@
     "name": "Logan Brown",
     "origin": "SYNTHETIC",
     "origin_card_sealed": false,
-    "character_creation_complete": false,
+    "character_creation_complete": true,
     "credits_before_purchases": 275,
     "combat_actions_per_turn": 2,
     "combat_reactions_per_round": 1,
@@ -175,7 +175,7 @@
         "status": "owned, available"
       }
     ],
-    "character_creation_step": "Stage 9 D74 Option C confirmed. Private personal note to investigate past, no accepted/active case, clue or evidence; final character review ready, case board still unsigned, campaign not started.",
+    "character_creation_step": "All 9 stages COMPLETE; player APPROVED full final review after D74 and SIGNED Stage 9 case board. Campaign NOT started. Await separate explicit start instruction before any scene, roll, clock, case acceptance or time advance.",
     "recorded_age": 27,
     "physique": "lean and wiry",
     "height": "5'11\"",
@@ -1056,8 +1056,8 @@
       "civic AI knowledge",
       "escaped Replicant knowledge"
     ],
-    "case_board_status": "PENDING_FINAL_CHARACTER_REVIEW_UNSIGNED",
-    "case_board_next_step": "Final character review: present canonical player-facing sheet and out-of-character Keeper-only secrets clearly partitioned; invite explicit approval to sign case board. Do not begin any session until separately explicitly requested.",
+    "case_board_status": "SIGNED_CHARACTER_CREATION_COMPLETE_AWAITING_EXPLICIT_CAMPAIGN_START",
+    "case_board_next_step": "Character creation is finalized and locked at player-approved Decisions 1-74. Await separate explicit instruction from player to START Port Meridian: Ghosts in the Rain campaign. No gameplay starts on signoff alone.",
     "g_host_return_hook": {
       "status": "LOCKED_FUTURE_ATTEMPT_NOT_TRIGGERED",
       "actor": "unidentified entity or organization that actually ran Logan's GHOST training",
@@ -1349,6 +1349,24 @@
       "narrative_new_equipment": false,
       "starting_credit_cost": 0,
       "source": "Player-confirmed Decision 74 Option C"
+    },
+    "final_character_review_approval": {
+      "approved": true,
+      "source": "Explicit player authorization after full final character review",
+      "stage": 9,
+      "case_board_signed": true,
+      "last_confirmed_creation_decision": 74,
+      "prior_decision_count": 74,
+      "signed_without_starting_campaign": true,
+      "campaign_start_authorized": false,
+      "requires_separate_explicit_start": true,
+      "changes_to_credits": 0,
+      "changes_to_inventory": 0,
+      "changes_to_stats": 0,
+      "changes_to_mystery_truth": 0,
+      "in_world_datetime_advanced": false,
+      "starting_case_created": false,
+      "signed_state": "SIGNED_CHARACTER_CREATION_COMPLETE_AWAITING_EXPLICIT_CAMPAIGN_START"
     }
   },
   "story_axes": {
