@@ -1,6 +1,6 @@
 {
   "campaign_status": "active",
-  "in_world_datetime": "2189-11-11T23:24:30",
+  "in_world_datetime": "2189-11-11T23:25:00",
   "primary_pc": {
     "name": "Logan Brown",
     "origin": "SYNTHETIC",
@@ -1944,6 +1944,15 @@
           "quality": "Direct observation; no independently authenticated identity or crime facts",
           "accepted": false,
           "verified": false
+        },
+        {
+          "source": "Unidentified umbrella woman's voluntary verbal claim at Blue Stair public perimeter, 23:25",
+          "time_learned": "2189-11-11T23:25:00",
+          "title": "Woman waiting for unnamed hospital visitor",
+          "summary": "She says an unnamed person entered nearby hospital earlier tonight and was due to meet her afterward, but has not emerged. She declined to give name. No check with hospital or proof of claimed person's admission/discharge; the claim does not establish her own identity or involvement in stabbing.",
+          "quality": "Unverified conversational lead; source personally encountered but unsupported",
+          "accepted": false,
+          "verified": false
         }
       ],
       "verified_evidence": [],
@@ -3025,6 +3034,51 @@
         "social_check": "natural18 critical, 19 vs18"
       },
       "immutable_starting_choices_preserved": true
+    },
+    {
+      "scene_id": "S01-012",
+      "session": 1,
+      "in_world_timestamp": "2189-11-11T23:25:00",
+      "pc_location_id": "SC-10",
+      "player_action_exact": "Ask Anna for casework assistance. Logan says to Anna \"run the baseline and let me know\" Logan stands back as he says to the woman \"alright, who are you waiting for...and what do you expect to come out of that hospital or is that your exit?\"",
+      "event_type": "Anna_review_existing_baseline_and_umbrella_woman_hospital_waiting_claim",
+      "description": "Anna reviewed existing observed responses only, no identity detection/new tool or die roll: repeated hospital glance on infant prompts, neutral timing faster, dehumanization produces resistance. Woman states she is waiting for an unnamed person who went into hospital earlier tonight and hasn't returned; declines to give identity, denies hospital is an escape route, asks Logan for his name. All allegations unverified, no medical records retrieved, no restricted access or suspect identification. No weapon or security escalation.",
+      "rolls": [],
+      "combat": {
+        "rounds": 0,
+        "participants": [],
+        "objectives_completed": [],
+        "people_rescued_or_harmed": [],
+        "evidence_secured_or_lost": []
+      },
+      "world": {
+        "sites_changed": [],
+        "clocks_changed": [],
+        "faction_observers": [],
+        "reputation_changes": [],
+        "legal_consequences": []
+      },
+      "new_verified_evidence": [],
+      "new_disputed_claims": [
+        {
+          "claim": "Unnamed person entered hospital earlier this evening and is expected to meet umbrella woman here",
+          "source": "Woman with silver umbrella",
+          "status": "Self-report, unverified"
+        }
+      ],
+      "open_questions_and_next_pressure": [
+        "Woman asks Logan's name after offering limited account.",
+        "Possible voluntary questioning about when person entered hospital and other source corroboration; person identity withheld.",
+        "Anna site access formal response still due23:32."
+      ],
+      "changes": {
+        "scene_id": "S01-012",
+        "time": "2189-11-11T23:25:00",
+        "HP": 11,
+        "case_pressure": 0,
+        "Anna_due": "23:32"
+      },
+      "immutable_starting_choices_preserved": true
     }
   ],
   "reference_version": "2.0",
@@ -3045,14 +3099,14 @@
   },
   "active_session_number": 1,
   "current_scene": {
-    "scene_id": "S01-011",
+    "scene_id": "S01-012",
     "session": 1,
-    "status": "critical_social_pressure_attendant_gives_space_woman_voluntary_baseline_responses",
+    "status": "Anna_baseline_review_and_umbrella_hospital_account",
     "district": "Saint Coil",
     "site_name": "The Blue Stair public entrance beside municipal cordon",
     "site_id": "SC-10",
     "near_keyed_site_id": "SC-10",
-    "time_local": "2189-11-11T23:24:30",
+    "time_local": "2189-11-11T23:25:00",
     "weather": "Late-night rain, slick illuminated bridge steps and wind across the channel",
     "location_basis": "Logan remains in public crossing by the cordon speaking closely to unidentified silver-umbrella woman. Municipal attendant withdrew several steps after Logan asserted Specialist authority; still watches and can intervene. No cordon access granted, no detainment performed, gun remains holstered.",
     "pc_action_committed": true,
@@ -3074,7 +3128,7 @@
         {
           "id": "SC10-OBS2",
           "name": "Unidentified person with silver umbrella",
-          "description": "Unidentified silver umbrella woman answered phrases voluntarily to challenge Logan's coercive testing despite his detention threat; her attention consistently glanced at hospital approach on newborn/baby phrases, while dehumanizing machine metaphor elicited firm stare/grip and slower repetition. She states she might discuss why she is waiting near hospital but will end conversation on any further threat. Origin, culpability, identity, witness status, tie to hospital remain unverified.",
+          "description": "Unidentified silver-umbrella woman reports she is waiting for an unnamed person who went into the nearby hospital earlier tonight and was supposed to meet her after, but has not emerged. Refuses to give person's name after being threatened. Denies hospital is an escape route. Asks Logan's name. All self-reported, unverified; no origin classification.",
           "identity_known": false,
           "relationship_to_case": "unknown"
         },
@@ -3087,12 +3141,12 @@
         }
       ],
       "environment": "Open public Blue Stair passage beside police tape; rain and witnesses; guarded conversation has attracted municipal attendant's attention.",
-      "force_or_threat": "Tense but no current combat: attendant stepped away and did not call reinforcements; woman is firm about boundaries. Logan's alleged power to detain someone merely for refusing phrases is not supported by S-RED law and must not become valid through 3d6. Future physical coercion may have consequences."
+      "force_or_threat": "Conversation tense but stable after Logan stepped back; woman voluntarily explained hospital waiting, will not name person. Attendant still keeps sight of parties and cordon. Gun holstered; no threat escalation, arrest or combat."
     },
     "hazard": {
       "type": "minor fall injury",
       "status": "stable; physical checks penalized -1 until treatment",
-      "current_position": "Public side of Blue Stair near unnamed silver umbrella woman; municipal attendant several steps back, observing. NOCTURNE-15 holstered.",
+      "current_position": "Public Blue Stair approach, Logan stepped back from umbrella woman, holstered NOCTURNE-15, attendant observing at a distance.",
       "safe_platform_reached": true,
       "HP_loss_so_far": 5,
       "unjustified_superhuman_movement": false,
@@ -3120,7 +3174,7 @@
     "pending_anna_request_ids": [
       "ANNA-S01-C09-002"
     ],
-    "note": "User actual natural 18 [6,6,6] applied to one meaningful social Intimidation challenge: Presence1 + untrained Intimidation0 => 19 vs exceptional TN18, natural18 critical. The attendant backs off a few steps but maintains visual watch and warns weapon stay holstered; woman voluntarily echoes phrases to refute accusation, no legal detention granted. Repeat behavioral pattern: hospital/infant evokes glance toward hospital, machine oppression evokes deliberate fixed gaze and tight grip. Critical benefit is de-escalation room for conversation/voluntary test despite hostility, not person's true identity. She offers conditional opening about why waiting at hospital; threatens to end conversation if coerced again. No force, no weapons drawn, no HP/resource changes; formal Anna site petition remains due23:32; case pressure0.",
+    "note": "Player asks Anna to run a baseline and asks woman about hospital person and escape. Anna analyzes EXISTING Logan-recorded behavioral observations (no new sensor capability, external records, automatic identity test or roll). Results: neutral phrases faster, infant phrases caused repeated hospital glance, machine-dehumanization elicited grip tension/stare, detention threat provoked guardedness; species/identity cannot be determined. Woman states someone went into hospital earlier tonight and was to meet her outside; has not come out; refuses name, denies exit pretext, asks Logan's name. Unverified verbal account, not confirmed hospital patient/visitor or crime witness. Time23:25, HP11 and case09 pressure0, Anna formal access response due23:32.",
     "baseline_check_pending": {
       "purpose": "Notice observable behavioral inconsistencies in woman's response to Logan's improvised phrases, not determine synthetic/human identity",
       "status": "resolved_success_strong",
@@ -3164,6 +3218,20 @@
       "critical_natural18": true,
       "consequence": "Attendant permits short conversation while watching, woman elects to repeat phrases rather than submit to claimed legal authority",
       "limits": "Does not compel speech, establish legal grounds for detention, prove synthetic identity or remove consent."
+    },
+    "anna_baseline_review": {
+      "status": "completed_from_existing_user_observations",
+      "time": "2189-11-11T23:25:00",
+      "source": "Logan's two improvised baseline conversations and Perception+Empathy success at 23:24",
+      "signals": [
+        "quick neutral-phrase response",
+        "repeat glance toward hospital side during infant phrases",
+        "tightened umbrella grip/eye contact during dehumanizing-machine wording",
+        "guardedness following threatened detention"
+      ],
+      "conclusion": "No validated origin/personhood/identity determination; hospital reference is a potential conversational lead, not confirmed case evidence.",
+      "no_new_roll": true,
+      "no_specialized_sensor_claimed": true
     }
   },
   "pending_ai_requests": [
@@ -3287,7 +3355,7 @@
     "include_two_optional_combat_action_slots": true,
     "include_freeform_dialogue_field": true,
     "submission_policy": "only explicitly selected dice/techniques/actions/abilities/reaction/Push and typed dialogue are sent as a new user chat message; no automatic defaults, no free actions, no uncommitted state changes",
-    "user_interaction_state": "Player social [6,6,6] applied 19 vsTN18 critical limited concession; fresh dice unset. No pending roll. Woman conversation open, attending security watches, Anna due23:32.",
+    "user_interaction_state": "No new roll pending; Anna reviewed existing baseline without new magical data. Woman asks Logan's name. Anna formal site-access reply due23:32.",
     "dice_roll_pending": null
   }
 }
