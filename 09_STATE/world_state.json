@@ -171,7 +171,7 @@
         "status": "owned, available"
       }
     ],
-    "character_creation_step": "Stage 9: D71 Option C confirmed, protected/unknown historical medical/injury record; current HP 16, no wounds, no Stress/Strain. No inferred injury or medical GHOST mystery answer. D72 starting case evidence/custody status next. Campaign not started.",
+    "character_creation_step": "Stage 9: D72 Option B confirmed: one physical personal, non-case artifact exists in Logan's possession; its identity, contents and origin remain unchosen. No active case evidence or formal chain-of-custody; G01 kit remains unchanged. D73 define the artifact's physical form; no campaign begun.",
     "recorded_age": 27,
     "physique": "lean and wiry",
     "height": "5'11\"",
@@ -235,7 +235,7 @@
       "current_belief": "He presently interprets dangerous synthetic incidents as glitches/errors; not an objective diagnosis or fixed moral conclusion"
     },
     "home_district": "Halo Stack",
-    "character_creation_last_confirmed_decision": 71,
+    "character_creation_last_confirmed_decision": 72,
     "residence_type": "Detective's Loft",
     "residence_description": "Private Detective's Loft and investigation workspace in the independent Slateglass Annex residential stack in Upper Halo Stack near Trellis Tower. Sleek corporate architecture, panoramic high-rise city views and enclosed pedestrian connections nearby are descriptive only; no functional upgrades or legal access privileges.",
     "residence_building_id": "SLATEGLASS-ANNEX-UPPER-HALO-STACK",
@@ -1044,7 +1044,7 @@
       "escaped Replicant knowledge"
     ],
     "case_board_status": "PENDING_STAGE_9_SIGNING",
-    "case_board_next_step": "Decision 72: select whether Logan starts with zero existing case evidence, a personal non-case artifact to specify separately, or a pending restricted evidence reference without content; do not invent clues, case progress or custody breaches.",
+    "case_board_next_step": "Decision 73: define the type or physical form of Logan's one player-confirmed personal non-case artifact; do not assume its contents, origin, plot relevance or new powers.",
     "g_host_return_hook": {
       "status": "LOCKED_FUTURE_ATTEMPT_NOT_TRIGGERED",
       "actor": "unidentified entity or organization that actually ran Logan's GHOST training",
@@ -1243,6 +1243,41 @@
       "current_strain": 0,
       "known_GHOST_palmar_implant_unchanged": true,
       "source": "Player-confirmed Decision 71 Option C"
+    },
+    "starting_evidence_status": {
+      "decision": 72,
+      "choice": "B",
+      "status": "ONE_PERSONAL_NONCASE_ARTIFACT_UNDEFINED",
+      "active_case_evidence_count": 0,
+      "professional_chain_of_custody_records_created": 0,
+      "pending_personal_artifact_count": 1,
+      "personal_artifact": {
+        "id": "LOGAN-PERSONAL-ARTIFACT-D72",
+        "is_physical": true,
+        "quantity": 1,
+        "narrative_possession_confirmed": true,
+        "category": "PERSONAL_NON_CASE_ARTIFACT",
+        "physical_form": "UNDECIDED_D73",
+        "description": null,
+        "contents": null,
+        "origin_or_provenance": "UNDECIDED",
+        "acquisition_history": "UNDECIDED",
+        "hidden_story_significance": "NOT_ESTABLISHED",
+        "relationship_to_GHOST": "NOT_ESTABLISHED",
+        "current_location": "UNSPECIFIED_IN_LOGAN_PERSONAL_POSSESSION",
+        "owner_or_custodian": "Logan Brown",
+        "case_evidence": false,
+        "evidence_bagged": false,
+        "chain_of_custody_established": false,
+        "investigation_clue_awarded": false,
+        "mechanically_usable_equipment": false,
+        "new_inventory_equipment_purchase": false,
+        "credit_cost": 0
+      },
+      "analog_chain_kit_unchanged": true,
+      "active_cases_created": 0,
+      "campaign_started": false,
+      "source": "Player-confirmed Decision 72 Option B"
     }
   },
   "story_axes": {
