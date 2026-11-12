@@ -854,7 +854,7 @@
       "owner": "Logan Brown",
       "joint_builders": [],
       "narrative_pregame_ownership_confirmed": true,
-      "game_inventory_activation": "ACTIVE_OWNED_UNLOADED",
+      "game_inventory_activation": "ACTIVE_OWNED_LOADED",
       "category": "Pistol",
       "skill": "Sidearms",
       "tier": "EX",
