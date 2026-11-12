@@ -1,6 +1,6 @@
 {
   "campaign_status": "active",
-  "in_world_datetime": "2189-11-11T23:30:00",
+  "in_world_datetime": "2189-11-11T23:31:00",
   "primary_pc": {
     "name": "Logan Brown",
     "origin": "SYNTHETIC",
@@ -3318,6 +3318,47 @@
         "hospital_entered": false
       },
       "immutable_starting_choices_preserved": true
+    },
+    {
+      "scene_id": "S01-018",
+      "session": 1,
+      "in_world_timestamp": "2189-11-11T23:31:00",
+      "pc_location_id": "SC-10",
+      "player_action_exact": "Logan laughs a little as he says \"I wasn't made for half assed work but I don't know what to make of you either..\" Logan looks at her again and continues forward alongside her as they enter and he says \"I mean half of these people are confused and scared, when they see that badge they understand who and what I am. But fine, I'll keep the badge hidden\" Logan gives a small smile as he says \"deal\"",
+      "event_type": "Logan_and_Nell_enter_public_hospital_lobby_and_make_unprivileged_reception_inquiry",
+      "description": "Logan and Nell enter public lobby together, his badge concealed, pistol holstered; he speaks about role and promises not to intimidate staff. Nell responds that recognizing a badge is not knowing him, and independently asks receptionist how to check on overdue contact. Clerk asks which hospital department and makes clear private patient records cannot be disclosed without lawful authority. Nell has not answered the department question or revealed identity. Anna official scene access petition due23:32, no approval. No rolls, no injury treatment, case pressure0.",
+      "rolls": [],
+      "combat": {
+        "rounds": 0,
+        "participants": [],
+        "objectives_completed": [],
+        "people_rescued_or_harmed": [],
+        "evidence_secured_or_lost": []
+      },
+      "world": {
+        "sites_changed": [],
+        "clocks_changed": [],
+        "faction_observers": [],
+        "reputation_changes": [],
+        "legal_consequences": []
+      },
+      "new_verified_evidence": [],
+      "new_disputed_claims": [],
+      "open_questions_and_next_pressure": [
+        "Nell has been asked which hospital department her unnamed person visited; awaits her own answer and Logan's response.",
+        "Hospital receptionist can explain public visitor inquiry procedure, cannot reveal patient data by badge alone.",
+        "Anna site access petition substantive response due 23:32, one minute away."
+      ],
+      "changes": {
+        "scene_id": "S01-018",
+        "time": "2189-11-11T23:31:00",
+        "hospital_entered": true,
+        "restricted_access": false,
+        "HP": 11,
+        "case_pressure": 0,
+        "Anna_due": "23:32"
+      },
+      "immutable_starting_choices_preserved": true
     }
   ],
   "reference_version": "2.0",
@@ -3338,16 +3379,16 @@
   },
   "active_session_number": 1,
   "current_scene": {
-    "scene_id": "S01-017",
+    "scene_id": "S01-018",
     "session": 1,
-    "status": "Nell_accepts_Logan_offer_to_accompany_her_into_public_hospital_lobby",
+    "status": "Nell_and_Logan_at_public_hospital_reception_making_general_inquiry",
     "district": "Saint Coil",
     "site_name": "The Blue Stair public entrance beside municipal cordon",
     "site_id": "SC-10",
     "near_keyed_site_id": "SC-10",
-    "time_local": "2189-11-11T23:30:00",
+    "time_local": "2189-11-11T23:31:00",
     "weather": "Late-night rain, slick illuminated bridge steps and wind across the channel",
-    "location_basis": "Logan remains on hospital public entrance canopy, warmly compliments Nell's first name, offers to walk her into public lobby and help her ask after late unnamed contact, but leaves own rib wound untreated. Nell accepts companionship and stops beside him at lobby doors. Neither Logan nor Nell has entered or requested confidential hospital information yet.",
+    "location_basis": "Player expressly walked into public Saint Coil hospital lobby beside Nell, promised to keep badge concealed and agreed to conversation. They reached public reception desk with Nell initiating ordinary missing-contact inquiry; no private hospital medical record was accessed, no coercion, no restricted areas entered.",
     "pc_action_committed": true,
     "combat_active": false,
     "active_case_ids": [
@@ -3367,7 +3408,7 @@
         {
           "id": "SC10-OBS2",
           "name": "Woman calling herself Nell (identity unverified; silver umbrella)",
-          "description": "Woman self-identifying as Nell, dark hair, gray-green eyes, charcoal coat, silver umbrella folded beneath hospital canopy. She responds to Logan's affection with guarded humor and warmth, accepts his offer to accompany her through public lobby, explicitly says she doesn't want him using Specialist badge to intimidate receptionist. She wants to learn whether unnamed overdue contact is okay. Actual identity, relationship, medical details and role in case not verified.",
+          "description": "Woman calling herself Nell (unverified first name; dark wet hair, gray-green eyes, repaired charcoal coat) enters hospital public lobby with Logan, folds silver umbrella and asks receptionist for advice because unnamed expected person is late. She pauses when asked if visitor was from emergency department or another service, looks at Logan. Identity/visitor's identity/origin still unknown.",
           "identity_known": false,
           "relationship_to_case": "unknown"
         },
@@ -3377,15 +3418,22 @@
           "description": "Orange-clad transit cleaner still on nearby public bridge approaches maintenance alcove with trolley. Not interacted with.",
           "identity_known": false,
           "relationship_to_case": "unknown"
+        },
+        {
+          "id": "SC10-HOSP-REC1",
+          "name": "Unidentified hospital night receptionist",
+          "description": "Adult man, rectangular glasses and lanyard, behind public hospital lobby reception counter. Advises he can explain contact inquiry procedure but cannot disclose confidential patient information without authorization. Asks whether visitor came to emergency department or another part of hospital.",
+          "identity_known": false,
+          "relationship_to_case": "unknown"
         }
       ],
-      "environment": "Canopy outside Saint Coil hospital public lobby with automatic doors and visible reception counter, signage for night clinic/emergency services. Nearby incident cordon still across Blue Stair bridge. Rain and vehicle noise continue; no entry to restricted hospital premises.",
-      "force_or_threat": "No conflict/initiative/weapon threats. Nell voluntarily consents to being accompanied on public lobby visit, not to coercive record access. Logan controls whether and when he enters."
+      "environment": "Inside Saint Coil Hospital public reception lobby. Doors open to rain-soaked street, seating and waiting room signage, hospital receptionist at desk, security officer in glass booth, routine patients and staff. No access beyond public lobby or personal data retrieval.",
+      "force_or_threat": "No force, no security confrontation or combat. Logan badge voluntarily concealed, pistol holstered; Nell asks for benign assistance, receptionist insists on privacy requirements."
     },
     "hazard": {
       "type": "minor fall injury",
       "status": "stable; physical checks penalized -1 until treatment",
-      "current_position": "Hospital canopy outside open public lobby beside Nell; pistol holstered, untreated minor rib wound, no medical care received.",
+      "current_position": "Inside public Saint Coil Hospital lobby beside Nell at reception desk; existing rib bruise untreated, no physical exertion requiring roll.",
       "safe_platform_reached": true,
       "HP_loss_so_far": 5,
       "unjustified_superhuman_movement": false,
@@ -3413,7 +3461,7 @@
     "pending_anna_request_ids": [
       "ANNA-S01-C09-002"
     ],
-    "note": "Player compliments Nell's name, offers walk into hospital and aid with her overdue contact without badge coercion, says injury doesn't merit wasting care and admits he returned because wanted to see her again. Nell reciprocates with dry humor, accepts public accompaniment, asks not to intimidate desk, expresses interest in getting to know Logan. They remain at open automatic hospital doors, not yet entered or requested medical records. No new check, verified lead, new request, HP or wound recovery, case pressure; Anna SC-10 request due23:32.",
+    "note": "Logan said he wasn't made for half-assed work, expressed uncertainty about Nell, chose to walk with Nell into PUBLIC hospital lobby, said Specialist badge makes some people recognize his role and agreed to conceal badge. Nell gently distinguishes badge from personal identity; she accepts deal, enters beside Logan, speaks to receptionist of unnamed overdue contact. Receptionist asks if expected person came through emergency or other department, cannot reveal private patient records without authority; Nell pauses and looks to Logan, no disclosure or manipulation yet. Anna official petition first reply due23:32, currently 23:31. HP11, rib penalty remains, pressure0.",
     "baseline_check_pending": {
       "purpose": "Notice observable behavioral inconsistencies in woman's response to Logan's improvised phrases, not determine synthetic/human identity",
       "status": "resolved_success_strong",
@@ -3594,7 +3642,7 @@
     "include_two_optional_combat_action_slots": true,
     "include_freeform_dialogue_field": true,
     "submission_policy": "only explicitly selected dice/techniques/actions/abilities/reaction/Push and typed dialogue are sent as a new user chat message; no automatic defaults, no free actions, no uncommitted state changes",
-    "user_interaction_state": "No roll pending. Nell accepted offer of company into public hospital lobby, awaits Logan's actual next action. Anna official site-access response due 23:32.",
+    "user_interaction_state": "No roll pending; Logan and Nell inside public hospital lobby at reception. Clerk asked Nell whether missing visitor is from emergency or another service; no private information accessed. Anna site access request due 23:32.",
     "dice_roll_pending": null
   }
 }
