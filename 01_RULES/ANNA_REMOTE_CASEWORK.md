@@ -10,6 +10,9 @@ Logan may verbally delegate a **narrow, case-specific official evidence/records 
 2. **Official casework dispatch** (civil or forensic record, incident packet, chain-of-custody index, witness contact procedure, target/model recall document): Logan must identify a case/reference, record type/source and lawful basis. With live communications, Anna queues ONE active formal request and sends its submission/limited badge proof. An independent official reviewer/records custodian retains the power to release, redact, defer or deny. Use the single dispatch roll below for *first substantive response and the maximum packet size*, not for overriding an access gate.
 3. **Prepared field packet** (records already lawfully held, pre-authorized, or publicly accessible but needing sorting/transmission): same dice table, but use **combat rounds** instead of 5-minute casework turns; it cannot request a new controlled-data release, perform forensic miracles or reveal an unreached source clue.
 
+## Who supplies the dice
+**The player enters three self-rolled D6 values** for each new Anna dispatch roll via the permanent Logan companion. Do not roll, simulate or invent Anna's dice. The previously completed Case 09 dispatch 5+4+5=14 remains an already-saved historical result; new casework rolls obey player-only dice input. Anna's natural service roll has no Logan attribute/skill modifiers. Unsubmitted requests do not automatically resolve.
+
 ## One transparent 3d6 dispatch roll per scope
 The player or Keeper rolls **natural 3d6**, without Logan's Attributes, Skills, situational modifiers, Stress-push, combat technique or GHOST trigger. Anna is a distinct records-service workflow, **not a combatant with attributes or actions**. Read the natural total on this table:
 
