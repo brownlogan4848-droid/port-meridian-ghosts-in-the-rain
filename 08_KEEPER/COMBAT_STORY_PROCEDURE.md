@@ -24,6 +24,9 @@ The client hired a detective to retrieve Toma-B. At Harbor Nine, Toma is hiding 
 ## Encounter pacing
 The first beat establishes a credible threat; by round 2–3 the enemy goal becomes visible. If opponents are behind impenetrable cover for a long time, move the environment or their objective rather than granting them extra turns. Around rounds 3–5, force an actual choice between pursuing the target and protecting a dependent or piece of evidence. Most urban fights last 3–7 rounds; extending a fight solely to expend HP weakens the story. Afterward give space for triage, interviews, damaged places and moral interpretation. A major case can sustain two or more battles with genuinely different purposes.
 
+## Dice ownership and action submission
+The player always enters the THREE physical D6 faces via the permanent chat companion footer; the Keeper never rolls or invents them. Request the player's new 3d6 for Logan, opposed NPCs or other rolled agents when required, then apply official attributes, skill, second attack -2, cover, wounds, ammunition and GHOST pair/triple triggers to the **actual user-provided natural dice**. Display the result and effects, never determine a character's action merely from a clicked technique without meeting prerequisites. Always append all four technique quick picks and the input footer even outside combat.
+
 ## Combat fairness audit (run each fight)
 1. Are there **two actions and one reaction** for every combatant, bosses included?
 2. Are the participants' two close and two ranged technique loadouts fixed and legal?
