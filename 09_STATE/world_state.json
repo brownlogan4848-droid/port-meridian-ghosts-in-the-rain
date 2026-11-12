@@ -1,6 +1,6 @@
 {
   "campaign_status": "active",
-  "in_world_datetime": "2189-11-12T07:14:00",
+  "in_world_datetime": "2189-11-12T07:19:00",
   "primary_pc": {
     "name": "Logan Brown",
     "origin": "SYNTHETIC",
@@ -3858,6 +3858,62 @@
         "Nell_pregnancy_status": "not established"
       },
       "immutable_starting_choices_preserved": true
+    },
+    {
+      "scene_id": "S01-029",
+      "session": 1,
+      "in_world_timestamp": "2189-11-12T07:19:00",
+      "pc_location_id": "Slateglass Annex",
+      "player_action_exact": "Logan stand as he begins getting dressed and says \"honestly, never felt more alive and better. What about you? And are you hungry? I think my cooking is quite good but I don't know what others think...never gave that one much thought\" Logan laughs a little at the end as he makes his way over to the kitchen and begins making up some scrambled eggs, pancakes and some coffee as he looks out over the view and then back to Nell",
+      "event_type": "Logan_prepares_breakfast_as_Phenoms_identify_home_residential_tier",
+      "description": "Logan dresses, cheerfully expresses feeling good/alive and asks Nell about her own feelings and appetite; begins preparing scrambled eggs, pancakes, coffee, looks through loft skyline windows and at Nell. Nell has dressed, follows to kitchen and expresses warm happiness about staying, jokes about judging pancakes and offers to help. Breakfast not yet eaten, rib still untreated. Offscreen F15 Phenom group uses ground-level photo to elicit owner/floor information from intimidated concierge (discloses Logan Brown and residential tier, not private unit); squad moves toward lifts; approach clock1->2 over five real minutes. No hostiles in loft, no combat or forced reaction, no clues to Nell species for Logan. Municipal stand-down intact.",
+      "rolls": [],
+      "combat": {
+        "rounds": 0,
+        "participants": [],
+        "objectives_completed": [],
+        "people_rescued_or_harmed": [],
+        "evidence_secured_or_lost": []
+      },
+      "world": {
+        "sites_changed": [],
+        "clocks_changed": [
+          {
+            "clock": "PH-S01-GLASS-CRADLE",
+            "change": "1->2 at07:19 after concrete concierge floor identification, private unit door not located"
+          }
+        ],
+        "faction_observers": [
+          {
+            "faction": "F15",
+            "observed": "Image of Nell with man entering Slateglass; concierge identified owner as Logan Brown and upper residential tier",
+            "knowledge_limits": "Private unit door, personal defenses, Logan hidden origin, Nell pregnancy not yet revealed"
+          }
+        ],
+        "reputation_changes": [],
+        "legal_consequences": []
+      },
+      "new_verified_evidence": [],
+      "new_disputed_claims": [],
+      "open_questions_and_next_pressure": [
+        "Nell asks to help with breakfast and is speaking to Logan; player controls his next act.",
+        "F15 four-operator armed recovery squad knows upper residential tier, now must physically locate private loft before any attempt; no combat.",
+        "Local authorities will stand down in Phenom fight, not a source of automatic rescue.",
+        "Case09 pressure0 and original evidence routes unaffected."
+      ],
+      "changes": {
+        "scene_id": "S01-029",
+        "time": "2189-11-12T07:19:00",
+        "HP": 11,
+        "credits": 263,
+        "stress": 0,
+        "strain": 0,
+        "case09_pressure": 0,
+        "breakfast": "being_prepared_not_served",
+        "phenom_clock": 2,
+        "unit_located": false
+      },
+      "immutable_starting_choices_preserved": true
     }
   ],
   "reference_version": "2.0",
@@ -3867,12 +3923,12 @@
       "id": "PH-S01-GLASS-CRADLE",
       "type": "immediate_external_threat",
       "name": "Phenom recovery approach to Logan's loft",
-      "current": 1,
+      "current": 2,
       "max": 4,
       "started_at": "2189-11-12T07:12:00",
-      "last_advanced_at": "2189-11-12T07:14:00",
+      "last_advanced_at": "2189-11-12T07:19:00",
       "location": "Slateglass Annex lower access, Upper Halo Stack",
-      "phase": "team_at_lower_concourse",
+      "phase": "residential_tier_identified_specific_loft_door_pending",
       "progression": [
         "armed team inbound",
         "arrived lower building concourse",
@@ -3880,7 +3936,7 @@
         "private hall and normal exits controlled",
         "declared capture attempt or physical breach"
       ],
-      "trigger_policy": "Actual in-world elapsed time and earned positioning, never one tick each chat. Visible/credible warning before action. If player reacts dynamically, update timings.",
+      "trigger_policy": "At 07:19 five actual minutes passed and concierge intimidated into disclosing upper floor. To enter upper corridor or home, Phenom team must ascend and locate actual unit; afford plausible sensory clue before hostile breach. No extra clock tick merely per message.",
       "player_aware": false,
       "police_stand_down": true,
       "thread": "A01",
@@ -3915,16 +3971,16 @@
   },
   "active_session_number": 1,
   "current_scene": {
-    "scene_id": "S01-028",
+    "scene_id": "S01-029",
     "session": 1,
-    "status": "Phenoms_F15_armed_retrieval_team_at_Slateglass_lower_concourse_no_breach",
+    "status": "Logan_preparing_breakfast_with_Nell_Phenoms_locate_residential_tier_from_concierge",
     "district": "Halo Stack",
     "site_name": "Logan Brown's privately owned Detective's Loft, Slateglass Annex",
     "site_id": null,
     "near_keyed_site_id": "HS-02",
-    "time_local": "2189-11-12T07:14:00",
+    "time_local": "2189-11-12T07:19:00",
     "weather": "Morning light through clearing rain, distant mist around upper towers",
-    "location_basis": "Logan is in own bedroom at personally owned Slateglass Annex Detective's Loft, Upper Halo Stack near Trellis Tower, morning. Nell (overnight guest) by bedroom window and has asked whether he is all right; player hasn't responded. In a clearly separate cinematic external view at 07:14, an armed Phenom retrieval team reaches lower public service drop-off of his building to recover Nell alive. They have not located unit, crossed private door, engaged combat or detected Logan's personal secrets. No action/dialogue attributed to Logan.",
+    "location_basis": "Logan rises from bedroom, dresses, verbally replies to Nell he never felt more alive, asks whether she is hungry and how she feels, voluntarily enters kitchen and begins cooking scrambled eggs, pancakes and coffee, looking at skyline and toward Nell. Nell has dressed, follows into kitchen, responds warmly and offers to help. Neither has eaten breakfast yet. External cinematographic Phenom view downstairs: concierge under implicit intimidation disclosed Logan Brown and upper residential tier and publicly accessible resident directory floor designation; squad moving toward lifts, NOT at door, exact unit/door not confirmed.",
     "pc_action_committed": true,
     "combat_active": false,
     "active_case_ids": [
@@ -3937,18 +3993,25 @@
         {
           "id": "SC10-OBS2",
           "name": "Woman calling herself Nell (identity unverified; silver umbrella)",
-          "description": "Nell (self-provided first name only, true origin/identity UNVERIFIED), voluntary adult overnight guest in Logan's privately owned Slateglass Annex loft. Mutually romantic and intimate overnight, fade-to-black. Awake by bedroom window, regards skyline, thanks Logan warmly for good night, asks if he is alright. Awaits player response, has not accessed his protected records or private console.",
+          "description": "Nell, voluntary overnight guest self-reported first name, actual origin KEEPER SEALED from Logan, dressed and standing by kitchen counter. Says she slept well, is happy to have stayed and found companionship, jokes about judging pancakes, asks Logan if she can help with plates or coffee. Has not knowingly seen any Phenom or accessed wrist console.",
           "identity_known": false,
           "relationship_to_case": "unknown"
+        },
+        {
+          "id": "HS-ANNEX-REC1",
+          "name": "Unnamed Slateglass Annex residential desk attendant",
+          "description": "In distinct external Phenom-only cutaway, resident attendant initially invokes privacy, then visibly intimidated by Phenom insignia divulges resident owner Logan Brown and upper residential tier from evening entry image. She has not disclosed a unit door code or entered home.",
+          "identity_known": false,
+          "relationship_to_case": "F15 civilian information source; not an accomplice by default"
         }
       ],
-      "environment": "Morning high-rise light through loft windows, living room sofa with Logan's powered-down wrist console still present. Outside at Slateglass Annex ground/service concourse, a dark executive contractor vehicle draws up and four black armored operators begin checking public approaches; no intrusion into apartment. The two positions are distinct; only the external audience/keeper view knows the Phenom mission.",
-      "force_or_threat": "New armed elite retrieval organization F15 Phenoms en route/now at building: standing order retrieve Nell ALIVE at any cost, permitted internally to kill obstructing people; city police/local authorities stand down even if combat occurs. Not a lawful blanket execution order. No hostile action initiated, initiative not rolled, no shoot-first cutscene, no private unit breach."
+      "environment": "Interior privately-owned high-rise detective loft bedroom/kitchen with panoramic view and morning sunshine. Existing ordinary cooker/pans and coffee machine for narrative domestic use, no functional purchased security upgrades assumed. Pancakes, scrambled eggs, coffee being prepared; no serving yet. Exterior view: lower concierge and residential lifts; 3 Phenom operators en route up, overwatch still external.",
+      "force_or_threat": "No combat or weapon draw inside loft. Phenom team now knows owner and approximate residential tier thanks to intimidated concierge, but is not yet at Logan's door or in his apartment. City police nonintervention rule stands. One ordinary building lift chime audible but no verified alarm or clear threat cue yet."
     },
     "hazard": {
       "type": "minor fall injury",
       "status": "stable; physical checks penalized -1 until treatment",
-      "current_position": "Logan still in his own loft bedroom near Nell, at morning conversation. Existing minor untreated left rib/flank bruise and -1 relevant physical checks, HP11/16. Four armed Phenom operators currently outside at lower building public/service approach, location NOT yet known to Logan.",
+      "current_position": "Logan standing in own apartment kitchen cooking breakfast; untreated minor left rib wound, -1 relevant physical checks, HP11.",
       "safe_platform_reached": true,
       "HP_loss_so_far": 5,
       "unjustified_superhuman_movement": false,
@@ -3976,7 +4039,7 @@
     "pending_anna_request_ids": [
       "ANNA-S01-C09-002"
     ],
-    "note": "PLAYER ESTABLISHED NEW CANON: F15 Phenoms are elite black-tier contract retrievers answering only to city elites; they take extremely important humans or synthetic assets, ruthlessly pursue Nell; local police and authorities NEVER intervene in Phenom fights. Nell TRUE synthetic with physiologically unprecedented capacity to gestate to full-term and birth a baby; this has never been documented in-world. No current pregnancy, baby, origin provenance, maker, Nell knowledge or client names assumed. Team fully armed moving to Logan's owned Slateglass Annex home; current outside-camera snapshot places four at lower concourse 07:14, not inside or at unit. See 08_KEEPER/PHENOMS_NELL_ASSET_RECOVERY.md and A01 dossier for full confidential faction/roster/clock, tactical fairness. Nell still asked 'Are you alright?' and Logan hasn't answered. Anna baseline FAIL remains PRIVATE, no verified identity for Logan. Case09 pressure0, HP11 credits263.",
+    "note": "User Logan rises, dresses, tells Nell he feels more alive/better, offers breakfast, jokes about untested cooking reputation; goes to kitchen and begins scrambled eggs, pancakes, coffee while viewing skyline and Nell. Nell voluntarily dressed, engages with affectionate light humor, says morning was good and offers to help. Breakfast NOT served/eaten, pantry used no credit charges. At 07:19 external Phenom squad shows photo of Nell and Logan to concierge who, intimidated by F15 three-bar emblem, identifies Logan Brown as resident of upper tier; ordinary directory confirms residential floor, NOT actual private unit door or entry access. F15 approach clock legitimately 1->2 with five minutes of inquiries; operators moving toward lifts, still outside private floor. Normal muffled lift chime, not meaningful detected hostile evidence. No rolls, HP/stress/pressure change. Anna wrist console remains on living-room couch, warning stored unseen. Nell reproductive ability and true origin remain Keeper only.",
     "baseline_check_pending": {
       "purpose": "Notice observable behavioral inconsistencies in woman's response to Logan's improvised phrases, not determine synthetic/human identity",
       "status": "resolved_success_strong",
@@ -4132,8 +4195,8 @@
       "faction_id": "F15",
       "codename": "GLASS_CRADLE",
       "clock_id": "PH-S01-GLASS-CRADLE",
-      "phase": 1,
-      "phase_label": "arrived_lower_concourse",
+      "phase": 2,
+      "phase_label": "residential_tier_localized_specific_unit_not_confirmed",
       "first_arrival_at": "2189-11-12T07:14:00",
       "mission": "retrieve Nell alive",
       "location": "Slateglass Annex public lower service drop-off",
@@ -4143,12 +4206,15 @@
       "local_authorities_will_intervene": false,
       "operator_roster_ref": "08_KEEPER/PHENOMS_NELL_ASSET_RECOVERY.md",
       "positions_approx": {
-        "PH01": "near drop-off and lift-access approach; outside private corridor",
-        "PH02": "transport side entry equipment stowed",
-        "PH03": "ground-level public terminal query; needs actual access actions",
-        "PH04": "exterior street overwatch, no line of sight into loft"
+        "PH01": "lower residential lift approach, awaiting lift ascent",
+        "PH02": "approaching lift with PH01, breaching kit still carried",
+        "PH03": "ground concierge directory, now has residential tier but not private unit number/door",
+        "PH04": "outside with transport; no sightline into loft"
       },
-      "safety": "A deadly squad is not automatically all adjacent or shooting. Preserve sensory warning and counterplay."
+      "safety": "A deadly squad is not automatically all adjacent or shooting. Preserve sensory warning and counterplay.",
+      "residential_tier_localized": true,
+      "resident_name_discovered": "Logan Brown",
+      "intel_source": "In-person visual photo inquiry to Slateglass Annex ground-floor attendant; attendant intimidated by identifying silver three-bar chevron and disclosed owner name and residential tier. Ordinary resident directory showed matching floor; private door not yet confirmed."
     }
   },
   "pending_ai_requests": [
@@ -4282,7 +4348,7 @@
     "include_two_optional_combat_action_slots": true,
     "include_freeform_dialogue_field": true,
     "submission_policy": "only explicitly selected dice/techniques/actions/abilities/reaction/Push and typed dialogue are sent as a new user chat message; no automatic defaults, no free actions, no uncommitted state changes",
-    "user_interaction_state": "07:14 morning, Logan at private Slateglass Annex loft with Nell in bedroom by window, still awaiting response to 'Are you alright?'. A hidden F15 Phenom team is approaching building, now lower concourse stage1/4. Story cutaway may show them but Logan has NOT detected and no combat started. HP11 credits263, no roll pending.",
+    "user_interaction_state": "07:19 morning, Logan cooking scrambled eggs/pancakes/coffee for Nell in home kitchen; she offers to help; no dice pending. Phenom armed squad identified residential tier via intimidated lower concierge and is moving toward lifts (clock2/4), NOT at loft door or inside. Logan unaware except ordinary building lift chime. HP11/16 ribs untreated, credits263, Case09 pressure0.",
     "dice_roll_pending": null
   },
   "emergent_threads": {
@@ -4306,8 +4372,8 @@
       "organization": "F15 Phenoms",
       "mission": "Recover Nell alive at all costs for unverified higher-elite patrons",
       "issued_at": "before_07:12_2189-11-12_exact_time_unknown",
-      "current_status": "four_armed_ops_at_lower_Slateglass_Annex_dropoff",
-      "current_time": "2189-11-12T07:14:00",
+      "current_status": "residential_tier_and_owner_localized_by_intimidated_concierge_team_approaches_lifts_no_unit_door",
+      "current_time": "2189-11-12T07:19:00",
       "building": "Slateglass Annex, Upper Halo Stack",
       "specific_unit_identified": false,
       "permission_to_enter_Logan_home": false,
@@ -4341,7 +4407,7 @@
           ],
           "actions_per_turn": 2,
           "reactions_per_round": 1,
-          "position": "lower drop-off near approach"
+          "position": "ground-level lifts awaiting ascent"
         },
         {
           "id": "PH-02",
@@ -4368,7 +4434,7 @@
           ],
           "actions_per_turn": 2,
           "reactions_per_round": 1,
-          "position": "lower drop-off transport side"
+          "position": "ground-level lift approach with entry kit"
         },
         {
           "id": "PH-03",
@@ -4395,7 +4461,7 @@
           ],
           "actions_per_turn": 2,
           "reactions_per_round": 1,
-          "position": "ground-level public access terminal"
+          "position": "lower residential directory/reception, floor learned"
         },
         {
           "id": "PH-04",
@@ -4422,7 +4488,7 @@
           ],
           "actions_per_turn": 2,
           "reactions_per_round": 1,
-          "position": "outer service road, no direct LOS into loft"
+          "position": "exterior transport/service road still no shooting sightline"
         }
       ],
       "offsite_handler": {
@@ -4438,7 +4504,10 @@
         "sign of diverted local dispatch",
         "three-bar chevron etched in issued kit"
       ],
-      "notes": "No auto kills, no hidden extra actions, no automatic private access; independent options must remain feasible."
+      "notes": "No auto kills, no hidden extra actions, no automatic private access; independent options must remain feasible. 07:19 ground concierge disclosed Logan and residential tier after recognizing insignia; door still unknown, no breach or attack.",
+      "known_resident_name": "Logan Brown",
+      "known_residential_tier": "upper residential tier in Slateglass Annex, exact floor unspecified",
+      "how_learned": "Concierge's voluntary but intimidated disclosure after observed photo; ordinary building resident floor listing, no magical scanning or private door access"
     }
   }
 }
