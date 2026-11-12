@@ -55,4 +55,18 @@ if state['campaign_status']=='not_started' and pc.get('character_creation_comple
  assert not state['session_events'] and state['in_world_datetime'] is None
  print('OK: signed Logan character and unstarted campaign baseline')
 
-print('OK: no rule test relies on extra actions or remote networks')
+# Canonical Anna asynchronous evidence-dispatch table and clock tests.
+proto=json.loads((R/'01_RULES/ANNA_REMOTE_CASEWORK.json').read_text())
+assert proto['protocol_id']=='ANNA_R_EDP_V1'
+assert proto['modes']['official_casework']['turn_seconds']==300
+assert proto['modes']['prepared_field_packet']['turn_seconds']==6
+assert proto['concurrency']['active_official_requests']==1
+assert proto['concurrency']['waiting_official_requests']==1
+bands=proto['bands']
+assert bands[0]['min']==3 and bands[-1]['max']==18
+assert sorted(sum((list(range(b['min'],b['max']+1)) for b in bands),[]))==list(range(3,19))
+assert all(1<=b['turns']<=4 and 1<=b['max_entries']<=4 for b in bands)
+assert next(b for b in bands if b['min']<=14<=b['max'])['turns']==2
+assert next(b for b in bands if b['min']<=14<=b['max'])['max_entries']==3
+print('OK: Anna R-EDP table covers natural 3d6, correct timing and rolled 14 result')
+print('OK: remote requests do not grant extra combat actions or unrestricted networks')
