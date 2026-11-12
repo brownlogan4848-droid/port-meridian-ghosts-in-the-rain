@@ -28,10 +28,10 @@ Port Meridian is **not** Vesper, Detroit, Night City or Los Angeles. Original se
 2. **Personhood through lived choices.** Synthetics' subjective lives are real, becoming fuller and more complex, but they can also be cruel, culpable or frightened. The player is allowed his own conclusions.
 3. **The city is not a stage prop.** A shot damages property, interrupted deliveries change markets, captured evidence changes legal strategy, and floods/power do not stop because the plot requires a speech.
 4. **Multiple independent evidence paths.** Never make the only answer require winning a gunfight or passing a single roll. A combat victory should offer the fastest, riskiest or most consequential route, not an infallible oracle.
-5. **Secrets sealed.** PC origin can be Human, Synthetic or Sealed Uncertain only as established during character creation. Do not decide after seeing convenient clues, and never reveal it to the player accidentally.
+5. **Secrets sealed.** Logan's true origin was already immutably fixed SYNTHETIC in Decision 61 (player knows, Logan does not). D73 locks the original NOCTURNE-15 as being with him at creation (player knows, Logan and Johns do not). The generic Human/Synthetic/Sealed origin protocol applies only to new PCs, never to retcon Logan; reveal to characters only through earned evidence.
 6. **Open world.** Cases advance in believable local time with pressure clocks; no artificial quest order. At most three major case clocks actively tick unless the world has truly entered a citywide crisis.
 
 ## Before first play
 Give the player `03_PLAYER/PLAYER_GUIDE.md` and the spoiler-free `07_CASES/CASE_BOARD_PLAYER.md`, not any Keeper file.
 
-Run `python 10_TOOLS/validate.py` from repo root (or from anywhere using its absolute path). The starting character is unassigned. Present a player-facing city introduction, offer the three optional legal builds, request the first meaningful character decision, and **do not begin the Harbor Nine gunfight without player action**.
+Run `python 10_TOOLS/validate.py` and `python 10_TOOLS/smoke_test.py` from the repository root when tools are available. **Logan Brown is already fully approved and his Stage 9 case board is SIGNED.** Read the latest `09_STATE` first; do NOT offer generic build choices or restart character creation. The campaign remains not started until Logan's player gives a separate explicit command. Case 01, Harbor Nine and the opening scene are OPTIONAL, not forced.
