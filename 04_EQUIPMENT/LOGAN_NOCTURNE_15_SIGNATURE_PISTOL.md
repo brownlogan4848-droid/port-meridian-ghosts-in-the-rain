@@ -1,11 +1,13 @@
 # NOCTURNE-15 — Logan Brown's one-of-one Exquisite specialist pistol
 
+**Decision 73 authoritative provenance lock (player-established, Keeper-only in-world):** The NOCTURNE-15 was physically with Logan when his unknown creator/machine manufactured him and remained with him when he woke on Port Meridian streets. Logan falsely believes he got it from Johns; Johns recalls that they customized it together and has no verified knowledge of its earlier source. The historical D50/D51 shorthand 'jointly built' means later **joint customization**, not initial manufacture. The existing 2,500-credit signature craftsmanship investment remains approved; no reimbursement, second pistol or free attachment is created. User-mentioned attachment work is narrative recollection: no additional paid mechanical attachment is installed until individually established. The pistol's original manufacture, maker, purpose and any GHOST link remain unresolved. This truth is not automatically known to Logan or Johns.
+
 **Status:** **Decision 52 confirmed:** four loaded 15-round standard magazines purchased for **240 credits**, one inserted (15 rounds), three spares (45 rounds), total **60 rounds**. The EX NOCTURNE-15 is now ready to fire. Its original 2,500-credit Shared Craftsmanship Investment and active Hand-Fitted Retention Index remain; **1,760 credits remain**. No loose cartridges, holster, armor or paid attachments acquired.
 
 ## Player-locked identity and mechanical core
 | Property | Confirmed value |
 |---|---|
-| Owner / co-builders | Logan Brown and Johns **jointly built the firearm before the campaign**, as Logan's personal weapon; no new debt, theft, manufacturer or GHOST-faction connection inferred |
+| Owner / customization | Logan Brown personally owns the original pistol, which **accompanied him when his unknown maker/machine created him** (D73 Keeper truth). Logan and Johns **later customized and hand-fitted the existing gun together**; Johns does not know its real earlier provenance. No maker identity, GHOST-faction link, added debt or new weapon inferred |
 | Name | **NOCTURNE-15** is a **working presentation name proposed by the Keeper**; player may change without reworking mechanics |
 | Frame | Unique, human-crafted specialist semi-automatic ballistic **pistol** using **Sidearms** |
 | Quality | **Exquisite (EX)**, craftsmanship grade, NOT an installed cyberware implant |
@@ -35,7 +37,7 @@ The pistol's special fit **aligns with Logan's existing bilateral palmar implant
 
 ## Decision 51 — Shared Craftsmanship Investment, finalized
 
-**Confirmed option B:** Logan and Johns jointly built this firearm before the campaign. An explicitly approved **one-off** personal-signature-asset exception charges **2,500 starting equipment credits** for its pre-campaign materials and finished craftsmanship, leaving **2,000 credits from the 4,500-credit starting budget**. It does NOT grant a blanket discount for Exquisite guns, a free extra weapon, any new debt or outstanding favor, a stolen ownership status, an anonymous sponsor, a link to GHOST's true origin, or guaranteed future support from Johns.
+**Confirmed option B, reconciled with D73:** Logan and Johns **customized, hand-fitted and worked on an already-existing pistol before the campaign**; it originally accompanied Logan at his creation and was not initially built from scratch with Johns. The approved **one-off** personal-signature-asset exception still charges **2,500 starting equipment credits** for its pre-campaign customization, materials and finished EX craftsmanship, leaving **2,000 credits from the 4,500-credit starting budget**. It does NOT grant a blanket discount for Exquisite guns, a free extra weapon, any new debt or outstanding favor, a stolen ownership status, an anonymous sponsor, a link to GHOST's true origin, or guaranteed future support from Johns.
 
 **Market benchmark, NOT cash:** The closest catalog frame is Kestrel 9 Standard at 850 credits. The normal Exquisite ×6 benchmark is **at least 5,100 credits** before bespoke accuracy/engineering. That is not what this prebuilt asset costs Logan's starting budget, **nor** does it imply a 5,100-credit trade-in or resale payout. Actual future sale requires normal in-world circumstances, access and pricing.
 
