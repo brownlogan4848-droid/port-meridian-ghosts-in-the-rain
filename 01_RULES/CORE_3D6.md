@@ -17,6 +17,9 @@ Roll **3d6 + Attribute + trained Skill + situational modifiers**. Meet or beat t
 
 **Quality tiers:** Lower Quality, Standard, Rare, Exquisite. Item quality changes reliability, options, specific capabilities and costs, not the number of actions or the universal dice roll. Skill *training ranks* remain separate from quality-tier **techniques** and gear. See `QUALITY_TIERS_AND_TECHNIQUES.md`.
 
+## Remote evidence service timing (Anna)
+The player-approved contact Anna may dispatch lawful casework through the existing wrist console while Logan performs other actions. Its **natural 3d6 dispatch table is a specific service timer**, not Logan's Attribute + Skill check, not a combat action, not eligible for Stress push and not a substitute for investigative evidence access. See `01_RULES/ANNA_REMOTE_CASEWORK.md` and its machine-readable `.json` table. Official-request turns are 5 minutes each; pre-authorized field-packet turns are 6-second rounds. Ordinary checks and two-actions/one-reaction economy remain unchanged.
+
 ## Resources
 - **Health:** 12 + 2×Endurance; player example Endurance 2 has 16 HP.
 - **Guard:** 3 + Agility + Evasion ranks, max 10. Spend no Guard passively; it acts as the source for some reactive techniques and physical grit.
