@@ -1,4 +1,16 @@
 # CURRENT CAMPAIGN STATE — Session 1 active, Logan's first action pending
+## SESSION 1 — CASE 09 OPENED AS PRELIMINARY INQUIRY (22:52, Nov 11, 2189)
+
+**Player's exact selection:** Logan clicked *A Memory of Rain*, told Anna he wanted to look into a case close to home, questioned the apparent retinal camera-angle discrepancy, joked that she had him instead of a coat and umbrella, grabbed his established belongings and began leaving the loft while asking her for accessible details. Logan selected a **preliminary independent investigation**, NOT a paid client contract or statutory warrant. No assumption that he went to a specific case location yet.
+
+**Current scene:** S01-002, Slateglass Annex enclosed lift/pedestrian-link concourse, Upper Halo Stack, near HS-02; 22:52 local, cold drizzle outside. Logan may choose transit/destination or other action. **Case 09 status:** preliminary_investigation, pressure 0/6, no recorded clues verified, no witnesses contacted, no evidence acquired. Case 01, 04 and 10 remain mere unaccepted rumors, all other cases unknown. No acceptance or case-specific authority automatically granted.
+
+**Anna's permissible public briefing:** (1) A council aide was reportedly stabbed and the allegation against a synthetic relies on a witness's retinal capture, questioned by a change of viewing angle. This is an UNVERIFIED accusation, not a forensic conclusion. (2) Reported scene is The Blue Stair, SC-10, a public footbridge between court, hospital and transit in Saint Coil; observation is possible without assuming police-site access. (3) Parallax Labs, HS-05, in Halo Stack researches advanced retinal optics; its connection to this case/device is NOT proven; Logan may request general technical information, but no unrestricted lab access. (4) The publicly accessible summary does not provide original authenticated retinal data, private witness logs or chain of custody. Anna's current access does not lawfully obtain any of those. No diagnosis of what caused the discrepancy or insider/culprit truth revealed.
+
+**Persistent resources unchanged:** HP16/16, Defense17, Guard9, Protection1, Stress0, Strain0, NOCTURNE-15 15 loaded+45 spare, credits275, all equipment unchanged, no rolls, heat/faction changes, GHOST callback or pressure tick. Only the two live files updated; permanent signed character ledger unchanged.
+
+---
+
 ## SESSION 1 — FIRST PLAYER ACTION: Anna and public cases (22:48, Nov 11, 2189)
 
 Logan used his existing wrist console, looked out over rainy Upper Halo Stack and personally spoke to his assigned female-presenting civic forensic AI: **“been a long day, got some rain outside but you know that doesn't stop them...so it won't stop us. Wake up Anna. Let's look through some cases we got popping up today”.** The player explicitly confirms the AI's name is **Anna**. This names the already-established D42 contact, not a new assistant, new device, skill, sponsor or secret. Voice, personality details, maker and assignment source remain unselected. Anna may provide conversational help with permitted public summaries and lawful civic procedure only.
