@@ -1,4 +1,12 @@
 # CURRENT CAMPAIGN STATE — Session 1 active; Case 09, Anna petition pending, exterior descent hazard
+## SESSION 1 — WOMAN RELOCATED TO HOSPITAL CANOPY (23:27, Nov 11, 2189)
+
+**Exact user:** Logan tells barrier attendant **“when I come back... I'm walking right through”**, then steps backward from municipal crime tape and scans for unnamed woman under silver umbrella. Attendant calmly responds that Logan should return with authorization and stays at post. **NO badge presented, municipal cordon crossing, evidence examination, arrest or combat.** Woman is no longer at original railing; Logan spots **the same woman about 30 meters away under public hospital-side entrance canopy**, apparently watching glass doors, while commuters pass. This is merely consistent with her previous claim of waiting for an unidentified hospital visitor. It proves neither her story nor synthetic origin. She has not been approached, detained, identified, or clearly seen Logan watching. No chase/stealth or other roll; regular line of sight.
+
+**State:** Scene S01-014, 23:27 at public Blue Stair/hospital approach, HP11/16, minor rib/flank wound −1 physical, Defense17 Guard9 Armor P1, Stress0 Strain0, ammo 15+45, credits275, pressure Case09 0/6. Anna formal scene-access request ANNA-S01-C09-002 still awaits substantive reply **23:32**; **no entry clearance**. Crime landing still taped; essential blood pattern scene investigation not completed. Next decision belongs solely to Logan. Player interactive footer REQUIRED as last block every turn with three blank dice selects, all four clickable combat techniques, two action slots, abilities, Anna and freeform Submit.
+
+---
+
 ## SESSION 1 — APOLOGY AND BLUE STAIR CORDON ARRIVAL (23:26, November 11, 2189)
 
 **Player exact:** “Logan looks to her a little confused as he says to her 'Logan...you have a goodnight and sorry to bother you' Logan turns as he looks into his reflection in a puddle before walking through it and making his way to the crimes scene.” Woman replies “You too, Logan” and wishes him clarity. Her actual identity and origin stay unknown; conversation ended without violence. Logan sees his face in puddle then steps through it and walks on public access bridge toward the taped Blue Stair crime landing.
