@@ -1,6 +1,6 @@
 {
   "campaign_status": "active",
-  "in_world_datetime": "2189-11-11T22:56:00",
+  "in_world_datetime": "2189-11-11T22:56:06",
   "primary_pc": {
     "name": "Logan Brown",
     "origin": "SYNTHETIC",
@@ -1386,7 +1386,7 @@
       "separate_explicit_start_instruction_received": true
     },
     "current_location_id": "SLATEGLASS-ANNEX-UPPER-HALO-STACK",
-    "current_location_description": "Lower service mezzanine on exterior Slateglass Annex maintenance walkway near workers' transit access, above street, Upper Halo Stack"
+    "current_location_description": "Off lower Slateglass exterior maintenance walkway, falling toward fixed cable raceway; final impact/handhold unresolved pending optional Push"
   },
   "story_axes": {
     "concordance_mandate": 1,
@@ -2415,6 +2415,72 @@
         "Anna_first_reply_due": "23:02"
       },
       "immutable_starting_choices_preserved": true
+    },
+    {
+      "scene_id": "S01-006",
+      "session": 1,
+      "in_world_timestamp": "2189-11-11T22:56:06",
+      "pc_location_id": "SLATEGLASS-ANNEX-UPPER-HALO-STACK",
+      "player_action_exact": "My three d6 results: 1, 2, 2 (natural total 5). Use Street Index. I run and jump as I free fall towards wires or something to continuously descend into the streets",
+      "event_type": "failed_player_rolled_exterior_freefall_street_index_ineligible_pending_push",
+      "description": "Player chose a risky new jump from lower Slateglass maintenance walkway towards cables. Actual dice [1,2,2] sum5+Agility3+untrained Athletics0=8 vs TN14. Lost stable footing in uncontrolled drop toward fixed service cable raceway. Impact not yet decided pending the player's optional Push decision; Push +2 for 1 Stress still results in failure (10 vs14) but may mitigate impact severity. Street Index cannot modify Athletics; ability remains unused because no Streetwise route-discovery check was undertaken.",
+      "rolls": [
+        {
+          "purpose": "Rain-slick exterior jump into cable-supported descent",
+          "source": "player physically rolled 3D6",
+          "dice": [
+            1,
+            2,
+            2
+          ],
+          "natural_total": 5,
+          "attribute": 3,
+          "attribute_name": "Agility",
+          "skill": 0,
+          "skill_name": "Athletics (untrained)",
+          "modifiers": 0,
+          "total": 8,
+          "target": 14,
+          "result": "failure, physical consequence awaiting optional player Push",
+          "push_available": true,
+          "push_selected": null,
+          "pushed_total_if_chosen": 10,
+          "pushed_would_succeed": false
+        }
+      ],
+      "combat": {
+        "rounds": 0,
+        "participants": [],
+        "objectives_completed": [],
+        "people_rescued_or_harmed": [],
+        "evidence_secured_or_lost": []
+      },
+      "world": {
+        "sites_changed": [],
+        "clocks_changed": [],
+        "faction_observers": [],
+        "reputation_changes": [],
+        "legal_consequences": []
+      },
+      "new_verified_evidence": [],
+      "new_disputed_claims": [],
+      "open_questions_and_next_pressure": [
+        "Player may Push failed Athletics 8->10 for 1 Stress, still missing TN14 but mitigating the loss, or decline and receive full declared physical fall impact.",
+        "Street Index not consumed on an Athletics check; can be used when eligible Streetwise route discovery actually occurs.",
+        "Anna formal records petition due 23:02, still pending."
+      ],
+      "changes": {
+        "scene_id": "S01-006",
+        "time": "2189-11-11T22:56:06",
+        "HP": 16,
+        "Stress": 0,
+        "case_pressure": 0,
+        "Street_Index_used": false,
+        "roll": "1+2+2+3=8 vs14",
+        "push_pending": true,
+        "Anna_due": "23:02"
+      },
+      "immutable_starting_choices_preserved": true
     }
   ],
   "reference_version": "2.0",
@@ -2435,16 +2501,16 @@
   },
   "active_session_number": 1,
   "current_scene": {
-    "scene_id": "S01-005",
+    "scene_id": "S01-006",
     "session": 1,
-    "status": "descended_to_lower_maintenance_walkway_near_workers_transit_connection",
+    "status": "immediate_fall_consequence_pending_optional_player_push",
     "district": "Halo Stack",
-    "site_name": "Slateglass Annex lower worker-level exterior maintenance walkway",
+    "site_name": "Slateglass Annex lower exterior worker-level service infrastructure",
     "site_id": "SLATEGLASS-ANNEX-UPPER-HALO-STACK",
     "near_keyed_site_id": "HS-02",
-    "time_local": "2189-11-11T22:56:00",
-    "weather": "Cold drizzle against exposed grating; steam from nearby ventilation ducts",
-    "location_basis": "Logan succeeded in a fast, realistic traversal of several successive anchored maintenance platforms. Now at lower service mezzanine adjacent to worker-level transit connections, still above ground and not at a named case scene.",
+    "time_local": "2189-11-11T22:56:06",
+    "weather": "Cold rain, wet cable raceways, strong vertical drafting",
+    "location_basis": "Logan deliberately leapt off the lower maintenance walkway, seeking a physical wire/strut path downward. His user-supplied check is a failure. He has lost his secure foothold and is falling toward a fixed cable raceway below; impact/consequence awaits the official player Push decision.",
     "pc_action_committed": true,
     "combat_active": false,
     "active_case_ids": [
@@ -2452,37 +2518,45 @@
     ],
     "accepted_contracts": [],
     "hazard": {
-      "type": "exposed wet service terraces",
-      "status": "safe_for_now_at_lower_maintenance_walkway",
-      "current_position": "Stable lower maintenance walkway, near access down to public workers' transit concourse; city ground remains below",
-      "safe_platform_reached": true,
+      "type": "dangerous_elevated_freefall",
+      "status": "uncontrolled_drop_awaiting_push_decision",
+      "current_position": "Off the worker-level maintenance walkway over a lower wall-mounted cable raceway. Logan has not caught a load-rated wire; not yet at street level.",
+      "safe_platform_reached": false,
       "HP_loss_so_far": 0,
-      "next_action_required": false,
-      "safe_alternative_possible": true,
+      "next_action_required": true,
+      "safe_alternative_possible": "A nearby fixed cable raceway/maintenance strut can interrupt fall, with dangerous impact and potential injury; not a guaranteed safe zip-line or physics-breaking survival.",
       "unjustified_superhuman_movement": false,
-      "last_completed_check": {
-        "purpose": "fast exterior multi-platform descent segment",
-        "player_roll_dice": [
-          5,
-          3,
-          6
+      "parkour_check_pending": {
+        "purpose": "Leaping from lower workers' exterior maintenance walkway to catch wire/cable infrastructure while descending",
+        "status": "rolled_by_player_awaiting_push_before_consequence",
+        "dice": [
+          1,
+          2,
+          2
         ],
-        "natural_total": 14,
+        "natural_total": 5,
         "attribute": "Agility",
         "attribute_modifier": 3,
         "skill": "Athletics",
         "skill_rank": 0,
-        "total": 17,
+        "situational_modifier": 0,
+        "total_without_push": 8,
         "target": 14,
-        "margin": 3,
-        "result": "success",
-        "player_push": false
+        "margin": -6,
+        "player_push_declared": false,
+        "player_push_still_allowed": true,
+        "if_pushed_total": 10,
+        "if_pushed_margin": -4,
+        "stress_cost_if_pushed": 1,
+        "result_if_no_push": "Failure by 6, uncontrolled impact on fixed service raceway with significant physical damage/exposure; cannot reach street level automatically.",
+        "result_if_push": "Failure by 4, still no clean wire catch; a better desperate adjustment reduces the impending impact consequence, costing 1 Stress. Exact damage resolved after selection.",
+        "street_index": "Player invoked, but it only modifies Streetwise to discover hidden service routes; no Streetwise route check was attempted and ability not expended, no Athletics bonus."
       }
     },
     "pending_anna_request_ids": [
       "ANNA-S01-C09-001"
     ],
-    "note": "Player supplied [5,3,6] natural 14 + Agility3 + untrained Athletics0 = 17 vs TN14, successful controlled descent through multiple maintenance platforms over about two minutes; no damage. Anna's civic evidentiary petition remains pending, reply expected 23:02, now 6 in-world minutes away. Logan is near workers' transit connection, not yet street or Blue Stair; await his route/action."
+    "note": "IMPORTANT: The player's dice [1,2,2] natural5 + Agility3 + Athletics0 =8 vs TN14, a failed dangerous jumping check. Street Index was explicitly selected but does NOT modify Athletics and has NOT been spent; it only gives +2 Streetwise for hidden service routes. STOP before resolving impact because core 3d6 rule lets player Push +2/1 Stress AFTER rolling but before consequence; even pushed total10 fails TN14, though impact severity may be mitigated. No HP deducted yet, no extra dice rolled and no street arrival. Anna reply still due 23:02."
   },
   "pending_ai_requests": [
     {
@@ -2551,7 +2625,7 @@
     "include_two_optional_combat_action_slots": true,
     "include_freeform_dialogue_field": true,
     "submission_policy": "only explicitly selected dice/techniques/actions/abilities/reaction/Push and typed dialogue are sent as a new user chat message; no automatic defaults, no free actions, no uncommitted state changes",
-    "user_interaction_state": "last supplied user dice [5,3,6] resolved to 17 vs TN14; next three D6 inputs reset unset",
+    "user_interaction_state": "User supplied [1,2,2], natural5; Agility3 Athletics0=8 vs TN14; awaiting choice whether to Push for +2 at 1 Stress, still failure with reduced severity",
     "dice_roll_pending": null
   }
 }
