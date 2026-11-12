@@ -1,6 +1,6 @@
 {
   "campaign_status": "active",
-  "in_world_datetime": "2189-11-11T23:35:00",
+  "in_world_datetime": "2189-11-11T23:36:00",
   "primary_pc": {
     "name": "Logan Brown",
     "origin": "SYNTHETIC",
@@ -3548,6 +3548,47 @@
         "ordered": false
       },
       "immutable_starting_choices_preserved": true
+    },
+    {
+      "scene_id": "S01-023",
+      "session": 1,
+      "in_world_timestamp": "2189-11-11T23:36:00",
+      "pc_location_id": "SC-10",
+      "player_action_exact": "Logan looks up as she answers and says \"there's nothing better than having a purpose and nothing worse when it's taken away. I hope I didn't get in the way of your purpose tonight.\" Logan looks down to the menu as he says \"interestingly enough, I feel...I don't know. I don't know but yeah you're right, I didn't think tonight would be dinner with you.\" Logan looks up as he smiles and says \"I'm glad it is though. And to answer your question about what I do when I'm not working..... I go home and try to mend and heal before the next day where I do it all again. There's usually not much time for that either recently....the city is experiencing something as a whole. What that is\" Logan looks out to the hospital and says \" I don't know\"",
+      "event_type": "Logan_and_Nell_discuss_purpose_rest_city_Nell_orders_food",
+      "description": "Logan discusses loss of purpose and his demanding work/heal cycle, admits pleased with unexpected dinner and uncertainty about city change. Nell says purpose differs from being useful, she chose to sit with him, expresses concern about broad civic fear and scapegoating and hopes individuals retain personal agency, gently teases his lack of rest. Cafe attendant takes Nell's black coffee, grilled cheese and tomato soup order; Logan has not ordered. No order consumed or paid; HP11/16 pressure0, private baseline flag and scene access unchanged.",
+      "rolls": [],
+      "combat": {
+        "rounds": 0,
+        "participants": [],
+        "objectives_completed": [],
+        "people_rescued_or_harmed": [],
+        "evidence_secured_or_lost": []
+      },
+      "world": {
+        "sites_changed": [],
+        "clocks_changed": [],
+        "faction_observers": [],
+        "reputation_changes": [],
+        "legal_consequences": []
+      },
+      "new_verified_evidence": [],
+      "new_disputed_claims": [],
+      "open_questions_and_next_pressure": [
+        "Attendant awaits Logan's order; no credits spent or HP recovered.",
+        "Nell's unnamed expected contact still not seen, hospital entrance visible.",
+        "Anna legacy baseline FAIL remains private and unverified; official SC-10 conditional scene access remains available with on-site clearance."
+      ],
+      "changes": {
+        "scene_id": "S01-023",
+        "time": "2189-11-11T23:36:00",
+        "HP": 11,
+        "case_pressure": 0,
+        "Nell_order": "black coffee, grilled cheese and tomato soup",
+        "Logan_order": null,
+        "food_served": false
+      },
+      "immutable_starting_choices_preserved": true
     }
   ],
   "reference_version": "2.0",
@@ -3568,16 +3609,16 @@
   },
   "active_session_number": 1,
   "current_scene": {
-    "scene_id": "S01-022",
+    "scene_id": "S01-023",
     "session": 1,
-    "status": "Logan_and_Nell_enter_hospital_night_cafe_unordered_meal_private_baseline_alert_dismissed",
+    "status": "cafe_conversation_purpose_city_anxiety_Nell_orders_coffee_and_grilled_cheese",
     "district": "Saint Coil",
     "site_name": "The Blue Stair public entrance beside municipal cordon",
     "site_id": "SC-10",
     "near_keyed_site_id": "SC-10",
-    "time_local": "2189-11-11T23:35:00",
+    "time_local": "2189-11-11T23:36:00",
     "weather": "Late-night rain, slick illuminated bridge steps and wind across the channel",
-    "location_basis": "Logan manually darkened wrist console, verbally reassured Nell and joined her walking to all-night public hospital café overlooking hospital entrance. Both are seated at unoccupied window booth with menus; neither has yet ordered, paid, eaten, or used hospital/private access.",
+    "location_basis": "Logan and Nell sit together in public night-cafe window booth with view of hospital entrance. Logan speaks of purpose, exhaustion, his pleasure in meeting Nell and concern about city change. Nell responds, speaks of civic fear and personal choice, orders her own food; attendant awaits Logan order. No restricted access, evidence handling, medical care, movement by Logan or combat.",
     "pc_action_committed": true,
     "combat_active": false,
     "active_case_ids": [
@@ -3597,7 +3638,7 @@
         {
           "id": "SC10-OBS2",
           "name": "Woman calling herself Nell (identity unverified; silver umbrella)",
-          "description": "Nell (unverified first name/origin) accompanies Logan voluntarily into hospital's public night cafe overlooking entrance. She expresses nervousness over overdue expected unnamed visitor but feels better with Logan's company; teases his overwork, asks what he does for himself outside work. No privileged patient details given or romantic commitment presumed.",
+          "description": "Nell self-identifying first name only, origin/identity unverified, sits opposite Logan in hospital cafe booth. Says Logan did not obstruct her purpose, she freely chose to stay. Reflects city-wide fear and scapegoating, hopes for individual freedom. Orders black coffee and grilled cheese with tomato soup for herself; asks Logan his order. Still keeping hospital entrance in view; unnamed contact not observed.",
           "identity_known": false,
           "relationship_to_case": "unknown"
         },
@@ -3614,15 +3655,22 @@
           "description": "Hospital night receptionist offered ordinary contact inquiry procedure, no disclosure of confidential patient or visitor presence. Suggested calling expected person directly, waiting or contacting duty supervisor if immediate safety concern.",
           "identity_known": false,
           "relationship_to_case": "unknown"
+        },
+        {
+          "id": "SC10-CAFE-ATT1",
+          "name": "Unidentified hospital cafe attendant",
+          "description": "Public cafe service attendant with order terminal at Logan and Nell window booth, accepted Nell's black coffee and grilled-cheese-and-tomato-soup order, awaiting Logan's order. No bill or food served.",
+          "identity_known": false,
+          "relationship_to_case": "none known"
         }
       ],
-      "environment": "Hospital public all-night café, warm amber lighting, counter and chrome coffee equipment, night staff in booth, empty window booth with clear view of hospital entrance, two menus, server ready to take orders. Nothing ordered yet.",
-      "force_or_threat": "No conflict. Nell cannot read private failed baseline warning. Logan chose to disregard automated possible-synthetic threat screening, concealed badge and holstered weapon unchanged."
+      "environment": "Warm amber public hospital night café, window overlooks main hospital entrance; exterior rain and occasional municipal security vehicle traffic. Other tired medical workers in café. Nell and Logan at booth, attendant taking orders.",
+      "force_or_threat": "No immediate conflict. Private Anna baseline failure flagged possible synthetic remains inactive and unverified; no one detained or harmed."
     },
     "hazard": {
       "type": "minor fall injury",
       "status": "stable; physical checks penalized -1 until treatment",
-      "current_position": "Inside public hospital night café, window booth with Nell. Existing untreated bruised ribs, HP11/16; no medicine or food yet.",
+      "current_position": "Seated hospital café window booth across from Nell, untreated rib injury -1 physical checks. Wrist console dark, pistol holstered.",
       "safe_platform_reached": true,
       "HP_loss_so_far": 5,
       "unjustified_superhuman_movement": false,
@@ -3650,7 +3698,7 @@
     "pending_anna_request_ids": [
       "ANNA-S01-C09-002"
     ],
-    "note": "Logan shuts off wrist display, reassures Nell 'everythings alright', jokes Anna can be alone, lacks personal time, joins Nell walking into public night café. Says he cannot remember last time ate and asks if she's okay. Nell teases about his mysterious female friend, expresses anxiety about expected person not returning, appreciates companion and asks what Logan does when off duty. Waiter gave menus; no order/payment/food or injury change. Anna baseline FAILED flag retained privately, not origin verification. Existing official SC-10 site conditional inspection unchanged. Time23:35; pressure0, HP11.",
+    "note": "User spoke about purpose being taken away, hope not obstruct Nell's, uncertainty about own feelings, pleasure in dinner, routine of work/healing and anxiety over city changes. Nell responds that purpose is not simply utility to others, she chose to stay with Logan, fear is widespread and scapegoating common, hopes people can decide who to be, gently jokes about his exhaustive work life. Attendant takes her black coffee and grilled cheese with tomato soup order; awaits Logan's order. No food served, price charged, injury healing, dice or case clock tick; Anna's possible synthetic legacy flag remains secret nonverified, scene conditional inspection unaltered.",
     "baseline_check_pending": {
       "purpose": "Notice observable behavioral inconsistencies in woman's response to Logan's improvised phrases, not determine synthetic/human identity",
       "status": "resolved_success_strong",
@@ -3858,7 +3906,7 @@
     "include_two_optional_combat_action_slots": true,
     "include_freeform_dialogue_field": true,
     "submission_policy": "only explicitly selected dice/techniques/actions/abilities/reaction/Push and typed dialogue are sent as a new user chat message; no automatic defaults, no free actions, no uncommitted state changes",
-    "user_interaction_state": "Seated with Nell at public hospital night café window booth, menus provided, no orders yet. Nell asks Logan what he does when not working. Anna's failed comparative screening private and no action taken. No dice pending.",
+    "user_interaction_state": "Nell has ordered coffee black and grilled cheese with tomato soup; waiter awaits Logan's order. No dice pending, no credit deduction or food served. City discussion may continue. Conditional Blue Stair visual access still requires site verification.",
     "dice_roll_pending": null
   }
 }
