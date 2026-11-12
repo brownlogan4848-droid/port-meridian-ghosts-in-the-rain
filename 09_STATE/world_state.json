@@ -1,6 +1,6 @@
 {
   "campaign_status": "active",
-  "in_world_datetime": "2189-11-11T22:47:00",
+  "in_world_datetime": "2189-11-11T22:48:00",
   "primary_pc": {
     "name": "Logan Brown",
     "origin": "SYNTHETIC",
@@ -539,13 +539,14 @@
         "automatic case solution",
         "autonomous control of GHOST implant"
       ],
-      "identity_name": null,
+      "identity_name": "Anna",
       "voice": null,
       "appearance": null,
       "personality": null,
       "workshop_or_server_location": null,
       "price_or_subscription": "no new charge established",
-      "reference": "05_CHARACTERS/RECURRING_CAST.md"
+      "reference": "05_CHARACTERS/RECURRING_CAST.md",
+      "name_source": "Player explicitly established the assigned wrist-console AI's name during first Session 1 interaction."
     },
     "wrist_console_contact_link": {
       "contact_id": "CIVIC-FORENSIC-AI-D42",
@@ -1383,9 +1384,19 @@
   },
   "case_status": {
     "10": {
-      "status": "unknown",
+      "status": "rumor",
       "pressure": 0,
-      "known_leads": [],
+      "known_leads": [
+        {
+          "source": "public incident/retrieval summaries available to Logan's lawful wrist-console feed via Anna",
+          "time_learned": "2189-11-11T22:48:00",
+          "title": "The Guest Who Stayed",
+          "summary": "Public recall report: a retired elder-care synthetic refuses return after its resident died, claiming it was promised a home.",
+          "quality": "Rumor / unverified public allegation",
+          "accepted": false,
+          "verified": false
+        }
+      ],
       "verified_evidence": [],
       "witnesses": [],
       "choices": []
@@ -1711,9 +1722,19 @@
       "choices": []
     },
     "01": {
-      "status": "unknown",
+      "status": "rumor",
       "pressure": 0,
-      "known_leads": [],
+      "known_leads": [
+        {
+          "source": "public incident/retrieval summaries available to Logan's lawful wrist-console feed via Anna",
+          "time_learned": "2189-11-11T22:48:00",
+          "title": "The Unreturned Hand",
+          "summary": "Public freight/retrieval summary: Toma-B missed recall after a dock accident; allegation of assault on a foreman, whose account omits the identity of a person reportedly protected.",
+          "quality": "Rumor / unverified public allegation",
+          "accepted": false,
+          "verified": false
+        }
+      ],
       "verified_evidence": [],
       "witnesses": [],
       "choices": []
@@ -1735,9 +1756,19 @@
       "choices": []
     },
     "04": {
-      "status": "unknown",
+      "status": "rumor",
       "pressure": 0,
-      "known_leads": [],
+      "known_leads": [
+        {
+          "source": "public incident/retrieval summaries available to Logan's lawful wrist-console feed via Anna",
+          "time_learned": "2189-11-11T22:48:00",
+          "title": "The Last Familiar Voice",
+          "summary": "Public retrieval report: a widower alleges his former companion took recordings of his late partner and demands their return.",
+          "quality": "Rumor / unverified public allegation",
+          "accepted": false,
+          "verified": false
+        }
+      ],
       "verified_evidence": [],
       "witnesses": [],
       "choices": []
@@ -1775,9 +1806,19 @@
       "choices": []
     },
     "09": {
-      "status": "unknown",
+      "status": "rumor",
       "pressure": 0,
-      "known_leads": [],
+      "known_leads": [
+        {
+          "source": "public incident/retrieval summaries available to Logan's lawful wrist-console feed via Anna",
+          "time_learned": "2189-11-11T22:48:00",
+          "title": "A Memory of Rain",
+          "summary": "Public incident summary: a witness alleges a synthetic stabbed a council aide; a retinal recording seems to support the claim until its viewing angle changes.",
+          "quality": "Rumor / unverified public allegation",
+          "accepted": false,
+          "verified": false
+        }
+      ],
       "verified_evidence": [],
       "witnesses": [],
       "choices": []
@@ -1843,17 +1884,17 @@
     },
     {
       "id": "CIVIC-FORENSIC-AI-D42",
-      "name": "Unnamed Civic Forensic Assistant AI",
+      "name": "Anna",
       "character": "Logan Brown",
       "relation": "assigned specialty contact (civic-forensic AI accessible through wrist console)",
       "baseline": "dedicated access to guidance about civic records, forensic paperwork and authorized evidence handling; no auto access to restricted information",
       "trust": "assignment established; deeper relationship and personal motives not yet defined",
-      "status": "assigned; can contact via wrist console when communications allow",
-      "last_contact": null,
+      "status": "assigned; reachable via existing wrist console, first conversation now established",
+      "last_contact": "2189-11-11T22:48:00",
       "current_location": null,
       "outstanding_favors": [],
       "known_hostilities": [],
-      "notes": "D42 confirmed: player describes 'her' as an AI system specially assigned to Logan and available through his wrist console. This replaces the generic human-clerk interpretation of Civic Forensic Assistant option C. No name, creator, sponsor, GHOST tie, enhanced console purchase or unlimited database authority established."
+      "notes": "D42 confirmed: player describes 'her' as an AI system specially assigned to Logan and available through his wrist console. This replaces the generic human-clerk interpretation of Civic Forensic Assistant option C. No name, creator, sponsor, GHOST tie, enhanced console purchase or unlimited database authority established. Session 1: Logan himself called the AI Anna; this is now her canonical name. No new software, access privileges, GHOST history, voice profile or sponsor determined."
     }
   ],
   "session_events": [
@@ -1890,6 +1931,73 @@
         "current_location_id": "SLATEGLASS-ANNEX-UPPER-HALO-STACK"
       },
       "immutable_starting_choices_preserved": true
+    },
+    {
+      "scene_id": "S01-OPEN-001",
+      "session": 1,
+      "in_world_timestamp": "2189-11-11T22:48:00",
+      "pc_location_id": "SLATEGLASS-ANNEX-UPPER-HALO-STACK",
+      "player_action_exact": "I reach down and quickly key my wrist console, looking out the window and say to my the A.I \"been a long day, got some rain outside but you know that doesn't stop them...so it won't stop us. Wake up Anna. Let's look through some cases we got popping up today\" Anna is my wrist console A.Is name",
+      "event_type": "player_dialogue_public_case_review",
+      "description": "Logan woke the existing civic-forensic AI Anna and requested a review of publicly accessible current case notices; AI provided four unverified public summaries, not contracts or verified evidence.",
+      "rolls": [],
+      "combat": {
+        "rounds": 0,
+        "participants": [],
+        "objectives_completed": [],
+        "people_rescued_or_harmed": [],
+        "evidence_secured_or_lost": []
+      },
+      "world": {
+        "sites_changed": [],
+        "clocks_changed": [],
+        "faction_observers": [],
+        "reputation_changes": [],
+        "legal_consequences": []
+      },
+      "new_verified_evidence": [],
+      "new_disputed_claims": [
+        {
+          "case_id": "09",
+          "title": "A Memory of Rain",
+          "source": "public incident summary",
+          "status": "unverified allegation / public rumor",
+          "details": "Public incident summary: a witness alleges a synthetic stabbed a council aide; a retinal recording seems to support the claim until its viewing angle changes."
+        },
+        {
+          "case_id": "04",
+          "title": "The Last Familiar Voice",
+          "source": "public incident summary",
+          "status": "unverified allegation / public rumor",
+          "details": "Public retrieval report: a widower alleges his former companion took recordings of his late partner and demands their return."
+        },
+        {
+          "case_id": "01",
+          "title": "The Unreturned Hand",
+          "source": "public incident summary",
+          "status": "unverified allegation / public rumor",
+          "details": "Public freight/retrieval summary: Toma-B missed recall after a dock accident; allegation of assault on a foreman, whose account omits the identity of a person reportedly protected."
+        },
+        {
+          "case_id": "10",
+          "title": "The Guest Who Stayed",
+          "source": "public incident summary",
+          "status": "unverified allegation / public rumor",
+          "details": "Public recall report: a retired elder-care synthetic refuses return after its resident died, claiming it was promised a home."
+        }
+      ],
+      "open_questions_and_next_pressure": [],
+      "changes": {
+        "ai_name": "Anna",
+        "public_case_summaries_viewed": [
+          "09",
+          "04",
+          "01",
+          "10"
+        ],
+        "in_world_datetime": "2189-11-11T22:48:00"
+      },
+      "immutable_starting_choices_preserved": true
     }
   ],
   "reference_version": "2.0",
@@ -1912,18 +2020,18 @@
   "current_scene": {
     "scene_id": "S01-OPEN-001",
     "session": 1,
-    "status": "awaiting_Logan_action",
+    "status": "Logan_reviewing_unaccepted_case_summaries_with_Anna",
     "district": "Halo Stack",
     "site_name": "Detective's Loft, Slateglass Annex",
     "site_id": "SLATEGLASS-ANNEX-UPPER-HALO-STACK",
     "near_keyed_site_id": "HS-02",
-    "time_local": "2189-11-11T22:47:00",
+    "time_local": "2189-11-11T22:48:00",
     "weather": "cold, fine rain after a storm",
     "location_basis": "Logan's player-established personally owned home and detective workspace; the exact unit number is unestablished",
-    "pc_action_committed": false,
+    "pc_action_committed": true,
     "combat_active": false,
     "active_case_ids": [],
     "accepted_contracts": [],
-    "note": "Open-world Session 1 start. No forced case, contract, incoming message, GHOST callback or player dialogue. The Keeper awaits Logan's first chosen action."
+    "note": "Logan activated his existing wrist console, addressed his assigned AI as Anna, and asked to review current case notices. Four accessible public lead summaries reviewed; no contracts accepted or private systems queried. Await next player action."
   }
 }
