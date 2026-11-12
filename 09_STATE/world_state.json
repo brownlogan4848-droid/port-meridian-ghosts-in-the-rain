@@ -2185,6 +2185,66 @@
         "case_pressure": 0
       },
       "immutable_starting_choices_preserved": true
+    },
+    {
+      "scene_id": "S01-003",
+      "session": 1,
+      "in_world_timestamp": "2189-11-11T22:53:00",
+      "pc_location_id": "SLATEGLASS-ANNEX-UPPER-HALO-STACK",
+      "player_action_exact": "Logan runs, jumping over the rail, tucking and rolling onto the grated service platform.",
+      "event_type": "parkour_roll_awaiting_player_push_choice",
+      "description": "From a previously established precarious exterior maintenance rib, Logan elected a quick athletic vault and tuck toward the nearby grated service platform. His second Athletics test is 13 against TN14; the player has the official option to push +2 for 1 Stress before the Keeper decides injury/fall. No landing or failure consequence resolved yet.",
+      "rolls": [
+        {
+          "purpose": "Second exposed exterior maintenance leap toward grated service platform",
+          "dice": [
+            4,
+            2,
+            4
+          ],
+          "natural_total": 10,
+          "attribute": 3,
+          "attribute_name": "Agility",
+          "skill": 0,
+          "skill_name": "Athletics (untrained)",
+          "modifiers": 0,
+          "total": 13,
+          "target": 14,
+          "result": "pending Push declaration before resolving physical consequences",
+          "push_available": true,
+          "push_needed_to_pass": true,
+          "push_cost_stress": 1,
+          "push_bonus": 2,
+          "if_pushed_total": 15
+        }
+      ],
+      "combat": {
+        "rounds": 0,
+        "participants": [],
+        "objectives_completed": [],
+        "people_rescued_or_harmed": [],
+        "evidence_secured_or_lost": []
+      },
+      "world": {
+        "sites_changed": [],
+        "clocks_changed": [],
+        "faction_observers": [],
+        "reputation_changes": [],
+        "legal_consequences": []
+      },
+      "new_verified_evidence": [],
+      "new_disputed_claims": [],
+      "open_questions_and_next_pressure": [
+        "Whether Logan Pushes this Athletics check for 1 Stress (success) or accepts the rolled failure (hazard consequence)"
+      ],
+      "changes": {
+        "scene_status": "awaiting_Logan_push_choice_during_parkour",
+        "HP": 16,
+        "Stress": 0,
+        "in_world_datetime": "2189-11-11T22:53:00",
+        "Anna_response_due": "2189-11-11T23:02:00"
+      },
+      "immutable_starting_choices_preserved": true
     }
   ],
   "reference_version": "2.0",
@@ -2207,7 +2267,7 @@
   "current_scene": {
     "scene_id": "S01-003",
     "session": 1,
-    "status": "first_exterior_descent_precarious_grip_Anna_dispatch_pending",
+    "status": "awaiting_Logan_push_choice_during_parkour",
     "district": "Halo Stack",
     "site_name": "Exterior maintenance access below Slateglass Annex pedestrian concourse",
     "site_id": "SLATEGLASS-ANNEX-UPPER-HALO-STACK",
@@ -2223,18 +2283,45 @@
     "accepted_contracts": [],
     "hazard": {
       "type": "dangerous_vertical_drop",
-      "status": "imminent_if_grip_lost",
-      "current_position": "Outside Annex, gripping exposed maintenance rib at the first descent segment; feet have no secure purchase",
+      "status": "unresolved_vault_check_player_may_push",
+      "current_position": "Logan has caught the initial maintenance rib, pulled up toward a narrow brace and launched into a difficult leap toward the grated platform; landing/roll not yet resolved.",
       "safe_platform_reached": false,
       "HP_loss_so_far": 0,
-      "next_action_required": true,
+      "next_action_required": false,
       "safe_alternative_possible": true,
-      "unjustified_superhuman_movement": false
+      "unjustified_superhuman_movement": false,
+      "parkour_check_pending": {
+        "purpose": "Secure grated service platform by vaulting from first exposed support",
+        "natural_dice": [
+          4,
+          2,
+          4
+        ],
+        "natural_total": 10,
+        "Agility": 3,
+        "Athletics": 0,
+        "modifiers": 0,
+        "total_without_push": 13,
+        "target": 14,
+        "uncertainty": "user may Push +2 for 1 Stress after seeing total, before consequence",
+        "push_not_yet_chosen": true,
+        "if_push": {
+          "total": 15,
+          "stress_cost": 1,
+          "result": "land and roll onto grated service platform, secure footing; no injury"
+        },
+        "if_no_push": {
+          "total": 13,
+          "stress_cost": 0,
+          "result": "missed controlled landing with a precarious rail/edge catch; consequences adjudicated without auto-forcing full fatal fall"
+        },
+        "location_time": "2189-11-11T22:53:00"
+      }
     },
     "pending_anna_request_ids": [
       "ANNA-S01-C09-001"
     ],
-    "note": "Logan attempted high-rise wet-metal descent. First 3d6 [3,4,1]=8 + Agility3 + Athletics0 = 11 vs TN14; failed. Immediate non-damaging consequence: caught on maintenance rib, left dangling. Do NOT treat as completed descent or auto-inflict damage before the next player decision. Anna petition sent, roll [5,4,5]=14 => first response 23:02, up to 3 eligible entries, no authorization yet. No case pressure advancement. Await Logan's chosen way to secure a foothold."
+    "note": "Logan's committed leap/vault from the exposed exterior maintenance rib was rolled [4,2,4]+Agility3+Athletics0=13 vs TN14. He can still elect one Push for +2 at 1 Stress, meeting TN. Do not preselect push or failure outcome. Anna's separate official reply remains due 23:02; current in-world time frozen at the decision instant."
   },
   "pending_ai_requests": [
     {
