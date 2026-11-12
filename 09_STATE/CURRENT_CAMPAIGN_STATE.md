@@ -1,4 +1,14 @@
 # CURRENT CAMPAIGN STATE — Session 1 active; Case 09, Anna petition pending, exterior descent hazard
+## SESSION 1 — ANNA DISPATCH ROLL AND UMBRELLA QUESTION (23:22, Nov 11, 2189)
+
+**Exact player input:** “My three d6 results for Anna's pending official access petition: 5, 6, 3 (natural total 14). Logan says lightly 'any reason you're so quick to the jump? I came to say hello, but yeah I'm here for the synthetic that went ahead malfunctioning. Anything you've seen or know? Seems you've been standing here for a while'.”
+
+**Anna R-EDP:** Player supplied 3d6 **[5,6,3]=14** to formal access request **ANNA-S01-C09-002**, submitted 23:22; 13–15 band means **2 official 5-minute turns**, **first substantive reply due 23:32**, up to **3** lawfully releasable source-tagged entries. **Custodian/site lead authority still pending**; no automatic cordon access, no extra record or evidence, no guessed roll or Stress Push. The earlier ANNA-S01-C09-001 completed at 23:02 remains unchanged.
+
+**Conversation:** Unidentified silver-umbrella woman (adult early 30s, charcoal coat, wet dark hair) reacted with skepticism to Logan's “synthetic malfunctioning” claim; she says somebody was hurt, people have competing accounts, she did NOT see a synthetic malfunction, is waiting for an unnamed person, and asks **“Have you already decided it was a synthetic?”** Her real identity, trustworthiness, role and whether she witnessed the attack are still **unknown**, no NPC guilt or hidden truth exposed. No social coercion, check or case clock change for this first conversation. Logan remains outside cordon in public walkway at **23:22**, HP11/16, one untreated minor rib wound, case09 pressure0/6. Await Logan's freely authored reply/action. Standard mandatory player companion with three unset D6 selectors and four quick-techniques remains last in every Keeper reply.
+
+---
+
 ## SESSION 1 — UMBRELLA WOMAN & FORMAL CORDON PETITION (23:22, November 11, 2189)
 
 **Exact user action:** “Action 1: Move. Logan steps forward as he says to Anna 'submit the formal request but I'm going in anyways. I gotta things to question and look at but other than that .. I'm going in' Logan heads to the woman under the umbrella and says 'gotta love the rainy nights'.” Logan moved from public edge to the unidentified **woman with silver umbrella** on the still-public pedestrian approach. **No cordon crossing yet**, even though his stated intention is to enter eventually. He said exactly “gotta love the rainy nights”; Anna replied dryly that she omitted his threat of entry from official application. Woman appears approx early thirties, charcoal coat, damp cuffs, umbrella silver; she tilts it back, replies **“Depends on what you're trying to wash away... You don't look like you're here for the view.”** No identity or case connection established. No social roll necessary for greeting.
