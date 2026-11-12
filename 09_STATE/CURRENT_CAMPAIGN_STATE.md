@@ -1,4 +1,14 @@
 # CURRENT CAMPAIGN STATE — Session 1 active; Case 09, Anna petition pending, exterior descent hazard
+## SESSION 1 — UMBRELLA WOMAN & FORMAL CORDON PETITION (23:22, November 11, 2189)
+
+**Exact user action:** “Action 1: Move. Logan steps forward as he says to Anna 'submit the formal request but I'm going in anyways. I gotta things to question and look at but other than that .. I'm going in' Logan heads to the woman under the umbrella and says 'gotta love the rainy nights'.” Logan moved from public edge to the unidentified **woman with silver umbrella** on the still-public pedestrian approach. **No cordon crossing yet**, even though his stated intention is to enter eventually. He said exactly “gotta love the rainy nights”; Anna replied dryly that she omitted his threat of entry from official application. Woman appears approx early thirties, charcoal coat, damp cuffs, umbrella silver; she tilts it back, replies **“Depends on what you're trying to wash away... You don't look like you're here for the view.”** No identity or case connection established. No social roll necessary for greeting.
+
+**Anna:** Per explicit order, new **formal S-RED petition ANNA-S01-C09-002** submitted at **23:22** to Civic Police site-safety/incident coordination, requesting lawful cordon access and named site lead/scene procedure for SC-10 in alleged synthetic-threat incident envelope. **Dispatch timer and legal release are NOT resolved.** The player personally rolls **natural 3d6 with NO attribute/skill** to determine the existing Anna R-EDP 1–4 five-minute turns and max releasable items. Current status `submitted_awaiting_player_3d6_dispatch_roll`; no authorized entry, no extra evidence, no warrant. The earlier Anna initial request `ANNA-S01-C09-001` stays completed with two metadata items. Logan may simultaneously talk with woman or question attendant while timer roll is needed. No automatic alert/Heat just for lawful filing.
+
+**Current state:** scene **S01-009, 23:22**, at silver umbrella woman on public approach of Blue Stair SC-10, one minor rib/flank wound, **HP11/16**, Defense17 Guard9 P1, Stress0/6 Strain0/6, NOCTURNE15+45, 275 credits. Case09 pressure0/6, no core evidence or witnesses authenticated. All 4 combat techniques and 3 individual d6 inputs remain in every response's LAST companion footer. Do not speak for Logan or assume he crossed the tape. Await player response and natural Anna dispatch dice.
+
+---
+
 ## SESSION 1 — FIRST BLUE STAIR PUBLIC PERIMETER SURVEY (23:21, Nov 11, 2189)
 
 **Player declared:** “Action 1: Stabilize; Action 2: Interact; Ask Anna for casework assistance. Logan looks around the scene as he begins taking in all of the information he can and looking for oddities.”
