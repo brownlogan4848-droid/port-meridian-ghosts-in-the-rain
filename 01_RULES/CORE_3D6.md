@@ -1,5 +1,8 @@
 # 3d6 core rules — Port Meridian, version 2.0
 
+## Player-controlled dice — binding table rule (Session 1)
+**The player supplies every new physical 3d6 result.** The Keeper must never generate, simulate, invent, randomly sample, or quietly choose die faces for Logan, Anna, NPCs, opponents, environmental checks or procedural tables. Instead state the exact check/actor, three clickable D6 inputs, attribute + skill + modifiers, target and stakes, then WAIT for the player's three selected die faces. Previously resolved historical rolls remain recorded, but an assistant-made roll for a check still **pending** resolution is voided and rerolled by the player. The player may submit a freeform action without dice; adjudicate it without a roll when no stakes exist, otherwise request the missing dice. The standard after-roll, before-consequences Push choice remains entirely the player's. The always-on player companion at the bottom of each Keeper reply is defined by `08_KEEPER/LIVE_COMPANION_TRACKER.md` and `LIVE_COMPANION_CONFIG.json`.
+
 ## Resolution
 Roll **3d6 + Attribute + trained Skill + situational modifiers**. Meet or beat the target number. The roll is made in the open unless it would disclose a secret fact; for hidden checks, the Keeper should declare stakes first and use a verifiable roll log. Do not change a roll after seeing it. No exploding dice.
 
