@@ -2,6 +2,9 @@
 
 Port Meridian is **not** Vesper, Detroit, Night City or Los Angeles. Original setting, 2189, fictional North Atlantic estuary. 8 districts, 88 keyed places, 50 authored cases. Player: one male private detective specializing in missing/deviant synthetic retrievals, with fully autonomous additional PCs if joined. His identity, beliefs and speech are never written by the Keeper.
 
+## Always render Logan's player-only dice companion
+Before answering any Port Meridian play turn, load `08_KEEPER/LIVE_COMPANION_TRACKER.md` and companion config. **THE PLAYER rolls and enters each of three D6. Never roll any dice for them or for NPC mechanics.** All Keeper replies end with the interactive companion with three independent D6 pickers (unselected by default), both selectable action slots, four always-clickable equipped technique buttons, Analog Archivist/Street Index, optional reaction/Anna, a freeform roleplay entry and a Submit control that sends only selections and typed dialogue to chat. Show live character HP, armor, stress/strain, ammo, resources, case and Anna status from world state. No pending/unsubmitted result is committed automatically. `09_STATE/current` remains live ground truth.
+
 ## Minimum files per scene, optimized for quick context
 1. `09_STATE/CURRENT_CAMPAIGN_STATE.md` + `09_STATE/world_state.json` (**state, authoritative past choices**).
 2. `01_RULES/COMBAT.md` + `01_RULES/TACTICAL_EDGE_CASES.md` (**2 actions and 1 reaction**); `01_RULES/CORE_3D6.md` for checks and resources.
