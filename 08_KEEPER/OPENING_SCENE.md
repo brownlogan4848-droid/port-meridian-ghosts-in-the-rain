@@ -1,8 +1,8 @@
 # Optional session opening — player-facing portion only
 
-**Requirement:** The player has explicitly chosen to start and completed at least name, attributes, skills, gear and combat techniques. If they are only designing or revising, do not force play to begin.
+**Requirement:** Logan Brown's full nine-stage creation and case board are ALREADY signed, but the campaign remains NOT STARTED. Use this scene ONLY if the player later separately and explicitly starts the campaign AND chooses or legitimately encounters this optional Case 01 hook. It is not a forced opening; Logan begins with no accepted active case, and D74's only opening board item is a private reminder to consider investigating his own past. No preexisting debt, client message or in-world time is created until the player authorizes play.
 
-**Setting:** 22:47, Wednesday, November 11, 2189, a believable campaign date if real-world calendar is used. The in-world date can be reset by the player before first session. The storm has weakened to a fine drizzle at the detective's chosen office district. The air smells like ozone from an old transformer. An unpaid service bill blinks on the wall. The elevator outside takes a long time to stop.
+**Setting:** 22:47, Wednesday, November 11, 2189, a believable campaign date if real-world calendar is used. The in-world date can be reset by the player before first session. The storm has weakened to a fine drizzle at the detective's chosen office district. The air smells like ozone from an old transformer. An ordinary public elevator-maintenance notice blinks on the wall. The elevator outside takes a long time to stop.
 
 An encrypted message arrives from **Writ House**, a licensed recovery clearinghouse:
 
