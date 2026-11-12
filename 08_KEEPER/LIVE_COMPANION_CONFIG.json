@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "profile": "Port Meridian Logan Brown",
+  "always_show_in_keeper_replies": true,
+  "user_rolls_all_dice": true,
+  "dice": {
+    "count": 3,
+    "faces": 6,
+    "initial": "unset",
+    "accept_only_complete_triplets": true,
+    "auto_roll": false
+  },
+  "submit": {
+    "direct_new_chat_message": true,
+    "omit_unselected": true,
+    "include_player_text_if_entered": true,
+    "do_not_auto_apply_resources": true
+  },
+  "hud_fields": [
+    "pc_name",
+    "current_scene",
+    "case_id",
+    "HP",
+    "Defense",
+    "Guard",
+    "Protection",
+    "Stress",
+    "Strain",
+    "primary_ammo_loaded",
+    "spare_ammo",
+    "credits",
+    "case_pressure",
+    "Anna_pending_due",
+    "combat_actions_remaining",
+    "reaction_remaining"
+  ],
+  "equipped_techniques": {
+    "close": [
+      {
+        "id": "GF-C13",
+        "name": "Duster-Line Wall Glide",
+        "description": "-1 melee primary damage; shift 1m into physically existing adjacent cover on hit"
+      },
+      {
+        "id": "GF-C10",
+        "name": "Turnstile Leg Reap",
+        "description": "Forfeit melee hit damage to Ground eligible target on hit"
+      }
+    ],
+    "ranged": [
+      {
+        "id": "GF-R10",
+        "name": "Two-Silhouette Sweep",
+        "description": "Two visible legal targets within 3m; one shared attack -2; two cartridges, -1 primary damage each"
+      },
+      {
+        "id": "GF-R11",
+        "name": "Split-Frame Shot-to-Throw",
+        "description": "Pistol hit within 0–2m with free hand: -1 shot damage, defender TN14 to resist Grounded; same action"
+      }
+    ]
+  },
+  "actions": [
+    "Move",
+    "Sprint",
+    "Attack: NOCTURNE-15",
+    "Attack: Brawling",
+    "Aim",
+    "Reload",
+    "Draw / Swap",
+    "Interact",
+    "Help",
+    "Grapple / Shove",
+    "Stabilize",
+    "Hack local device",
+    "Guard",
+    "Recover",
+    "Disengage"
+  ],
+  "reactions": [
+    "Dodge",
+    "Brace",
+    "Parry",
+    "Guard reaction"
+  ],
+  "noncombat_abilities": [
+    "Analog Archivist",
+    "Street Index"
+  ],
+  "anna_option": "Ask Anna / authorize casework",
+  "combat_action_slots": 2,
+  "combat_reactions": 1,
+  "current_unresolved_check": {
+    "purpose": "Exterior leap onto grated service platform",
+    "attribute": "Agility",
+    "attribute_value": 3,
+    "skill": "Athletics",
+    "skill_value": 0,
+    "TN": 14,
+    "requires_user_dice": true,
+    "preexisting_keeper_unresolved_roll_superseded": true
+  },
+  "source_rule": "08_KEEPER/LIVE_COMPANION_TRACKER.md",
+  "primary_state": "09_STATE/world_state.json"
+}
