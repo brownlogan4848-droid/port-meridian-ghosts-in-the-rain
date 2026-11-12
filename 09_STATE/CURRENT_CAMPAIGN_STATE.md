@@ -1,4 +1,14 @@
 # CURRENT CAMPAIGN STATE — Session 1 active; Case 09, Anna petition pending, exterior descent hazard
+## SESSION 1 — NIGHT WITH NELL, MORNING AT LOGAN'S LOFT (07:12, Nov 12, 2189)
+
+**Exact player:** Logan gently brushes Nell's face, says “for once...I won't argue with the evidence at hand,” helps her stand, they mutually kiss under neon rain. Hard cut to their entry into LOGAN'S PRIVATE HOME, where both voluntarily embrace, kiss and move to bedroom; user explicitly says their consensual adult intimacy occurs OFFSCREEN, camera pans away, night fades into morning. **No graphic narration.** Logan tosses wrist console onto living room couch. Its screen briefly awakens displaying the prior privately retained FAILED comparative baseline: “POSSIBLE SYNTHETIC / ACT WITH EXTREME CAUTION / APPREHEND OR TERMINATE” but **NEITHER Logan NOR Nell notices**. No automatic detention, alert to police, biometric verification, broadcast, forced relationship or true-origin revelation. Console remains on couch, operable, screen dark by morning.
+
+**Travel and place:** From upper Halo Stack pedestrian passage after prior gentle tumble, both reach personally owned Detective's Loft in independent **Slateglass Annex, Upper Halo Stack, near Trellis Tower HS-02**, about 00:39 Nov12, with panoramic high-rise windows. NO unpurchased security features or functional upgrades, no invented unit number. Morning **07:12 Nov12** after fade-to-black. Nell voluntary overnight guest by bedroom window, awake, greeting Logan and thanking him for prior night, curious whether he is okay. User controls all Logan's speech/actions now, with no forced disclosure or romantic commitment. Nell first name only, true origin UNKNOWN. **HP11/16, untreated minor left ribs −1 physical checks**, sleep alone does NOT heal. Credits263, Defense17 Guard9 P1 Stress0 Strain0, NOCTURNE ammo15+45, Case09 pressure0/6. No automatic evidence or escalation; long nighttime delay may alter future scene logistics only after supported external event. Anna official conditional SUPERVISED VISUAL Blue Stair approval remains contingent on site reader and safety lead; not used. No rolls pending.
+
+**Mandatory full companion LAST:** 3 separate blank d6 selects, 2 combat action slots, 4 clickable techniques, optional reaction, Analog Archivist, Street Index, Anna and notes Submit. Wrist console on living-room couch; Nell hasn't handled it.
+
+---
+
 ## SESSION 1 — STREET INDEX STRONG SUCCESS, NELL FALLS ON LOGAN (00:25, Nov 12, 2189)
 
 **Exact player dice:** 6,5,6 natural17 +6 = **23 vs TN12**, margin **11 STRONG SUCCESS**. Perception3 + Streetwise1 + Street Index2. Validates a lawful, available public pedestrian/service-side upper connection near freight viaduct toward Slateglass Annex, NOT arbitrary right to enter restricted utility spaces. Street Index use marked spent once for **S01-025** (later S01-026 scene records aftermath). No new dice or Push; natural17 is not natural18 crit.
