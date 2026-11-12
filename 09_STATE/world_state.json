@@ -1,6 +1,6 @@
 {
   "campaign_status": "active",
-  "in_world_datetime": "2189-11-11T23:31:00",
+  "in_world_datetime": "2189-11-11T23:32:00",
   "primary_pc": {
     "name": "Logan Brown",
     "origin": "SYNTHETIC",
@@ -3359,6 +3359,55 @@
         "Anna_due": "23:32"
       },
       "immutable_starting_choices_preserved": true
+    },
+    {
+      "scene_id": "S01-019",
+      "session": 1,
+      "in_world_timestamp": "2189-11-11T23:32:00",
+      "pc_location_id": "SC-10",
+      "player_action_exact": "Logan leans back against a wall as he looks down to his wrist console and then back up to nell as he listens and watches",
+      "event_type": "Anna_due_first_substantive_reply_and_Nell_reception_no_private_information",
+      "description": "Nell says unnamed expected person did not identify hospital department or staff; receptionist offers normal public inquiry process without protected data. Logan observes. Anna's scheduled official site-access request received one source-tagged procedural disposition: conditional supervised visual access after site S-RED reader/safety lead verification, no automatic crossing or samples.",
+      "rolls": [],
+      "combat": {
+        "rounds": 0,
+        "participants": [],
+        "objectives_completed": [],
+        "people_rescued_or_harmed": [],
+        "evidence_secured_or_lost": []
+      },
+      "world": {
+        "sites_changed": [],
+        "clocks_changed": [],
+        "faction_observers": [],
+        "reputation_changes": [],
+        "legal_consequences": []
+      },
+      "new_verified_evidence": [
+        {
+          "source": "Official Meridian Civic Police 23:32 coordination reply",
+          "fact": "Conditional supervised visual access pathway subject to verification, no sample rights."
+        }
+      ],
+      "new_disputed_claims": [
+        {
+          "source": "Nell",
+          "claim": "Contact did not specify hospital department or staff",
+          "status": "unverified"
+        }
+      ],
+      "open_questions_and_next_pressure": [
+        "Nell asks if Logan's friend got a positive answer.",
+        "Logan may return to scene for verification, remain with Nell, or other action."
+      ],
+      "changes": {
+        "scene_id": "S01-019",
+        "time": "2189-11-11T23:32:00",
+        "HP": 11,
+        "case_pressure": 0,
+        "Anna_status": "first reply received"
+      },
+      "immutable_starting_choices_preserved": true
     }
   ],
   "reference_version": "2.0",
@@ -3379,16 +3428,16 @@
   },
   "active_session_number": 1,
   "current_scene": {
-    "scene_id": "S01-018",
+    "scene_id": "S01-019",
     "session": 1,
-    "status": "Nell_and_Logan_at_public_hospital_reception_making_general_inquiry",
+    "status": "Nell_reception_inquiry_Anna_official_reply_received",
     "district": "Saint Coil",
     "site_name": "The Blue Stair public entrance beside municipal cordon",
     "site_id": "SC-10",
     "near_keyed_site_id": "SC-10",
-    "time_local": "2189-11-11T23:31:00",
+    "time_local": "2189-11-11T23:32:00",
     "weather": "Late-night rain, slick illuminated bridge steps and wind across the channel",
-    "location_basis": "Player expressly walked into public Saint Coil hospital lobby beside Nell, promised to keep badge concealed and agreed to conversation. They reached public reception desk with Nell initiating ordinary missing-contact inquiry; no private hospital medical record was accessed, no coercion, no restricted areas entered.",
+    "location_basis": "Logan leaning against wall in public Saint Coil Hospital lobby, monitoring wrist console and listening to Nell and receptionist. No other Logan action. Anna official scene-access reply received at scheduled 23:32; no crossing of Blue Stair cordon.",
     "pc_action_committed": true,
     "combat_active": false,
     "active_case_ids": [
@@ -3408,7 +3457,7 @@
         {
           "id": "SC10-OBS2",
           "name": "Woman calling herself Nell (identity unverified; silver umbrella)",
-          "description": "Woman calling herself Nell (unverified first name; dark wet hair, gray-green eyes, repaired charcoal coat) enters hospital public lobby with Logan, folds silver umbrella and asks receptionist for advice because unnamed expected person is late. She pauses when asked if visitor was from emergency department or another service, looks at Logan. Identity/visitor's identity/origin still unknown.",
+          "description": "Nell says expected unnamed visitor only told her they needed to speak to someone at the hospital; Nell did not know which department/staff. Reception offered no protected details. Nell returns to Logan and asks if his friend had better luck.",
           "identity_known": false,
           "relationship_to_case": "unknown"
         },
@@ -3422,18 +3471,18 @@
         {
           "id": "SC10-HOSP-REC1",
           "name": "Unidentified hospital night receptionist",
-          "description": "Adult man, rectangular glasses and lanyard, behind public hospital lobby reception counter. Advises he can explain contact inquiry procedure but cannot disclose confidential patient information without authorization. Asks whether visitor came to emergency department or another part of hospital.",
+          "description": "Hospital night receptionist offered ordinary contact inquiry procedure, no disclosure of confidential patient or visitor presence. Suggested calling expected person directly, waiting or contacting duty supervisor if immediate safety concern.",
           "identity_known": false,
           "relationship_to_case": "unknown"
         }
       ],
-      "environment": "Inside Saint Coil Hospital public reception lobby. Doors open to rain-soaked street, seating and waiting room signage, hospital receptionist at desk, security officer in glass booth, routine patients and staff. No access beyond public lobby or personal data retrieval.",
+      "environment": "Public hospital lobby with reception, waiting chairs, elevators; Logan at wall, Nell returning from desk. No restricted access.",
       "force_or_threat": "No force, no security confrontation or combat. Logan badge voluntarily concealed, pistol holstered; Nell asks for benign assistance, receptionist insists on privacy requirements."
     },
     "hazard": {
       "type": "minor fall injury",
       "status": "stable; physical checks penalized -1 until treatment",
-      "current_position": "Inside public Saint Coil Hospital lobby beside Nell at reception desk; existing rib bruise untreated, no physical exertion requiring roll.",
+      "current_position": "Public hospital lobby, leaning against wall, untreated rib injury. No wound care.",
       "safe_platform_reached": true,
       "HP_loss_so_far": 5,
       "unjustified_superhuman_movement": false,
@@ -3461,7 +3510,7 @@
     "pending_anna_request_ids": [
       "ANNA-S01-C09-002"
     ],
-    "note": "Logan said he wasn't made for half-assed work, expressed uncertainty about Nell, chose to walk with Nell into PUBLIC hospital lobby, said Specialist badge makes some people recognize his role and agreed to conceal badge. Nell gently distinguishes badge from personal identity; she accepts deal, enters beside Logan, speaks to receptionist of unnamed overdue contact. Receptionist asks if expected person came through emergency or other department, cannot reveal private patient records without authority; Nell pauses and looks to Logan, no disclosure or manipulation yet. Anna official petition first reply due23:32, currently 23:31. HP11, rib penalty remains, pressure0.",
+    "note": "Logan watches Nell's unprivileged reception inquiry. Nell doesn't know unnamed visitor's department/staff. At 23:32 official Anna petition yields conditional supervised VISUAL scene inspection after mandatory on-site S-RED and safety lead verification; no permission to handle evidence. Case09 pressure0, HP11; no roll, combat, or player decision preempted.",
     "baseline_check_pending": {
       "purpose": "Notice observable behavioral inconsistencies in woman's response to Logan's improvised phrases, not determine synthetic/human identity",
       "status": "resolved_success_strong",
@@ -3519,6 +3568,16 @@
       "conclusion": "No validated origin/personhood/identity determination; hospital reference is a potential conversational lead, not confirmed case evidence.",
       "no_new_roll": true,
       "no_specialized_sensor_claimed": true
+    },
+    "anna_site_access_update": {
+      "received_at": "2189-11-11T23:32:00",
+      "request_id": "ANNA-S01-C09-002",
+      "disposition": "conditional_supervised_visual_inspection",
+      "source": "Meridian Civic Police incident-scene coordination",
+      "entry_status": "not_entered",
+      "condition": "On-site credential reader plus scene safety lead clearance",
+      "scope": "Visual examination only, no evidence handling",
+      "packet_entries_delivered": 1
     }
   },
   "pending_ai_requests": [
@@ -3602,7 +3661,7 @@
         "privacy": "only active credential category, incident envelope, protected pseudonym"
       },
       "requested_at": "2189-11-11T23:22:00",
-      "status": "submitted_awaiting_custodian_response",
+      "status": "first_substantive_reply_received_conditional_access",
       "roll_dice": [
         5,
         6,
@@ -3613,11 +3672,21 @@
       "turn_length_seconds": 300,
       "first_reply_due_at": "2189-11-11T23:32:00",
       "packet_entry_cap": 3,
-      "access_decision": "pending_independent_site_lead_authorization",
-      "entries_delivered": [],
+      "access_decision": "conditional_visual_inspection_subject_to_site_lead_and_credential_verification",
+      "entries_delivered": [
+        {
+          "entry_id": "ANNA-S01-C09-002-E01",
+          "source": "Meridian Civic Police incident-scene coordination",
+          "record_type": "S-RED site-access disposition",
+          "released_at": "2189-11-11T23:32:00",
+          "content": "Conditional supervised visual inspection of Blue Stair incident landing after on-site S-RED identity verification and safety lead approval. No handling/removing samples.",
+          "provenance": "Official 23:32 response, packet cap 3; one record released"
+        }
+      ],
       "custody_or_access_limits": "A formal site-access request is submitted, but Anna must receive the player's natural 3d6 to determine first response ETA and max releasable entries; no right to cross emergency cordon before safety lead's decision. The on-site guard may be asked directly.",
-      "next_reply_owed": "23:32 local first substantive site safety response, maximum 3 source-tagged releasable entries; decision independently controlled by site authority",
-      "dispatch_roll_origin": "player entered 5,6,3 natural14; no attributes/skills/push"
+      "next_reply_owed": "First substantive reply received; next step is Logan's discretionary on-site verification, not a scheduled automatic second dispatch.",
+      "dispatch_roll_origin": "player entered 5,6,3 natural14; no attributes/skills/push",
+      "response_received_at": "2189-11-11T23:32:00"
     }
   ],
   "companion_tracker": {
@@ -3642,7 +3711,7 @@
     "include_two_optional_combat_action_slots": true,
     "include_freeform_dialogue_field": true,
     "submission_policy": "only explicitly selected dice/techniques/actions/abilities/reaction/Push and typed dialogue are sent as a new user chat message; no automatic defaults, no free actions, no uncommitted state changes",
-    "user_interaction_state": "No roll pending; Logan and Nell inside public hospital lobby at reception. Clerk asked Nell whether missing visitor is from emergency or another service; no private information accessed. Anna site access request due 23:32.",
+    "user_interaction_state": "Anna's official first reply arrived 23:32 with conditional supervised visual scene access; Logan still in public hospital lobby and Nell asks about success. No pending roll.",
     "dice_roll_pending": null
   }
 }
