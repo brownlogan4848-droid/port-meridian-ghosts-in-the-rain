@@ -1,4 +1,19 @@
 # CURRENT CAMPAIGN STATE — Session 1 active; Case 09, Anna petition pending, exterior descent hazard
+## SESSION 1 — STREET INDEX SUCCEEDS; LOGAN STEPS INTO HALL WITH HANDS UP (07:24:30, Nov 12, 2189)
+
+**Player exact:** Street Index escape-route check: dice 6, 2, 4, natural 12, +6 modifier, total 18 vs TN 14.
+Logan says as he reaches the door "yes, I'm opening the door and stepping out now. My hands are up" Logan reaches down and opens the door as he steps out and goes to look at whoever is outside
+
+**Roll:** USER-owned 3d6 **[6,2,4] natural12 + Perception3 + Streetwise1 + Street Index2 = 18 vs TN14**, ordinary SUCCESS with +4 margin; not natural18, no Push/Stress. Street Index reserved in prior scene **now EXPLICITLY SPENT in S01-033**. Anna's existing lawful generic eastern annex structural sketch plus Logan's trained Streetwise reveals a **physically viable older maintenance connection**: in Logan's loft, UTILITY RECESS OFF BEDROOM HALLWAY, manual-retained removable access panel (must physically Interact/open), narrow legacy service passage/ladder TWO LEVELS DOWN, landing into common lower maintenance stairs. No magical auto-open, teleport, extra combat action or proof lower route unguarded. Only Logan sees Anna private map; **Nell not yet told**. This exit remains unused and is INSIDE the apartment, now behind Logan.
+
+**User Logan** said he would step out, hands up, actually **OPENED** his own loft front door and **STEPPED OUT INTO EASTERN UPPER RESIDENTIAL CORRIDOR** with BOTH HANDS RAISED. NOCTURNE-15 **HOLSTERED** (15 loaded+45 spare), no attack, no initiative, no hand-over of Nell. Opponents have not arrested, disarmed, shot or grabbed him. Nell remains INSIDE behind overturned table (light-cover +2 when geometry applies); angled couch elsewhere +2 separately, no stacking; concrete +4 when appropriate. Door now OPEN by Logan, not breached; interior line of sight depends on furniture/angle.
+
+**Logan's actual visual:** THREE dark armoured highly trained armed operators, nearest **PH-02 Anvil** ~2m by doorway, shotgun across chest and unused breaching kit; **PH-03 Thread** ~6m with compact automatic/PDW held low but ready, **PH-01 Vantage** ~12m toward lift junction with rifle/heavier armor and identifiable three narrow silver bars on visor. He has NOT authenticated their identities, faction or elite client; do not call them Phenoms to Logan without earning it. **PH-04 Glass** stays at external ground vehicle, not visible, no corridor LOS. Commander says Logan is wise to come outside, group not here to arrest or investigate him, demands person inside to come with them, asks "Are you going to cooperate?" NO physical attack, combat or initiative yet. These are professionally armed and dangerous, city police/municipal authorities WILL NOT respond against them during conflict.
+
+**Current:** S01-034 Nov12 2189 **07:24:30**, Logan in hall hands raised, inside loft Nell behind cover, door open. HP11/16, untreated rib wound -1 relevant physical, Defense17 Guard9 P1 Stress0 Strain0, credits263, case09 pressure0/6, Phenom clock4/4 active precombat (not a damage meter). Hidden Nell actually synthetic gestation potential KEEPER ONLY, current pregnancy not established; Anna old unverified behavioral red warning has been viewed by Logan, no true origin revelation. No dice pending now. Next roleplay turn requires only player's intended dialogue/action; DO NOT pre-script surrender, execution or breach. If combat begins, use exact initiative rules and player-supplied 3d6 for all who roll, each with 2 actions and 1 reaction. Permanent character sheet unaffected; both canonical state files updated. Full always-on companion LAST with blank dice, two action slots, four clickable techniques, optional reaction, Analog Archivist/Street Index/Anna and freeform Submit.
+
+---
+
 ## SESSION 1 — LOGAN BLUFFS SURRENDER, ANNA SEARCHES EXIT (07:24:25, Nov 12, 2189)
 
 **Exact player:** Use Street Index.
