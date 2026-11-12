@@ -1,6 +1,6 @@
 {
   "campaign_status": "active",
-  "in_world_datetime": "2189-11-11T23:25:00",
+  "in_world_datetime": "2189-11-11T23:26:00",
   "primary_pc": {
     "name": "Logan Brown",
     "origin": "SYNTHETIC",
@@ -1953,6 +1953,15 @@
           "quality": "Unverified conversational lead; source personally encountered but unsupported",
           "accepted": false,
           "verified": false
+        },
+        {
+          "source": "Logan direct public-side view at taped Blue Stair landing at 23:26",
+          "time_learned": "2189-11-11T23:26:00",
+          "title": "Cordoned six-step landing, protected municipal marker and dark residue",
+          "summary": "Public-access vantage shows taped-off roughly six steps, dark residue near edges of two lower treads beside a rain-fed drain, and a rain-sheltered municipal evidence marker. Material not yet identified, blood direction not analyzed, marker contents not read, no source provenance or crime facts verified.",
+          "quality": "Observed unverified physical details from outside cordon",
+          "accepted": false,
+          "verified": false
         }
       ],
       "verified_evidence": [],
@@ -3079,6 +3088,46 @@
         "Anna_due": "23:32"
       },
       "immutable_starting_choices_preserved": true
+    },
+    {
+      "scene_id": "S01-013",
+      "session": 1,
+      "in_world_timestamp": "2189-11-11T23:26:00",
+      "pc_location_id": "SC-10",
+      "player_action_exact": "Logan looks to her a little confused as he says to her \"Logan...you have a goodnight and sorry to bother you\" Logan turns as he looks into his reflection in a puddle before walking through it and making his way to the crimes scene",
+      "event_type": "Logan_ends_umbrella_interview_apologizes_and_approaches_scene_cordon",
+      "description": "Logan apologized and offered first name to woman, crossed reflective rain puddle, walked to Blue Stair taped-off landing from public side. Attendant offers direct badge verification and safety-lead coordination; user not yet consented/presented badge/crossed tape. Visible dark residue, municipal sheltered evidence marker, ~six enclosed steps, not yet authenticated. No fight, legal trespass, clue certification or pressure change; Anna official request reply still due23:32.",
+      "rolls": [],
+      "combat": {
+        "rounds": 0,
+        "participants": [],
+        "objectives_completed": [],
+        "people_rescued_or_harmed": [],
+        "evidence_secured_or_lost": []
+      },
+      "world": {
+        "sites_changed": [],
+        "clocks_changed": [],
+        "faction_observers": [],
+        "reputation_changes": [],
+        "legal_consequences": []
+      },
+      "new_verified_evidence": [],
+      "new_disputed_claims": [],
+      "open_questions_and_next_pressure": [
+        "Logan may volunteer S-RED credential at barrier reader for on-site verification and safety lead request, wait official 23:32 response, attempt public-side inspection or choose other action.",
+        "Blood pattern core clue remains obtainable by direct scene investigation; no manufactured access or confirmed analysis yet."
+      ],
+      "changes": {
+        "scene_id": "S01-013",
+        "time": "2189-11-11T23:26:00",
+        "HP": 11,
+        "case_pressure": 0,
+        "gun": "holstered",
+        "cordon_crossed": false,
+        "Anna_due": "23:32"
+      },
+      "immutable_starting_choices_preserved": true
     }
   ],
   "reference_version": "2.0",
@@ -3099,16 +3148,16 @@
   },
   "active_session_number": 1,
   "current_scene": {
-    "scene_id": "S01-012",
+    "scene_id": "S01-013",
     "session": 1,
-    "status": "Anna_baseline_review_and_umbrella_hospital_account",
+    "status": "at_Blue_Stair_tape_attendant_offers_on_site_credential_verification",
     "district": "Saint Coil",
     "site_name": "The Blue Stair public entrance beside municipal cordon",
     "site_id": "SC-10",
     "near_keyed_site_id": "SC-10",
-    "time_local": "2189-11-11T23:25:00",
+    "time_local": "2189-11-11T23:26:00",
     "weather": "Late-night rain, slick illuminated bridge steps and wind across the channel",
-    "location_basis": "Logan remains in public crossing by the cordon speaking closely to unidentified silver-umbrella woman. Municipal attendant withdrew several steps after Logan asserted Specialist authority; still watches and can intervene. No cordon access granted, no detainment performed, gun remains holstered.",
+    "location_basis": "Logan ended conversation with woman, apologized, glanced into pavement puddle, crossed it and walked along lawful public bridge access to municipal cordon at reported SC-10 assault landing. He has not stepped across incident tape nor presented credential or requested direct on-site verification yet. Existing Anna official application still due 23:32.",
     "pc_action_committed": true,
     "combat_active": false,
     "active_case_ids": [
@@ -3121,14 +3170,14 @@
         {
           "id": "SC10-OBS1",
           "name": "Unidentified municipal barrier attendant",
-          "description": "Municipal attendant gave Logan several steps of space after firm Specialist assertion, but explicitly warned to keep weapon holstered; stayed within eyesight by taped landing, radio lowered, still protective of public passage.",
+          "description": "Municipal barrier attendant at tape beside public approach, ready to verify S-RED credential via barrier post reader and call incident safety lead. Has not authorized entry; no hostile response or weapon drawn.",
           "identity_known": false,
           "relationship_to_case": "unknown"
         },
         {
           "id": "SC10-OBS2",
           "name": "Unidentified person with silver umbrella",
-          "description": "Unidentified silver-umbrella woman reports she is waiting for an unnamed person who went into the nearby hospital earlier tonight and was supposed to meet her after, but has not emerged. Refuses to give person's name after being threatened. Denies hospital is an escape route. Asks Logan's name. All self-reported, unverified; no origin classification.",
+          "description": "Silver umbrella woman remains on public approach behind Logan, heard his apology and answered 'You too, Logan' and hoped he finds out what happened. Identity still unknown, no role or species exposed.",
           "identity_known": false,
           "relationship_to_case": "unknown"
         },
@@ -3140,13 +3189,13 @@
           "relationship_to_case": "unknown"
         }
       ],
-      "environment": "Open public Blue Stair passage beside police tape; rain and witnesses; guarded conversation has attracted municipal attendant's attention.",
-      "force_or_threat": "Conversation tense but stable after Logan stepped back; woman voluntarily explained hospital waiting, will not name person. Attendant still keeps sight of parties and cordon. Gun holstered; no threat escalation, arrest or combat."
+      "environment": "Public Blue Stair crossing open adjacent to taped-off six-step lower landing. Rain runs toward drainage channel, dark unverified residue by two lower treads; portable municipal evidence marker under transparent rain guard. Physical reconstruction not yet achieved; marker and residue remain inside cordon, no tampering. Municipal reader available for voluntary logged S-RED verification.",
+      "force_or_threat": "Tense prior social confrontation resolved with Logan's apology/departure; attendant now offering calm on-site credential process. No arrest, assault, weapon draw, firefight, or case clock advance."
     },
     "hazard": {
       "type": "minor fall injury",
       "status": "stable; physical checks penalized -1 until treatment",
-      "current_position": "Public Blue Stair approach, Logan stepped back from umbrella woman, holstered NOCTURNE-15, attendant observing at a distance.",
+      "current_position": "Public access at the municipal tape to lower Blue Stair landing, not across barrier. Holstered firearm and untreated minor rib wound.",
       "safe_platform_reached": true,
       "HP_loss_so_far": 5,
       "unjustified_superhuman_movement": false,
@@ -3174,7 +3223,7 @@
     "pending_anna_request_ids": [
       "ANNA-S01-C09-002"
     ],
-    "note": "Player asks Anna to run a baseline and asks woman about hospital person and escape. Anna analyzes EXISTING Logan-recorded behavioral observations (no new sensor capability, external records, automatic identity test or roll). Results: neutral phrases faster, infant phrases caused repeated hospital glance, machine-dehumanization elicited grip tension/stare, detention threat provoked guardedness; species/identity cannot be determined. Woman states someone went into hospital earlier tonight and was to meet her outside; has not come out; refuses name, denies exit pretext, asks Logan's name. Unverified verbal account, not confirmed hospital patient/visitor or crime witness. Time23:25, HP11 and case09 pressure0, Anna formal access response due23:32.",
+    "note": "Player exactly apologized to unnamed woman and moved to crime scene via puddle. From public bridge approach, Logan visually perceives cordoned ~6 steps, unverified dark residue on two lower treads near drain, a rain-sheltered municipal evidence marker. No forensic sample, direct source analysis, or verified core clue claimed. Guard acknowledges submitted request but offers on-site credential reader verification and site safety lead contact; neither has occurred without player's choice. Anna official first reply remains due23:32. Case pressure0, HP11; no roll needed for ordinary movement.",
     "baseline_check_pending": {
       "purpose": "Notice observable behavioral inconsistencies in woman's response to Logan's improvised phrases, not determine synthetic/human identity",
       "status": "resolved_success_strong",
@@ -3355,7 +3404,7 @@
     "include_two_optional_combat_action_slots": true,
     "include_freeform_dialogue_field": true,
     "submission_policy": "only explicitly selected dice/techniques/actions/abilities/reaction/Push and typed dialogue are sent as a new user chat message; no automatic defaults, no free actions, no uncommitted state changes",
-    "user_interaction_state": "No new roll pending; Anna reviewed existing baseline without new magical data. Woman asks Logan's name. Anna formal site-access reply due23:32.",
+    "user_interaction_state": "Logan at municipal scene tape; guard offers voluntary on-site S-RED badge verification and safety lead call, no access yet; player decides how to proceed. No dice pending.",
     "dice_roll_pending": null
   }
 }
