@@ -1,6 +1,6 @@
 {
   "campaign_status": "active",
-  "in_world_datetime": "2189-11-11T23:27:00",
+  "in_world_datetime": "2189-11-11T23:28:00",
   "primary_pc": {
     "name": "Logan Brown",
     "origin": "SYNTHETIC",
@@ -3178,6 +3178,51 @@
         "cordon_crossed": false
       },
       "immutable_starting_choices_preserved": true
+    },
+    {
+      "scene_id": "S01-015",
+      "session": 1,
+      "in_world_timestamp": "2189-11-11T23:28:00",
+      "pc_location_id": "SC-10",
+      "player_action_exact": "Logan makes his way down as he says openly to the lady \"still no luck for you either huh?\"",
+      "event_type": "Logan_reapproaches_umbrella_woman_at_hospital_canopy",
+      "description": "Logan reached public hospital canopy and casually asked woman if no luck. Woman says expected unnamed visitor has not appeared, she worries, notices Logan's painful ribs and asks about his attempted crime scene access. Identity/case link not established. No new roll, combat or unauthorized crossing. Anna site access request remains due23:32.",
+      "rolls": [],
+      "combat": {
+        "rounds": 0,
+        "participants": [],
+        "objectives_completed": [],
+        "people_rescued_or_harmed": [],
+        "evidence_secured_or_lost": []
+      },
+      "world": {
+        "sites_changed": [],
+        "clocks_changed": [],
+        "faction_observers": [],
+        "reputation_changes": [],
+        "legal_consequences": []
+      },
+      "new_verified_evidence": [],
+      "new_disputed_claims": [
+        {
+          "claim": "Expected unnamed hospital visitor is overdue",
+          "source": "Silver-umbrella woman's statement",
+          "status": "unverified self-report"
+        }
+      ],
+      "open_questions_and_next_pressure": [
+        "Woman awaiting Logan's answer about scene access and ribs.",
+        "Unidentified person's stated absence may be pursued only through lawful appropriate investigation.",
+        "Anna first site-access request response due23:32."
+      ],
+      "changes": {
+        "scene_id": "S01-015",
+        "time": "2189-11-11T23:28:00",
+        "HP": 11,
+        "case_pressure": 0,
+        "Anna_due": "23:32"
+      },
+      "immutable_starting_choices_preserved": true
     }
   ],
   "reference_version": "2.0",
@@ -3198,16 +3243,16 @@
   },
   "active_session_number": 1,
   "current_scene": {
-    "scene_id": "S01-014",
+    "scene_id": "S01-015",
     "session": 1,
-    "status": "woman_spotted_at_hospital_side_public_canopy",
+    "status": "Logan_rejoined_umbrella_woman_at_public_hospital_canopy",
     "district": "Saint Coil",
     "site_name": "The Blue Stair public entrance beside municipal cordon",
     "site_id": "SC-10",
     "near_keyed_site_id": "SC-10",
-    "time_local": "2189-11-11T23:27:00",
+    "time_local": "2189-11-11T23:28:00",
     "weather": "Late-night rain, slick illuminated bridge steps and wind across the channel",
-    "location_basis": "Logan declared intent to return and enter scene later, backed away from municipal crime-scene cordon and looked for unidentified silver-umbrella woman. He did not present his badge, cross tape, or touch evidence. Spotted woman around 30m away at public-side hospital entrance canopy, appearing to look through glass doors. He has not approached or called her yet.",
+    "location_basis": "Logan walked down public walkway to woman standing by hospital canopy, greeted 'still no luck for you either huh?' No entry to protected hospital areas or scene cordon, no weapon drawn, no forcible contact.",
     "pc_action_committed": true,
     "combat_active": false,
     "active_case_ids": [
@@ -3227,7 +3272,7 @@
         {
           "id": "SC10-OBS2",
           "name": "Unidentified person with silver umbrella",
-          "description": "Unidentified silver-umbrella woman left her previous railing position while Logan was away; seen approximately 30 meters away under hospital-side public entrance canopy, looking at glass doors. Same charcoal coat and umbrella. Whether she is waiting for her reported person or anything else remains unknown.",
+          "description": "Unidentified silver-umbrella woman standing beneath public hospital canopy. Says person she waits for is later than expected, worries something changed; recognizes Logan and asks about his scene-access attempt and visible rib discomfort. No person's identity or medical status verified.",
           "identity_known": false,
           "relationship_to_case": "unknown"
         },
@@ -3239,13 +3284,13 @@
           "relationship_to_case": "unknown"
         }
       ],
-      "environment": "Public hospital-side walkway and canopy unobstructed. Crime cordon and unverified dark residue remain behind Logan. Passing commuters and hospital security staff present as normal background, with no confirmed relation to incident.",
-      "force_or_threat": "No combat. Attendant refuses to presume lawful entry just because Logan asserts he will cross when he returns; woman has not provoked, attacked or noticed Logan clearly."
+      "environment": "Hospital-side public entrance canopy, automatic lobby doors with pedestrians, orderly passing empty chair. Crime cordon still back across bridge and remains uncleared. Hospital visitor beyond door not identified.",
+      "force_or_threat": "No fight or immediate physical threat; encounter calmer following Logan's earlier apology. Woman speaks voluntarily; identity and relationship to case unknown."
     },
     "hazard": {
       "type": "minor fall injury",
       "status": "stable; physical checks penalized -1 until treatment",
-      "current_position": "Public walkway between Blue Stair scene and hospital-side entrance, looking toward woman under canopy, ~30m away. Holstered pistol.",
+      "current_position": "At public hospital entrance canopy by silver-umbrella woman; untreated minor left rib injury, pistol holstered.",
       "safe_platform_reached": true,
       "HP_loss_so_far": 5,
       "unjustified_superhuman_movement": false,
@@ -3273,7 +3318,7 @@
     "pending_anna_request_ids": [
       "ANNA-S01-C09-002"
     ],
-    "note": "Logan said 'when I come back... I'm walking right through' to attendant, withdrew and searched for umbrella woman. Attendant answered that authorization will be required and remained at cordon. Woman was not at earlier railing but spotted ~30m away under hospital entrance canopy, looking through glass. No chase, inference of suspect status, or secret ID. Anna notes public visual corroboration of her proximity only; official first response due23:32, still pending; HP11 minor wound, case pressure0. Player to decide whether approach, watch or return.",
+    "note": "User approached woman under hospital canopy and remarked 'still no luck for you either huh?' Woman recognized Logan, noted she still has not met unnamed person, says late beyond agreed time, asks whether he accessed scene and notices signs of sore ribs. All conversational self-report; no name/status proof, no social roll needed. Time 23:28; Anna official request due 23:32; no current case evidence, HP11, pressure0.",
     "baseline_check_pending": {
       "purpose": "Notice observable behavioral inconsistencies in woman's response to Logan's improvised phrases, not determine synthetic/human identity",
       "status": "resolved_success_strong",
@@ -3454,7 +3499,7 @@
     "include_two_optional_combat_action_slots": true,
     "include_freeform_dialogue_field": true,
     "submission_policy": "only explicitly selected dice/techniques/actions/abilities/reaction/Push and typed dialogue are sent as a new user chat message; no automatic defaults, no free actions, no uncommitted state changes",
-    "user_interaction_state": "No new dice pending; user saw woman at hospital public canopy ~30m away. Anna access reply due 23:32. User controls follow-up.",
+    "user_interaction_state": "Woman at hospital canopy waits for Logan's reply. No roll pending, Anna reply due23:32.",
     "dice_roll_pending": null
   }
 }
