@@ -1,6 +1,6 @@
 {
   "campaign_status": "active",
-  "in_world_datetime": "2189-11-11T23:20:00",
+  "in_world_datetime": "2189-11-11T23:21:00",
   "primary_pc": {
     "name": "Logan Brown",
     "origin": "SYNTHETIC",
@@ -1899,6 +1899,24 @@
           "quality": "Observed site context, not a verified clue to the stabbing",
           "accepted": false,
           "verified": false
+        },
+        {
+          "source": "Logan's direct public-side visual survey, SC-10 Blue Stair, 23:21",
+          "time_learned": "2189-11-11T23:21:00",
+          "title": "Unidentified discoloration near cordoned Blue Stair drainage seam",
+          "summary": "A patch of dark discoloration is visible on step edges near a drain inside the municipal cordon, but its material, origin, pattern and relation to the allegation cannot be verified from the public perimeter; direct lawful forensic examination remains required.",
+          "quality": "Observed physical anomaly; unverified material and case relevance",
+          "accepted": false,
+          "verified": false
+        },
+        {
+          "source": "Logan's direct public-side observation at 23:21",
+          "time_learned": "2189-11-11T23:21:00",
+          "title": "Three unidentified people around the public Blue Stair approach",
+          "summary": "Cordon attendant answering pedestrian; silver-umbrella adult lingering and watching the scene; transit cleaner with cart and work lamp pausing to watch attendant. No identity, culpability or incident link established.",
+          "quality": "Ordinary public-side observation, unverified relevance",
+          "accepted": false,
+          "verified": false
         }
       ],
       "verified_evidence": [],
@@ -1917,6 +1935,14 @@
           "type": "lawful_remote_record_petition",
           "description": "Logan instructed Anna to request incident evidence and send a digital S-RED credential proof if needed; limited authenticated attestation submitted to city incident-evidence intake. First response expected 23:02; no records yet granted.",
           "request_id": "ANNA-S01-C09-001",
+          "contract_accepted": false,
+          "warrant_obtained": false,
+          "case_pressure_advanced": false
+        },
+        {
+          "time": "2189-11-11T23:21:00",
+          "type": "site_perimeter_survey_and_Anna_procedural_consult",
+          "description": "Logan surveyed public perimeter and visible bystanders rather than crossing tape. Stabilize chosen without Bleed/Down, no effective medicine and no clot pack consumed. Anna offered help with lawful access request but none authorized/submitted yet.",
           "contract_accepted": false,
           "warrant_obtained": false,
           "case_pressure_advanced": false
@@ -2601,6 +2627,49 @@
         "Anna_initial_reply": "2 procedural entries at 23:02; restricted footage still withheld"
       },
       "immutable_starting_choices_preserved": true
+    },
+    {
+      "scene_id": "S01-008",
+      "session": 1,
+      "in_world_timestamp": "2189-11-11T23:21:00",
+      "pc_location_id": "SC-10",
+      "player_action_exact": "Action 1: Stabilize\nAction 2: Interact\nAsk Anna for casework assistance.\nLogan looks around the scene as he begins taking in all of the information he can and looking for oddities",
+      "event_type": "SC10_public_perimeter_observation_with_unavailable_stabilize",
+      "description": "Stabilize cannot fix an untreated minor rib wound with no Bleed or Down state; pocket clot pack unchanged; no Medicine roll needed. Interact used as public-side inspection: dark discoloration by cordoned step/drain seam, no chemical or blood-pattern authentication yet, three unidentified people observed by attendant, umbrella and cleaner. Anna advised an expedited lawful cordon access request may be prepared on user direction, no new formal request or roll authorized. No case evidence verified and no NPC approach/force initiated.",
+      "rolls": [],
+      "combat": {
+        "rounds": 0,
+        "participants": [],
+        "objectives_completed": [],
+        "people_rescued_or_harmed": [],
+        "evidence_secured_or_lost": []
+      },
+      "world": {
+        "sites_changed": [],
+        "clocks_changed": [],
+        "faction_observers": [],
+        "reputation_changes": [],
+        "legal_consequences": []
+      },
+      "new_verified_evidence": [],
+      "new_disputed_claims": [],
+      "open_questions_and_next_pressure": [
+        "Whether Logan will ask attendant for lawful access, approach umbrella observer/cleaner, use real crime-scene tools at publicly accessible side, or order Anna to submit scoped formal access petition.",
+        "Identifying the dark substance and injury pattern requires a genuine direct investigative action with legitimate access; core clue guaranteed at proper source.",
+        "Minor rib wound −1 physical checks remains untreated; G05 unused."
+      ],
+      "changes": {
+        "scene_id": "S01-008",
+        "time": "2189-11-11T23:21:00",
+        "site": "SC-10",
+        "HP": 11,
+        "Stress": 0,
+        "Strain": 0,
+        "clot_uses_remaining": 1,
+        "Anna_new_request_submitted": false,
+        "case_pressure": 0
+      },
+      "immutable_starting_choices_preserved": true
     }
   ],
   "reference_version": "2.0",
@@ -2621,16 +2690,16 @@
   },
   "active_session_number": 1,
   "current_scene": {
-    "scene_id": "S01-007",
+    "scene_id": "S01-008",
     "session": 1,
-    "status": "arrived_at_SC10_first_public_scene_observation",
+    "status": "public_perimeter_observation_three_unidentified_people_and_cordon_stain_unverified",
     "district": "Saint Coil",
-    "site_name": "The Blue Stair",
+    "site_name": "The Blue Stair public entrance beside municipal cordon",
     "site_id": "SC-10",
     "near_keyed_site_id": "SC-10",
-    "time_local": "2189-11-11T23:20:00",
+    "time_local": "2189-11-11T23:21:00",
     "weather": "Late-night rain, slick illuminated bridge steps and wind across the channel",
-    "location_basis": "Logan recovered from lower Slateglass deck using the player's natural 17 landing roll and then took ordinary lawful pedestrian/public-transit connections from Halo Stack to Saint Coil; no unowned vehicle, unapproved transit gadget or free transport pass was invented. The intervening route was safe, unopposed and took about 23 minutes from the accident. Arrival at publicly accessible edge of the Blue Stair. Did not enter cordoned evidence area, speak to any specific witness or inspect physical trace yet.",
+    "location_basis": "Logan is on the public side of SC-10 Blue Stair. He attempted Stabilize without any Bleed/Down state (not a legitimate therapeutic use), then Interacted by conducting a careful publicly accessible visual survey from outside the cordon. Anna offered procedural casework aid, but no new formal dispatch scope/permission has been selected, no dice rolled or records requested.",
     "pc_action_committed": true,
     "combat_active": false,
     "active_case_ids": [
@@ -2643,32 +2712,32 @@
         {
           "id": "SC10-OBS1",
           "name": "Unidentified municipal barrier attendant",
-          "description": "An adult in a rain shell with a municipal operations patch standing near a temporary barrier, checking traffic through the open passage",
+          "description": "Municipal operations attendant in dark rain shell beside cordon, currently answering a pedestrian's request to pass",
           "identity_known": false,
           "relationship_to_case": "unknown"
         },
         {
           "id": "SC10-OBS2",
           "name": "Unidentified person with silver umbrella",
-          "description": "Adult civilian under a silver umbrella, lingering near the bridge landing and repeatedly glancing at the barrier",
+          "description": "Unidentified adult with silver umbrella, lingering near entrance, twice watching the cordoned steps, avoiding departing flow",
           "identity_known": false,
           "relationship_to_case": "unknown"
         },
         {
           "id": "SC10-OBS3",
           "name": "Unidentified transit cleaner",
-          "description": "Worker in transit orange tending a trolley and damp handrail at public stairs, with work gloves and a portable cleaning light",
+          "description": "Orange-clad transit cleaner paused with trolley and work light, watching attendant",
           "identity_known": false,
           "relationship_to_case": "unknown"
         }
       ],
-      "environment": "The court/hospital/transit bridge remains passable on one side; a smaller taped segment at the reported incident landing is closed. The sealed section has not been examined and no mandatory case clue has been granted without an investigative action.",
+      "environment": "Rain streaks the blue-lit footbridge and drain; public crossing open, a small incident step landing is cordoned. Public-side visual survey reveals dark discoloration near step/drain seam but cannot yet establish whether it is blood, direction of injury, timing or contamination. Cordon remains controlled by municipal attendant.",
       "force_or_threat": "No combat or confirmed threatening person visible, no arbitrary armed ambush triggered."
     },
     "hazard": {
       "type": "minor fall injury",
       "status": "stable; physical checks penalized -1 until treatment",
-      "current_position": "Public approach/landing at The Blue Stair, SC-10",
+      "current_position": "Stable public pedestrian approach, outside cordoned section of The Blue Stair",
       "safe_platform_reached": true,
       "HP_loss_so_far": 5,
       "unjustified_superhuman_movement": false,
@@ -2690,10 +2759,11 @@
         "target": 16,
         "result": "success - halt further fall on structural service deck; no additional damage",
         "push_used": false
-      }
+      },
+      "note": "Minor left rib/flank wound remains untreated -1 physical checks; no bleeding or Down status. G05 Pocket Clot Pack not expended and no medicine roll requested. Any direct forensic sample/examination beyond cordon needs lawful access or stated physical approach, investigation evidence earned by actual activity."
     },
     "pending_anna_request_ids": [],
-    "note": "Player explicitly declined Push for earlier 8 vs TN14 jump. Full impact raw6 minus armor P1 =5 HP, minor left-rib/flank wound -1 physical checks. New user roll [6,5,6]=17, +Agility3 +Athletics0 -minor wound1 =19 vs TN16, success; kick off wall and land on lower service deck, no second impact. Logan then used ordinary public route to SC-10 Blue Stair, arrives 23:20. Anna first reply at 23:02 granted only 2 procedural/index entries, original video/custody still withheld. At Blue Stair observable attendant/umbrella person/transit cleaner are unidentified, no verified crime scene evidence granted or forced NPC encounter. Case pressure remains 0; HP11. Player free to approach or inspect, wound may affect appropriate physical checks."
+    "note": "User chose Stabilize and Interact, asked Anna for assistance, and looked for oddities. Stabilize has no applicable Bleed/Down state so no treatment, no HP, no supply expenditure, no user 3d6 needed. Interact produced public-side grounded observations of possible discoloration inside cordon, silver umbrella observer, transit cleaner, municipal attendant. No blood pattern analysis, identified witness, suspect, core clue or threat certified. Anna can help prepare lawful cordon-access/custodian request on Logan's direction, requiring normal player-rolled dispatch if an official new petition is authorized. 23:21, case09 0/6; no combat."
   },
   "pending_ai_requests": [
     {
