@@ -1,6 +1,6 @@
 {
   "campaign_status": "active",
-  "in_world_datetime": "2189-11-11T22:53:00",
+  "in_world_datetime": "2189-11-11T22:54:00",
   "primary_pc": {
     "name": "Logan Brown",
     "origin": "SYNTHETIC",
@@ -1386,7 +1386,7 @@
       "separate_explicit_start_instruction_received": true
     },
     "current_location_id": "SLATEGLASS-ANNEX-UPPER-HALO-STACK",
-    "current_location_description": "On exterior maintenance access below Slateglass Annex pedestrian concourse, hanging from a support rib over lower service terraces in rain; first descent not completed"
+    "current_location_description": "Lower exterior maintenance platform of Slateglass Annex, several levels beneath loft/concourse; stable after successful vault and ladder descent, above street"
   },
   "story_axes": {
     "concordance_mandate": 1,
@@ -2288,6 +2288,70 @@
         "scene_status": "awaiting_player_three_d6_for_exterior_platform_landing"
       },
       "immutable_starting_choices_preserved": true
+    },
+    {
+      "scene_id": "S01-004",
+      "session": 1,
+      "in_world_timestamp": "2189-11-11T22:54:00",
+      "pc_location_id": "SLATEGLASS-ANNEX-UPPER-HALO-STACK",
+      "player_action_exact": "My three d6 results: 6, 3, 4 (natural total 13). Action 1: Recover. Logan rolls and continues his descent downward as he says to Anna \"how's that evidence coming along?\"",
+      "event_type": "player_rolled_vault_success_and_Anna_status_query",
+      "description": "User provided their own valid 3d6 [6,3,4], totaling 16 including Agility3 and Athletics0 against TN14, successfully landing on grated platform without damage or Push. Logan descended one additional maintenance tier via securely fixed ladder, recovered balance and asked Anna about her existing civic records request. Recover resource action produced no effect because Stress/Strain remain zero. Anna truthfully reported that official evidence review is pending and first substantive reply due 23:02, not yet approved/released.",
+      "rolls": [
+        {
+          "purpose": "High-rise exterior leap, vault and rolling landing on grated service platform",
+          "source": "user physically entered three D6",
+          "dice": [
+            6,
+            3,
+            4
+          ],
+          "natural_total": 13,
+          "attribute": 3,
+          "attribute_name": "Agility",
+          "skill": 0,
+          "skill_name": "Athletics (untrained)",
+          "modifiers": 0,
+          "total": 16,
+          "target": 14,
+          "result": "success",
+          "push_used": false,
+          "stress_cost": 0
+        }
+      ],
+      "combat": {
+        "rounds": 0,
+        "participants": [],
+        "objectives_completed": [],
+        "people_rescued_or_harmed": [],
+        "evidence_secured_or_lost": []
+      },
+      "world": {
+        "sites_changed": [],
+        "clocks_changed": [],
+        "faction_observers": [],
+        "reputation_changes": [],
+        "legal_consequences": []
+      },
+      "new_verified_evidence": [],
+      "new_disputed_claims": [],
+      "open_questions_and_next_pressure": [
+        "Logan can choose a further controlled descent route toward street/rail connections or another destination; unsafe exposed leaps require new player dice.",
+        "Anna official petition due for substantive reply at 23:02; no release decision yet."
+      ],
+      "changes": {
+        "in_world_datetime": "2189-11-11T22:54:00",
+        "scene_id": "S01-004",
+        "movement": "landed onto grate and descended one additional secure ladder tier",
+        "hp": 16,
+        "stress": 0,
+        "strain": 0,
+        "Recover": "No resource effect; already 0 Stress/0 Strain",
+        "Anna_request_status": "pending",
+        "Anna_reply_due": "2189-11-11T23:02:00",
+        "case_09_pressure": 0
+      },
+      "immutable_starting_choices_preserved": true
     }
   ],
   "reference_version": "2.0",
@@ -2308,16 +2372,16 @@
   },
   "active_session_number": 1,
   "current_scene": {
-    "scene_id": "S01-003",
+    "scene_id": "S01-004",
     "session": 1,
-    "status": "awaiting_player_three_d6_for_exterior_platform_landing",
+    "status": "secure_lower_service_platform_continuing_descent",
     "district": "Halo Stack",
-    "site_name": "Exterior maintenance access below Slateglass Annex pedestrian concourse",
+    "site_name": "Slateglass Annex lower exterior service maintenance platform",
     "site_id": "SLATEGLASS-ANNEX-UPPER-HALO-STACK",
     "near_keyed_site_id": "HS-02",
-    "time_local": "2189-11-11T22:53:00",
-    "weather": "cold drizzle, slick steel and strong air movement outside the elevated walkway",
-    "location_basis": "Logan deliberately began a physical high-rise descent; first attempted leap/grab failed, and he caught a nearby service rib rather than reaching a secure platform. No destination beyond descending has been selected.",
+    "time_local": "2189-11-11T22:54:00",
+    "weather": "Cold drizzle; exposed maintenance terraces and wet grating",
+    "location_basis": "Logan successfully landed on the grated service platform and descended one additional level by a securely fixed maintenance ladder. He remains in the Slateglass Annex lower exterior service access, not yet at street level or case scene.",
     "pc_action_committed": true,
     "combat_active": false,
     "active_case_ids": [
@@ -2325,37 +2389,36 @@
     ],
     "accepted_contracts": [],
     "hazard": {
-      "type": "dangerous_vertical_drop",
-      "status": "player_rolling_replacement_for_unresolved_vault_check",
-      "current_position": "Exterior maintenance brace to grated service platform, airborne; landing awaits Logan's own 3d6 roll.",
-      "safe_platform_reached": false,
+      "type": "multi-level exterior descent",
+      "status": "stable_footing_after_landing",
+      "current_position": "Lower maintenance platform on Slateglass Annex; secured ladder above, continuation routes downward",
+      "safe_platform_reached": true,
       "HP_loss_so_far": 0,
-      "next_action_required": true,
+      "next_action_required": false,
       "safe_alternative_possible": true,
       "unjustified_superhuman_movement": false,
-      "parkour_check_pending": {
-        "purpose": "Exterior vault and tuck-and-roll onto nearby grated service platform",
-        "status": "awaiting_3d6_entered_by_player",
-        "player_roll_required": true,
-        "d6_faces_received": [],
+      "last_completed_check": {
+        "purpose": "vault and roll onto grate",
+        "player_roll_dice": [
+          6,
+          3,
+          4
+        ],
+        "natural_total": 13,
         "attribute": "Agility",
         "attribute_modifier": 3,
         "skill": "Athletics",
         "skill_rank": 0,
-        "situational_modifier": 0,
-        "target_number": 14,
-        "target": "TN14 difficult wet exterior leap",
-        "stress_push": "After seeing own 3d6 total, player may choose +2 for 1 Stress before outcome is applied",
-        "prior_unresolved_keeper_roll": "[4,2,4] -> 13 vs TN14 (assistant generated; explicitly VOIDED before consequences under player's new dice ownership rule)",
-        "prior_unresolved_keeper_roll_valid": false,
-        "valid_outcome_yet": false,
-        "physical_description": "Logan has sprung from the exterior service brace toward the grated platform. He has not yet reached or missed the railing until player supplies three dice."
+        "total": 16,
+        "target": 14,
+        "result": "success",
+        "player_push": false
       }
     },
     "pending_anna_request_ids": [
       "ANNA-S01-C09-001"
     ],
-    "note": "Mandatory three-die companion is now required in EVERY Keeper reply. Player always supplies actual rolled die faces; earlier assistant-generated unfinished parkour roll 4,2,4 is VOID. Await 3d6 + Agility3 + Athletics0 vs TN14, and optional player-authorized Push +2/1 Stress only after new roll. Preserve old first-stage completed catch and Anna's existing previously completed dispatch (due 23:02) as historical."
+    "note": "Player supplied [6,3,4] as their 3d6: 13 natural + Agility3 + Athletics0 = 16 vs TN14, successful jump and secure landing. Logan then descended one additional normal fixed-ladder maintenance level. Recover chosen in optional action slot but character Stress/Strain both 0, so it has no mechanical benefit and consumes no noncombat resources. Anna says petition still pending, first substantive reply due 23:02 (8 in-world minutes remaining). Further hazardous jumps require fresh player-rolled 3d6; no autopilot to ground floor."
   },
   "pending_ai_requests": [
     {
@@ -2424,7 +2487,7 @@
     "include_two_optional_combat_action_slots": true,
     "include_freeform_dialogue_field": true,
     "submission_policy": "only explicitly selected dice/techniques/actions/abilities/reaction/Push and typed dialogue are sent as a new user chat message; no automatic defaults, no free actions, no uncommitted state changes",
-    "user_interaction_state": "no dice entered and no new check resolved yet",
-    "dice_roll_pending": "exterior platform landing, Agility3+Athletics0 vs TN14"
+    "user_interaction_state": "last submitted dice [6,3,4] successfully resolved; new D6 controls reset unset",
+    "dice_roll_pending": null
   }
 }
