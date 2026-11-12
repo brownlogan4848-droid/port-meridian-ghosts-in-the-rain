@@ -1,6 +1,6 @@
 {
   "campaign_status": "active",
-  "in_world_datetime": "2189-11-11T23:34:00",
+  "in_world_datetime": "2189-11-11T23:35:00",
   "primary_pc": {
     "name": "Logan Brown",
     "origin": "SYNTHETIC",
@@ -3508,6 +3508,46 @@
         "user_choice": "do_not_act"
       },
       "immutable_starting_choices_preserved": true
+    },
+    {
+      "scene_id": "S01-022",
+      "session": 1,
+      "in_world_timestamp": "2189-11-11T23:35:00",
+      "pc_location_id": "SC-10",
+      "player_action_exact": "Logan clicks off just wrist console as he looks up and says \"yeah, everythings alright\" Logan laughs a little as he says \"I think she'll be fine one night alone.....I never get a moment for myself anymore.\" Logan looks to the cafe as he makes his way forward with Nell and says \"at this point, I'll take whatever for food. Can't remember the last Time I ate. What about you, you okay with everything you've had going on?\"",
+      "event_type": "Logan_dismisses_private_baseline_alert_and_enters_public_cafe_with_Nell",
+      "description": "Logan closed wrist console and reassured Nell, walked with her into public hospital all-night cafe. Both sat at window booth with entrance in view; waiter provided menus. Nell admits anxiety at absent contact, is glad for company, asks Logan what he does outside work. Neither ordered, ate, paid, received medical aid or accessed private information. Anna FAILED possible-synthetic comparative warning retained as private fallible flag, no coercion or force. Time23:35 HP11 pressure0.",
+      "rolls": [],
+      "combat": {
+        "rounds": 0,
+        "participants": [],
+        "objectives_completed": [],
+        "people_rescued_or_harmed": [],
+        "evidence_secured_or_lost": []
+      },
+      "world": {
+        "sites_changed": [],
+        "clocks_changed": [],
+        "faction_observers": [],
+        "reputation_changes": [],
+        "legal_consequences": []
+      },
+      "new_verified_evidence": [],
+      "new_disputed_claims": [],
+      "open_questions_and_next_pressure": [
+        "Nell asks what Logan does outside work; user controls answer.",
+        "Food menus on table, none ordered; hospital entrance remains visible and Nell continues to await contact.",
+        "Existing conditional SC-10 supervised visual inspection via site credential/safety-lead verification remains available."
+      ],
+      "changes": {
+        "scene_id": "S01-022",
+        "time": "2189-11-11T23:35:00",
+        "HP": 11,
+        "case_pressure": 0,
+        "cafe_entered": true,
+        "ordered": false
+      },
+      "immutable_starting_choices_preserved": true
     }
   ],
   "reference_version": "2.0",
@@ -3528,16 +3568,16 @@
   },
   "active_session_number": 1,
   "current_scene": {
-    "scene_id": "S01-021",
+    "scene_id": "S01-022",
     "session": 1,
-    "status": "legacy_comparative_baseline_fail_alert_Nell_origin_not_authenticated_Logan_declines_action",
+    "status": "Logan_and_Nell_enter_hospital_night_cafe_unordered_meal_private_baseline_alert_dismissed",
     "district": "Saint Coil",
     "site_name": "The Blue Stair public entrance beside municipal cordon",
     "site_id": "SC-10",
     "near_keyed_site_id": "SC-10",
-    "time_local": "2189-11-11T23:34:00",
+    "time_local": "2189-11-11T23:35:00",
     "weather": "Late-night rain, slick illuminated bridge steps and wind across the channel",
-    "location_basis": "Logan is inside public Saint Coil hospital lobby near Nell at cafe entrance. Raises wrist console and orders Anna to compare his prior observed Nell baseline reactions against existing baseline-reference records. He does not draw weapon, detain her, attack, walk into cafe or reply to invitation.",
+    "location_basis": "Logan manually darkened wrist console, verbally reassured Nell and joined her walking to all-night public hospital café overlooking hospital entrance. Both are seated at unoccupied window booth with menus; neither has yet ordered, paid, eaten, or used hospital/private access.",
     "pc_action_committed": true,
     "combat_active": false,
     "active_case_ids": [
@@ -3557,7 +3597,7 @@
         {
           "id": "SC10-OBS2",
           "name": "Woman calling herself Nell (identity unverified; silver umbrella)",
-          "description": "Woman self-identifying as Nell, unknown surname, true identity and human/synthetic origin UNVERIFIED, near all-night hospital cafe entrance. Saw Logan concentrating on wrist console but cannot read private warning; asks if he is alright and lightly invites him to cafe, still waiting for unnamed contact.",
+          "description": "Nell (unverified first name/origin) accompanies Logan voluntarily into hospital's public night cafe overlooking entrance. She expresses nervousness over overdue expected unnamed visitor but feels better with Logan's company; teases his overwork, asks what he does for himself outside work. No privileged patient details given or romantic commitment presumed.",
           "identity_known": false,
           "relationship_to_case": "unknown"
         },
@@ -3576,13 +3616,13 @@
           "relationship_to_case": "unknown"
         }
       ],
-      "environment": "Hospital lobby adjacent to public cafe overlooking entrance. Private wrist screen shows red alert to Logan only. No active security or medical access incident.",
-      "force_or_threat": "A legacy private baseline-screening alert suggests possible synthetic and contains hostile 'APPREHEND OR TERMINATE' directive; this is NOT verified identity or legal probable cause and Logan intentionally does not act. No weapons drawn, force, arrest, escalation or combat."
+      "environment": "Hospital public all-night café, warm amber lighting, counter and chrome coffee equipment, night staff in booth, empty window booth with clear view of hospital entrance, two menus, server ready to take orders. Nothing ordered yet.",
+      "force_or_threat": "No conflict. Nell cannot read private failed baseline warning. Logan chose to disregard automated possible-synthetic threat screening, concealed badge and holstered weapon unchanged."
     },
     "hazard": {
       "type": "minor fall injury",
       "status": "stable; physical checks penalized -1 until treatment",
-      "current_position": "Public hospital lobby by Nell and cafe entrance; untreated rib wound -1 relevant physical, gun holstered.",
+      "current_position": "Inside public hospital night café, window booth with Nell. Existing untreated bruised ribs, HP11/16; no medicine or food yet.",
       "safe_platform_reached": true,
       "HP_loss_so_far": 5,
       "unjustified_superhuman_movement": false,
@@ -3610,7 +3650,7 @@
     "pending_anna_request_ids": [
       "ANNA-S01-C09-002"
     ],
-    "note": "Player explicitly directed Keeper that woman FAILS comparative baseline and Logan consciously ignores it because of unarticulated comfort/connection. Anna reprocesses PREVIOUS observable baseline against existing reference comparison records (no new physiological scan, fingerprint or invasive data); software reports 'FAILED', flags POSSIBLE SYNTHETIC, ACT WITH EXTREME CAUTION, APPREHEND OR TERMINATE as legacy automated threat directive. This is a fallible screening output, NOT evidence of actual species, warranted arrest or lawful force, and does not contradict earlier accurate human observational note. Logan deliberately doesn't act, keeps response private, retains full agency. Nell sees him look at wrist and asks if he is okay, invites cafe. HP11 Stress0 case09 pressure0, Anna official site conditional clearance unchanged.",
+    "note": "Logan shuts off wrist display, reassures Nell 'everythings alright', jokes Anna can be alone, lacks personal time, joins Nell walking into public night café. Says he cannot remember last time ate and asks if she's okay. Nell teases about his mysterious female friend, expresses anxiety about expected person not returning, appreciates companion and asks what Logan does when off duty. Waiter gave menus; no order/payment/food or injury change. Anna baseline FAILED flag retained privately, not origin verification. Existing official SC-10 site conditional inspection unchanged. Time23:35; pressure0, HP11.",
     "baseline_check_pending": {
       "purpose": "Notice observable behavioral inconsistencies in woman's response to Logan's improvised phrases, not determine synthetic/human identity",
       "status": "resolved_success_strong",
@@ -3674,7 +3714,7 @@
       "reliability": "Unvalidated field-screening inference based on prior verbal observations, NOT authenticated origin, guilt, implant identification, threat level or grounds for apprehension/termination",
       "actual_origin": "unknown_and_not_resolved_by_this_test",
       "keeper_boundary": "Player mandates test failure and Logan choosing not to act. Preserve hidden origin unless independently established by canonical facts/valid investigation.",
-      "player_reaction": "Logan is comfortable with Nell, chooses to disregard threat recommendation and continue normal interaction; no overt action taken."
+      "player_reaction": "Logan deliberately extinguished visible wrist-console warning, does not act on possible-synthetic flag, moves to café with Nell; result remains stored privately for continuity."
     },
     "anna_site_access_update": {
       "received_at": "2189-11-11T23:32:00",
@@ -3818,7 +3858,7 @@
     "include_two_optional_combat_action_slots": true,
     "include_freeform_dialogue_field": true,
     "submission_policy": "only explicitly selected dice/techniques/actions/abilities/reaction/Push and typed dialogue are sent as a new user chat message; no automatic defaults, no free actions, no uncommitted state changes",
-    "user_interaction_state": "Nell awaits Logan's next words/possible cafe visit. Anna comparative baseline FAILED and privately displayed legacy possible-synthetic apprehend/terminate warning; no verified Nell origin and Logan decides not to act. No dice pending.",
+    "user_interaction_state": "Seated with Nell at public hospital night café window booth, menus provided, no orders yet. Nell asks Logan what he does when not working. Anna's failed comparative screening private and no action taken. No dice pending.",
     "dice_roll_pending": null
   }
 }
