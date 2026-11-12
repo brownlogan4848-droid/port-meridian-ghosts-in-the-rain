@@ -25,6 +25,9 @@ Weapon lists base **Damage**; on hit subtract armor **Protection** (normally 0â€
 
 **Armor options:** conceal vest P1, tactical vest P2, full response suit P3; heavier armor imposes -1 Stealth/Agility checks where applicable. Armor wear on critical penetrating hits: reduce its Protection by 1 until repaired. No cyberware + armor combination can exceed 4 Protection without specifically telegraphed specialized anti-vehicle technology (not ordinary personal kit).
 
+## Remote Anna notifications in and around combat
+Anna's lawful, **already-authorized** data packet may finish transmitting while initiative runs: use the `ANNA_REMOTE_CASEWORK.md` natural 3d6 service table. A prepared field packet can complete in **1â€“4 combat rounds**; a formal civic evidence petition uses **5-minute casework turns**, never instant approval in a gunfight. Her passive brief alert is free; a complex NEW submission, deliberate badge verification or detailed multi-record review under fire costs Logan **one Interact action**. A brief standing order through an operating wrist console is ordinary free speech when comprehensible, but cannot replace an action to access a physical device. Anna has **no independent initiative, attacks, reactions, Help actions, targeting powers or extra PC actions**. An offscreen custodian may deny access regardless of the roll. The central two-actions/one-reaction rule remains immutable.
+
 ## Reactions, one per round
 - **Dodge:** if not restrained or pinned, add +2 Defense vs one incoming attack; may shift 1 m only if safe open space exists. Must declare before attacker rolls.
 - **Brace:** vs a visible attack, add +2 armor Protection against that one hit but forfeit any Guard reaction currently set. Must declare before hit is resolved.
