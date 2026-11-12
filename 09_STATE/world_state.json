@@ -171,7 +171,7 @@
         "status": "owned, available"
       }
     ],
-    "character_creation_step": "Stage 9: D70 Option B confirmed. Logan lists no personal emergency contact. Ordinary city emergency procedures apply; Johns remains a friend without automatic notification. D71 historical wound/medical record next, distinct from currently no wounds. No campaign begun.",
+    "character_creation_step": "Stage 9: D71 Option C confirmed, protected/unknown historical medical/injury record; current HP 16, no wounds, no Stress/Strain. No inferred injury or medical GHOST mystery answer. D72 starting case evidence/custody status next. Campaign not started.",
     "recorded_age": 27,
     "physique": "lean and wiry",
     "height": "5'11\"",
@@ -235,7 +235,7 @@
       "current_belief": "He presently interprets dangerous synthetic incidents as glitches/errors; not an objective diagnosis or fixed moral conclusion"
     },
     "home_district": "Halo Stack",
-    "character_creation_last_confirmed_decision": 70,
+    "character_creation_last_confirmed_decision": 71,
     "residence_type": "Detective's Loft",
     "residence_description": "Private Detective's Loft and investigation workspace in the independent Slateglass Annex residential stack in Upper Halo Stack near Trellis Tower. Sleek corporate architecture, panoramic high-rise city views and enclosed pedestrian connections nearby are descriptive only; no functional upgrades or legal access privileges.",
     "residence_building_id": "SLATEGLASS-ANNEX-UPPER-HALO-STACK",
@@ -1044,7 +1044,7 @@
       "escaped Replicant knowledge"
     ],
     "case_board_status": "PENDING_STAGE_9_SIGNING",
-    "case_board_next_step": "Decision 71: decide whether Logan's known pre-campaign injury/medical history is unremarkable, documents a recovered significant injury, or is protected/unknown; current HP 16, wounds none, no wound effects, and GHOST implant history remain unchanged.",
+    "case_board_next_step": "Decision 72: select whether Logan starts with zero existing case evidence, a personal non-case artifact to specify separately, or a pending restricted evidence reference without content; do not invent clues, case progress or custody breaches.",
     "g_host_return_hook": {
       "status": "LOCKED_FUTURE_ATTEMPT_NOT_TRIGGERED",
       "actor": "unidentified entity or organization that actually ran Logan's GHOST training",
@@ -1224,6 +1224,25 @@
       "automatic_rescue": false,
       "starting_credit_cost": 0,
       "source": "Player-confirmed Decision 70 Option B"
+    },
+    "historical_medical_records": {
+      "decision": 71,
+      "choice": "C",
+      "status": "PROTECTED_UNKNOWN",
+      "historical_record_access": "RESTRICTED_OR_INCOMPLETE",
+      "prior_injuries_truth": "UNDETERMINED",
+      "prior_procedures_truth": "UNDETERMINED",
+      "prior_treatments_truth": "UNDETERMINED",
+      "no_new_hidden_injury_assumed": true,
+      "no_new_scar_assumed": true,
+      "no_new_implant_assumed": true,
+      "current_condition": "FULLY_HEALTHY",
+      "current_hp": 16,
+      "current_wounds": [],
+      "current_stress": 0,
+      "current_strain": 0,
+      "known_GHOST_palmar_implant_unchanged": true,
+      "source": "Player-confirmed Decision 71 Option C"
     }
   },
   "story_axes": {
