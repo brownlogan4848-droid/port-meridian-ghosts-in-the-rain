@@ -1,4 +1,14 @@
 # CURRENT CAMPAIGN STATE — Session 1 active; Case 09, Anna petition pending, exterior descent hazard
+## SESSION 1 — IMPROVISED BASELINE, PISTOL REACH, SECURITY NOTICE (23:23:30, November 11, 2189)
+
+**Player exact action:** Logan slowly reaches for pistol while challenging unidentified woman, steps back, quotes her own “that's not evidence, it's just what I heard,” then says “dog walks across the street...alpha, baby crying, it's cold, beta. Woman dressing, alpha” as an improvised baseline test looking for behavioral anomalies. **The gun remains HOLSTERED**, user only declared reaching for it, not drawing/aiming/fire. Woman visibly tracked Logan's hand, edged backward, challenged his test, asked for explanation. The municipal cordon attendant sees the movement and warns **“Keep your hands where I can see them”**, touching radio, **no weapon drawn or combat started**. Tension is real but do not automatically criminalize or forcibly seize gear. All dialogue/physical decisions remain player's.
+
+**Mechanical check pending:** This improvisational test is NOT a validated objective synthetic/human detection device. To judge any observable inconsistencies, request PLAYER's own **3d6 + Perception 3 + Empathy 1 = 3d6+4 vs TN14**. No result submitted, so no inference about her nature, motive, deceptive intent, trauma or guilt. Push choice only after actual dice, before consequences. Such a roll can only ground visible behavioral clues, not reveal identity. No automatically spent item, GHOST attack or extra action. Anna continues official SC-10 site-access petition, first reply due **23:32** (9m remaining); no authorization or evidence yet.
+
+**Stats:** S01-009 public Blue Stair, 23:23:30. HP11/16, minor rib wound (-1 physical checks), Stress0, Strain0, pistol loaded15+45, credits275, Case09 pressure0/6. Four-equipped-technique always-clickable footer plus 3 distinct unset d6 and freeform submit **must remain absolute last** in every reply.
+
+---
+
 ## SESSION 1 — UMBRELLA WOMAN'S EARLY-ACCUSATION CLAIM (23:23, Nov 11, 2189)
 
 **Player exact words:** Logan to Anna: “yeah, well... I know a synthetic case when I work'em.” To unidentified silver-umbrella woman: “anything you feel the need to say besides telling me to go fuck myself?” She pushes back with guarded humor. Woman claims she personally saw scene tape put up and **heard** others asserting a synthetic perpetrator before she heard any explanation; this is **UNVERIFIED hearsay**, not eyewitness confirmation of the attack or objective timing. No names for speakers or for the person she awaits, identity and motive unknown. She challenges whether Logan wants investigation or confirmation. Anna suggests comparing chronology with actual incident log when available. No coercion, rolls, verified scene evidence, cordon crossing or pressure tick. Time **23:23**; HP11/16, Stress0, Strain0, rib wound -1 physical. Anna formal access request ANNA-S01-C09-002 still due 23:32, no approval.
