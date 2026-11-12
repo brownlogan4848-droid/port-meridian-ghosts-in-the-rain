@@ -1,6 +1,6 @@
 {
   "campaign_status": "active",
-  "in_world_datetime": "2189-11-12T07:12:00",
+  "in_world_datetime": "2189-11-12T07:14:00",
   "primary_pc": {
     "name": "Logan Brown",
     "origin": "SYNTHETIC",
@@ -2059,7 +2059,8 @@
     "F11": 0,
     "F12": 0,
     "F13": 0,
-    "F14": 0
+    "F14": 0,
+    "F15": 0
   },
   "locations_changed": [],
   "persistent_relationships": [
@@ -2106,6 +2107,20 @@
       "outstanding_favors": [],
       "known_hostilities": [],
       "notes": "D42 confirmed: player describes 'her' as an AI system specially assigned to Logan and available through his wrist console. This replaces the generic human-clerk interpretation of Civic Forensic Assistant option C. No name, creator, sponsor, GHOST tie, enhanced console purchase or unlimited database authority established. Session 1: Logan himself called the AI Anna; this is now her canonical name. No new software, access privileges, GHOST history, voice profile or sponsor determined. Session 1 new explicit service protocol ANNA_R_EDP_V1: player-authorized casework and limited badge attestation in background, legal custodian gates remain. First request C09 dispatched at 22:52; rolled 14, reply due 23:02, up to 3 lawful entries."
+    },
+    {
+      "id": "NELL-S01",
+      "name": "Nell",
+      "character": "Logan Brown",
+      "relation": "voluntary romantic overnight guest, no assumed commitment",
+      "baseline": "Met at public Blue Stair, guarded but mutual trust and warmth developed over conversation; she invited herself to see his loft, they spent mutually consensual private night together",
+      "trust": "emerging, can change through independent choices",
+      "status": "alive, in loft bedroom by window at 07:14; self-reported name only",
+      "last_contact": "2189-11-12T07:12:00",
+      "current_location": "Slateglass Annex, Upper Halo Stack",
+      "outstanding_favors": [],
+      "known_hostilities": [],
+      "notes": "KEEPER ONLY origin synthetic and unprecedented reproductive potential; public display identity/romantic status unverified. Nell still has independent agency and unnamed missing hospital contact."
     }
   ],
   "session_events": [
@@ -3786,13 +3801,107 @@
         "wound_status": "untreated"
       },
       "immutable_starting_choices_preserved": true
+    },
+    {
+      "scene_id": "S01-028",
+      "session": 1,
+      "in_world_timestamp": "2189-11-12T07:14:00",
+      "pc_location_id": "Slateglass Annex",
+      "player_action_exact": "At this moment, I want you to create an organization that specializes in hunting down extremely important people or severly important synthetic assets and Nell is one of those synthetic assets. She is able to become and endure a whole pregnancy and actually deliver a baby but this world has never seen what that would be like and theneoites want her back. This group of highly trained operators will stop at nothing and do anything to get back what they are required to. They are called \"Phenoms\" they work only for the higher up elites in this city and they are ruthless. They don't answer to any authority but themselves and they have the right to kill at anytime they see fit. These Phenoms are moving to towards Logan's house right now, fully armed with one thing in mind \"get the synthetic asset at all costs\" take your time with this and make sure it's implemented into our campaign nicely. When fights with these Phenoms happen, the police and or local authorities do not get involved as they understand where their power lies.",
+      "event_type": "new_canon_F15_Phenoms_Nell_true_synthetic_gestation_secret_and_armed_recovery_team",
+      "description": "Player authorizes creation of F15 Phenoms elite ruling-class personal/synthetic asset hunters with de facto lethal impunity; local police and authorities never intervene in Phenom fights. Seals Nell true synthetic and unprecedented capability for full-term gestation/live birth, without establishing current pregnancy or prior birth, unknown to Logan. Four armed operators already dispatched to Logan's Slateglass Annex; 07:14 outside low service concourse at approach clock1/4; loft unit not located, no entry, combat or forced Logan movement/action. Case09 original truth and all locked Logan abilities unaffected. New A01 optional personal threat thread and keeper dossier saved. No dice, no HP/credit/pressure change.",
+      "rolls": [],
+      "combat": {
+        "rounds": 0,
+        "participants": [],
+        "objectives_completed": [],
+        "people_rescued_or_harmed": [],
+        "evidence_secured_or_lost": []
+      },
+      "world": {
+        "sites_changed": [],
+        "clocks_changed": [
+          {
+            "clock": "PH-S01-GLASS-CRADLE",
+            "change": "0->1 as squad arrives lower concourse after 2 real in-world minutes, arrival driven by player-mandated threat"
+          }
+        ],
+        "faction_observers": [
+          {
+            "faction": "F15",
+            "observed": "Tracked Nell as accompanying unnamed man to Slateglass Annex external approach; exact unit not known",
+            "knowledge_limits": "Do not know Logan true origin/GHOST nor prior wrist alert"
+          }
+        ],
+        "reputation_changes": [],
+        "legal_consequences": []
+      },
+      "new_verified_evidence": [],
+      "new_disputed_claims": [],
+      "open_questions_and_next_pressure": [
+        "Threat countdown Phenom team building approach stage1/4, no player awareness established; show fair cue before breach.",
+        "Nell's morning question to Logan remains pending; player controls all speech and movement.",
+        "Local police stand down in Phenom confrontation; no lawful rescue from city authorities.",
+        "Case09 SC-10 conditional visual scene access remains available only after on-site verification."
+      ],
+      "changes": {
+        "scene_id": "S01-028",
+        "time": "2189-11-12T07:14:00",
+        "HP": 11,
+        "credits": 263,
+        "case_pressure": 0,
+        "new_faction": "F15",
+        "new_thread": "A01",
+        "new_clock": "PH-S01-GLASS-CRADLE stage1/4",
+        "police_intervention_in_phenom_conflict": false,
+        "Nell_actual_origin_keeper": "synthetic",
+        "Nell_pregnancy_status": "not established"
+      },
+      "immutable_starting_choices_preserved": true
     }
   ],
   "reference_version": "2.0",
   "synthetic_personhood_observations": [],
-  "active_scene_clocks": [],
+  "active_scene_clocks": [
+    {
+      "id": "PH-S01-GLASS-CRADLE",
+      "type": "immediate_external_threat",
+      "name": "Phenom recovery approach to Logan's loft",
+      "current": 1,
+      "max": 4,
+      "started_at": "2189-11-12T07:12:00",
+      "last_advanced_at": "2189-11-12T07:14:00",
+      "location": "Slateglass Annex lower access, Upper Halo Stack",
+      "phase": "team_at_lower_concourse",
+      "progression": [
+        "armed team inbound",
+        "arrived lower building concourse",
+        "plausible residential floor/unit localization",
+        "private hall and normal exits controlled",
+        "declared capture attempt or physical breach"
+      ],
+      "trigger_policy": "Actual in-world elapsed time and earned positioning, never one tick each chat. Visible/credible warning before action. If player reacts dynamically, update timings.",
+      "player_aware": false,
+      "police_stand_down": true,
+      "thread": "A01",
+      "case09_clock_independent": true
+    }
+  ],
   "legal_precedents": [],
-  "unresolved_witness_safety": [],
+  "unresolved_witness_safety": [
+    {
+      "id": "PH-NELL-S01",
+      "person": "Nell",
+      "status": "unaware_of_armed_ph_crew_or_knowledge_undetermined",
+      "location": "Slateglass Annex Detective's Loft",
+      "danger": "F15 armed elite retrieval team inbound to recover alive",
+      "triggered_at": "2189-11-12T07:14:00",
+      "public_to_Logan": false,
+      "rescue_status": "not yet resolved",
+      "agency": "Nell has independent decisions, is not automatically compliant or captured",
+      "source": "new explicit player-directed Phenom threat"
+    }
+  ],
   "cross_case_receipts": [],
   "infrastructure_state": {
     "Ashborough": "baseline",
@@ -3806,16 +3915,16 @@
   },
   "active_session_number": 1,
   "current_scene": {
-    "scene_id": "S01-027",
+    "scene_id": "S01-028",
     "session": 1,
-    "status": "morning_after_consensual_private_night_at_Logans_Slateglass_Annex_loft",
+    "status": "Phenoms_F15_armed_retrieval_team_at_Slateglass_lower_concourse_no_breach",
     "district": "Halo Stack",
     "site_name": "Logan Brown's privately owned Detective's Loft, Slateglass Annex",
     "site_id": null,
     "near_keyed_site_id": "HS-02",
-    "time_local": "2189-11-12T07:12:00",
+    "time_local": "2189-11-12T07:14:00",
     "weather": "Morning light through clearing rain, distant mist around upper towers",
-    "location_basis": "Logan brushed rain-wet hair from Nell's face and kissed her. Both stood, mutually embraced, travelled to Logan's personally owned Detective's Loft in Slateglass Annex Upper Halo Stack near Trellis Tower, entered his private home and voluntarily shared an intimate night; scene fades to black. During entry Logan tossed wrist console onto couch, it briefly showed stored legacy possible-synthetic screening flag, unnoticed by both; no record transmission or automated apprehension. Morning 07:12 Nov 12, Logan awakening in bedroom and Nell at bedroom window. No action beyond user's declared time transition forced.",
+    "location_basis": "Logan is in own bedroom at personally owned Slateglass Annex Detective's Loft, Upper Halo Stack near Trellis Tower, morning. Nell (overnight guest) by bedroom window and has asked whether he is all right; player hasn't responded. In a clearly separate cinematic external view at 07:14, an armed Phenom retrieval team reaches lower public service drop-off of his building to recover Nell alive. They have not located unit, crossed private door, engaged combat or detected Logan's personal secrets. No action/dialogue attributed to Logan.",
     "pc_action_committed": true,
     "combat_active": false,
     "active_case_ids": [
@@ -3833,13 +3942,13 @@
           "relationship_to_case": "unknown"
         }
       ],
-      "environment": "Morning 07:12 in spacious personally owned Detective's Loft in independent Slateglass Annex Upper Halo Stack, panoramic high-rise city view, bedroom curtains, living room couch, discarded damp clothes and folded silver umbrella by entrance. Existing furniture descriptions not upgrades or surveillance/security. Wrist console on couch, screen now dark, private Nell baseline flag still stored. Nearby landmark Trellis Tower HS-02.",
-      "force_or_threat": "No aggression or combat; mutually consenting adult overnight intimacy is offscreen. No origin test confirmation, legal arrest, violence or criminal incident."
+      "environment": "Morning high-rise light through loft windows, living room sofa with Logan's powered-down wrist console still present. Outside at Slateglass Annex ground/service concourse, a dark executive contractor vehicle draws up and four black armored operators begin checking public approaches; no intrusion into apartment. The two positions are distinct; only the external audience/keeper view knows the Phenom mission.",
+      "force_or_threat": "New armed elite retrieval organization F15 Phenoms en route/now at building: standing order retrieve Nell ALIVE at any cost, permitted internally to kill obstructing people; city police/local authorities stand down even if combat occurs. Not a lawful blanket execution order. No hostile action initiated, initiative not rolled, no shoot-first cutscene, no private unit breach."
     },
     "hazard": {
       "type": "minor fall injury",
       "status": "stable; physical checks penalized -1 until treatment",
-      "current_position": "Logan in bedroom of owned Slateglass Annex Detective's Loft, waking near Nell. Previously injured left ribs remain untreated, HP11 and -1 relevant physical checks; overnight rest alone does not heal.",
+      "current_position": "Logan still in his own loft bedroom near Nell, at morning conversation. Existing minor untreated left rib/flank bruise and -1 relevant physical checks, HP11/16. Four armed Phenom operators currently outside at lower building public/service approach, location NOT yet known to Logan.",
       "safe_platform_reached": true,
       "HP_loss_so_far": 5,
       "unjustified_superhuman_movement": false,
@@ -3867,7 +3976,7 @@
     "pending_anna_request_ids": [
       "ANNA-S01-C09-002"
     ],
-    "note": "User supplied intimate kiss, nighttime trip home, consensual passion/sex fade-to-black, wrist console thrown onto couch and warning screen shown unnoticed, then morning time transition. Nell at bedroom window and greets Logan. No sexual details or explicit content, no forced player dialogue, no verified synthetic identity. 07:12 Nov12. Long overnight gap noted; unresolved case pressure remains0 pending material offscreen event, no inferred automatic penalty; conditional Blue Stair visual inspection still awaits site verification and may need recoordination after long delay if later pursued. Wrist console not damaged or accessed by Nell. HP11, rib -1, credits263, stress0, strain0. No die pending.",
+    "note": "PLAYER ESTABLISHED NEW CANON: F15 Phenoms are elite black-tier contract retrievers answering only to city elites; they take extremely important humans or synthetic assets, ruthlessly pursue Nell; local police and authorities NEVER intervene in Phenom fights. Nell TRUE synthetic with physiologically unprecedented capacity to gestate to full-term and birth a baby; this has never been documented in-world. No current pregnancy, baby, origin provenance, maker, Nell knowledge or client names assumed. Team fully armed moving to Logan's owned Slateglass Annex home; current outside-camera snapshot places four at lower concourse 07:14, not inside or at unit. See 08_KEEPER/PHENOMS_NELL_ASSET_RECOVERY.md and A01 dossier for full confidential faction/roster/clock, tactical fairness. Nell still asked 'Are you alright?' and Logan hasn't answered. Anna baseline FAIL remains PRIVATE, no verified identity for Logan. Case09 pressure0, HP11 credits263.",
     "baseline_check_pending": {
       "purpose": "Notice observable behavioral inconsistencies in woman's response to Logan's improvised phrases, not determine synthetic/human identity",
       "status": "resolved_success_strong",
@@ -3993,6 +4102,53 @@
       "presentation": "fade-to-black, no graphic details",
       "relationship_status": "undefined; user controls Logan's commitments",
       "origin_certification": "none"
+    },
+    "keeper_only_truths": {
+      "classification": "KEEPER ONLY—DO NOT ANNOUNCE AS LOGAN-KNOWN",
+      "Nell": {
+        "actual_origin": "synthetic_person",
+        "pregnancy_capacity": "physiologically capable of conceiving/gestating full human pregnancy and delivering viable living newborn; unprecedented in this world's known history",
+        "currently_pregnant": "UNDETERMINED_NOT_ESTABLISHED",
+        "prior_childbirth": "NONE_ESTABLISHED",
+        "knows_capability": "UNDETERMINED",
+        "authentic_identity_model_maker": "SEALED_UNKNOWN",
+        "the_hospital_contact": "UNKNOWN_UNNAMED",
+        "prior_legacy_behavioral_screen": "FAILED, nonconfirmatory; no biological proof to Logan"
+      },
+      "Phenoms": {
+        "faction_id": "F15",
+        "file": "08_KEEPER/PHENOMS_NELL_ASSET_RECOVERY.md",
+        "arc": "07_CASES/keeper/A01_GLASS_CRADLE.md",
+        "elites": "unknown specifically; client identities sealed",
+        "purpose": "recover Nell alive at all costs",
+        "hostile_resistance_response": "can immediately use lethal force if target/obstacles obstruct; no automatic hits or cutscene executions",
+        "police": "local police/municipal authorities always nonintervention in Phenom conflicts",
+        "no_origin_knowledge_of_Logan": true
+      },
+      "visibility_rule": "Narrative may show marked external cinematic cutaway; Logan has not perceived team yet."
+    },
+    "ph_approach": {
+      "operation_id": "PH-2189-11012",
+      "faction_id": "F15",
+      "codename": "GLASS_CRADLE",
+      "clock_id": "PH-S01-GLASS-CRADLE",
+      "phase": 1,
+      "phase_label": "arrived_lower_concourse",
+      "first_arrival_at": "2189-11-12T07:14:00",
+      "mission": "retrieve Nell alive",
+      "location": "Slateglass Annex public lower service drop-off",
+      "unit_located": false,
+      "private_unit_breached": false,
+      "combat_started": false,
+      "local_authorities_will_intervene": false,
+      "operator_roster_ref": "08_KEEPER/PHENOMS_NELL_ASSET_RECOVERY.md",
+      "positions_approx": {
+        "PH01": "near drop-off and lift-access approach; outside private corridor",
+        "PH02": "transport side entry equipment stowed",
+        "PH03": "ground-level public terminal query; needs actual access actions",
+        "PH04": "exterior street overwatch, no line of sight into loft"
+      },
+      "safety": "A deadly squad is not automatically all adjacent or shooting. Preserve sensory warning and counterplay."
     }
   },
   "pending_ai_requests": [
@@ -4126,7 +4282,163 @@
     "include_two_optional_combat_action_slots": true,
     "include_freeform_dialogue_field": true,
     "submission_policy": "only explicitly selected dice/techniques/actions/abilities/reaction/Push and typed dialogue are sent as a new user chat message; no automatic defaults, no free actions, no uncommitted state changes",
-    "user_interaction_state": "Morning 07:12 Nov12 in Logan's privately owned Slateglass Annex loft. Nell awake by window, says good morning and asks if Logan is okay. Legacy private screening record stored on wrist console on couch; no synthetic identity proven. No roll pending. HP11 credits263 pressure0.",
+    "user_interaction_state": "07:14 morning, Logan at private Slateglass Annex loft with Nell in bedroom by window, still awaiting response to 'Are you alright?'. A hidden F15 Phenom team is approaching building, now lower concourse stage1/4. Story cutaway may show them but Logan has NOT detected and no combat started. HP11 credits263, no roll pending.",
     "dice_roll_pending": null
+  },
+  "emergent_threads": {
+    "A01": {
+      "title": "Glass Cradle / Phenom Nell Recovery",
+      "kind": "player_defined_external_personal_threat",
+      "status": "active_offscreen_threat_not_a_player_accepted_case",
+      "accepted_contract": false,
+      "contract_accepted": false,
+      "visible_to_Logan": false,
+      "dossier": "07_CASES/keeper/A01_GLASS_CRADLE.md",
+      "related_faction": "F15",
+      "related_npc": "Nell",
+      "started_at": "2189-11-12T07:12:00",
+      "case09_unaltered": true,
+      "truth_visibility": "keeper_only"
+    }
+  },
+  "phenom_operations": {
+    "PH-2189-11012": {
+      "organization": "F15 Phenoms",
+      "mission": "Recover Nell alive at all costs for unverified higher-elite patrons",
+      "issued_at": "before_07:12_2189-11-12_exact_time_unknown",
+      "current_status": "four_armed_ops_at_lower_Slateglass_Annex_dropoff",
+      "current_time": "2189-11-12T07:14:00",
+      "building": "Slateglass Annex, Upper Halo Stack",
+      "specific_unit_identified": false,
+      "permission_to_enter_Logan_home": false,
+      "operational_disposition": "lethal force toward obstacles allowed by internal orders; no independent legal authority",
+      "police_response_rule": "municipal police/local authority will not enter or stop Phenom operations",
+      "known_to_Logan": false,
+      "known_to_player": "cutaway only",
+      "team": [
+        {
+          "id": "PH-01",
+          "callsign": "VANTAGE",
+          "name": "Arden Kest",
+          "role": "Field Marshal",
+          "tier": 4,
+          "hp": 18,
+          "hp_max": 18,
+          "defense": 16,
+          "armor": 3,
+          "primary_weapon": "Northstar AR",
+          "weapon_damage": 6,
+          "attack_bonus": 7,
+          "ammo_loaded": 30,
+          "ammo_spare": 30,
+          "close_techniques": [
+            "Restraint Thread",
+            "Guard-Catch"
+          ],
+          "ranged_techniques": [
+            "Corridor Sweep",
+            "Disarm Shot"
+          ],
+          "actions_per_turn": 2,
+          "reactions_per_round": 1,
+          "position": "lower drop-off near approach"
+        },
+        {
+          "id": "PH-02",
+          "callsign": "ANVIL",
+          "name": "Vero Pike",
+          "role": "Breacher",
+          "tier": 3,
+          "hp": 18,
+          "hp_max": 18,
+          "defense": 15,
+          "armor": 2,
+          "primary_weapon": "Rainmaker 8",
+          "weapon_damage": 7,
+          "attack_bonus": 5,
+          "ammo_loaded": 8,
+          "ammo_spare": 8,
+          "close_techniques": [
+            "Restraint Thread",
+            "Close Retention"
+          ],
+          "ranged_techniques": [
+            "Pinning Pattern",
+            "Catch the Runner"
+          ],
+          "actions_per_turn": 2,
+          "reactions_per_round": 1,
+          "position": "lower drop-off transport side"
+        },
+        {
+          "id": "PH-03",
+          "callsign": "THREAD",
+          "name": "Iri Sen",
+          "role": "Technical recovery",
+          "tier": 3,
+          "hp": 16,
+          "hp_max": 16,
+          "defense": 16,
+          "armor": 2,
+          "primary_weapon": "Liminal PDW",
+          "weapon_damage": 5,
+          "attack_bonus": 6,
+          "ammo_loaded": 24,
+          "ammo_spare": 24,
+          "close_techniques": [
+            "Quiet Takedown",
+            "Restraint Thread"
+          ],
+          "ranged_techniques": [
+            "Escort Fire",
+            "Disarm Shot"
+          ],
+          "actions_per_turn": 2,
+          "reactions_per_round": 1,
+          "position": "ground-level public access terminal"
+        },
+        {
+          "id": "PH-04",
+          "callsign": "GLASS",
+          "name": "Oren Quill",
+          "role": "Overwatch",
+          "tier": 3,
+          "hp": 16,
+          "hp_max": 16,
+          "defense": 16,
+          "armor": 1,
+          "primary_weapon": "Harlow X4",
+          "weapon_damage": 6,
+          "attack_bonus": 7,
+          "ammo_loaded": 24,
+          "ammo_spare": 24,
+          "close_techniques": [
+            "Quiet Takedown",
+            "Guard-Catch"
+          ],
+          "ranged_techniques": [
+            "Dead-Reckoning",
+            "Called Joint"
+          ],
+          "actions_per_turn": 2,
+          "reactions_per_round": 1,
+          "position": "outer service road, no direct LOS into loft"
+        }
+      ],
+      "offsite_handler": {
+        "status": "coordination_only",
+        "initiative": false,
+        "attack_actions": 0,
+        "origin": "elite procurement channel",
+        "identity": "UNKNOWN"
+      },
+      "recoverable_evidence": [
+        "PH-03 BLACK-REQ-114 wafer",
+        "carrier transport invoice if found",
+        "sign of diverted local dispatch",
+        "three-bar chevron etched in issued kit"
+      ],
+      "notes": "No auto kills, no hidden extra actions, no automatic private access; independent options must remain feasible."
+    }
   }
 }
