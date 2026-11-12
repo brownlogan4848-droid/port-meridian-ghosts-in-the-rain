@@ -1,6 +1,6 @@
 {
   "campaign_status": "active",
-  "in_world_datetime": "2189-11-12T00:19:00",
+  "in_world_datetime": "2189-11-12T00:25:00",
   "primary_pc": {
     "name": "Logan Brown",
     "origin": "SYNTHETIC",
@@ -614,8 +614,10 @@
         "trained_skill_rank": 1,
         "modifier": 2,
         "frequency": "once per scene",
-        "uses_expended_by_scene": {},
-        "uses_spent_current_scene": 0,
+        "uses_expended_by_scene": {
+          "S01-025": true
+        },
+        "uses_spent_current_scene": 1,
         "no_scene_started": false,
         "not_an_equipment_or_AI_feature": true,
         "no_extra_action_or_bonus_beyond_rule": true,
@@ -3672,6 +3674,71 @@
         "arrival_at_home": false
       },
       "immutable_starting_choices_preserved": true
+    },
+    {
+      "scene_id": "S01-026",
+      "session": 1,
+      "in_world_timestamp": "2189-11-12T00:25:00",
+      "pc_location_id": "HS-02",
+      "player_action_exact": "Street Index check: dice 6, 5, 6, natural 17, +6 modifier, total 23 vs TN 12. Logan laughs as he says \"it'll be a bit of both\" they start running as Logan pulls ahead and gently pulls her along as he says back \"most people in this city have been broken down into routine...point a to b. They shut their eyes to a world that offers everything...and they take nothing. I don't need the world Nell. I've never felt a need for anything before..until I saw you\" they continue running and turning through the alleys and jumping over fallen stuff as Logan says back \"I don't know what it is but I want to show you my world and who I am\" the continue through the rain as they stumble down together and Nell falls atop Logan",
+      "event_type": "Street_Index_strong_success_and_intimate_playful_fall",
+      "description": "Player rolls Street Index 6+5+6=17 natural + Perception3 Streetwise1 Street Index2=23 vs TN12, margin11 strong success. Finds lawful public shortcut towards Upper Halo Stack. Logan runs with Nell and openly expresses unprecedented interest in her; both stumble gently on slick pavement, Nell lands atop Logan, shifts to avoid ribs, worries if he's hurt, says she enjoyed seeing his playful side. No HP loss, no private access, no sex/forced romance, no other roll. Still en route, not in loft.",
+      "rolls": [
+        {
+          "purpose": "Street Index hidden service route discovery",
+          "actor": "Logan Brown",
+          "dice": [
+            6,
+            5,
+            6
+          ],
+          "natural_total": 17,
+          "attribute": "Perception",
+          "attribute_modifier": 3,
+          "skill": "Streetwise",
+          "skill_rank": 1,
+          "ability": "Street Index",
+          "ability_modifier": 2,
+          "total": 23,
+          "TN": 12,
+          "margin": 11,
+          "result": "strong success",
+          "push_used": false,
+          "critical": false
+        }
+      ],
+      "combat": {
+        "rounds": 0,
+        "participants": [],
+        "objectives_completed": [],
+        "people_rescued_or_harmed": [],
+        "evidence_secured_or_lost": []
+      },
+      "world": {
+        "sites_changed": [],
+        "clocks_changed": [],
+        "faction_observers": [],
+        "reputation_changes": [],
+        "legal_consequences": []
+      },
+      "new_verified_evidence": [],
+      "new_disputed_claims": [],
+      "open_questions_and_next_pressure": [
+        "Nell asks whether Logan's ribs were injured after fall; player controls response.",
+        "Both are on public pedestrian route toward home, not yet entered Slateglass Annex.",
+        "Street Index expended for scene S01-025, no further route bonus that scene; Anna's official supervised visual crime scene access remains separate."
+      ],
+      "changes": {
+        "scene_id": "S01-026",
+        "time": "2189-11-12T00:25:00",
+        "HP": 11,
+        "credits": 263,
+        "case_pressure": 0,
+        "Street_Index": "spent_in_S01-025",
+        "route": "public_foot_access_identified",
+        "home_arrival": false
+      },
+      "immutable_starting_choices_preserved": true
     }
   ],
   "reference_version": "2.0",
@@ -3692,16 +3759,16 @@
   },
   "active_session_number": 1,
   "current_scene": {
-    "scene_id": "S01-025",
+    "scene_id": "S01-026",
     "session": 1,
-    "status": "hand_in_hand_with_Nell_lower_Halo_Stack_service_junction_Street_Index_check_pending",
+    "status": "Street_Index_strong_success_shortcut_Logan_Nell_minor_tumble_together",
     "district": "Halo Stack",
     "site_name": "Lower Halo Stack freight viaduct public/service path junction",
     "site_id": null,
     "near_keyed_site_id": "HS-02",
-    "time_local": "2189-11-12T00:19:00",
+    "time_local": "2189-11-12T00:25:00",
     "weather": "Late-night rain, slick illuminated bridge steps and wind across the channel",
-    "location_basis": "Logan explicitly consented to Nell visiting his private detective's loft at Slateglass Annex, Upper Halo Stack near Trellis Tower, accepted hand, and both hurried joyfully through public backstreets and alleys, occasionally stumbling but helping each other, then arrived at lower Halo Stack service junction. They have NOT entered their home, nor passed any sealed/restricted infrastructure. User activated Street Index; its +2 needs a Streetwise roll for hidden service route, dice not yet supplied.",
+    "location_basis": "Logan made Street Index check with physically entered dice [6,5,6] natural17 + Perception3 Streetwise1 Street Index2 => total23 vs TN12, strong success margin11; found lawful public foot-access upper shortcut. Logan and Nell run hand-in-hand through route toward Slateglass Annex, speak of city/routine and feelings. Both stumble together at slick paving, Nell falls atop Logan, neither suffers new injury. They are on open public pedestrian service walkway in Upper Halo Stack approach, NOT inside his loft yet.",
     "pc_action_committed": true,
     "combat_active": false,
     "active_case_ids": [
@@ -3714,18 +3781,18 @@
         {
           "id": "SC10-OBS2",
           "name": "Woman calling herself Nell (identity unverified; silver umbrella)",
-          "description": "Nell, self-reported first name, identity and origin not authenticated; voluntarily accompanies Logan hand-in-hand toward his Slateglass Annex loft, jokes about his injuries, navigates slippery alleys and waits beside him at lower Halo Stack service junction. Her unnamed awaited hospital contact remains unresolved; prior screening FAIL not shared.",
+          "description": "Nell self-reported first name, identity/origin unverified, running hand in hand with Logan on public-access pedestrian shortcut toward his home. She reacts warmly and with nervous humor to his expression of feeling drawn to her. Both slip onto damp paving together, Nell falls atop Logan then shifts her weight off existing injured ribs, asks whether she hurt him, shares she hasn't laughed like this in a long time. Has not entered Logan's home.",
           "identity_known": false,
           "relationship_to_case": "unknown"
         }
       ],
-      "environment": "Lower Halo Stack footway junction beneath freight viaduct at 00:19 in rain. Ordinary public pedestrian ascent toward upper residential levels is marked. Older service approach behind inactive delivery terminal is a plausible route to assess, not verified open, safe, accessible or legal. Slateglass Annex in Upper Halo Stack near Trellis Tower HS-02 is destination.",
-      "force_or_threat": "No combat, arrest, chase or direct threat. Companion consent to home visit, not sexual interaction or other future action. No illegal access obtained."
+      "environment": "Lawfully signposted public pedestrian upper connection bypassing slower main ascent, running beside municipal utility corridor near Upper Halo Stack, with rain, stairs, safe ground, discarded ad panel, shallow drainage channel. Approximate approach to Slateglass Annex near Trellis Tower; no sealed utility rooms, locked private gates or unrestricted permissions. Wet pavement is slippery.",
+      "force_or_threat": "No enemies or combat. Minor stumble and brief fall, no renewed HP damage, no restricted access; Nell's affectionate response voluntary, no physical escalation implied or imposed."
     },
     "hazard": {
       "type": "minor fall injury",
       "status": "stable; physical checks penalized -1 until treatment",
-      "current_position": "Lower Halo Stack pedestrian-service junction, with Nell holding hand. Rib injury untreated, HP11, -1 physical checks; occasional harmless stumbles didn't cause new harm.",
+      "current_position": "On wet public pedestrian walkway toward Upper Halo Stack/Slateglass Annex, Logan on ground with Nell partially above him following shallow slip. Existing left rib injury sore, no new damage, -1 applicable physical checks.",
       "safe_platform_reached": true,
       "HP_loss_so_far": 5,
       "unjustified_superhuman_movement": false,
@@ -3753,7 +3820,7 @@
     "pending_anna_request_ids": [
       "ANNA-S01-C09-002"
     ],
-    "note": "User actively used Street Index and accepted Nell's request to come see his Slateglass Annex loft, hands held, traversed public side/back alleys playfully, both caught one another when stumbling. Do not invent specific building unit or new upgrades. 00:19 arrival lower Halo Stack. Street Index once/scene +2 to Perception3+Streetwise1 for discovering a usable hidden service shortcut, TN12, user MUST submit three d6 before resolution. Neither bonus nor use expended until check resolves. No shortcut validated yet; public ascent remains available. HP11 credits263, Case09 pressure0, Anna site-access conditional, Nell baseline flagged private nonconfirmatory.",
+    "note": "Player submitted actual 3d6 6,5,6, natural17, +6 =23 vs TN12 (success margin11); Street Index route discovery strongly succeeds, validates accessible public foot connection, not special bypass rights. Street Index expended S01-025 only. Logan and Nell run hand-in-hand, he confesses she stirred unfamiliar desire to show her his world. Nell reciprocates warmth without prescribing Logan's next move. They stumble, Nell falls atop Logan; no new HP damage (existing rib pain), she asks if okay; scene pauses here, no arrival at loft yet. HP11 credits263 pressure0, 00:25.",
     "baseline_check_pending": {
       "purpose": "Notice observable behavioral inconsistencies in woman's response to Logan's improvised phrases, not determine synthetic/human identity",
       "status": "resolved_success_strong",
@@ -3841,7 +3908,11 @@
     },
     "pending_check": {
       "purpose": "Find usable lawful hidden service route shortcut toward Slateglass Annex, Upper Halo Stack",
-      "dice": "user_entered_3d6_pending",
+      "dice": [
+        6,
+        5,
+        6
+      ],
       "attribute": "Perception",
       "attribute_modifier": 3,
       "skill": "Streetwise",
@@ -3854,8 +3925,14 @@
       "critical_condition": "natural18",
       "failure": "Use ordinary public ascent or spend more time investigating, no automatic hazard",
       "success": "Identify feasible service shortcut and its actual accessibility limits, not instant authorized entrance",
-      "status": "awaiting_player_three_dice",
-      "scene_id": "S01-025"
+      "status": "resolved_strong_success",
+      "scene_id": "S01-025",
+      "natural_total": 17,
+      "total": 23,
+      "margin": 11,
+      "result": "Accessible lawful public pedestrian hidden shortcut found",
+      "resolved_at": "2189-11-12T00:25:00",
+      "ability_spent": true
     }
   },
   "pending_ai_requests": [
@@ -3989,18 +4066,7 @@
     "include_two_optional_combat_action_slots": true,
     "include_freeform_dialogue_field": true,
     "submission_policy": "only explicitly selected dice/techniques/actions/abilities/reaction/Push and typed dialogue are sent as a new user chat message; no automatic defaults, no free actions, no uncommitted state changes",
-    "user_interaction_state": "Street Index selected, pending 3d6 + Perception3 + Streetwise1 + ability2 vs TN12 for potential service shortcut. No NPC/PC dice generated; Logan and Nell at lower Halo Stack junction en route to Slateglass Annex. 263 credits HP11.",
-    "dice_roll_pending": {
-      "scene_id": "S01-025",
-      "purpose": "Street Index hidden service shortcut check",
-      "dice_count": 3,
-      "skill": "Streetwise",
-      "attribute": "Perception",
-      "total_modifier": 6,
-      "TN": 12,
-      "player_supplies_dice": true,
-      "ability": "Street Index",
-      "ability_use_status": "reserved_pending_roll"
-    }
+    "user_interaction_state": "Street Index check resolved 6,5,6 natural17 +6=23 vs TN12, strong success. Now on public upper Halo Stack pedestrian shortcut with Nell atop Logan after low-energy stumble, no new HP loss. Await Logan reply/physical action, no dice pending.",
+    "dice_roll_pending": null
   }
 }
