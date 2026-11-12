@@ -1,4 +1,14 @@
 # CURRENT CAMPAIGN STATE — Session 1 active; Case 09, Anna petition pending, exterior descent hazard
+## SESSION 1 — FAST EXTERIOR DESCENT SUCCESS (22:56, November 11, 2189)
+
+**Exact player directive:** “My three d6 results: 5, 3, 6 (natural total 14). Logan keeps along the exterior and begins descending the platforms as he says to Anna " fine then, let's see who's quicker then".” New actual user dice **5+3+6=14 + Agility3 + Athletics0 = 17 vs TN14, success by 3**. Traversed several real exterior maintenance walkways/grating in wet Halo Stack in about **2 minutes**, safely reaching the **lower worker-level exterior service walkway near public transit**, still ABOVE the city street, not yet any case site. No unasked action or destination selected, no injury or Stress/Strain, no automatic new roll. Scene S01-005, **22:56**. Character HP16/16 Defense17 Guard9 P1, Stress0/6 Strain0/6, loaded15+spare45, credits275. Case09 preliminary investigation pressure0/6, no contract or verified evidence.
+
+**Anna:** current R-EDP Case09 petition remains in submission/review; recipient Meridian Civic Police official records intake; no material received, and first substantive reply STILL **23:02**, **6 in-world minutes from now**; up to 3 lawfully releasable items, authorization pending. No artificial early answer or case-pressure advancement. Anna's banter is conversational, no additional capabilities.
+
+**Persistent interface:** ALWAYS append exactly three individually clickable 1–6 D6 inputs, four always-clickable equipped technique buttons, optional two action slots, character HUD, standard noncombat abilities, Anna/reaction controls, freeform player dialogue text, and Submit sending ONLY selected values/text as **final block** of every Keeper reply. No Keeper generated dice. All roll controls reset to unselected after each sent message.
+
+---
+
 ## SESSION 1 — PLAYER-ROLLED ROOFTOP LANDING RESOLVED (22:54, November 11, 2189)
 
 **Player's action:** "My three d6 results: 6, 3, 4 (natural total 13). Action 1: Recover. Logan rolls and continues his descent downward as he says to Anna \"how's that evidence coming along?\"" The **player** supplied actual physical dice 6+3+4 = 13, plus Agility 3 + untrained Athletics 0, **16 vs TN14 = success**. No Stress Push or injury. Successfully vaulted the rain-slick rail, tucked and rolled onto grated service platform; continued down one more secured maintenance-ladder tier. He is now securely on a lower Slateglass Annex exterior service platform, STILL ABOVE STREET, not yet at Blue Stair or Parallax Labs. No need to reroll already passed landing; any further risky exposed leap needs NEW player-provided 3d6. Combat not engaged; two actions/one reaction remain standard.
