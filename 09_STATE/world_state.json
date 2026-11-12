@@ -1,6 +1,6 @@
 {
   "campaign_status": "active",
-  "in_world_datetime": "2189-11-12T00:08:00",
+  "in_world_datetime": "2189-11-12T00:19:00",
   "primary_pc": {
     "name": "Logan Brown",
     "origin": "SYNTHETIC",
@@ -3631,6 +3631,47 @@
         "home_visit_permission": "pending_player_answer"
       },
       "immutable_starting_choices_preserved": true
+    },
+    {
+      "scene_id": "S01-025",
+      "session": 1,
+      "in_world_timestamp": "2189-11-12T00:19:00",
+      "pc_location_id": "HS-02",
+      "player_action_exact": "Use Street Index. Logan feels something stir within him as he looks out on Nell, he looks he up and down as the rain lands all around and he says \"ye-yeah, I've never had anyone in the place though and most people never even bother looking up nowadays, since the rich have built their towers that drown out the sky but I think you'll enjoy the views I sometimes get the pleasure of enjoying when I return home... I guess I'm trying to say yes\" Logan reaches out his hand for hers as he says \"come on! I wanna show you the city from my perspective\" Nell grabs Logan's hand as they rave through the back streets and hidden alley ways, as they laugh and stumble together every now and then but catch each other and continue forward",
+      "event_type": "Logan_and_Nell_depart_together_for_Halo_Stack_home_Street_Index_roll_pending",
+      "description": "Logan invites Nell to see his view at his owned Slateglass Annex detective loft, extends hand; Nell takes hand and both move happily through ordinary backstreets and alleys, catching each other amid harmless stumbles. They arrive at lower Halo Stack public/service junction at 00:19, 11 mins later. User requests Street Index +2 for Streetwise hidden route; no dice provided yet and route still unverified. Pending 3d6+6 vs TN12. Private comparative Nell synthetic flag remains unverified and intentionally not acted upon; no case pressure or health change.",
+      "rolls": [],
+      "combat": {
+        "rounds": 0,
+        "participants": [],
+        "objectives_completed": [],
+        "people_rescued_or_harmed": [],
+        "evidence_secured_or_lost": []
+      },
+      "world": {
+        "sites_changed": [],
+        "clocks_changed": [],
+        "faction_observers": [],
+        "reputation_changes": [],
+        "legal_consequences": []
+      },
+      "new_verified_evidence": [],
+      "new_disputed_claims": [],
+      "open_questions_and_next_pressure": [
+        "Player supplies 3d6 for Street Index eligible Perception+Streetwise check TN12 (+6), or may elect public ascent without roll.",
+        "Nell accompanied Logan voluntarily, but home entry, drinks, private disclosures and further interaction remain player choices.",
+        "Anna official SC-10 supervised visual inspection remains conditional on on-site reader and safety lead verification; no new evidence."
+      ],
+      "changes": {
+        "scene_id": "S01-025",
+        "time": "2189-11-12T00:19:00",
+        "HP": 11,
+        "credits": 263,
+        "case_pressure": 0,
+        "Street_Index": "reserved_pending_roll",
+        "arrival_at_home": false
+      },
+      "immutable_starting_choices_preserved": true
     }
   ],
   "reference_version": "2.0",
@@ -3651,16 +3692,16 @@
   },
   "active_session_number": 1,
   "current_scene": {
-    "scene_id": "S01-024",
+    "scene_id": "S01-025",
     "session": 1,
-    "status": "after_hospital_cafe_meal_Nell_invites_herself_for_drink_at_Logan_home_pending_his_answer",
-    "district": "Saint Coil",
-    "site_name": "The Blue Stair public entrance beside municipal cordon",
-    "site_id": "SC-10",
-    "near_keyed_site_id": "SC-10",
-    "time_local": "2189-11-12T00:08:00",
+    "status": "hand_in_hand_with_Nell_lower_Halo_Stack_service_junction_Street_Index_check_pending",
+    "district": "Halo Stack",
+    "site_name": "Lower Halo Stack freight viaduct public/service path junction",
+    "site_id": null,
+    "near_keyed_site_id": "HS-02",
+    "time_local": "2189-11-12T00:19:00",
     "weather": "Late-night rain, slick illuminated bridge steps and wind across the channel",
-    "location_basis": "Logan and Nell ordered and ate meals together at public Saint Coil hospital night café, Nell frequently watched hospital entrance without seeing expected unnamed contact. Both have now exited café to hospital public canopy. Logan suggested expected contact is gone for now and offered to walk Nell home. Nell instead explicitly asks to visit Logan's place and share a drink, pending his consent; neither has departed hospital nor traveled to home.",
+    "location_basis": "Logan explicitly consented to Nell visiting his private detective's loft at Slateglass Annex, Upper Halo Stack near Trellis Tower, accepted hand, and both hurried joyfully through public backstreets and alleys, occasionally stumbling but helping each other, then arrived at lower Halo Stack service junction. They have NOT entered their home, nor passed any sealed/restricted infrastructure. User activated Street Index; its +2 needs a Streetwise roll for hidden service route, dice not yet supplied.",
     "pc_action_committed": true,
     "combat_active": false,
     "active_case_ids": [
@@ -3671,48 +3712,20 @@
       "player_visible": true,
       "positions": [
         {
-          "id": "SC10-OBS1",
-          "name": "Unidentified municipal barrier attendant",
-          "description": "Municipal attendant remains at taped crime landing and calmly warned Logan to return with authorization before entry; no confrontation, camera access, arrest or new dispatch.",
-          "identity_known": false,
-          "relationship_to_case": "unknown"
-        },
-        {
           "id": "SC10-OBS2",
           "name": "Woman calling herself Nell (identity unverified; silver umbrella)",
-          "description": "Nell (only self-reported first name, synthetic/human origin unverified), standing with Logan under Saint Coil hospital entrance canopy after eating. Kept checking doors and hospital shuttles throughout meal; did not see awaited contact. Responds to his suggestion that contact is gone 'maybe', expresses reluctance to be alone; playfully asks to come to Logan's place for drink and conversation, says only if Logan wants. Her motives not confirmed by private screening.",
+          "description": "Nell, self-reported first name, identity and origin not authenticated; voluntarily accompanies Logan hand-in-hand toward his Slateglass Annex loft, jokes about his injuries, navigates slippery alleys and waits beside him at lower Halo Stack service junction. Her unnamed awaited hospital contact remains unresolved; prior screening FAIL not shared.",
           "identity_known": false,
           "relationship_to_case": "unknown"
-        },
-        {
-          "id": "SC10-OBS3",
-          "name": "Unidentified transit cleaner",
-          "description": "Orange-clad transit cleaner still on nearby public bridge approaches maintenance alcove with trolley. Not interacted with.",
-          "identity_known": false,
-          "relationship_to_case": "unknown"
-        },
-        {
-          "id": "SC10-HOSP-REC1",
-          "name": "Unidentified hospital night receptionist",
-          "description": "Hospital night receptionist offered ordinary contact inquiry procedure, no disclosure of confidential patient or visitor presence. Suggested calling expected person directly, waiting or contacting duty supervisor if immediate safety concern.",
-          "identity_known": false,
-          "relationship_to_case": "unknown"
-        },
-        {
-          "id": "SC10-CAFE-ATT1",
-          "name": "Unidentified hospital cafe attendant",
-          "description": "Public cafe service attendant with order terminal at Logan and Nell window booth, accepted Nell's black coffee and grilled-cheese-and-tomato-soup order, awaiting Logan's order. No bill or food served.",
-          "identity_known": false,
-          "relationship_to_case": "none known"
         }
       ],
-      "environment": "After midnight at public hospital entrance canopy, rain ongoing, quieter pedestrian traffic, entrance doors visible. Hospital cafe meal completed, both have exited. Blue Stair cordon still remains separate, and conditional supervised visual access awaits reader/safety lead verification.",
-      "force_or_threat": "No violence, forced romance, intimidation or identity verification. Nell's invitation is voluntary, and Logan's answer/travel decision remain entirely player-controlled."
+      "environment": "Lower Halo Stack footway junction beneath freight viaduct at 00:19 in rain. Ordinary public pedestrian ascent toward upper residential levels is marked. Older service approach behind inactive delivery terminal is a plausible route to assess, not verified open, safe, accessible or legal. Slateglass Annex in Upper Halo Stack near Trellis Tower HS-02 is destination.",
+      "force_or_threat": "No combat, arrest, chase or direct threat. Companion consent to home visit, not sexual interaction or other future action. No illegal access obtained."
     },
     "hazard": {
       "type": "minor fall injury",
       "status": "stable; physical checks penalized -1 until treatment",
-      "current_position": "Public hospital entrance canopy with Nell after meal, untreated bruised ribs -1 physical, HP11; no medical examination.",
+      "current_position": "Lower Halo Stack pedestrian-service junction, with Nell holding hand. Rib injury untreated, HP11, -1 physical checks; occasional harmless stumbles didn't cause new harm.",
       "safe_platform_reached": true,
       "HP_loss_so_far": 5,
       "unjustified_superhuman_movement": false,
@@ -3740,7 +3753,7 @@
     "pending_anna_request_ids": [
       "ANNA-S01-C09-002"
     ],
-    "note": "User explicitly advanced 32 minutes through ordering and eating together; Nell continuously watched for unnamed expected person but none was spotted. Both exited public cafe and Logan advised contact may be gone for now, offered to walk Nell home. User directs Nell to ask to visit Logan's own home for a drink; Nell warmly makes request, no residence location disclosed or entry/travel consent yet. Logan ate hot sandwich, potatoes, coffee, no wound treatment/heal. Meal payment settled individually; Logan meal cost 12 credits, 275→263, Nell pays own. At 00:08 Nov12 2189. Anna previous private baseline FAIL possible synthetic still unverified and Logan chooses not to act; official SC-10 conditional access still available. Case pressure remains0; no roll.",
+    "note": "User actively used Street Index and accepted Nell's request to come see his Slateglass Annex loft, hands held, traversed public side/back alleys playfully, both caught one another when stumbling. Do not invent specific building unit or new upgrades. 00:19 arrival lower Halo Stack. Street Index once/scene +2 to Perception3+Streetwise1 for discovering a usable hidden service shortcut, TN12, user MUST submit three d6 before resolution. Neither bonus nor use expended until check resolves. No shortcut validated yet; public ascent remains available. HP11 credits263, Case09 pressure0, Anna site-access conditional, Nell baseline flagged private nonconfirmatory.",
     "baseline_check_pending": {
       "purpose": "Notice observable behavioral inconsistencies in woman's response to Logan's improvised phrases, not determine synthetic/human identity",
       "status": "resolved_success_strong",
@@ -3825,6 +3838,24 @@
       "credit_balance_after": 263,
       "payment": "individual separate payments, Nell covers own",
       "physical_healing": false
+    },
+    "pending_check": {
+      "purpose": "Find usable lawful hidden service route shortcut toward Slateglass Annex, Upper Halo Stack",
+      "dice": "user_entered_3d6_pending",
+      "attribute": "Perception",
+      "attribute_modifier": 3,
+      "skill": "Streetwise",
+      "skill_rank": 1,
+      "ability": "Street Index",
+      "ability_bonus": 2,
+      "wound_modifier": 0,
+      "total_bonus": 6,
+      "TN": 12,
+      "critical_condition": "natural18",
+      "failure": "Use ordinary public ascent or spend more time investigating, no automatic hazard",
+      "success": "Identify feasible service shortcut and its actual accessibility limits, not instant authorized entrance",
+      "status": "awaiting_player_three_dice",
+      "scene_id": "S01-025"
     }
   },
   "pending_ai_requests": [
@@ -3958,7 +3989,18 @@
     "include_two_optional_combat_action_slots": true,
     "include_freeform_dialogue_field": true,
     "submission_policy": "only explicitly selected dice/techniques/actions/abilities/reaction/Push and typed dialogue are sent as a new user chat message; no automatic defaults, no free actions, no uncommitted state changes",
-    "user_interaction_state": "Outside hospital under canopy after meal. Nell invites herself to Logan's place for drink and conversation but explicitly awaits his answer. No dice pending, no home travel begun; HP11, 263 credits, Anna conditional SC-10 supervised visual site access still requires verification.",
-    "dice_roll_pending": null
+    "user_interaction_state": "Street Index selected, pending 3d6 + Perception3 + Streetwise1 + ability2 vs TN12 for potential service shortcut. No NPC/PC dice generated; Logan and Nell at lower Halo Stack junction en route to Slateglass Annex. 263 credits HP11.",
+    "dice_roll_pending": {
+      "scene_id": "S01-025",
+      "purpose": "Street Index hidden service shortcut check",
+      "dice_count": 3,
+      "skill": "Streetwise",
+      "attribute": "Perception",
+      "total_modifier": 6,
+      "TN": 12,
+      "player_supplies_dice": true,
+      "ability": "Street Index",
+      "ability_use_status": "reserved_pending_roll"
+    }
   }
 }
