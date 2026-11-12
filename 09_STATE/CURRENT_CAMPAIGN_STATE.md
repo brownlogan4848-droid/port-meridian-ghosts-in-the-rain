@@ -1,4 +1,14 @@
 # CURRENT CAMPAIGN STATE — Session 1 active, Logan's first action pending
+## SESSION 1 — FIRST PLAYER ACTION: Anna and public cases (22:48, Nov 11, 2189)
+
+Logan used his existing wrist console, looked out over rainy Upper Halo Stack and personally spoke to his assigned female-presenting civic forensic AI: **“been a long day, got some rain outside but you know that doesn't stop them...so it won't stop us. Wake up Anna. Let's look through some cases we got popping up today”.** The player explicitly confirms the AI's name is **Anna**. This names the already-established D42 contact, not a new assistant, new device, skill, sponsor or secret. Voice, personality details, maker and assignment source remain unselected. Anna may provide conversational help with permitted public summaries and lawful civic procedure only.
+
+**Four public unverified notices reviewed, NO contracts accepted:** Case 09 *A Memory of Rain* (Halo Stack, alleged stabbing and retinal angle discrepancy); Case 04 *The Last Familiar Voice* (Crownline, widower/companion recording-retrieval allegation); Case 01 *The Unreturned Hand* (Tidehook, Toma-B missing recall/foreman assault allegation); Case 10 *The Guest Who Stayed* (Ashborough, retired care synthetic refusing recall after resident's death). These four are marked **rumor**, known_leads only; no evidence verified, warrant granted, investigator appointment made or active case clock. No Case 01 railroad. All 50 case pressures still 0.
+
+**Location/time:** Logan remains at his owned Slateglass Annex Detective's Loft near HS-02 in Upper Halo Stack. 22:48 local, cold drizzle. **Resources:** 16/16 HP, 0 Stress, 0 Strain, 275 credits, NOCTURNE-15 15 loaded + 45 spare, unwounded. No rolls, ammo spent, combat, faction heat, contract or GHOST callback. **Next:** Anna's briefing complete; wait for Logan's response or request for deeper lawful review. Character permanent sheet unchanged; live files are the only ones updated.
+
+---
+
 ## LIVE SESSION STATUS — authoritative after explicit campaign START
 
 **Session:** 1, ACTIVE. **Scene:** S01-OPEN-001. **In-world local date/time:** Wednesday, November 11, 2189, 22:47. **District:** Upper Halo Stack. **Current location:** Logan Brown's personally owned Detective's Loft, Slateglass Annex near Trellis Tower (HS-02). **Weather:** cold, fine rain after a storm. **Position inside loft:** not more precisely established. **Player action:** pending; no action, dialogue, research, roll or combat selected for Logan.
