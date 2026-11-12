@@ -1,0 +1,71 @@
+{
+  "protocol_id": "ANNA_R_EDP_V1",
+  "version": 1,
+  "name": "Anna Remote Evidence Dispatch Protocol",
+  "dice": "3d6 natural, no modifiers, no push",
+  "concurrency": {
+    "active_official_requests": 1,
+    "waiting_official_requests": 1,
+    "reroll_identical_scope": false
+  },
+  "modes": {
+    "public_lookup": {
+      "roll_required": false
+    },
+    "official_casework": {
+      "turn_seconds": 300,
+      "access_gate": "independent authority, legal release only"
+    },
+    "prepared_field_packet": {
+      "turn_seconds": 6,
+      "access_gate": "already lawful/authorized source only"
+    }
+  },
+  "bands": [
+    {
+      "min": 3,
+      "max": 6,
+      "turns": 4,
+      "max_entries": 1
+    },
+    {
+      "min": 7,
+      "max": 9,
+      "turns": 3,
+      "max_entries": 1
+    },
+    {
+      "min": 10,
+      "max": 12,
+      "turns": 2,
+      "max_entries": 2
+    },
+    {
+      "min": 13,
+      "max": 15,
+      "turns": 2,
+      "max_entries": 3
+    },
+    {
+      "min": 16,
+      "max": 17,
+      "turns": 1,
+      "max_entries": 3
+    },
+    {
+      "min": 18,
+      "max": 18,
+      "turns": 1,
+      "max_entries": 4
+    }
+  ],
+  "prohibitions": [
+    "no unearned access or guaranteed disclosure",
+    "no source-less evidence",
+    "no third combat action or independent combat turn",
+    "no automatic heat from legitimate petition",
+    "no hidden GHOST/origin revelation",
+    "no case pressure without grounded time or response"
+  ],
+  "character_contact_id": "CIVIC-FORENSIC-AI-D42"
+}
