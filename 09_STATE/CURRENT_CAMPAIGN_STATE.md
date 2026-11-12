@@ -1,4 +1,14 @@
 # CURRENT CAMPAIGN STATE — Session 1 active; Case 09, Anna petition pending, exterior descent hazard
+## SESSION 1 — NELL OFFERS HOSPITAL CAFE MEAL (23:33, Nov 11, 2189)
+
+Player: “Logan says 'seems all of fall victim too lack of information.....however, I find it a little odd you've gone out of your way to wait out in the rain and you don't even know the name of this person......I don't know, each to their own but I'm kinda hungry at this point. Would you wanna go get something to eat?' Logan looks down at his wrist console as he says to nell 'no, no luck for my friend either'.”
+
+Nell explicitly corrects Logan: **she KNOWS the awaited person's name but has declined to reveal it**, and her uncertain hospital details do not mean she doesn't know person. She responds with guarded humor to Logan's unexpected invitation, suggests they might eat in a **public all-night hospital cafe with sightline to main entrance** so she can continue waiting, willing to become acquainted but not forgetting prior coercive treatment. **They have NOT entered cafe, ordered or consumed food, paid or left hospital; player chooses.** Nell's first name remains self-reported, unnamed contact's identity/relationship unrevealed. Anna privately corrects Logan's 'no luck' report: previously received **conditional supervised visual Blue Stair scene access** at 23:32, requires on-site S-RED + safety lead signoff, no samples/crossing yet. No new official request, verification or roll. No imposed relationship.
+
+Current S01-020, public Saint Coil hospital lobby 23:33, HP11/16 minor rib injury -1 physical, Stress0 Strain0, pistol holstered15+45, credits275, Case09 pressure0/6. Full interactive companion LAST with blank three dice, two actions, four clickable techniques, reaction, abilities/Anna, textarea and submit.
+
+---
+
 ## SESSION 1 — ANNA FIRST RESPONSE AND NELL RECEPTION INQUIRY (23:32, November 11, 2189)
 
 **Player:** Logan leans against public hospital lobby wall, looks at wrist console, watches/listens Nell. Nell says unnamed contact only instructed her to wait outside after speaking to someone in hospital; she has no department or staff name. Receptionist gives general nonprivileged inquiry options, no private hospital data. Nell returns to Logan and asks if Anna had better luck.
