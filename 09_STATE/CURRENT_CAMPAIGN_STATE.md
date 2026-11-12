@@ -1,4 +1,14 @@
 # CURRENT CAMPAIGN STATE — Session 1 active; Case 09, Anna petition pending, exterior descent hazard
+## SESSION 1 — APOLOGY AND BLUE STAIR CORDON ARRIVAL (23:26, November 11, 2189)
+
+**Player exact:** “Logan looks to her a little confused as he says to her 'Logan...you have a goodnight and sorry to bother you' Logan turns as he looks into his reflection in a puddle before walking through it and making his way to the crimes scene.” Woman replies “You too, Logan” and wishes him clarity. Her actual identity and origin stay unknown; conversation ended without violence. Logan sees his face in puddle then steps through it and walks on public access bridge toward the taped Blue Stair crime landing.
+
+**At cordon:** Municipal attendant from prior conversation addresses Logan respectfully but cautions that the earlier **ANNA-S01-C09-002 application is NOT approved**, still first response 23:32. He offers Logan **ON-SITE voluntarily presenting S-RED credential to barrier reader**, which can initiate rapid local verification and request safety lead; **player has not presented badge or crossed tape**. Routine S-RED hazard-site priority may support authorized scene entry but not unlimited authority or forced passage. Guard hasn't attacked or arrested. Public vantage: roughly **six lower treads taped off**, dark UNIDENTIFIED residue at two lower treads and drainage seam, municipal evidence marker under weather shield. No forensic analysis, blood pattern finding, tampering, physical scene access, or authenticated stabbing evidence yet. Core Case09 blood-pattern clue remains guaranteed through genuine subsequent investigative action at this source (roll affects quality/cost, not essential clue).
+
+**Current:** Scene S01-013, time 23:26, public edge of taped scene, HP11/16 untreated minor rib/flank wound (-1 physical), Defense17 Guard9 P1 Stress0/6 Strain0/6, pistol holstered and 15+45 rounds, 275 credits, Case09 pressure0/6. Anna site-access petition first reply due23:32. Await Logan decision on showing credential, formally asking site lead, crossing tape, examining reachable exterior, or something else. No new 3d6 rolled. Companion mandatory as LAST UI block: 3 individually selectable D6, 2 actions, 4 selectable combat techniques, two noncombat ability toggles, Anna/reaction and Logan freeform Submit.
+
+---
+
 ## SESSION 1 — ANNA REVIEWS BASELINE; WOMAN REPORTS HOSPITAL RENDEZVOUS (23:25, Nov 11, 2189)
 
 **Exact user:** “Ask Anna for casework assistance. Logan says to Anna 'run the baseline and let me know' Logan stands back as he says to the woman 'alright, who are you waiting for...and what do you expect to come out of that hospital or is that your exit?'”
