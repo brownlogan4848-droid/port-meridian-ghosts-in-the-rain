@@ -13,6 +13,8 @@
 - **Enemy known threat:** visible weapon and behavior, not hidden stats unless established by scan or successful check.
 - **Dice and effects:** show roll dice, applied attribute/skill, TN/Defense, damage/protection, wound and clock impact.
 
+**Remote investigations:** when Anna has a pending official request, show a concise unobtrusive HUD such as `ANNA / Case 09: Petition submitted · first reply 23:02 · up to 3 releasable records · authorization pending`. Tick based on elapsed in-world time, not on number of assistant chat turns. Disclose requested, approved, denied and delivered separately. Anna never performs a combatant's third action; see `01_RULES/ANNA_REMOTE_CASEWORK.md`.
+
 **Decision:** ask what the player does. Provide a few examples if needed but allow any grounded freeform action. When multiple PCs play, ask each player for their own actions, never decide another human player's character choice.
 
 **After action:** log consequence with source of evidence, faction observation, damage and changed clock. Do not speak for the player's morality.
