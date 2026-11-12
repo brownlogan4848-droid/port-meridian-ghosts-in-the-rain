@@ -36,7 +36,7 @@ Synthetics genuinely develop inner lives, attachments and responsibility over ti
 
 ## Starting the campaign
 
-Start player-facing with [`PLAYER_GUIDE.md`](03_PLAYER/PLAYER_GUIDE.md). The optional opening is **CASE 01: The Unreturned Hand**, but the player may decline it or pursue any discovered lead. Read [`QUICKSTART_BUILDS.md`](03_PLAYER/QUICKSTART_BUILDS.md), `03_PLAYER/STARTING_DETECTIVE.md`, `08_KEEPER/OPENING_SCENE.md`, and the optional tactical [`SCENE_PACK_01_HARBOR_NINE.md`](08_KEEPER/SCENE_PACK_01_HARBOR_NINE.md). No protagonist reveal, including whether they are synthetically constructed, is fixed without the confidential origin procedure. Do not preselect player choices, fill in player dialogue, or assume any roll happened.
+**Current campaign:** Logan Brown's nine character-creation stages and Decisions 1–74 have been finalized and signed. The `09_STATE` files are authoritative; his true origin was fixed SYNTHETIC in D61 (only the player knows), and D73 establishes the NOCTURNE-15 accompanied him at creation (also not yet known to Logan). **His character is ready but no campaign has begun.** Begin a scene ONLY on a later separate explicit player START instruction. `PLAYER_GUIDE.md`, `QUICKSTART_BUILDS.md` and `03_PLAYER/STARTING_DETECTIVE.md` are generic optional guides for new PCs, NOT instructions to rebuild Logan. The optional opening is **CASE 01: The Unreturned Hand**, but may be declined, deferred or replaced with any player-led emerging situation. Read `08_KEEPER/OPENING_SCENE.md` only when such a start is authorized. Do not preselect Logan's actions or roll in advance.
 
 ## Run locally
 
@@ -44,4 +44,4 @@ Markdown and JSON are sufficient to run at a table or in chat. `python 10_TOOLS/
 
 **License of this original campaign text:** for the creator's personal tabletop use and modification. References to outside works are descriptive inspirations only.
 
-**Repository status:** Complete as a local Git-ready source archive for tabletop/chat play; it is **not** a deployed app and a GitHub remote is **not** implied. The full archive includes Keeper-only spoilers for all 50 cases.
+**Repository status:** Complete as a local Git-ready source archive for tabletop/chat play; it is **not** a deployed app. This GitHub repository is the connected canonical source archive for chat/tabletop play; it is not itself an autonomous application. The full archive includes Keeper-only spoilers for all 50 cases.
