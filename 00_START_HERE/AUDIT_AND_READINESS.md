@@ -1,6 +1,6 @@
 # v2 preflight audit and campaign readiness ledger
 
-**Current canon:** Port Meridian, year 2189, eight districts, 88 geolocated-in-fiction sites, 50 fully indexed cases, one detective whose name and origin are not yet determined. No gameplay, dice, or story decisions have occurred at baseline.
+**Current canon (post-signoff):** Port Meridian, year 2189, eight districts, 88 fictional sites and 50 indexed authored cases. The PC is **Logan Brown**, all nine creation stages and Decisions 1–74 approved; Stage 9 case board SIGNED. Out-of-character D61 true origin SYNTHETIC (Logan still believes human), D73 original NOCTURNE-15 accompanied Logan at manufacture. Equipment accounting finalized with 275 credits unspent. The campaign remains NOT STARTED: no session, scene, roll or in-world timestamp has been advanced.
 
 ## Coverage checks
 
@@ -22,9 +22,13 @@
 
 ## The actual starting gate
 
-The **source campaign is playable in chat or at a tabletop**, not a deployed application and not an autonomous always-on simulation. Before the first scene, the player still needs to make character decisions (name, skill loadout/build, origin procedure, and optional boundaries). That is intentional player agency, not missing source material. The Keeper should never fill these in silently or present unsimulated game events as having already occurred.
+The **source campaign is playable in chat or at a tabletop**, not a deployed application and not an autonomous always-on simulation. **Logan's character creation is already complete and approved.** Do NOT ask him to recreate name, skills, equipment, origins or the case board. The ONLY remaining gate to the first scene is a **separate explicit player command to start the campaign**. New PCs may use the optional generic creation templates individually. The Keeper must never invent prior rolls or game events.
 
 **One canonical source per concern:** skill/rule interpretations `01_RULES`; concrete locations `locations.json` and district pages; definitive case truth `07_CASES/keeper/CASE_XX`; public leads `CASE_BOARD_PLAYER.md`; ongoing outcomes `09_STATE`. Narrative expansions modify the case rather than supersede the first half without notice. For a specific combat, check its active dossier plus `08_KEEPER/SCENE_PACK_01_HARBOR_NINE.md` only if running the starter scene. The opening case is optional.
+
+## Readiness and continuity audit note
+
+The core indexing/structural checks are part of the audit. At runtime always consult the signed `09_STATE` files rather than old generic template instructions, and use the current `10_TOOLS/validate.py`/`smoke_test.py` commands for local verification. Do not claim these scripts were executed remotely merely because their conditions were independently checked. Live state changes during play; update the permanent character ledger only at session end if lasting facts change.
 
 ## Preflight command
 
