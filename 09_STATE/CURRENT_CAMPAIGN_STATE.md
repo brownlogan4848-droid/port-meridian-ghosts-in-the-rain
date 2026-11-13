@@ -1,4 +1,14 @@
 # CURRENT CAMPAIGN STATE — Session 1 active; Case 09, Anna petition pending, exterior descent hazard
+## SESSION 1 — LOGAN ASKS IF REFUSAL MEANS HE GETS SHOT (07:24:50, Nov 12, 2189)
+
+**Exact player:** Logan says "and if don't, you shoot me and take her anyways huh?"
+
+In five seconds of verbal standoff Logan, still **outside his OPEN loft door with BOTH HANDS RAISED and his NOCTURNE-15 HOLSTERED**, asks the Phenom commander directly whether refusal will mean the commander shoots Logan and takes Nell anyway. Commander PH01 ~8m pauses, then confirms his private employers authorize potentially lethal force against armed obstruction, but says shooting Logan is not his preference and he hopes Logan will stand aside. He still has not produced a court order, public warrant, or authenticated private requisition. His assertions concern internal operational intentions only, not legitimate ownership or legal authority. PH02 shotgun low-ready ~2m and PH03 PDW low-ready ~6m hold positions on the east hall; PH04 outside vehicle no LOS. Nell remains inside behind overturned dining table light cover (+2 if geometry permits), not spoken for or forced to leave. No one fires, aims at a target, disarms, seizes, breaches, or attacks; **no initiative or dice requested**. No extra threat-clock tick on verbal parley; Phenom approach stays **4/4**, Case09 pressure **0/6**.
+
+**Live:** S01-037, **07:24:50**, Nov 12 2189. Logan HP11/16 untreated ribs −1 relevant physical, Defense17 Guard9 P1 Stress0/6 Strain0/6, NOCTURNE15 loaded+45 spare holstered, credits263. Secret maintenance access inside loft bedroom hallway still unopened and known ONLY to Logan. Street Index already spent. Anna conditional SC-10 Blue Stair supervised visual-only approval unchanged. No hidden origin, Nell physiology/pregnancy, employer identity, or GHOST truth disclosed. Full companion footer and 3 blank independently-entered D6 always present, combat two actions one reaction when started. Continue exactly from this freeze frame; user chooses Logan dialogue/action. Do not rewrite permanent character sheet.
+
+---
+
 ## SESSION 1 — LOGAN CHALLENGES PHENOM AUTHORITY; NO PUBLIC WARRANT SHOWN (07:24:45, Nov 12, 2189)
 
 **Exact player:** Logan says to the the commander "you don't own a human. They made machines for that and plenty of them for sick people like him, so I suggest you go tell whoever sent you here, that you have the wrong place and wrong people. You said I don't understand what I've gotten myself into and you're right....but you came to my house, demanding, I return my friend like she's some prized investment. Anything from the higher ups that say you have authorized authority or is what you say just how it goes...."
