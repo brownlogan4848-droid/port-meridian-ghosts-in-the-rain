@@ -162,6 +162,70 @@ if state.get('campaign_status') == 'not_started' and pc.get('name') == 'Logan Br
  check(pc.get('historical_medical_records',{}).get('status')=='PROTECTED_UNKNOWN', 'Medical record secrecy prematurely resolved')
  check(pc.get('personal_nonproperty_obligations',{}).get('choice')=='A', 'Known personal debts invented')
 
+# Active-campaign fast-state and archival integrity checks.
+# Historical archives are lossless; they must not replace the current scene.
+if state.get('campaign_status') == 'active':
+ check((root/'AGENTS.md').is_file(), 'Missing AGENTS.md root AI routing instructions')
+ hot_file=root/'09_STATE/CURRENT_CAMPAIGN_STATE.md'
+ hot=hot_file.read_text(encoding='utf-8') if hot_file.is_file() else ''
+ check(len(hot)<20000, 'Active handoff must remain compact (<20KB), not an accumulating transcript')
+ current=state.get('current_scene') or {}
+ scene_id=current.get('scene_id')
+ check(isinstance(scene_id,str) and bool(scene_id), 'Active scene_id missing')
+ check(scene_id in hot, 'Active handoff scene_id disagrees with machine current_scene')
+ check(current.get('time_local')==state.get('in_world_datetime'), 'Current scene time differs from world timestamp')
+ check(current.get('combat_active') is True or isinstance(current.get('combat_active'),bool), 'Combat active flag absent/invalid')
+ check(current.get('combat_state',{}).get('current_actor') is not None or not current.get('combat_active'), 'Active combat actor missing')
+ check('not started' not in hot.lower(), 'Stale unstarted-campaign assertion leaked into active handoff')
+ check(pc.get('name')=='Logan Brown' and pc.get('character_creation_last_confirmed_decision')==74, 'Approved creation decisions absent in active campaign')
+ check(pc.get('combat_actions_per_turn')==2 and pc.get('combat_reactions_per_round')==1, 'Active PC action/reaction economy invalid')
+ check(pc.get('origin_truth_locked') and pc.get('origin')=='SYNTHETIC', 'D61 immutable origin changed')
+ check(not pc.get('origin_revealed_to_character'), 'Protected origin incorrectly marked disclosed')
+ hp=pc.get('hp',0)
+ check(isinstance(hp,int) and 0<=hp<=16, 'Active Logan HP outside 0–16 baseline without explicit new max')
+ check(isinstance(pc.get('stress'),int) and 0<=pc.get('stress')<=6, 'Active Stress outside 0–6')
+ check(isinstance(pc.get('strain'),int) and 0<=pc.get('strain')<=6, 'Active Strain outside 0–6')
+ guns=[x for x in pc.get('inventory',[]) if x.get('id')=='LOGAN-NOCTURNE-15-UNIQUE']
+ check(len(guns)==1, 'Active state lacks exactly one NOCTURNE-15')
+ if guns:
+  check(0<=guns[0].get('rounds_loaded',-1)<=15, 'Current pistol load outside magazine capacity')
+  check(0<=guns[0].get('reserve_rounds_in_spare_magazines',-1), 'Negative spare ammo')
+ conf=j('08_KEEPER/LIVE_COMPANION_CONFIG.json')
+ check(conf.get('dice',{}).get('logan_single_3d6_for_all_attack_actions_in_same_turn') is True,
+       'Companion lacks one attack roll per Logan turn')
+ check(conf.get('dice',{}).get('reuse_first_attack_triplet_for_second_attack_action') is True,
+       'Companion second-attack reused faces not configured')
+ check(conf.get('dice',{}).get('reapply_second_attack_penalty')==-2,
+       'Companion lost second Attack -2')
+ check(conf.get('movement',{}).get('costs_action') is False,
+       'Free normal movement accidentally made a paid action')
+ if current.get('combat_active'):
+  cs=current.get('combat_state',{})
+  check(cs.get('single_3d6_per_Logan_turn',{}).get('enabled') is True,
+        'Active combat lacks player-approved shared-attack-roll policy')
+  check(isinstance(cs.get('round'),int) and cs['round']>=1, 'Active combat round invalid')
+ # Live structured event tail only; archived records must be byte-for-byte preserved before rollover.
+ hist=state.get('session_event_history')
+ if hist:
+  archive_total=0
+  for item in hist.get('archive_files',[]):
+   path=item.get('path','')
+   check(bool(path) and (root/path).is_file(),f'Archived event source missing: {path}')
+   if path and (root/path).is_file():
+    payload=j(path)
+    records=payload.get('source_events',[]) if isinstance(payload,dict) else []
+    check(len(records)==item.get('count'),f'Archived event count mismatch in {path}')
+    check(records[0].get('scene_id')==item.get('from_scene') if records else False, f'Bad archive start {path}')
+    check(records[-1].get('scene_id')==item.get('through_scene') if records else False, f'Bad archive end {path}')
+    archive_total+=len(records)
+  tail=state.get('session_events',[])
+  check(archive_total==hist.get('archived_event_count'), 'Archive record count diverges from pointer index')
+  check(len(tail)+archive_total==hist.get('total_events_preserved'), 'Live+archived event total diverges')
+  check(not tail or tail[-1].get('scene_id')==scene_id, 'Latest structured event differs from active scene')
+  check(len(tail)<=12, 'Live event tail should be rotated at 12 records for fast lookups')
+  for source in [hist.get('history_handoff_archive'),hist.get('previous_scene_snapshot')]:
+   if source: check((root/source).is_file(),f'Historical source missing: {source}')
+
 # W17 name and CR-01 are unique to this original setting; no accidental use of another campaign's proper name.
 check('Vesper DMR' not in (root/'04_EQUIPMENT/WEAPONS_AND_MODS.md').read_text(),'Unwanted gun name overlap')
 check('Vesper Hall' not in (root/'02_WORLD/districts/CR_CROWNLINE.md').read_text(),'Unwanted site name overlap')
