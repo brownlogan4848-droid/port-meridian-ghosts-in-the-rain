@@ -1,4 +1,6 @@
-# v2 preflight audit and campaign readiness ledger
+# v2 preflight audit and campaign readiness ledger (HISTORICAL)
+
+> **ARCHIVED PREFLIGHT BASELINE, NOT LIVE GAME STATUS.** Its older statements that no campaign has begun, no in-world time passed and 275 credits remain were true **before Session 1**, not now. The current campaign is ACTIVE. Read `09_STATE/CURRENT_CAMPAIGN_STATE.md` first and `09_STATE/world_state.json` for exact current numbers. Do not reset the campaign from this document. A new AI routing/index audit was completed after S01-047; archives are now under `09_STATE/ARCHIVE/`. The original preflight assertions below remain as historical records, not current instructions.
 
 **Current canon (post-signoff):** Port Meridian, year 2189, eight districts, 88 fictional sites and 50 indexed authored cases. The PC is **Logan Brown**, all nine creation stages and Decisions 1–74 approved; Stage 9 case board SIGNED. Out-of-character D61 true origin SYNTHETIC (Logan still believes human), D73 original NOCTURNE-15 accompanied Logan at manufacture. Equipment accounting finalized with 275 credits unspent. The campaign remains NOT STARTED: no session, scene, roll or in-world timestamp has been advanced.
 
