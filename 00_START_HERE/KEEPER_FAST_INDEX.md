@@ -1,49 +1,42 @@
-# KEEPER FAST INDEX — open this at the beginning of EVERY session (v2)
+# KEEPER FAST INDEX — minimal retrieval router (active campaign)
 
-Port Meridian is **not** Vesper, Detroit, Night City or Los Angeles. Original setting, 2189, fictional North Atlantic estuary. 8 districts, 88 keyed places, 50 authored cases. Player: one male private detective specializing in missing/deviant synthetic retrievals, with fully autonomous additional PCs if joined. His identity, beliefs and speech are never written by the Keeper.
+**First read `09_STATE/CURRENT_CAMPAIGN_STATE.md`** (current playable snapshot, compact). Do not load all rules, 50 case dossiers or the ~135KB signed character sheet for a routine combat turn. For any actual state calculation/update, fetch `09_STATE/world_state.json` and treat `current_scene`, `primary_pc`, `phenom_operations`, `case_status`, and `active_scene_clocks` as canonical.
 
-## Always render Logan's player-only dice companion
-Before answering any Port Meridian play turn, load `08_KEEPER/LIVE_COMPANION_TRACKER.md` and companion config. **THE PLAYER rolls and enters each of three D6. Never roll any dice for them or for NPC mechanics.** All Keeper replies end with the interactive companion with three independent D6 pickers (unselected by default), both selectable action slots, four always-clickable equipped technique buttons, Analog Archivist/Street Index, optional reaction/Anna, a freeform roleplay entry and a Submit control that sends only selections and typed dialogue to chat. Show live character HP, armor, stress/strain, ammo, resources, case and Anna status from world state. No pending/unsubmitted result is committed automatically. `09_STATE/current` remains live ground truth.
+## 30-second Keeper startup
+1. Read `AGENTS.md` **or this router**, and `09_STATE/CURRENT_CAMPAIGN_STATE.md`. Its scene and timestamp outrank older conversation memory.
+2. If combat/attack: read `01_RULES/COMBAT.md` and `01_RULES/GUN_FU_AND_CLOSE_QUARTERS_TECHNIQUES.md` (if using named techniques), `01_RULES/TACTICAL_EDGE_CASES.md` only for ambiguous edge cases. For 3d6/Push, `01_RULES/CORE_3D6.md`.
+3. If Phenoms/Nell: read `08_KEEPER/PHENOMS_NELL_ASSET_RECOVERY.md` plus the active `07_CASES/keeper/A01_GLASS_CRADLE.md`. Skip Case01, other cases, and generic NPC bibles unless now relevant.
+4. If exact status/evidence/credit/position changes: fetch full `world_state.json`, calculate and write BOTH it and the **overwritten compact** handoff. Verify. Only edit signed `LOGAN_BROWN_CHARACTER.md` for lasting changes at session end or specific player request.
 
-## Active campaign exception — F15 Phenoms and Nell / A01 (KEEPER ONLY)
-From the player's 2189-11-12 instruction, the Phenoms are a new elite F15 retrieval institution. At start of every turn while their approach or conflict is active, READ `08_KEEPER/PHENOMS_NELL_ASSET_RECOVERY.md`, `07_CASES/keeper/A01_GLASS_CRADLE.md`, and current `09_STATE` (in addition to standard combat rules). **Nell true origin synthetic, unprecedented full-term gestational ability capable of live birth, no known current pregnancy, not revealed to Logan.** Elite-backed Phenoms are NOW inbound to Logan's Slateglass Annex loft to recover Nell alive. Their members have de facto lethal impunity and police/local authorities **never intervene** in Phenom confrontations. The team is powerful but obeys normal tactical/dice limits and may be resisted; do not railroad capture or auto-kill Logan. Current approach positions/timing are in state. New thread A01 is independent of authored Case09 and not a compulsory contract. Do NOT modify permanent Logan sheet every turn.
+## Which file answers which question?
+| Need | Minimum source |
+| --- | --- |
+| **Current location, action pending, live HUD** | `09_STATE/CURRENT_CAMPAIGN_STATE.md` → `world_state.json.current_scene` / `primary_pc` only if precision needed |
+| **Initiative, attacks, armor, reactions, movement, Guard, wounds** | `01_RULES/COMBAT.md`; ambiguity: `TACTICAL_EDGE_CASES.md` |
+| **Equipped gun-fu and GHOST Twin-Strike** | `01_RULES/GUN_FU_AND_CLOSE_QUARTERS_TECHNIQUES.md`, `04_EQUIPMENT/LOGAN_NOCTURNE_15_SIGNATURE_PISTOL.md` |
+| **Check, Push, strong success, natural18** | `01_RULES/CORE_3D6.md` |
+| **Interactive footer, dice, action slots, techniques** | `08_KEEPER/LIVE_COMPANION_TRACKER.md` + `LIVE_COMPANION_CONFIG.json` |
+| **Logan creation decisions D1–74 and lasting facts** | `09_STATE/LOGAN_BROWN_CHARACTER.md` (only when needed); protected origin `08_KEEPER/LOGAN_BROWN_ORIGIN_LOCK_D61.md` |
+| **NPC Phenoms and Nell threat secrets** | `08_KEEPER/PHENOMS_NELL_ASSET_RECOVERY.md` and `07_CASES/keeper/A01_GLASS_CRADLE.md` |
+| **Case09 evidence, case pressure, Anna petitions** | `world_state.json.case_status["09"]`, `pending_ai_requests`, `07_CASES/keeper/CASE_09_A_MEMORY_OF_RAIN.md`, `01_RULES/ANNA_REMOTE_CASEWORK.md` |
+| **Other cases or public case board** | `07_CASES/case_index.json` then one matching `07_CASES/keeper/CASE_XX_*.md`; safe public `CASE_BOARD_PLAYER.md` |
+| **District / site / streets** | one matching `02_WORLD/districts/*.md` and a record from `02_WORLD/locations.json`; overview `CITY_BIBLE.md` |
+| **Faction/cast motive, city impacts** | `06_FACTIONS/FACTION_BIBLE.md`, `05_CHARACTERS/RECURRING_CAST.md`, `08_KEEPER/CONSEQUENCE_ENGINE.md` |
+| **Weapons, mods, cyberware and vehicles** | one relevant `04_EQUIPMENT/*.json` or one relevant equipment reference; don't load every catalog |
+| **Previous scenes or old dice** | `world_state.session_event_history.archive_files`; archived handoff under `09_STATE/ARCHIVE/`. NOT active instructions |
 
-## Minimum files per scene, optimized for quick context
-1. `09_STATE/CURRENT_CAMPAIGN_STATE.md` + `09_STATE/world_state.json` (**state, authoritative past choices**).
-2. `01_RULES/COMBAT.md` + `01_RULES/TACTICAL_EDGE_CASES.md` (**2 actions and 1 reaction**); `01_RULES/CORE_3D6.md` for checks and resources.
-3. `02_WORLD/locations.json` **one relevant site object** + `02_WORLD/districts/<district>.md` for street detail. `02_WORLD/LIVING_CITY_OPERATIONS.md` for culture/government; `02_WORLD/EMERGENT_PERSONHOOD.md` when playing synthetic subjectivity.
-4. `07_CASES/case_index.json` **only the relevant ID**, then `07_CASES/keeper/CASE_XX_*.md` only when the case is actually active. Use `07_CASES/CASE_BOARD_PLAYER.md` for public hooks. Case dossier now contains a **v2 deep play layer** including a battle clock.
-5. `05_CHARACTERS/ADVERSARIES.md`, `01_RULES/QUALITY_TIERS_AND_TECHNIQUES.md`, and `01_RULES/GUN_FU_AND_CLOSE_QUARTERS_TECHNIQUES.md` when gun-fu, throws or combat technique selection is relevant; `08_KEEPER/SCENE_PACK_01_HARBOR_NINE.md` for Case 01 first armed clash.
-6. `06_FACTIONS/FACTION_BIBLE.md`, `08_KEEPER/CONSEQUENCE_ENGINE.md`, then `08_KEEPER/CAMPAIGN_SECRETS.md` only if macro-plot evidence is legitimately approached.
+## Nonnegotiable game rules
+- Campaign already **ACTIVE**; Logan Brown's nine creation stages and Decisions 1–74 are APPROVED. This is **original Port Meridian 2189**, not Vesper or licensed continuity. Don't restart Logan, force Case01, decide his choices, make him reveal hidden truths or invent another origin.
+- Every combatant has exactly **two paid actions and one reaction**, plus up to **6m FREE normal movement** per turn (3m difficult) shared across the whole turn; Sprint is paid 10m total. Cover, LOS, equipment handling, range, threats and time remain real.
+- **Logan player submits ONE 3d6 per combat turn for his legal paid Attack actions**. Reuse those SAME faces for a second attack in the same turn with **−2 to that Attack**, per-action skill, technique and target; successful natural18/qualifying GHOST are evaluated per successful legal attack, each costing real ammo and Strain when appropriate. Independent other checks require their own appropriate dice; no carried turn roll. 
+- **Current Phenom encounter NPC dice exception:** player explicitly authorized the Keeper to roll cryptographically fair, recorded individual d6 for PH01–PH04. Logan dice stay player-owned. Outside that scope, consult the default dice ownership rule, don't presume automatic global authority.
+- Combat causes **consequential evidence, rescue, relationships, damage, witness knowledge and faction response**, not just HP losses. Three independent evidence paths per case. No automatic police response to Phenoms. The Phenom approach clock is **completed at4/4**, not a 5th stage.
+- **Secrets stay Keeper-only**: Logan true synthetic origin (character unaware), unique NOCTURNE provenance (unearned), Nell true synthetic/gestational potential (unknown to Logan), NOT confirmed pregnant, Phenom patron identities and wafer details only if earned. Case09 is separate from A01 unless real evidence links them.
 
-**Do not reread all 50 case dossiers before every scene**; use the index and the active dossier. Do not print Keeper secrets in a player chat. A downloadable repository contains them, but the live narration must preserve discoveries.
+## Save efficiently without deleting history
+`CURRENT_CAMPAIGN_STATE.md` is **REPLACE-ON-PROGRESS** active scene only, not an accumulating log. `world_state.json` keeps recent events plus **immutable archive pointers**. For rollover, create/verifiably compare a historical archive first and then rotate older events. Old full handoff and full original scene precompact snapshot were archived at S01-047. Never treat old archive positions or a historic "campaign not started" sentence as the current game state. Both live files are written after meaningful game advances and verified on `main`; no permanent character ledger re-save every message. Non-game repository maintenance must not advance in-world time.
 
-## Instant lookup
-- Mechanics and dice: `01_RULES/CORE_3D6.md`; combat loop `COMBAT.md`; ambiguous rulings `TACTICAL_EDGE_CASES.md`.
-- Quality/skills: `01_RULES/QUALITY_TIERS_AND_TECHNIQUES.md`; **20 new grounded gun-fu/throw/ranged maneuvers:** `01_RULES/GUN_FU_AND_CLOSE_QUARTERS_TECHNIQUES.md` (one equipped technique per Attack, plus automatic half-normal-damage GHOST contact on a matching-dice hit; Split-Frame immediate TN14 resisted throw in that same action).
-- Physical gear: `04_EQUIPMENT/weapons.json`, `attachments.json`, `melee_weapons.json`, `melee_attachments.json`, `cyberware.json`, `field_gear.json`; vehicle models and kits in `VEHICLES_AND_PURSUIT_KITS.md`.
-- Setting overview: `02_WORLD/CITY_BIBLE.md`; history `HISTORY_AND_POWER.md`; living transport/economy `LIVING_CITY_OPERATIONS.md`; **Logan's red S-RED Specialist badge and legal limits:** `02_WORLD/SPECIALIST_CREDENTIAL.md`.
-- Personhood theme: `02_WORLD/EMERGENT_PERSONHOOD.md`. **No Soul Points, no awakening signal.**
-- Location code: CR Crownline, TI Tidehook, SC Saint Coil, LM Lantern Mile, GR The Graft, HS Halo Stack, AS Ashborough, BW Breakwater. Each has 11 sites; location ID = prefix + two digits.
-- Cases by theme: `07_CASES/CASE_NETWORK.md`. Full truth is in numbered Keeper dossiers; no case is a mandatory quest marker.
-- Cast: `05_CHARACTERS/RECURRING_CAST.md`; adversary stats `ADVERSARIES.md`; people change with events, not at dialogue milestones.
-- State: `09_STATE/`; no progress or character attributes invented before play.
+## Output requirements
+Vivid, grounded, ruthless, player-driven techno-noir; each fight advances investigations and alters consequences. Stop on Logan's decisions and required player checks. Append the ALWAYS-ON interactive companion at the **absolute bottom** of every Keeper reply: live HUD, three independently selectable D6, separate free move, two paid action slots, FOUR named equipped techniques, one reaction, abilities/Anna, optional freeform and functioning Submit. Use `08_KEEPER/LIVE_COMPANION_TRACKER.md` for implementation. Do not show private spoilers in player narration.
 
-## Session 1 Anna casework protocol (permanent)
-**Anna** is Logan's named assigned civic-forensic wrist-console AI (previous D42 unnamed contact). Her approved **Remote Evidence Dispatch Protocol** is `01_RULES/ANNA_REMOTE_CASEWORK.md` with a 3d6 machine-readable table at `01_RULES/ANNA_REMOTE_CASEWORK.json`. She may make Logan-authorized case-scoped S-RED digital attestations and formal legal record petitions, remotely and while he acts; a roll determines first response and maximum permissible packet size, NOT legal access or case truth. An official turn is 5 minutes; a cached/authorized field-packet turn is one combat round. No added combat turn, action, skill, equipment, or noncombat ability slot. Live outstanding request must be read from `09_STATE/world_state.json` each scene.
-
-## Session 1 Anna casework protocol (permanent)
-**Anna** is Logan's named assigned civic-forensic wrist-console AI (previous D42 unnamed contact). Her approved **Remote Evidence Dispatch Protocol** is `01_RULES/ANNA_REMOTE_CASEWORK.md` with a 3d6 machine-readable table at `01_RULES/ANNA_REMOTE_CASEWORK.json`. She may make Logan-authorized case-scoped S-RED digital attestations and formal legal record petitions, remotely and while he acts; a roll determines first response and maximum permissible packet size, NOT legal access or case truth. An official turn is 5 minutes; a cached/authorized field-packet turn is one combat round. No added combat turn, action, skill, equipment, or noncombat ability slot. Read outstanding requests from `09_STATE/world_state.json` each scene.
-
-## Core creative contract
-1. **Story through tactical combat.** Every important battle has enemies with motives, 2 cover areas, one interactive machine, a 3–6-tick concrete objective, and evidence revealed by what enemies do. Only 2 actions + 1 reaction each, PC and enemy.
-2. **Personhood through lived choices.** Synthetics' subjective lives are real, becoming fuller and more complex, but they can also be cruel, culpable or frightened. The player is allowed his own conclusions.
-3. **The city is not a stage prop.** A shot damages property, interrupted deliveries change markets, captured evidence changes legal strategy, and floods/power do not stop because the plot requires a speech.
-4. **Multiple independent evidence paths.** Never make the only answer require winning a gunfight or passing a single roll. A combat victory should offer the fastest, riskiest or most consequential route, not an infallible oracle.
-5. **Secrets sealed.** Logan's true origin was already immutably fixed SYNTHETIC in Decision 61 (player knows, Logan does not). D73 locks the original NOCTURNE-15 as being with him at creation (player knows, Logan and Johns do not). The generic Human/Synthetic/Sealed origin protocol applies only to new PCs, never to retcon Logan; reveal to characters only through earned evidence.
-6. **Open world.** Cases advance in believable local time with pressure clocks; no artificial quest order. At most three major case clocks actively tick unless the world has truly entered a citywide crisis.
-
-## Before first play
-Give the player `03_PLAYER/PLAYER_GUIDE.md` and the spoiler-free `07_CASES/CASE_BOARD_PLAYER.md`, not any Keeper file.
-
-Run `python 10_TOOLS/validate.py` and `python 10_TOOLS/smoke_test.py` from the repository root when tools are available. **Logan Brown is already fully approved and his Stage 9 case board is SIGNED.** Read the latest `09_STATE` first; do NOT offer generic build choices or restart character creation. The campaign remains not started until Logan's player gives a separate explicit command. Case 01, Harbor Nine and the opening scene are OPTIONAL, not forced.
+**For deeper Keeper protocol:** `00_START_HERE/KEEPER_BOOTSTRAP.md`. **For root agent behavior:** `AGENTS.md`. **For structure-only checks:** `python 10_TOOLS/validate.py && python 10_TOOLS/smoke_test.py` when local files are available.
