@@ -1,6 +1,6 @@
 {
   "campaign_status": "active",
-  "in_world_datetime": "2189-11-12T07:25:09",
+  "in_world_datetime": "2189-11-12T07:25:11",
   "primary_pc": {
     "name": "Logan Brown",
     "origin": "SYNTHETIC",
@@ -4855,6 +4855,41 @@
         "phenom_clock": 4
       },
       "immutable_starting_choices_preserved": true
+    },
+    {
+      "scene_id": "S01-043",
+      "session": 1,
+      "in_world_timestamp": "2189-11-12T07:25:11",
+      "player_action_exact": "Round 2 action 1: Guard (protect bedroom hallway)\nRound 2 action 2: Attack: NOCTURNE-15\nReaction preference: Dodge\nLogan quickly aims around the corner and fires a shot at the commander as he guards the doorway from entry and yells to them \"get the fuck out of my house and leave us alone\"",
+      "event_type": "Logan_guards_bedroom_hall_attempted_commander_shot_invalid_LOS",
+      "description": "Logan pays Action1 Guard from bedroom hall corner, 3m approach lane toward living room, one potential Guard reaction shot -2 if visible hostile crosses; Dodge preferred, mutually exclusive with Guard shot. He leans around interior corner and attempts to aim at named Phenom commander beyond open outer door down east corridor, but direct LOS is blocked by established solid bedroom return and offset outer hall angle. Lean does not grant sight through solid walls. No attack rolled, no pistol discharge or ammunition spent, Action2 remains unused. Nell near unopened manually latched service floor panel. User's shout delivered; enemy reaction awaits proper initiative. Round2 still Logan's turn.",
+      "rolls": [],
+      "combat": {
+        "round": 2,
+        "current_actor": "Logan",
+        "paid_actions_spent": 1,
+        "paid_actions_remaining": 1,
+        "free_move_remaining_m": 0,
+        "guard_zone": "3m living-room approach",
+        "reaction_preference": "Dodge",
+        "action2_attack_not_executed": true
+      },
+      "world": {
+        "location_changes": [],
+        "clocks_changed": [],
+        "Nell": "remains near unopened maintenance panel"
+      },
+      "changes": {
+        "scene_id": "S01-043",
+        "time": "2189-11-12T07:25:11",
+        "hp": 11,
+        "ammo": 12,
+        "strain": 1,
+        "door": "OPEN",
+        "phenom_clock": 4,
+        "case09_pressure": 0
+      },
+      "immutable_starting_choices_preserved": true
     }
   ],
   "reference_version": "2.0",
@@ -4912,16 +4947,16 @@
   },
   "active_session_number": 1,
   "current_scene": {
-    "scene_id": "S01-042",
+    "scene_id": "S01-043",
     "session": 1,
-    "status": "Round2_Logan_free_moves_to_bedroom_hall_attempted_commander_melee_and_Sweep_illegal_actions_unspent",
+    "status": "Round2_Logan_guards_bedroom_hall_commander_shot_blocked_by_existing_wall_no_bullet_fired_action2_available",
     "district": "Halo Stack",
     "site_name": "Logan Brown's privately owned Detective's Loft, Slateglass Annex",
     "site_id": null,
     "near_keyed_site_id": "HS-02",
-    "time_local": "2189-11-12T07:25:09",
+    "time_local": "2189-11-12T07:25:11",
     "weather": "Morning light through clearing rain, distant mist around upper towers",
-    "location_basis": "Logan moves 6m of approved free normal movement away from couch toward Nell at bedroom hallway and ends at Bedroom hall entry inside Logan's loft, tucked behind inner return wall within a few steps of Nell at utility recess; no line of sight to outer Phenom corridor. He cannot physically hit commander PH01 ~8m beyond doorway plus ~4m from former couch (12m initial), and after turning bedroom corner cannot see 2 legal hallway targets for Two-Silhouette Sweep. No attack executed, player dice [2,3,3] is discarded as invalid attempted attack setup, not a failed attack or banked for new target. Both paid actions still free, Dodge reaction prepared. OPEN front door remains held by PH02 Guard, PH03 Guard. Nell near unopened low maintenance panel.",
+    "location_basis": "Logan holds at inner bedroom-hall return corner beside Nell and still-closed maintenance panel, NOCTURNE drawn 12 loaded. Paid Action1 Guard a real 3m interior bedroom-hall approach zone. He leans and tries to acquire distant commander outside but cannot sight through multiple interior angles and outer corridor from this bend; Action2 pistol attack vs specifically requested commander is invalid BEFORE dice/shot and remains unspent, no ammo. Dodge reaction preferred (mutually exclusive with shooting on Guard reaction). Door still open, breacher/tech guarding actual front threshold, commander outside, fourth at vehicle; Phenoms have not yet acted Round2.",
     "pc_action_committed": true,
     "combat_active": true,
     "active_case_ids": [
@@ -4946,8 +4981,8 @@
           "relationship_to_case": "F15 civilian information source; not an accomplice by default"
         }
       ],
-      "environment": "Logan now inside bedroom-hall entry behind a solid inner return wall, near Nell at low utility recess; concealed from direct corridor shot, though no portable heavy-cover Defense is assigned against unseen line. Front loft door OPEN, breacher shotgun guards actual entry 3m, technical operator guards hall with carrier, marshal further down corridor; none has LOS through bedroom return wall. Nell has reached panel but not manually unlatched or opened.",
-      "force_or_threat": "Logan has broken direct line of sight by turning bedroom corner, not gone through any hostile Guard crossing lane. Commander too far to melee with single 6m move, and Two-Silhouette Sweep not possible without two visible enemies. Both paid actions remain, no die applied; 2,3,3 never changes HP or equipment."
+      "environment": "Bedroom hallway interior corner: Logan behind full return wall, NOCTURNE drawn, holding Guard zone 3m into living-room hallway passage. Wall completely blocks direct shot from corner to marshal in outer residential corridor; ordinary lean lets Logan check living room but not invent direct channel to outside commander through offset open front door. Nell next to manually latched old service floor access, CLOSED. Outer front door OPEN. Breacher and tech prepared Guard at threshold, marshal outside, fourth exterior.",
+      "force_or_threat": "Guard established as paid action1. Logan tries shot on Phenom commander from protected bedroom corner but no unbroken line of sight; attack action2 not executed, no dice, ammo or enemy reaction triggered. Guard reaction attack -2 only on hostile crossing true 3m lane within line of sight; one reaction shared with Dodge, which Logan prefers for incoming attack. No Round2 hostile actions yet."
     },
     "hazard": {
       "type": "minor fall injury",
@@ -4980,7 +5015,7 @@
     "pending_anna_request_ids": [
       "ANNA-S01-C09-002"
     ],
-    "note": "Player dice: 6, 5, 6 (natural total 17)\nAction 1: Move\nAction 2: Two-Silhouette Sweep\nLogan says \"you know...never cared or thought about dying really but ever since I met her... I want to live, I truly want to live...for her. So yeah fuck it and fuck you!\" Logan dives back through the door as he draws his gun and fires a sweep of bullets down range as he kicks the door shut, sliding past it and yells \"get to the bedroom hallway, look for a floor panel that can be lifted and that's our way out. Move!!\" Action declaration hostile and starts combat. User gives one triplet [6,5,6] natural17; the first required check is initiative for Logan with AGI3+PER3=+6 -> 23. No Push or GHOST critical triggered by initiative (GHOST only matching attack dice). Rules prohibit satisfying Move+Draw+Sweep+Interact door within two actions. Exact action plan held as desired intent, to resolve only at legal initiative and subject to player's priority choices; no shot, ammo use or forced NPC action. User must supply all new enemy initiative 3d6, next PH01+6, then PH02+4, PH03+6, PH04+6. Nell not yet instructed or moved, escape route still privately known. No automatic police response. OOC rule authorization and initiative: Player explicitly authorized neutral Keeper random dice for Phenom NPCs in current encounter. Cryptographic unbiased generator produced PH01 3,4,5(+6)=18; PH02 6,4,4(+4)=18; PH03 3,4,2(+6)=15; PH04 1,5,1(+6)=13. Tie reroll PH01 5,3,5(+6)=19 beats PH02 2,3,2(+4)=11. Logan 6,5,6(+6)=23 FIRST. No move/shot/draw/close has occurred; this is a purely procedural dice resolution, time unchanged. Player dice only for Logan; scoped override for PH NPC this encounter. Need choose legal two-action priorities. | S01-040 player explicitly amended basic movement: once per turn FREE 6m safe or 3m difficult for EVERY combatant, two PAID actions and one reaction still. Rule files changed. Player dice [6,6,6] allocated to stated attack, natural18 gives total22 with +3AGI+3Sidearms+1accuracy-2Sweep-1ribs. Pre-roll hostile reactions: PH01 Brace (P3->P5) absorbs raw5 critical, PH01 HP18 no armor damage; PH03 Dodge Def16->18 fails to evade, raw5-P2=3HP and crit armor wear P2->P1. Automatic GHOST extra shot raw2-P1=1HP, PH03 HP16->12. Ammo15->12; Strain0->1. All Logan actions: free move ~4m, paid Draw, paid Sweep; no free door close. Nell hears original escape command but does not auto-move. PH01 starts turn, free sidestep about2m to narrow shot line, spends paid Action1 Aim +2, Action2 rifle shot is pending Logan reaction declaration. Player's preselected Parry is ineligible vs rifle; ask Dodge or Brace or keep Parry BEFORE rolling NPC attack. No full round/clock progress. Round1 resolved S01-041: Player selected Dodge and planned next-turn Wall Glide + Guard. PH01 fair NPC RNG [3,3,2] natural8+rifle7+Aim2=17 vs Logan17+light cover2+Dodge2=21 MISS, rifle loaded30->29. PH02 moves free2m to threshold, fair NPC RNG [2,2,3] natural7+shotgun5=12 vs Logan17+cover2=19 MISS, shotgun8->7, paid Action2 Guard 3m entry lane. PH03 offset hallway, paid Draw containment carrier, paid Guard 3m lane (requires held compatible weapon to attack). PH04 exterior Interact prepare transport, Guard exterior access, no interior LOS. Nell moves ~5m to bedroom hall utility recess approach, hatch unopened. No PC damage or cover integrity damage, both rounds spend bullets. Round2 Logan first, 2 paid actions and free6m, reaction refreshed. Planned Wall Glide+Guard not auto-applied. Phenom 4/4 cap, Case09 0/6. | S01-042 Logan dice: 2, 3, 3 (natural 8)\nFree movement: Move toward Nell and bedroom hallway, up to 6m\nAction 1: Duster-Line Wall Glide\nAction 2: Two-Silhouette Sweep\nReaction preference: Dodge\nLogan used his training and comes out of cover and uses the wall as he leaps off from it and delivers a brutal strike upon the commander and then runs, sliding past the doorway into the bedroom hallway and holds that for cover. Free-move 6m from inner couch down interior bedroom-hall direction, avoids entry Guard lanes, ends behind return wall near Nell and unopened utility recess. Melee technique declared explicitly against PH01 marshal ~12m from initial Logan position and cannot reach within max6m free movement nor attack around PH02 threshold; TWO-SILHOUETTE SWEEP additionally requires two visible targets within3m and LOS lost at bedroom corner. Both proposed paid actions held UNEXECUTED rather than spending/free teleporting. Submitted [2,3,3] natural8 is VOID because target precondition impossible; not reassigned to later check. No ammo/strain/HP, enemy turn or attack happened. Dodge reaction remains ready. Need player to pick two legal actions from new location; can Interact physical panel if reachable, perhaps Guard a real lane, Aim a target with line of sight, etc.",
+    "note": "Player dice: 6, 5, 6 (natural total 17)\nAction 1: Move\nAction 2: Two-Silhouette Sweep\nLogan says \"you know...never cared or thought about dying really but ever since I met her... I want to live, I truly want to live...for her. So yeah fuck it and fuck you!\" Logan dives back through the door as he draws his gun and fires a sweep of bullets down range as he kicks the door shut, sliding past it and yells \"get to the bedroom hallway, look for a floor panel that can be lifted and that's our way out. Move!!\" Action declaration hostile and starts combat. User gives one triplet [6,5,6] natural17; the first required check is initiative for Logan with AGI3+PER3=+6 -> 23. No Push or GHOST critical triggered by initiative (GHOST only matching attack dice). Rules prohibit satisfying Move+Draw+Sweep+Interact door within two actions. Exact action plan held as desired intent, to resolve only at legal initiative and subject to player's priority choices; no shot, ammo use or forced NPC action. User must supply all new enemy initiative 3d6, next PH01+6, then PH02+4, PH03+6, PH04+6. Nell not yet instructed or moved, escape route still privately known. No automatic police response. OOC rule authorization and initiative: Player explicitly authorized neutral Keeper random dice for Phenom NPCs in current encounter. Cryptographic unbiased generator produced PH01 3,4,5(+6)=18; PH02 6,4,4(+4)=18; PH03 3,4,2(+6)=15; PH04 1,5,1(+6)=13. Tie reroll PH01 5,3,5(+6)=19 beats PH02 2,3,2(+4)=11. Logan 6,5,6(+6)=23 FIRST. No move/shot/draw/close has occurred; this is a purely procedural dice resolution, time unchanged. Player dice only for Logan; scoped override for PH NPC this encounter. Need choose legal two-action priorities. | S01-040 player explicitly amended basic movement: once per turn FREE 6m safe or 3m difficult for EVERY combatant, two PAID actions and one reaction still. Rule files changed. Player dice [6,6,6] allocated to stated attack, natural18 gives total22 with +3AGI+3Sidearms+1accuracy-2Sweep-1ribs. Pre-roll hostile reactions: PH01 Brace (P3->P5) absorbs raw5 critical, PH01 HP18 no armor damage; PH03 Dodge Def16->18 fails to evade, raw5-P2=3HP and crit armor wear P2->P1. Automatic GHOST extra shot raw2-P1=1HP, PH03 HP16->12. Ammo15->12; Strain0->1. All Logan actions: free move ~4m, paid Draw, paid Sweep; no free door close. Nell hears original escape command but does not auto-move. PH01 starts turn, free sidestep about2m to narrow shot line, spends paid Action1 Aim +2, Action2 rifle shot is pending Logan reaction declaration. Player's preselected Parry is ineligible vs rifle; ask Dodge or Brace or keep Parry BEFORE rolling NPC attack. No full round/clock progress. Round1 resolved S01-041: Player selected Dodge and planned next-turn Wall Glide + Guard. PH01 fair NPC RNG [3,3,2] natural8+rifle7+Aim2=17 vs Logan17+light cover2+Dodge2=21 MISS, rifle loaded30->29. PH02 moves free2m to threshold, fair NPC RNG [2,2,3] natural7+shotgun5=12 vs Logan17+cover2=19 MISS, shotgun8->7, paid Action2 Guard 3m entry lane. PH03 offset hallway, paid Draw containment carrier, paid Guard 3m lane (requires held compatible weapon to attack). PH04 exterior Interact prepare transport, Guard exterior access, no interior LOS. Nell moves ~5m to bedroom hall utility recess approach, hatch unopened. No PC damage or cover integrity damage, both rounds spend bullets. Round2 Logan first, 2 paid actions and free6m, reaction refreshed. Planned Wall Glide+Guard not auto-applied. Phenom 4/4 cap, Case09 0/6. | S01-042 Logan dice: 2, 3, 3 (natural 8)\nFree movement: Move toward Nell and bedroom hallway, up to 6m\nAction 1: Duster-Line Wall Glide\nAction 2: Two-Silhouette Sweep\nReaction preference: Dodge\nLogan used his training and comes out of cover and uses the wall as he leaps off from it and delivers a brutal strike upon the commander and then runs, sliding past the doorway into the bedroom hallway and holds that for cover. Free-move 6m from inner couch down interior bedroom-hall direction, avoids entry Guard lanes, ends behind return wall near Nell and unopened utility recess. Melee technique declared explicitly against PH01 marshal ~12m from initial Logan position and cannot reach within max6m free movement nor attack around PH02 threshold; TWO-SILHOUETTE SWEEP additionally requires two visible targets within3m and LOS lost at bedroom corner. Both proposed paid actions held UNEXECUTED rather than spending/free teleporting. Submitted [2,3,3] natural8 is VOID because target precondition impossible; not reassigned to later check. No ammo/strain/HP, enemy turn or attack happened. Dodge reaction remains ready. Need player to pick two legal actions from new location; can Interact physical panel if reachable, perhaps Guard a real lane, Aim a target with line of sight, etc. | Round 2 action 1: Guard (protect bedroom hallway)\nRound 2 action 2: Attack: NOCTURNE-15\nReaction preference: Dodge\nLogan quickly aims around the corner and fires a shot at the commander as he guards the doorway from entry and yells to them \"get the fuck out of my house and leave us alone\". S01-043 07:25:11. Guard action1 SPENT, establishes 3m lane from bedroom hallway corner toward living room. The NOCTURNE attack expressly at marshal PH01 lacks LOS from recorded S01-042 position behind inner wall: free leaning from nearby cover does not grant vision through unrelated living room door/angled outer hall. No new movement (6m spent), no fair way to hit or roll it from this position, shot not taken, attack action2 UNEXPENDED; no resource decrement. Logan speaks his stated shouted warning, audible into open loft but enemy response waits turn. Player requested Dodge as reaction, kept as default; a Guard-reaction shot instead would consume same one reaction if chosen when enemy crosses 3m lane, cannot also Dodge. Nell near closed maintenance hatch remains independent, not auto-opening.",
     "baseline_check_pending": {
       "purpose": "Notice observable behavioral inconsistencies in woman's response to Logan's improvised phrases, not determine synthetic/human identity",
       "status": "resolved_success_strong",
@@ -5142,7 +5177,7 @@
       "codename": "GLASS_CRADLE",
       "clock_id": "PH-S01-GLASS-CRADLE",
       "phase": 4,
-      "phase_label": "Round2_Logan_turn_PH02_PH03_entry_guard_Nell_hallway",
+      "phase_label": "Round2_Logan_guards_inner_hall_shot_at_marshal_blocked_PC_action2_available",
       "first_arrival_at": "2189-11-12T07:14:00",
       "mission": "retrieve Nell alive",
       "location": "East annex upper residential hall; Logan outside open Brown loft entrance",
@@ -5165,7 +5200,7 @@
       "detectability": "Logan has visually confirmed THREE armed armored persons in upper east corridor and three-bar visor mark; fourth not visible. Cannot know patron or faction name from visual alone.",
       "demand_at": "2189-11-12T07:24:00",
       "demand": "Logan Brown. We know you're inside. We need to speak with the woman who accompanied you home last night. Open the door. This does not concern you, Brown. Hand over your guest.",
-      "response_window": "Round2 Logan turn PAUSED AFTER FREE MOVE, TWO PAID ACTIONS REMAIN. User's attack attempts cannot physically reach PH01 or see two hallway targets. Request legal paid action reallocation, no NPC turn until Logan spends or passes paid actions.",
+      "response_window": "Logan's Round2 action1 Guard committed, action2 Attack on commander not possible from inner corner, so remaining paid action1, no attack roll pending. Must choose legal shot/another action or pass. Enemy turns not advanced. Dodge reaction preferred; if uses Guard reaction shot, cannot also Dodge.",
       "last_warning_at": "2189-11-12T07:24:50",
       "private_unit_door": "voluntarily_opened_by_Logan",
       "player_known_claims": {
@@ -5276,7 +5311,7 @@
       }
     },
     "combat_state": {
-      "status": "Round2_Logan_after_free_move_paid_actions_pending",
+      "status": "Round2_Logan_guard_committed_action2_awaiting_legal_replacement",
       "round": 2,
       "turn_index": 0,
       "initiative_order": [
@@ -5430,7 +5465,13 @@
         "no_permanent_rules_edit": true
       },
       "pc_turn": {
-        "actions_spent": [],
+        "actions_spent": [
+          {
+            "slot": 1,
+            "type": "Guard",
+            "result": "Established 3m zone from bedroom hall corner toward living room"
+          }
+        ],
         "free_movement_m": 6,
         "free_movement_remaining_m": 0,
         "position": "Bedroom hall entry inside Logan's loft, tucked behind inner return wall within a few steps of Nell at utility recess; no line of sight to outer Phenom corridor",
@@ -5450,6 +5491,27 @@
           "status": "void_illegal_target_and_line_of_sight_preconditions",
           "not_used": true,
           "not_transferable": true
+        },
+        "actions_remaining": 1,
+        "reaction_preference": "Dodge",
+        "guard_zone": {
+          "origin": "bedroom hall corner",
+          "length_m": 3,
+          "direction": "approach from living room",
+          "reaction_attack_penalty": -2,
+          "requires_visible_hostile_crossing": true,
+          "ready": true,
+          "shared_reaction_with_Dodge": true
+        },
+        "action2_declared": {
+          "type": "Attack: NOCTURNE-15",
+          "target": "PH01 Phenom commander in external east corridor",
+          "attempt": "lean and shoot from bedroom hall interior corner",
+          "legal": false,
+          "reason": "interior return wall plus living-room/outer door angle blocks direct LOS to specifically named commander",
+          "spent": false,
+          "roll_required": false,
+          "bullet_fired": false
         }
       },
       "ph01_turn": {
@@ -5618,7 +5680,7 @@
       ],
       "round2": {
         "current_actor": "Logan Brown",
-        "actions_remaining": 2,
+        "actions_remaining": 1,
         "free_move_remaining_m": 0,
         "reaction_ready": true,
         "door": "OPEN",
@@ -5632,7 +5694,9 @@
         "invalid_actions_not_spent": [
           "Wall Glide vs distant marshal",
           "Two-Silhouette Sweep with blocked sightline"
-        ]
+        ],
+        "guard_zone": "bedroom hall corner 3m toward living room, reaction shot at -2 if hostile crosses, only if Dodge not spent",
+        "reaction_preference": "Dodge"
       }
     }
   },
@@ -5767,7 +5831,7 @@
     "include_two_optional_combat_action_slots": true,
     "include_freeform_dialogue_field": true,
     "submission_policy": "only explicitly selected dice/techniques/actions/abilities/reaction/Push and typed dialogue are sent as a new user chat message; no automatic defaults, no free actions, no uncommitted state changes",
-    "user_interaction_state": "S01-042 Round2 07:25:09: Logan moved free6m into bedroom hall near Nell / utility access, behind hard interior wall outside corridor line of sight. Both PAID actions 2/2 available because explicit Wall Glide on marshal is beyond reach (12m from initial couch) and Sweep from bedroom corner has no two visible targets. User [2,3,3] is void for impossible target, not a miss or rolled hit, cannot reassign to other target. Dodge reaction ready. HP11/16, Strain1, Stress0, ammo12+45, Def17 P1, Guard9, credits263, Nell at utility panel still CLOSED, PH02/PH03 Guard front open doorway, no enemy turn yet. Case09 pressure0, Phenom clock4/4. Request feasible 2 paid actions / no new dice unless new valid check.",
+    "user_interaction_state": "S01-043 07:25:11 Round2 Logan active behind inner bedroom hallway return wall, near Nell and CLOSED floor utility panel. User Action1 Guard SPENT, establishes 3m zone on living room approach into bedroom hall, Guard reaction attack -2 on an actually visible hostile crossing, using same 1 reaction as Dodge. User prefers Dodge. Action2 declares NOCTURNE shot at distant marshal in outside east corridor but LOS impossible from wall and offset front doorway; no attack/no dice/no ammo consumed, remains ONE paid action. Free move6m used. Logan HP11/16, Defense17 with hard wall preventing corridor LOS, Guard9, P1, Stress0 Strain1, NOCTURNE drawn 12+45, credits263. Case09 pressure0, Phenom approach4/4. Enemy round2 turns not begun, Nell does not open escape panel automatically. Player can choose second legal action (open panel with Interact, other feasible action, or pass); no PC roll pending.",
     "dice_roll_pending": null
   },
   "emergent_threads": {
