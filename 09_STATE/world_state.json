@@ -1,6 +1,6 @@
 {
   "campaign_status": "active",
-  "in_world_datetime": "2189-11-12T07:24:35",
+  "in_world_datetime": "2189-11-12T07:24:45",
   "primary_pc": {
     "name": "Logan Brown",
     "origin": "SYNTHETIC",
@@ -4290,6 +4290,66 @@
         "Nell_status": "behind_table_inside_loft"
       },
       "immutable_starting_choices_preserved": true
+    },
+    {
+      "scene_id": "S01-036",
+      "session": 1,
+      "in_world_timestamp": "2189-11-12T07:24:45",
+      "pc_location_id": "Slateglass Annex eastern upper residential corridor",
+      "player_action_exact": "Logan says to the the commander \"you don't own a human. They made machines for that and plenty of them for sick people like him, so I suggest you go tell whoever sent you here, that you have the wrong place and wrong people. You said I don't understand what I've gotten myself into and you're right....but you came to my house, demanding, I return my friend like she's some prized investment. Anything from the higher ups that say you have authorized authority or is what you say just how it goes....\"",
+      "event_type": "Logan_rejects_ownership_of_Nell_demands_proof_of_Phenom_authority",
+      "description": "Commander does not produce a warrant or independently verifiable authorization. He answers that Phenoms are not police and do not have a municipal warrant or court order; asserts a restricted private requisition backed by powerful unnamed signatories whose approval is not open for ordinary verification, a claim not proved by any displayed evidence. He states that Logan need not accept their authority but they still intend to remove Nell alive, and offers Logan a last chance to ask her to come out voluntarily. He does NOT disclose Nell's actual species/physiology, unnamed patrons, specific operation paperwork or operator names. Shotgun breacher holds at ~2m, technical operator watches open doorway from ~6m, commander stays ~8m, fourth external with no line of sight. Nell remains in loft behind tipped dining table, frightened but independent and not forced to speak/move. No weapon raised to fire, seizure, entry, combat, damage, dice or initiative; threat clock stays 4/4.",
+      "rolls": [],
+      "combat": {
+        "rounds": 0,
+        "participants": [],
+        "objectives_completed": [],
+        "people_rescued_or_harmed": [],
+        "evidence_secured_or_lost": []
+      },
+      "world": {
+        "sites_changed": [],
+        "clocks_changed": [],
+        "faction_observers": [
+          {
+            "faction": "F15",
+            "observed": "Logan calls Nell his friend, disputes property framing and asks for legal documentation, still hands raised and pistol holstered",
+            "knowledge_limits": "No confirmation Logan's origin, GHOST identity, hidden maintenance egress or private Anna alert"
+          }
+        ],
+        "reputation_changes": [],
+        "legal_consequences": []
+      },
+      "new_verified_evidence": [],
+      "new_disputed_claims": [
+        {
+          "source": "Phenom field commander verbal response",
+          "claim": "He asserts a restricted private requisition exists and is backed by anonymous city elites; admits he has presented no municipal warrant or court order",
+          "status": "Directly heard self-report; no signed paperwork, patron identity or legal authorization independently authenticated"
+        }
+      ],
+      "open_questions_and_next_pressure": [
+        "Logan may continue questioning or take a separate tactical course; no force action triggered yet.",
+        "Nell remains behind improvised cover inside open loft, retains independent choice; secret maintenance access still unused.",
+        "Any actual attack/seizure will use initiative and player-supplied 3d6 per standard combat rules.",
+        "Case09 and Anna's conditional SC-10 site access remain unchanged."
+      ],
+      "changes": {
+        "scene_id": "S01-036",
+        "time": "2189-11-12T07:24:45",
+        "HP": 11,
+        "credits": 263,
+        "stress": 0,
+        "strain": 0,
+        "ammunition": "15+45 holstered",
+        "case09_pressure": 0,
+        "phenom_clock": 4,
+        "combat_active": false,
+        "warrant_displayed": false,
+        "front_door": "open",
+        "Nell": "inside behind table"
+      },
+      "immutable_starting_choices_preserved": true
     }
   ],
   "reference_version": "2.0",
@@ -4303,8 +4363,8 @@
       "max": 4,
       "started_at": "2189-11-12T07:12:00",
       "last_advanced_at": "2189-11-12T07:24:00",
-      "location": "upper east residential corridor, Logan outside open loft door",
-      "phase": "Phenoms_confirm_name_and_claim_private_retrieval_precombat",
+      "location": "upper east residential corridor, Logan outside open loft door; Nell in apartment",
+      "phase": "Phenoms_no_public_warrant_claim_private_requisition_last_verbal_warning_precombat",
       "progression": [
         "armed team inbound",
         "arrived lower building concourse",
@@ -4324,12 +4384,12 @@
     {
       "id": "PH-NELL-S01",
       "person": "Nell",
-      "status": "unaware_of_armed_ph_crew_or_knowledge_undetermined",
+      "status": "Nell_hears_armed_men_demand_her_alive_and_possessive_claims_from_inside_cover",
       "location": "Slateglass Annex Detective's Loft",
       "danger": "F15 armed elite retrieval team inbound to recover alive",
       "triggered_at": "2189-11-12T07:14:00",
-      "public_to_Logan": false,
-      "rescue_status": "not yet resolved",
+      "public_to_Logan": true,
+      "rescue_status": "ongoing_armed_standoff_no_capture",
       "agency": "Nell has independent decisions, is not automatically compliant or captured",
       "source": "new explicit player-directed Phenom threat"
     }
@@ -4347,16 +4407,16 @@
   },
   "active_session_number": 1,
   "current_scene": {
-    "scene_id": "S01-035",
+    "scene_id": "S01-036",
     "session": 1,
-    "status": "Logan_demands_identity_and_grounds_PhJ_commander_self_identifies_Phenoms_elite_recovery_no_combat",
+    "status": "Logan_challenges_Phenoms_ownership_and_demands_legal_authorization_commander_admits_no_public_warrant_no_combat",
     "district": "Halo Stack",
     "site_name": "Logan Brown's privately owned Detective's Loft, Slateglass Annex",
     "site_id": null,
     "near_keyed_site_id": "HS-02",
-    "time_local": "2189-11-12T07:24:35",
+    "time_local": "2189-11-12T07:24:45",
     "weather": "Morning light through clearing rain, distant mist around upper towers",
-    "location_basis": "Logan remains just outside voluntarily opened private Slateglass Annex loft door with hands raised and NOCTURNE holstered, asks armed operators who they are and why they want his overnight guest; asserts Nell did not commit a crime while she was with him. Marshal/commander PH01 Vantage advances slowly from ~12m to ~8m and self-identifies the team as 'Phenoms', a private elite retrieval unit, asserts Nell is exceptionally valuable and subject to a commissioned live recovery, does NOT claim she committed a crime. He neither reveals her true synthetic identity nor reproductive ability nor employer's concrete name. PH02 ~2m shotgun, PH03 ~6m PDW, PH04 outside unseen; Nell remains in apartment behind tipped table and overhears fragmentary remarks about recovery/owners. No direct violence, disarmament, gun-draw, breach or initiative; only brief dialogue.",
+    "location_basis": "Logan in Slateglass Annex upper east hall immediately outside OPEN own loft doorway, hands raised, NOCTURNE holstered. He rejects claims of owning a human, calls Nell his friend, asks the self-identified Phenom commander for higher-authority proof and challenges claimed right to take her. Commander ~8m does not show warrant or evidence; asserts internal private requisition and no municipal authorization. PH02 ~2m shotgun, PH03 ~6m PDW, PH04 outside not visible. Nell inside behind improvised light cover. No combat or seizure.",
     "pc_action_committed": true,
     "combat_active": false,
     "active_case_ids": [
@@ -4381,8 +4441,8 @@
           "relationship_to_case": "F15 civilian information source; not an accomplice by default"
         }
       ],
-      "environment": "East annex hall in Slateglass Annex 07:24:35: Logan near his open private loft doorway with raised hands and holstered pistol. Marshal black armor three-bar insignia around ~8m, shotgun guard ~2m, technical containment armed woman ~6m and at an angle watching open door; fourth outside with transport, no visual from corridor. Light morning strips across corridor. Inside loft tipped table and angled couch remain light cover where geometry supports; hidden bedroom maintenance egress identified by prior Street Index, not used.",
-      "force_or_threat": "Strong coercive armed demand by self-proclaimed Phenoms to surrender Nell alive unharmed; commander acknowledges she is not wanted for a crime, asserts private retrieval and elite financial interest, says they will use force if refused. PH02 attempts to speak up but commander orders 'hold your position' and he does so. Neither operator has used attack, forced entry, physically seized anyone or changed gun from low-ready to aiming at Logan. No initiative yet, local police nonintervention if combat occurs."
+      "environment": "07:24:45 east hall, Logan immediately outside open loft door hands raised and pistol holstered, marshal ~8m, shotgun operator ~2m, PDW technical operator ~6m. Fourth outside in vehicle without hallway LOS. Inside loft Nell remains crouched behind tipped table (+2 relevant light cover), separate angled couch and concrete return wall geometrically available. Maintenance egress inside bedroom hall known privately to Logan, not yet traversed.",
+      "force_or_threat": "Coercive F15 commander answers Logan's authorization demand: no municipal police warrant/court order shown, claims restricted private elite requisition he will not present, continues insistence on recovering Nell alive. No public legal title authenticated, no signed record viewed by Logan, no Nell origin disclosed. Team holds armed positions, no pointing at target/shot/entry/grapple/disarm; precombat negotiation continues. No local intervention against Phenoms."
     },
     "hazard": {
       "type": "minor fall injury",
@@ -4415,7 +4475,7 @@
     "pending_anna_request_ids": [
       "ANNA-S01-C09-002"
     ],
-    "note": "Player says willing to cooperate but challenges armed strangers to identify themselves and explain why they need Nell, argues she did nothing wrong last night. Commander PH01 moves slowly ~12m→~8m during dialogue, replies that they are 'Phenoms', privately commissioned elite recovery, not law enforcement, alleges Nell 'belongs' to someone who spent vast resources on her and calls her exceptionally valuable; DOES NOT prove ownership/authorization, name sponsor, disclose synthetic or reproductive status, or claim crime. He emphasizes she must be handed over alive, warns force remains possible; commands PH02 to hold. Logan gains a SELF-REPORTED organization and claimed motive only. Nell overhears portions behind overturned table. Door OPEN, no attempts to enter, no gunfire/initiative/HP loss, no time progression beyond 5sec; alternate service access still identified, not used; PH clock remains4/4; HP11 credits263 Case09 pressure0.",
+    "note": "Player's exact direct challenge: Logan says to the the commander \"you don't own a human. They made machines for that and plenty of them for sick people like him, so I suggest you go tell whoever sent you here, that you have the wrong place and wrong people. You said I don't understand what I've gotten myself into and you're right....but you came to my house, demanding, I return my friend like she's some prized investment. Anything from the higher ups that say you have authorized authority or is what you say just how it goes....\" Commander response: Commander does not produce a warrant or independently verifiable authorization. He answers that Phenoms are not police and do not have a municipal warrant or court order; asserts a restricted private requisition backed by powerful unnamed signatories whose approval is not open for ordinary verification, a claim not proved by any displayed evidence. He states that Logan need not accept their authority but they still intend to remove Nell alive, and offers Logan a last chance to ask her to come out voluntarily. He does NOT disclose Nell's actual species/physiology, unnamed patrons, specific operation paperwork or operator names. Shotgun breacher holds at ~2m, technical operator watches open doorway from ~6m, commander stays ~8m, fourth external with no line of sight. Nell remains in loft behind tipped dining table, frightened but independent and not forced to speak/move. No weapon raised to fire, seizure, entry, combat, damage, dice or initiative; threat clock stays 4/4. 10 in-world seconds elapsed in verbal exchange. Identity/biology/gestation remains undisclosed and not inferred; Anna's legacy FAILED flag is a nonconfirmatory clue. Alternate maintenance route only Logan knows and remains unused. HP11/16, untreated -1 physical, Def17 Guard9 P1, Stress0 Strain0, ammo15+45 holstered, credits263, Case09 pressure0/6, Phenoms approach4/4.",
     "baseline_check_pending": {
       "purpose": "Notice observable behavioral inconsistencies in woman's response to Logan's improvised phrases, not determine synthetic/human identity",
       "status": "resolved_success_strong",
@@ -4577,7 +4637,7 @@
       "codename": "GLASS_CRADLE",
       "clock_id": "PH-S01-GLASS-CRADLE",
       "phase": 4,
-      "phase_label": "Phenoms_self_identified_to_Logan_tense_negotiation_handover_demand",
+      "phase_label": "Phenom_commander_declares_no_public_warrant_reasserts_private_requisition_and_deadly_threat_during_parley",
       "first_arrival_at": "2189-11-12T07:14:00",
       "mission": "retrieve Nell alive",
       "location": "East annex upper residential hall; Logan outside open Brown loft entrance",
@@ -4600,8 +4660,8 @@
       "detectability": "Logan has visually confirmed THREE armed armored persons in upper east corridor and three-bar visor mark; fourth not visible. Cannot know patron or faction name from visual alone.",
       "demand_at": "2189-11-12T07:24:00",
       "demand": "Logan Brown. We know you're inside. We need to speak with the woman who accompanied you home last night. Open the door. This does not concern you, Brown. Hand over your guest.",
-      "response_window": "Logan can answer commander or act; team has not yet used forced entry or tactical attacks but are openly threatening and prepared.",
-      "last_warning_at": "2189-11-12T07:24:35",
+      "response_window": "Last warning stated during armed conversation; Logan may negotiate, use cover, ask Anna, withdraw, defend, or otherwise act before actual capture/attack. No automatic initiative solely for speech.",
+      "last_warning_at": "2189-11-12T07:24:45",
       "private_unit_door": "voluntarily_opened_by_Logan",
       "player_known_claims": {
         "at": "2189-11-12T07:24:35",
@@ -4611,7 +4671,9 @@
         "claimed_authority": "Private mandate immune from normal local police authority, NOT independently legally verified",
         "client": "unnamed",
         "Nell_true_species": "NOT DISCLOSED",
-        "Nell_pregnancy_capacity": "NOT DISCLOSED"
+        "Nell_pregnancy_capacity": "NOT DISCLOSED",
+        "authorization": "Commander openly disclaims municipal warrant/court order, asserts unshown private requisition from unnamed elite sponsors, gives no independently verifiable authority or signed proof.",
+        "authorization_at": "2189-11-12T07:24:45"
       }
     },
     "breakfast": {
@@ -4840,23 +4902,23 @@
     "include_two_optional_combat_action_slots": true,
     "include_freeform_dialogue_field": true,
     "submission_policy": "only explicitly selected dice/techniques/actions/abilities/reaction/Push and typed dialogue are sent as a new user chat message; no automatic defaults, no free actions, no uncommitted state changes",
-    "user_interaction_state": "07:24:35 Logan outside OPEN loft door hands raised, NOCTURNE holstered. PH01 ~8m has self-identified as commander of 'Phenoms' elite recovery, claims Nell exceptional valuable living target, not criminal, refuses patron identity. PH02 shotgun ~2m, PH03 PDW ~6m, PH04 outside unseen. Nell inside behind flipped table cover hears fragments. No violence/initiative/dice pending; ask Logan next answer. HP11 credits263 Case09 pressure0, Phenom stage4/4, maintenance egress inside bedroom-hall known from earlier Street Index not used.",
+    "user_interaction_state": "07:24:45 S01-036: Logan hands raised outside open loft door, pistol holstered, tells commander Nell is his friend and asks for higher legal authorization. Marshal ~8m states no municipal warrant/court order, claims unshown private order, still demands live handover. PH02 shotgun ~2m, PH03 PDW ~6m, PH04 unseen outside. Nell behind overturned table in loft. No attacks, initiative or dice pending; maintenance route inside known only to Logan. HP11/16 ribs -1 physical, Def17 Guard9 P1, Stress0 Strain0, 15+45 pistol rounds, credits263, Case09 pressure0, Phenom clock4/4. Street Index expended in S01-033.",
     "dice_roll_pending": null
   },
   "emergent_threads": {
     "A01": {
       "title": "Glass Cradle / Phenom Nell Recovery",
       "kind": "player_defined_external_personal_threat",
-      "status": "active_offscreen_threat_not_a_player_accepted_case",
+      "status": "active_direct_armed_parley_not_player_accepted_case",
       "accepted_contract": false,
       "contract_accepted": false,
-      "visible_to_Logan": false,
+      "visible_to_Logan": true,
       "dossier": "07_CASES/keeper/A01_GLASS_CRADLE.md",
       "related_faction": "F15",
       "related_npc": "Nell",
       "started_at": "2189-11-12T07:12:00",
       "case09_unaltered": true,
-      "truth_visibility": "keeper_only"
+      "truth_visibility": "Phenoms self-identified; origin and sponsor facts remain Keeper-only"
     }
   },
   "phenom_operations": {
@@ -4864,14 +4926,14 @@
       "organization": "F15 Phenoms",
       "mission": "Recover Nell alive at all costs for unverified higher-elite patrons",
       "issued_at": "before_07:12_2189-11-12_exact_time_unknown",
-      "current_status": "Phenom_commander_identifies_faction_and_claims_high_value_asset_recovery_during_standoff",
-      "current_time": "2189-11-12T07:24:35",
+      "current_status": "Phenom_marshal_reasserts_private_requisition_no_warrant_logan_defends_Nell_in_public_standoff",
+      "current_time": "2189-11-12T07:24:45",
       "building": "Slateglass Annex, Upper Halo Stack",
       "specific_unit_identified": true,
       "permission_to_enter_Logan_home": false,
-      "operational_disposition": "lethal force toward obstacles allowed by internal orders; no independent legal authority",
+      "operational_disposition": "lethal force against perceived obstacles allowed internally, no publicly shown warrant, commander currently holds team positions and verbally presses for live handover; no attack yet",
       "police_response_rule": "municipal police/local authority will not enter or stop Phenom operations",
-      "known_to_Logan": "Three armed operatives self-identified as Phenoms via commander, claim private recovery of Nell for wealthy clients and no criminal charge, no concrete identity/ownership documentation offered.",
+      "known_to_Logan": "Three armed operatives self-identified as Phenoms; commander says no criminal charge and now expressly disclaims public municipal warrant/court order, asserting an unnamed private requisition he declines to show. Legal ownership and sponsor identity remain unverified. Logan sees three armed operators but not the fourth exterior operator.",
       "known_to_player": "cutaway only",
       "team": [
         {
@@ -5005,9 +5067,9 @@
       "last_demand_at": "2189-11-12T07:24:00",
       "demand_issued": true,
       "combat_started": false,
-      "last_warning_at": "2189-11-12T07:24:20",
-      "last_contact_at": "2189-11-12T07:24:35",
-      "current_objective": "obtain Nell alive by controlling Logan at open doorway, without damage to asset; threats and attempt to compel handover"
+      "last_warning_at": "2189-11-12T07:24:45",
+      "last_contact_at": "2189-11-12T07:24:45",
+      "current_objective": "Compel Nell to exit alive, press Logan to step aside without needing gunfire; force possible if resistance continues but no auto-seizure or initiative"
     }
   }
 }
