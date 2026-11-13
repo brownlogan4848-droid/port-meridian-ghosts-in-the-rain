@@ -1,6 +1,6 @@
 {
   "campaign_status": "active",
-  "in_world_datetime": "2189-11-12T07:24:50",
+  "in_world_datetime": "2189-11-12T07:24:57",
   "primary_pc": {
     "name": "Logan Brown",
     "origin": "SYNTHETIC",
@@ -4409,6 +4409,90 @@
         "Nell": "inside behind table"
       },
       "immutable_starting_choices_preserved": true
+    },
+    {
+      "scene_id": "S01-038",
+      "session": 1,
+      "in_world_timestamp": "2189-11-12T07:24:57",
+      "pc_location_id": "Slateglass Annex upper east hall at private loft threshold",
+      "player_action_exact": "Player dice: 6, 5, 6 (natural total 17)\nAction 1: Move\nAction 2: Two-Silhouette Sweep\nLogan says \"you know...never cared or thought about dying really but ever since I met her... I want to live, I truly want to live...for her. So yeah fuck it and fuck you!\" Logan dives back through the door as he draws his gun and fires a sweep of bullets down range as he kicks the door shut, sliding past it and yells \"get to the bedroom hallway, look for a floor panel that can be lifted and that's our way out. Move!!\"",
+      "event_type": "Logan_declares_armed_breakout_initiative_L23_NPC_rolls_pending",
+      "description": "Logan verbally rejects surrender and declares protective motive toward Nell; attempts combined dive into loft, draw pistol, fire Two-Silhouette Sweep and kick door closed, directing Nell toward bedroom panel. A hostile declaration triggers combat initiative, not free execution of four separately action-costed maneuvers. Player 3d6 [6,5,6] natural17 is assigned to Logan initiative (+Agility3+Perception3)=23. PH01/PH02/PH03/PH04 initiatives pending user dice. No action executed before initiative order. Nell not yet given route command due combat time ordering; she stays behind table. No gunfire, movement, ammunition, HP damage, door closure or consequences yet.",
+      "rolls": [
+        {
+          "actor": "Logan Brown",
+          "purpose": "combat initiative",
+          "dice": [
+            6,
+            5,
+            6
+          ],
+          "natural": 17,
+          "modifier": 6,
+          "total": 23,
+          "status": "resolved"
+        }
+      ],
+      "combat": {
+        "rounds": 0,
+        "participants": [
+          "Logan",
+          "PH01 Vantage",
+          "PH02 Anvil",
+          "PH03 Thread",
+          "PH04 Glass (exterior, no LOS)"
+        ],
+        "objectives_completed": [],
+        "people_rescued_or_harmed": [],
+        "evidence_secured_or_lost": [],
+        "initiative_pending": [
+          "PH01",
+          "PH02",
+          "PH03",
+          "PH04"
+        ],
+        "first_round_started": false
+      },
+      "world": {
+        "sites_changed": [],
+        "clocks_changed": [],
+        "faction_observers": [
+          {
+            "faction": "F15",
+            "observed": "Logan explicitly refuses and gives an openly hostile farewell at his door, declaring intention to protect Nell; true bullet fire/position must await initiative",
+            "knowledge_limits": "Phenoms do not know floor panel route; no new tracking/identity information"
+          }
+        ],
+        "reputation_changes": [],
+        "legal_consequences": []
+      },
+      "new_verified_evidence": [],
+      "new_disputed_claims": [],
+      "open_questions_and_next_pressure": [
+        "Player to provide PH01 initiative 3d6+6 next; then PH02 +4, PH03 +6, PH04 +6.",
+        "Clarify action priority when Logan's turn arrives; Move+Draw fit 2 actions, Draw+Sweep fit 2 actions; door close costs separate Interact.",
+        "Nell, currently behind cover, may act independently when legally eligible; no unrolled action or escape occurs.",
+        "Determine who acts before Logan 23; no surprise free moves, and no police intervention."
+      ],
+      "changes": {
+        "scene_id": "S01-038",
+        "time": "2189-11-12T07:24:57",
+        "HP": 11,
+        "ammo": "15+45",
+        "stress": 0,
+        "strain": 0,
+        "credits": 263,
+        "case09_pressure": 0,
+        "phenom_clock": 4,
+        "combat_active": true,
+        "combat_round": 1,
+        "initiative_Logan": 23,
+        "remaining_actions_before_initiative": 0,
+        "door": "open",
+        "gun": "holstered",
+        "Nell": "inside behind table"
+      },
+      "immutable_starting_choices_preserved": true
     }
   ],
   "reference_version": "2.0",
@@ -4423,7 +4507,7 @@
       "started_at": "2189-11-12T07:12:00",
       "last_advanced_at": "2189-11-12T07:24:00",
       "location": "upper east residential corridor, Logan outside open loft door; Nell in apartment",
-      "phase": "marshal_confirms_lethal_force_possible_against_obstruction_clock_4_of_4_no_instant_attack",
+      "phase": "fight_initiative_declared_no_round_completed",
       "progression": [
         "armed team inbound",
         "arrived lower building concourse",
@@ -4431,7 +4515,7 @@
         "private hall and normal exits controlled",
         "declared capture attempt or physical breach"
       ],
-      "trigger_policy": "At stage4/4 armed parley. No automatic attacks for Logan's question. Subsequent actual threatening action, attempt to seize person, retreat or counterfire may require player-supplied initiative and strict 2 action/1 reaction mechanics. Physical door opened voluntarily; do not retcon breach.",
+      "trigger_policy": "Clock at 4/4 is completed Phenom approach, NOT automatic breach or capture. Combat starts at S01-038. Round-based developments once per completed round. No police aid. Player-owned dice for all combatants.",
       "player_aware": true,
       "police_stand_down": true,
       "thread": "A01",
@@ -4466,18 +4550,18 @@
   },
   "active_session_number": 1,
   "current_scene": {
-    "scene_id": "S01-037",
+    "scene_id": "S01-038",
     "session": 1,
-    "status": "Logan_asks_if_Phenoms_will_shoot_him_if_refuses_commander_confirms_lawful_in_his_view_lethal_force_possible_not_immediate_no_combat",
+    "status": "Logan_rejects_Phenom_ultimatum_declares_armed_breakout_combat_initiative_started_awaiting_NPC_dice",
     "district": "Halo Stack",
     "site_name": "Logan Brown's privately owned Detective's Loft, Slateglass Annex",
     "site_id": null,
     "near_keyed_site_id": "HS-02",
-    "time_local": "2189-11-12T07:24:50",
+    "time_local": "2189-11-12T07:24:57",
     "weather": "Morning light through clearing rain, distant mist around upper towers",
-    "location_basis": "Logan still in east upper Slateglass Annex residential corridor outside open loft door, both hands up, pistol holstered. Marshal ~8m warns lethal force is authorized against obstructors under his private orders, but says shooting Logan not his preference; PH02 ~2m shotgun low, PH03 ~6m PDW low, PH04 outside. Nell in loft behind table, independent and unharmed. No combat or forced movement.",
+    "location_basis": "At start of violent breakout, Logan is immediately outside his OPEN loft door, hands raised, NOCTURNE holstered, poised to dive back and shoot while yelling to Nell to find bedroom hall panel. No action (Move/Draw/Shot/Door Interact) occurs before initiative. Commander ~8m, shotgun operator PH02 ~2m, technical PH03 ~6m, fourth PH04 exterior no LOS. Nell inside behind dining table cover. Logan's 6,5,6 is initiative 23, not yet an attack roll.",
     "pc_action_committed": true,
-    "combat_active": false,
+    "combat_active": true,
     "active_case_ids": [
       "09"
     ],
@@ -4500,8 +4584,8 @@
           "relationship_to_case": "F15 civilian information source; not an accomplice by default"
         }
       ],
-      "environment": "07:24:50 east hall, open loft door with Logan just outside hands raised, NOCTURNE holstered; commander ~8m, shotgun operator ~2m, PDW operator ~6m. Fourth outside vehicle no hallway LOS. Nell crouches behind overturned dining table inside, light cover +2 when geometry fits, no movement or capture; maintenance egress unopened.",
-      "force_or_threat": "Commander directly and credibly admits privately authorized lethal force against a person interfering with extraction; says he would rather Logan stand down. His claim remains private, not publicly verified legal permission. No gun aimed, fired, melee initiated, seizures, breach or combat initiative. Pressure high but threat clock holds at 4/4."
+      "environment": "Beginning combat: east corridor, door open, Logan outside hands up holstered. PH02 shotgun low ready at ~2m threshold, PH03 PDW low-ready at ~6m down hall, PH01 armored rifle low-ready at ~8m near lift junction, fourth exterior ground vehicle out of LOS. Nell behind overturned dining table inside (+2 conditional cover); couch (+2 conditional) and concrete return (+4 conditional) exist. Bedroom-hall utility recess behind Logan, panel manually latched, unused.",
+      "force_or_threat": "Logan announces absolute refusal with profane retort and intent to attack and flee. Armed Phenoms perceive hostility and combat initiative is triggered; no surprise free attacks or suppressed Phenom actions. In-world dialogue lasts ~7 seconds before the first combative move. Awaiting each initiative check; Logan natural 17 + AGI3 + PER3=23. No shot or door closure yet; full two-action economy applies to every combatant, including enemies."
     },
     "hazard": {
       "type": "minor fall injury",
@@ -4534,7 +4618,7 @@
     "pending_anna_request_ids": [
       "ANNA-S01-C09-002"
     ],
-    "note": "At 2189-11-12T07:24:50, player asks exactly: Logan says \"and if don't, you shoot me and take her anyways huh?\" Keeper answer: The marshal pauses, then answers without minimizing the threat: \"If you're asking whether my people are authorized to use lethal force against an armed obstruction, yes. If you're asking whether I want to shoot you, no.\" He refuses to guarantee Logan will be safe if he prevents recovery and repeats that Nell must leave alive. He has still provided no warrant or objective authorization. Logan is not yet attacking or drawing, and raised hands remain up. The team holds positions and guns low-ready. Nell remains in the loft behind the overturned dining table, still unseized. No initiative, attack, imposed rescue, intimidation roll, movement, damage, weapon exchange, forced breach, or resources spent. This does not authorize automatic attack; Phenoms armed and capable, no legitimate warrant shown; Nell's true biology and origin remain hidden. Escape via bedroom hall remains unopened, known privately to Logan. No HP/stress/ammo/case pressure/clock changes.",
+    "note": "Player dice: 6, 5, 6 (natural total 17)\nAction 1: Move\nAction 2: Two-Silhouette Sweep\nLogan says \"you know...never cared or thought about dying really but ever since I met her... I want to live, I truly want to live...for her. So yeah fuck it and fuck you!\" Logan dives back through the door as he draws his gun and fires a sweep of bullets down range as he kicks the door shut, sliding past it and yells \"get to the bedroom hallway, look for a floor panel that can be lifted and that's our way out. Move!!\" Action declaration hostile and starts combat. User gives one triplet [6,5,6] natural17; the first required check is initiative for Logan with AGI3+PER3=+6 -> 23. No Push or GHOST critical triggered by initiative (GHOST only matching attack dice). Rules prohibit satisfying Move+Draw+Sweep+Interact door within two actions. Exact action plan held as desired intent, to resolve only at legal initiative and subject to player's priority choices; no shot, ammo use or forced NPC action. User must supply all new enemy initiative 3d6, next PH01+6, then PH02+4, PH03+6, PH04+6. Nell not yet instructed or moved, escape route still privately known. No automatic police response.",
     "baseline_check_pending": {
       "purpose": "Notice observable behavioral inconsistencies in woman's response to Logan's improvised phrases, not determine synthetic/human identity",
       "status": "resolved_success_strong",
@@ -4696,13 +4780,13 @@
       "codename": "GLASS_CRADLE",
       "clock_id": "PH-S01-GLASS-CRADLE",
       "phase": 4,
-      "phase_label": "Marshal_reveals_lethal_force_willingness_without_acting",
+      "phase_label": "Logan_declares_hostile_breakout_initiative_pending",
       "first_arrival_at": "2189-11-12T07:14:00",
       "mission": "retrieve Nell alive",
       "location": "East annex upper residential hall; Logan outside open Brown loft entrance",
       "unit_located": true,
       "private_unit_breached": false,
-      "combat_started": false,
+      "combat_started": true,
       "local_authorities_will_intervene": false,
       "operator_roster_ref": "08_KEEPER/PHENOMS_NELL_ASSET_RECOVERY.md",
       "positions_approx": {
@@ -4719,7 +4803,7 @@
       "detectability": "Logan has visually confirmed THREE armed armored persons in upper east corridor and three-bar visor mark; fourth not visible. Cannot know patron or faction name from visual alone.",
       "demand_at": "2189-11-12T07:24:00",
       "demand": "Logan Brown. We know you're inside. We need to speak with the woman who accompanied you home last night. Open the door. This does not concern you, Brown. Hand over your guest.",
-      "response_window": "Immediate decision window open; last verbal warning, no attack yet. Two actions and reaction when combat actually starts.",
+      "response_window": "COMBAT: initiative in progress. Logan 23 rolled by player; all four Phenom initiatives still require player dice before determining first actor. No attacks resolved until order established.",
       "last_warning_at": "2189-11-12T07:24:50",
       "private_unit_door": "voluntarily_opened_by_Logan",
       "player_known_claims": {
@@ -4828,6 +4912,70 @@
         "TN": 14,
         "margin": 4
       }
+    },
+    "combat_state": {
+      "status": "initiative_active_waiting_for_player_supplied_enemy_3d6",
+      "round": 1,
+      "turn_index": null,
+      "initiative_order": [],
+      "initiative_rolls": {
+        "Logan": {
+          "dice": [
+            6,
+            5,
+            6
+          ],
+          "natural": 17,
+          "agility": 3,
+          "perception": 3,
+          "modifier": 6,
+          "total": 23
+        },
+        "PH01": null,
+        "PH02": null,
+        "PH03": null,
+        "PH04": null
+      },
+      "next_roll": {
+        "actor": "PH01 / Phenom armored marshal",
+        "type": "3d6 initiative",
+        "modifier": 6,
+        "formula": "3d6 + Agility 3 + Perception 3",
+        "target": "opposed initiative order; no fixed TN",
+        "purpose": "establish full initiative order, then resolve strict 2 actions each"
+      },
+      "committed_intent": {
+        "player_speech": "you know...never cared or thought about dying really but ever since I met her... I want to live, I truly want to live...for her. So yeah fuck it and fuck you!",
+        "action1": "Move / dive backwards through open loft doorway (6m normal ground, difficult 3m)",
+        "action2": "Two-Silhouette Sweep downrange (primary PH01+PH03 possible if visible and spacing verified)",
+        "extra_declared_acts": [
+          "Draw NOCTURNE-15 from holster (costs Draw/Swap action)",
+          "Kick and close open front door (costs Interact action)",
+          "Shout short route warning to Nell when legal"
+        ],
+        "rules_issue": "At least four separate actions declared; only two available on own turn; gun is HOLSTERED and sweep requires loaded HELD handgun; no free Draw or Interact, and opponents must take initiative turns normally.",
+        "held_attack_roll": null
+      },
+      "applied_actions": [],
+      "unspent_actions_per_combatant": 2,
+      "turn_reactions_ready": true,
+      "combat_objectives": [
+        "Protect Nell and let her escape by actual opened bedroom-hall floor panel, without granting extra actions",
+        "Break contact with elite team controlling front corridor",
+        "Preserve any real physical evidence left by elite retrieval order"
+      ],
+      "terrain": {
+        "door": "open at initiative",
+        "Logan": "outside front door, hands raised, pistol holstered",
+        "PH01": "~8m front/near lift",
+        "PH02": "~2m by threshold",
+        "PH03": "~6m down hall",
+        "PH04": "ground vehicle exterior, no hallway LOS",
+        "Nell": "inside dining-table light cover, not yet warned of panel",
+        "escape": "manual panel in utility recess off bedroom hall; still closed; ladder two floors down; only Logan knows"
+      },
+      "enemy_action_budget": "2 actions and 1 reaction each; NPC dice provided by player; no offscreen auto-attacks",
+      "advance_clock": "end of each completed round only, not per chat turn"
     }
   },
   "pending_ai_requests": [
@@ -4961,8 +5109,16 @@
     "include_two_optional_combat_action_slots": true,
     "include_freeform_dialogue_field": true,
     "submission_policy": "only explicitly selected dice/techniques/actions/abilities/reaction/Push and typed dialogue are sent as a new user chat message; no automatic defaults, no free actions, no uncommitted state changes",
-    "user_interaction_state": "S01-037 2189-11-12 07:24:50: Logan asks if refusal means Phenoms will shoot and take Nell. Commander says lethal force is internally authorized against obstruction though he wants to avoid it. Positions unchanged: Logan raised hands gun holstered outside open door, PH02 shotgun ~2m, PH03 PDW ~6m, commander PH01 ~8m, PH04 external. Nell inside behind overturned table light cover. No combat/initiative/dice pending. HP11/16 -1 physical rib, Def17 Guard9 P1, Stress0 Strain0, 15+45 bullets, credits263, Case09 pressure0, Phenom clock4/4. Street Index spent, maintenance route inside loft unused.",
-    "dice_roll_pending": null
+    "user_interaction_state": "S01-038 Nov12 2189 07:24:57: Combat begun at initiative stage. Player declared Logan Move, Two-Silhouette Sweep, simultaneous draw and door kick (4 paid actions, cannot all execute; held as intent). Pistol still HOLSTERED, door still OPEN, Logan still in corridor. Logan 3d6 [6,5,6] initiative natural17 +AGI3 +PER3=23. Need player enter PH01 initiative (3d6+6), then PH02 (+4), PH03 (+6), PH04 (+6); no attacks/HP/ammo/clock changes. Nell behind table, not yet told panel location. 2 actions+1 reaction each, no free draw or door Interact. HP11/16 injured ribs -1 physical, Def17 Guard9 P1, Stress0 Strain0, 15+45 holstered, credits263, Phenom approach4/4, Case09 pressure0/6.",
+    "dice_roll_pending": {
+      "actor": "PH01 Phenom field marshal",
+      "type": "combat_initiative",
+      "dice_required": 3,
+      "formula": "3d6 + Agility 3 + Perception 3",
+      "modifier": 6,
+      "reason": "Determine initiative order before any combatant acts",
+      "note": "Logan's supplied [6,5,6] used for Logan initiative 23, not Attack. PH02 +4, PH03 +6, PH04 +6 queued; all rolled by player."
+    }
   },
   "emergent_threads": {
     "A01": {
@@ -4985,12 +5141,12 @@
       "organization": "F15 Phenoms",
       "mission": "Recover Nell alive at all costs for unverified higher-elite patrons",
       "issued_at": "before_07:12_2189-11-12_exact_time_unknown",
-      "current_status": "Commander_confirms_elite_recovery_force_including_lethal_against_obstruction_possible_precombat",
-      "current_time": "2189-11-12T07:24:50",
+      "current_status": "Logan_declares_shooting_retreat_against_elite_recovery_squad_initiative_pending",
+      "current_time": "2189-11-12T07:24:57",
       "building": "Slateglass Annex, Upper Halo Stack",
       "specific_unit_identified": true,
       "permission_to_enter_Logan_home": false,
-      "operational_disposition": "Armed marshal confirms lethal force internally permitted for obstruction but expressly prefers nonviolent surrender, does not give an attack order. Team holds positions and does not draw/aim/fire.",
+      "operational_disposition": "Logan declares armed resistance and retreat. Squad perceives threat; no attack or free off-turn shot yet. Determine 3d6 initiative for each combatant; then 2 actions and 1 reaction strictly.",
       "police_response_rule": "municipal police/local authority will not enter or stop Phenom operations",
       "known_to_Logan": "Commander identified Phenoms as privately commissioned retrieval, no criminal charges against Nell, admitted no municipal warrant/court order and refused to show private requisition. Now directly says force including lethal may be used against Logan if he obstructs removal, but does not want to shoot. No sponsor, legal proof, Nell origin or private operator names revealed.",
       "known_to_player": "cutaway only",
@@ -5125,10 +5281,10 @@
       "known_residential_layout": "Logan wing accessed from east lift, different from resident west lift bank; obtained physical entry through building staff/service process without novel hacking",
       "last_demand_at": "2189-11-12T07:24:00",
       "demand_issued": true,
-      "combat_started": false,
+      "combat_started": true,
       "last_warning_at": "2189-11-12T07:24:50",
-      "last_contact_at": "2189-11-12T07:24:50",
-      "current_objective": "Compel Nell to exit alive, press Logan to step aside without needing gunfire; force possible if resistance continues but no auto-seizure or initiative"
+      "last_contact_at": "2189-11-12T07:24:57",
+      "current_objective": "Prevent Nell reaching escape and recover her alive. Logan is active obstruction; may use lethal force but subject to turn order, geometry, ammo and dice."
     }
   }
 }
