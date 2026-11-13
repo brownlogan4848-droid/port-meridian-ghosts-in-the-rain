@@ -1,4 +1,19 @@
 # CURRENT CAMPAIGN STATE — Session 1 active; Case 09, Anna petition pending, exterior descent hazard
+## SESSION 1 — LOGAN HOLDS BEDROOM HALL; COMMANDER SHOT LACKS LINE OF SIGHT (07:25:11, NOV 12, 2189)
+
+**Exact player:** Round 2 action 1: Guard (protect bedroom hallway)
+Round 2 action 2: Attack: NOCTURNE-15
+Reaction preference: Dodge
+Logan quickly aims around the corner and fires a shot at the commander as he guards the doorway from entry and yells to them "get the fuck out of my house and leave us alone"
+
+Player action1 **Guard** (one PAID action) from interior bedroom-hall return wall guarding a **real 3m approach zone from living room into hall**, NOCTURNE drawn. Guard permits ONE reaction attack at -2 if an actual visible hostile crosses; it shares the single per-round reaction with Dodge. The user has chosen **Dodge as reaction preference** for incoming danger, which is ready and can instead be spent on a Guard reaction if user chooses at eligible crossing. User shouts "get the fuck out of my house and leave us alone" as free brief speech audible toward open loft front door. No forced enemy answer, no NPC turns yet.
+
+Player action2 declared **NOCTURNE-15 pistol shot at commander PH01 specifically**, leaning out from the bedroom-hall inner corner. The previous canon S01-042 established that Logan is **behind a solid interior return wall without direct line of sight to outer Phenom corridor**. Ordinary leaning from that corner reveals the living-room approach, not the distant outside commander through an offset/open loft door and exterior corridor; **cannot legally target PH01 without moving/repositioning or intervening physical sightline**. Earlier 6m free move completely spent bringing Logan here. DO NOT substitute PH02 as a target, create a banked prior roll, or roll Phantom NPC dice to make shot possible. **Shot not executed; action2 remains available (1 paid action left), no new player dice pending, no ammunition consumed.**
+
+**Scene live:** S01-043 07:25:11 Round2 **Logan still acting**, paid actions 1/2 spent (Guard), 1/2 available; FREE move 6/6 used; reaction **ready (Dodge preferred)**; NOCTURNE drawn **12 loaded +45 spare**, HP11/16, Def17 with solid return wall blocking exterior LOS, Guard9 P1 Stress0 Strain1, credits263, Case09 pressure0/6, Phenoms approach4/4. Nell near manually latched floor panel, **closed**, may act independently later; outside front door **OPEN**, breacher PH02 Guard there, wounded tech PH03 Guard near door with restraint carrier, commander ~8m down exterior corridor, fourth external vehicle no interior LOS. No attacks, HP damage, new surprise, or enemy movements occur until Logan finishes/forgoes remaining action. Can use paid **Interact** to manually open reachable maintenance panel if desired, or Guard already in place, choose another eligible paid action, or pass. Full interactive companion footer last. Permanent character sheet unchanged.
+
+---
+
 ## SESSION 1 — LOGAN RETREATS TOWARD NELL; DISTANT MELEE AND BLOCKED SWEEP NOT EXECUTED (07:25:09, NOV 12, 2189)
 
 **Exact player:** Logan dice: 2, 3, 3 (natural 8)
