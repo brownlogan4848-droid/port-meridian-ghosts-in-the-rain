@@ -1,12 +1,13 @@
 # Tactical combat — two actions, one reaction, stories through violence
 
-## Immutable action rule
 ## Player-approved Logan one-roll-per-turn Attack rule (S01-047)
 
 Logan supplies **ONE 3d6 triplet for ALL of his own legal paid Attack actions within a combat turn**. The first triplet used for a legal attack is retained and its same natural faces/sum are reused for the second paid Attack in that turn, whether melee, ranged, or different equipped techniques. Calculate EACH attack separately using its correct attribute, skill, weapon accuracy, technique, range, wounds, target/cover/Defense, defender reactions and the immutable **-2 to the second Attack action**. A defender may use a pre-roll-eligible reaction against each attack if still ready; it does not gain bonus reactions. Do not ask Logan for a second attack roll merely because his second attack uses a different technique. Each new Logan turn starts fresh: no carryover.
 
 **Natural18 critical and matching-pair/triple GHOST trigger separately for each SUCCESSFUL, physically legal Attack that reuses those same faces.** Each Attack applies its own critical damage or eligible alternative and its own one automatic GHOST follow-up (if operational and physically possible), its own armor and wear, separate ammo (including extra GHOST shot) and +1 Strain per executed GHOST follow-up. Multiple eligible attacks in a turn may legitimately produce multiple GHOST follow-ups, but these never add paid actions or reactions, and normal action/target caps apply. A failed/invalid attack does not earn a critical or GHOST hit, no matter what the dice were. No attacker roll is reused for a separate NPC physical defense/resistance to Split-Frame, or a Logan non-Attack check (Grapple defense, Escape, hazards, initiative); those need independent actual rolls by their rightful roller. NPC attacks remain independent unless player explicitly changes their rules. User's separate permission for Keeper to roll Phenom NPC dice remains scoped to the present encounter. Free normal movement and two paid actions/one reaction unchanged. This instruction overrides older wording requiring a new Logan 3d6 roll for every separate Attack.
 
+
+## Immutable action rule
 
 **Every PC, enemy and allied combatant has exactly TWO actions on their own turn and ONE reaction between the start of one turn and their next turn.** No equipment, implant, elite trait, technique, boss phase, stimulant, morale bonus, haste power or surprise grants an additional action or reaction. Incapacitated characters cannot act. Extra attackers from a faction are separate bodies with their own turns, not bonus turns for a boss. Automatic turrets act on declared initiative as their own units; no secret off-turn free attacks.
 
