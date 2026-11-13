@@ -88,3 +88,29 @@ assert pc['combat_actions_per_turn']==2 and pc['combat_reactions_per_round']==1
 assert len(pc['combat_techniques_detail']['close'])==2 and len(pc['combat_techniques_detail']['ranged'])==2
 print('OK: Logan companion has 3 independent player dice, 4 equipped techniques, and dynamic active check source')
 
+# Active campaign: fast handoff, one-roll mechanic and lossless historic archival pointers.
+if state.get('campaign_status') == 'active':
+ assert (R/'AGENTS.md').is_file()
+ hot=(R/'09_STATE/CURRENT_CAMPAIGN_STATE.md').read_text(encoding='utf-8')
+ assert len(hot)<20000
+ scene=state['current_scene']
+ assert scene['scene_id'] in hot
+ assert scene['time_local']==state['in_world_datetime']
+ assert tracker['dice']['logan_single_3d6_for_all_attack_actions_in_same_turn'] is True
+ assert tracker['dice']['reuse_first_attack_triplet_for_second_attack_action'] is True
+ assert tracker['dice']['reapply_second_attack_penalty']==-2
+ assert tracker['movement']['costs_action'] is False
+ assert pc['combat_actions_per_turn']==2 and pc['combat_reactions_per_round']==1
+ if scene.get('combat_active'):
+  assert scene['combat_state']['single_3d6_per_Logan_turn']['enabled']
+ hist=state.get('session_event_history',{})
+ count=0
+ for a in hist.get('archive_files',[]):
+  data=json.loads((R/a['path']).read_text(encoding='utf-8'))
+  assert len(data['source_events'])==a['count']
+  count+=len(data['source_events'])
+ assert count==hist.get('archived_event_count',0)
+ assert count+len(state.get('session_events',[]))==hist.get('total_events_preserved',len(state.get('session_events',[])))
+ print('OK: active compact handoff, shared Logan attack roll, free movement, two actions/one reaction, complete event archives')
+
+
