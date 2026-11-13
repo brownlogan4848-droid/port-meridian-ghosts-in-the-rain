@@ -36,6 +36,10 @@
 
 **Verification limitation:** The Python test source files were updated and their linked invariants inspected, but the repository is private and no checkout was made in the execution runtime. Therefore **`python 10_TOOLS/validate.py` and `python 10_TOOLS/smoke_test.py` have NOT been executed against a local clone during this audit**. Run those commands from the repository root when a checkout is available; do not claim a green CI run without evidence. Structural connector checks above are separate and completed.
 
+## Optional external ChatGPT Project Instructions
+
+The separately provided older 24KB companion/project-instructions file still has historical wording saying NPC dice must always be user-owned and Logan must roll each attack separately. It was **not changed automatically outside the repository**. A concise, up-to-date replacement has been added at `00_START_HERE/CHATGPT_PROJECT_INSTRUCTIONS_FAST.md` for manual use in ChatGPT Project Settings; this avoids competing high-priority instructions and removes unnecessary repeated creation details. Saving it to GitHub does **not** alter ChatGPT Project Settings.
+
 ## Maintenance rules for future sessions
 1. First `09_STATE/CURRENT_CAMPAIGN_STATE.md`, then specific rules/docs via `00_START_HERE/KEEPER_FAST_INDEX.md`. Fetch full `world_state.json` only for precision and writes.
 2. When an in-world decision changes state, **update and verify both live files**; keep current handoff about the current scene only, not a transcript.
