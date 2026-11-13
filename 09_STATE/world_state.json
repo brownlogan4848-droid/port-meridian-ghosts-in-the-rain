@@ -1,6 +1,6 @@
 {
   "campaign_status": "active",
-  "in_world_datetime": "2189-11-12T07:25:01",
+  "in_world_datetime": "2189-11-12T07:25:07",
   "primary_pc": {
     "name": "Logan Brown",
     "origin": "SYNTHETIC",
@@ -4732,6 +4732,80 @@
         "phenomclock": 4
       },
       "immutable_starting_choices_preserved": true
+    },
+    {
+      "scene_id": "S01-041",
+      "session": 1,
+      "in_world_timestamp": "2189-11-12T07:25:07",
+      "player_action_exact": "Reaction: Dodge against Phenom commander's aimed rifle shot\nNext-turn planned action 1: Duster-Line Wall Glide\nNext-turn planned action 2: Guard\nLogan waits for his moment, using the couch as defense as he yells to Nell \"get moving towards the hallway panel\"",
+      "event_type": "Round1_end_Phenom_shots_miss_Nell_moves_bedroom_hall",
+      "description": "PH01 rifle [3,3,2] +7 Aim2 =17 misses Dodge+cover Defense21, ammo29. PH02 free move2m open doorway, shotgun [2,2,3]+5=12 misses cover Defense19, ammo7, then Guard. PH03 wounded HP12 armorP1 readies restraint carrier and Guards corridor entry; PH04 exterior prepares transport and Guards ordinary exterior. Nell moves around5m toward bedroom utility recess, panel closed. Round2 Logan begins first with two paid actions and free6m; player plans Wall Glide+Guard uncommitted.",
+      "rolls": [
+        {
+          "actor": "PH01",
+          "weapon": "Northstar AR",
+          "dice": [
+            3,
+            3,
+            2
+          ],
+          "natural": 8,
+          "base_bonus": 7,
+          "aim_bonus": 2,
+          "total": 17,
+          "target_defense": 21,
+          "outcome": "miss Logan (17 base Defense +2 couch +2 Dodge)",
+          "ammo_spent": 1
+        },
+        {
+          "actor": "PH02",
+          "weapon": "Rainmaker 8",
+          "dice": [
+            2,
+            2,
+            3
+          ],
+          "natural": 7,
+          "base_bonus": 5,
+          "total": 12,
+          "target_defense": 19,
+          "outcome": "miss Logan (17 base Defense +2 couch)",
+          "ammo_spent": 1
+        }
+      ],
+      "combat": {
+        "rounds_completed": 1,
+        "round_now": 2,
+        "next_actor": "Logan",
+        "logan_hp_delta": 0,
+        "enemy_guard_lanes": [
+          "PH02",
+          "PH03"
+        ],
+        "Nell_position": "bedroom hall"
+      },
+      "world": {
+        "clocks_changed": [],
+        "location_changes": [
+          "Nell near bedroom hallway utility recess, not yet down ladder"
+        ],
+        "forensic_fallout": [
+          "couch upholstery torn; no cover mechanical damage"
+        ]
+      },
+      "changes": {
+        "hp": 11,
+        "stress": 0,
+        "strain": 1,
+        "ammo": 12,
+        "ph01_ammo": 29,
+        "ph02_ammo": 7,
+        "case09_pressure": 0,
+        "phenom_clock": 4,
+        "door": "OPEN",
+        "time": "2189-11-12T07:25:07"
+      },
+      "immutable_starting_choices_preserved": true
     }
   ],
   "reference_version": "2.0",
@@ -4789,16 +4863,16 @@
   },
   "active_session_number": 1,
   "current_scene": {
-    "scene_id": "S01-040",
+    "scene_id": "S01-041",
     "session": 1,
-    "status": "Logan_free_move_draw_critical_sweep_hits_PH03_ghost_PH01_aims_wait_for_defender_reaction",
+    "status": "Round1_complete_Logan_dodge_two_NPC_misses_Nell_moves_toward_bedroom_Round2_Logan_turn",
     "district": "Halo Stack",
     "site_name": "Logan Brown's privately owned Detective's Loft, Slateglass Annex",
     "site_id": null,
     "near_keyed_site_id": "HS-02",
-    "time_local": "2189-11-12T07:25:01",
+    "time_local": "2189-11-12T07:25:07",
     "weather": "Morning light through clearing rain, distant mist around upper towers",
-    "location_basis": "Logan ~4m inside OPEN loft doorway behind diagonally angled couch +2 light cover when between shooter; pistol DRAWN, 12 loaded. PH02 shotgun operator ~2m from old threshold; PH03 technical ~6m wounded HP12 armor P1; PH01 commander ~8m HP18 P3, has sidestepped ~2m laterally for narrow line through open door, currently AIMING Northstar rifle at Logan; PH04 exterior no hallway sightline. Nell in cover hears escape instruction, has not moved.",
+    "location_basis": "Logan ~4m inside OPEN front door behind angled couch light cover+2, NOCTURNE drawn 12+45; marshal ~8m hall, breacher at doorway Guard with shotgun, wounded technician PH03 offset hallway Guard with restraint carrier, PH04 exterior no LOS. Nell moved ~5m from table into bedroom-hall approach toward manual utility panel, not opened. Round2 Logan acts first.",
     "pc_action_committed": true,
     "combat_active": true,
     "active_case_ids": [
@@ -4811,7 +4885,7 @@
         {
           "id": "SC10-OBS2",
           "name": "Woman calling herself Nell (identity unverified; silver umbrella)",
-          "description": "Nell remains inside Logan's owned apartment, crouched behind the flipped dining table light-cover position, frightened but independent. Hears fragments of conversation through open private front door including 'recover her', 'exceptionally valuable' and ownership language. Fingers tighten against table edge. She has not spoken further, fled, revealed her species, her pregnancy potential or her knowledge of prior owners. True nature KEEPER ONLY.",
+          "description": "Nell heard Logan's shouted instruction, voluntarily moved roughly 5m to bedroom hallway entrance near utility recess, staying low; access panel not yet opened, no forced capture, her hidden knowledge remains private.",
           "identity_known": false,
           "relationship_to_case": "unknown"
         },
@@ -4823,8 +4897,8 @@
           "relationship_to_case": "F15 civilian information source; not an accomplice by default"
         }
       ],
-      "environment": "Door OPEN. Logan behind angled couch light cover inside loft, NOCTURNE drawn, Nell behind overturned dining table, hears bedroom utility panel warning. PH01 commander ~8m lateral angle, PH02 shotgun ~2m from former threshold, PH03 wounded tech ~6m, PH04 ground vehicle exterior no LOS.",
-      "force_or_threat": "Logan's critical Sweep and GHOST shot injured PH03 but PH01 braced successfully. PH01 starts turn, free sidestep to acquire legal firing line, Aim first action, Northstar AR attack second action declared but NOT rolled until Logan reacts. Parry selected only works vs melee; give option Dodge, Brace, retain Parry."
+      "environment": "Round2: door OPEN. Couch light cover +2 remains intact despite torn upholstery from missed rifle and shotgun shots. PH02 at threshold Guards entry lane. PH03 with carrier Guards a second offset lane; may only use a compatible held weapon for reaction. Nell near bedroom utility recess, panel closed.",
+      "force_or_threat": "PH01 aimed rifle [3,3,2]+7+2=17 misses Logan Defense21 incl Dodge and light cover. PH02 shotgun [2,2,3]+5=12 misses Defense19 incl cover. Both expend one shot. PH02/PH03 Guard 3m lanes, not automatic attacks; PH04 outside guards ordinary loading access. Logan Dodge spent round1, refreshed at Round2 own turn."
     },
     "hazard": {
       "type": "minor fall injury",
@@ -4857,7 +4931,7 @@
     "pending_anna_request_ids": [
       "ANNA-S01-C09-002"
     ],
-    "note": "Player dice: 6, 5, 6 (natural total 17)\nAction 1: Move\nAction 2: Two-Silhouette Sweep\nLogan says \"you know...never cared or thought about dying really but ever since I met her... I want to live, I truly want to live...for her. So yeah fuck it and fuck you!\" Logan dives back through the door as he draws his gun and fires a sweep of bullets down range as he kicks the door shut, sliding past it and yells \"get to the bedroom hallway, look for a floor panel that can be lifted and that's our way out. Move!!\" Action declaration hostile and starts combat. User gives one triplet [6,5,6] natural17; the first required check is initiative for Logan with AGI3+PER3=+6 -> 23. No Push or GHOST critical triggered by initiative (GHOST only matching attack dice). Rules prohibit satisfying Move+Draw+Sweep+Interact door within two actions. Exact action plan held as desired intent, to resolve only at legal initiative and subject to player's priority choices; no shot, ammo use or forced NPC action. User must supply all new enemy initiative 3d6, next PH01+6, then PH02+4, PH03+6, PH04+6. Nell not yet instructed or moved, escape route still privately known. No automatic police response. OOC rule authorization and initiative: Player explicitly authorized neutral Keeper random dice for Phenom NPCs in current encounter. Cryptographic unbiased generator produced PH01 3,4,5(+6)=18; PH02 6,4,4(+4)=18; PH03 3,4,2(+6)=15; PH04 1,5,1(+6)=13. Tie reroll PH01 5,3,5(+6)=19 beats PH02 2,3,2(+4)=11. Logan 6,5,6(+6)=23 FIRST. No move/shot/draw/close has occurred; this is a purely procedural dice resolution, time unchanged. Player dice only for Logan; scoped override for PH NPC this encounter. Need choose legal two-action priorities. | S01-040 player explicitly amended basic movement: once per turn FREE 6m safe or 3m difficult for EVERY combatant, two PAID actions and one reaction still. Rule files changed. Player dice [6,6,6] allocated to stated attack, natural18 gives total22 with +3AGI+3Sidearms+1accuracy-2Sweep-1ribs. Pre-roll hostile reactions: PH01 Brace (P3->P5) absorbs raw5 critical, PH01 HP18 no armor damage; PH03 Dodge Def16->18 fails to evade, raw5-P2=3HP and crit armor wear P2->P1. Automatic GHOST extra shot raw2-P1=1HP, PH03 HP16->12. Ammo15->12; Strain0->1. All Logan actions: free move ~4m, paid Draw, paid Sweep; no free door close. Nell hears original escape command but does not auto-move. PH01 starts turn, free sidestep about2m to narrow shot line, spends paid Action1 Aim +2, Action2 rifle shot is pending Logan reaction declaration. Player's preselected Parry is ineligible vs rifle; ask Dodge or Brace or keep Parry BEFORE rolling NPC attack. No full round/clock progress.",
+    "note": "Player dice: 6, 5, 6 (natural total 17)\nAction 1: Move\nAction 2: Two-Silhouette Sweep\nLogan says \"you know...never cared or thought about dying really but ever since I met her... I want to live, I truly want to live...for her. So yeah fuck it and fuck you!\" Logan dives back through the door as he draws his gun and fires a sweep of bullets down range as he kicks the door shut, sliding past it and yells \"get to the bedroom hallway, look for a floor panel that can be lifted and that's our way out. Move!!\" Action declaration hostile and starts combat. User gives one triplet [6,5,6] natural17; the first required check is initiative for Logan with AGI3+PER3=+6 -> 23. No Push or GHOST critical triggered by initiative (GHOST only matching attack dice). Rules prohibit satisfying Move+Draw+Sweep+Interact door within two actions. Exact action plan held as desired intent, to resolve only at legal initiative and subject to player's priority choices; no shot, ammo use or forced NPC action. User must supply all new enemy initiative 3d6, next PH01+6, then PH02+4, PH03+6, PH04+6. Nell not yet instructed or moved, escape route still privately known. No automatic police response. OOC rule authorization and initiative: Player explicitly authorized neutral Keeper random dice for Phenom NPCs in current encounter. Cryptographic unbiased generator produced PH01 3,4,5(+6)=18; PH02 6,4,4(+4)=18; PH03 3,4,2(+6)=15; PH04 1,5,1(+6)=13. Tie reroll PH01 5,3,5(+6)=19 beats PH02 2,3,2(+4)=11. Logan 6,5,6(+6)=23 FIRST. No move/shot/draw/close has occurred; this is a purely procedural dice resolution, time unchanged. Player dice only for Logan; scoped override for PH NPC this encounter. Need choose legal two-action priorities. | S01-040 player explicitly amended basic movement: once per turn FREE 6m safe or 3m difficult for EVERY combatant, two PAID actions and one reaction still. Rule files changed. Player dice [6,6,6] allocated to stated attack, natural18 gives total22 with +3AGI+3Sidearms+1accuracy-2Sweep-1ribs. Pre-roll hostile reactions: PH01 Brace (P3->P5) absorbs raw5 critical, PH01 HP18 no armor damage; PH03 Dodge Def16->18 fails to evade, raw5-P2=3HP and crit armor wear P2->P1. Automatic GHOST extra shot raw2-P1=1HP, PH03 HP16->12. Ammo15->12; Strain0->1. All Logan actions: free move ~4m, paid Draw, paid Sweep; no free door close. Nell hears original escape command but does not auto-move. PH01 starts turn, free sidestep about2m to narrow shot line, spends paid Action1 Aim +2, Action2 rifle shot is pending Logan reaction declaration. Player's preselected Parry is ineligible vs rifle; ask Dodge or Brace or keep Parry BEFORE rolling NPC attack. No full round/clock progress. Round1 resolved S01-041: Player selected Dodge and planned next-turn Wall Glide + Guard. PH01 fair NPC RNG [3,3,2] natural8+rifle7+Aim2=17 vs Logan17+light cover2+Dodge2=21 MISS, rifle loaded30->29. PH02 moves free2m to threshold, fair NPC RNG [2,2,3] natural7+shotgun5=12 vs Logan17+cover2=19 MISS, shotgun8->7, paid Action2 Guard 3m entry lane. PH03 offset hallway, paid Draw containment carrier, paid Guard 3m lane (requires held compatible weapon to attack). PH04 exterior Interact prepare transport, Guard exterior access, no interior LOS. Nell moves ~5m to bedroom hall utility recess approach, hatch unopened. No PC damage or cover integrity damage, both rounds spend bullets. Round2 Logan first, 2 paid actions and free6m, reaction refreshed. Planned Wall Glide+Guard not auto-applied. Phenom 4/4 cap, Case09 0/6.",
     "baseline_check_pending": {
       "purpose": "Notice observable behavioral inconsistencies in woman's response to Logan's improvised phrases, not determine synthetic/human identity",
       "status": "resolved_success_strong",
@@ -5019,7 +5093,7 @@
       "codename": "GLASS_CRADLE",
       "clock_id": "PH-S01-GLASS-CRADLE",
       "phase": 4,
-      "phase_label": "Round1_Logan_critical_sweep_PH01_aimed_rifle_attack_pending_PC_reaction",
+      "phase_label": "Round2_Logan_turn_PH02_PH03_entry_guard_Nell_hallway",
       "first_arrival_at": "2189-11-12T07:14:00",
       "mission": "retrieve Nell alive",
       "location": "East annex upper residential hall; Logan outside open Brown loft entrance",
@@ -5029,10 +5103,10 @@
       "local_authorities_will_intervene": false,
       "operator_roster_ref": "08_KEEPER/PHENOMS_NELL_ASSET_RECOVERY.md",
       "positions_approx": {
-        "PH01": "~8m from Logan, slightly advanced from eastern lift intersection, rifle held controlled",
-        "PH02": "~2m from Logan next to open apartment entry, shotgun low-ready and unused kit",
-        "PH03": "~6m away in corridor with compact automatic weapon low-ready, watches doorway",
-        "PH04": "outside building near transport, unseen and no interior LOS"
+        "PH01": "~8m hall rifle",
+        "PH02": "OPEN front doorway prepared Guard 3m shotgun",
+        "PH03": "offset hallway wounded, restraint carrier held, prepared Guard",
+        "PH04": "ground-side vehicle no hall LOS"
       },
       "safety": "A deadly squad is not automatically all adjacent or shooting. Preserve sensory warning and counterplay.",
       "residential_tier_localized": true,
@@ -5042,7 +5116,7 @@
       "detectability": "Logan has visually confirmed THREE armed armored persons in upper east corridor and three-bar visor mark; fourth not visible. Cannot know patron or faction name from visual alone.",
       "demand_at": "2189-11-12T07:24:00",
       "demand": "Logan Brown. We know you're inside. We need to speak with the woman who accompanied you home last night. Open the door. This does not concern you, Brown. Hand over your guest.",
-      "response_window": "Ask Logan reaction Dodge/Brace/keep Parry BEFORE rolling PH01 aimed rifle attack. PH02 PH03 PH04 still waiting.",
+      "response_window": "Round2 Logan turn now, 2 actions, free normal 6m, refreshed reaction. Door OPEN. Entry lanes have prepared Guard attacks -2 if hostile crosses with LOS; no auto roll until trigger. Nell utility panel closed.",
       "last_warning_at": "2189-11-12T07:24:50",
       "private_unit_door": "voluntarily_opened_by_Logan",
       "player_known_claims": {
@@ -5153,9 +5227,9 @@
       }
     },
     "combat_state": {
-      "status": "Round1_PH01_Action2_aimed_rifle_attack_pre_roll_reaction_window",
-      "round": 1,
-      "turn_index": 1,
+      "status": "Round2_Logan_acting",
+      "round": 2,
+      "turn_index": 0,
       "initiative_order": [
         "Logan",
         "PH01",
@@ -5297,7 +5371,7 @@
           "winner": "PH01"
         }
       ],
-      "current_actor": "PH01 Marshal",
+      "current_actor": "Logan Brown",
       "randomness_policy": {
         "generator": "Python secrets.randbelow(6)+1 independently per d6",
         "scope": "PH01 PH02 PH03 PH04 NPC rolls in present encounter only",
@@ -5307,41 +5381,16 @@
         "no_permanent_rules_edit": true
       },
       "pc_turn": {
-        "actions_spent": [
-          "Draw NOCTURNE",
-          "Two-Silhouette Sweep"
-        ],
-        "free_movement_m": 4,
-        "position": "Inside loft behind angled couch, +2 conditional light cover",
+        "actions_spent": [],
+        "free_movement_m": 0,
+        "free_movement_remaining_m": 6,
+        "position": "behind couch ~4m inside open door",
         "reaction_ready": true,
-        "reaction_queued": "Parry (melee only)",
-        "attack": {
-          "actor": "Logan Brown",
-          "technique": "Two-Silhouette Sweep",
-          "dice": [
-            6,
-            6,
-            6
-          ],
-          "natural": 18,
-          "attack_formula": "18 + Agility3 + Sidearms3 + accuracy1 - Sweep2 - rib wound1",
-          "total": 22,
-          "crit_damage": "base4 - sweep1 + critical2 = raw5 per initial bullet",
-          "primary": "PH03 technical (6m), Dodge +2 Def16->18: hit, raw5 - armorP2 = 3HP; penetrating critical armor wear P2->P1",
-          "secondary": "PH01 marshal (8m), Brace +2 Protection P3->P5: hit, raw5 - bracedP5 = 0HP; no armor wear",
-          "ghost": "Natural triple automatic third bullet into already hit primary PH03; raw floor(4/2)=2 vs worn P1 = 1HP; +1 Strain",
-          "ammo_spent": 3,
-          "final_ammo": 12,
-          "ph01_final_HP": 18,
-          "ph03_final_HP": 12,
-          "ph03_final_armor": 1,
-          "player_movement": "4m FREE inside loft; firing sightline through open entry, then crouch behind angled couch light cover",
-          "actions": [
-            "Draw/Swap",
-            "Two-Silhouette Sweep"
-          ],
-          "door": "open"
-        }
+        "planned_actions": [
+          "Duster-Line Wall Glide",
+          "Guard"
+        ],
+        "planned_not_yet_committed": true
       },
       "ph01_turn": {
         "free_move_m": 2,
@@ -5354,24 +5403,29 @@
         "action2_not_rolled": true
       },
       "reactions": {
-        "Logan": "Parry queued, not eligible vs rifle; still ready",
-        "PH01": "Brace was used during Logan turn, refreshed at start of PH01 own turn",
-        "PH02": "ready",
-        "PH03": "Dodge used; refresh at start of PH03 own turn",
-        "PH04": "ready"
+        "Logan": {
+          "ready": true,
+          "round1_spent": "Dodge vs PH01 rifle"
+        },
+        "PH01": {
+          "ready": true
+        },
+        "PH02": {
+          "ready": true,
+          "prepared_guard": true
+        },
+        "PH03": {
+          "ready": true,
+          "prepared_guard": true,
+          "held": "restraint carrier"
+        },
+        "PH04": {
+          "ready": true,
+          "prepared_guard": true,
+          "exterior_only": true
+        }
       },
-      "pending_player_reaction": {
-        "attacker": "PH01 commander",
-        "attack": "Aimed Northstar AR rifle (3d6+7 accuracy +2 Aim)",
-        "target": "Logan behind couch",
-        "defense": "Logan Defense17 + light cover2=19, before any Dodge bonus",
-        "choices": [
-          "Dodge (+2 Defense)",
-          "Brace (+2 Protection)",
-          "Keep Parry (no effect vs rifle)"
-        ],
-        "prompt_before_npc_roll": true
-      },
+      "pending_player_reaction": null,
       "attacks": [
         {
           "actor": "Logan Brown",
@@ -5400,7 +5454,121 @@
           ],
           "door": "open"
         }
-      ]
+      ],
+      "round1_finished": true,
+      "round1_action_log": [
+        {
+          "actor": "PH01",
+          "paid": [
+            "Aim",
+            "Northstar shot"
+          ],
+          "roll": {
+            "actor": "PH01",
+            "weapon": "Northstar AR",
+            "dice": [
+              3,
+              3,
+              2
+            ],
+            "natural": 8,
+            "base_bonus": 7,
+            "aim_bonus": 2,
+            "total": 17,
+            "target_defense": 21,
+            "outcome": "miss Logan (17 base Defense +2 couch +2 Dodge)",
+            "ammo_spent": 1
+          }
+        },
+        {
+          "actor": "PH02",
+          "free_move_m": 2,
+          "paid": [
+            "Rainmaker shotgun shot",
+            "Guard 3m"
+          ],
+          "roll": {
+            "actor": "PH02",
+            "weapon": "Rainmaker 8",
+            "dice": [
+              2,
+              2,
+              3
+            ],
+            "natural": 7,
+            "base_bonus": 5,
+            "total": 12,
+            "target_defense": 19,
+            "outcome": "miss Logan (17 base Defense +2 couch)",
+            "ammo_spent": 1
+          }
+        },
+        {
+          "actor": "PH03",
+          "paid": [
+            "Draw containment carrier",
+            "Guard entry"
+          ]
+        },
+        {
+          "actor": "PH04",
+          "paid": [
+            "Interact transport coordination",
+            "Guard exterior"
+          ]
+        },
+        {
+          "actor": "Nell",
+          "free_move_m": 5,
+          "description": "reaches bedroom-hall approach"
+        }
+      ],
+      "attack_log": [
+        {
+          "actor": "PH01",
+          "weapon": "Northstar AR",
+          "dice": [
+            3,
+            3,
+            2
+          ],
+          "natural": 8,
+          "base_bonus": 7,
+          "aim_bonus": 2,
+          "total": 17,
+          "target_defense": 21,
+          "outcome": "miss Logan (17 base Defense +2 couch +2 Dodge)",
+          "ammo_spent": 1
+        },
+        {
+          "actor": "PH02",
+          "weapon": "Rainmaker 8",
+          "dice": [
+            2,
+            2,
+            3
+          ],
+          "natural": 7,
+          "base_bonus": 5,
+          "total": 12,
+          "target_defense": 19,
+          "outcome": "miss Logan (17 base Defense +2 couch)",
+          "ammo_spent": 1
+        }
+      ],
+      "round2": {
+        "current_actor": "Logan Brown",
+        "actions_remaining": 2,
+        "free_move_remaining_m": 6,
+        "reaction_ready": true,
+        "door": "OPEN",
+        "Nell": "near bedroom utility recess, panel not opened",
+        "enemy_guard_lanes": [
+          "PH02 3m threshold shotgun ready reaction -2",
+          "PH03 offset 3m guard with only legally held restraint carrier"
+        ],
+        "initial_held_position": "Logan behind angled couch"
+      }
     }
   },
   "pending_ai_requests": [
@@ -5534,7 +5702,7 @@
     "include_two_optional_combat_action_slots": true,
     "include_freeform_dialogue_field": true,
     "submission_policy": "only explicitly selected dice/techniques/actions/abilities/reaction/Push and typed dialogue are sent as a new user chat message; no automatic defaults, no free actions, no uncommitted state changes",
-    "user_interaction_state": "S01-040: free normal move 6m every combatant (3m difficult), split; 2 paid actions 1 reaction. Logan first: free move4m inside open loft behind couch (+2 conditional), paid Draw and paid Sweep, natural18 [6,6,6] gives attack22 vs PH01 Brace (0HP) and PH03 Dodge (3HP + armorP2->P1). GHOST third shot PH03 1HP, strain+1, ammo-3. Logan HP11/16, ammo12+45, Strain1, Stress0, P1, Def17, credits263. PH03 HP12 P1, PH01 HP18 P3. Door OPEN, Nell at table, hears original bedroom panel instruction. PH01 on own turn moved sideways 2m free, spent Action1 Aim, Action2 rifle Attack impending; pause for player to choose Dodge/Brace/keep Parry BEFORE fair Keeper NPC attack roll. PH02 and PH03 then PH04 pending. Case09 pressure0, Phenoms approach4/4.",
+    "user_interaction_state": "S01-041 07:25:07 Round2 Logan now first, 2 actions, free movement6m safe or3m difficult, one refreshed reaction; plans Duster-Line Wall Glide+Guard from previous turn are optional. Round1 PH01 aimed rifle [3,3,2] total17 vs Logan Defense21 with Dodge missed, ammo29. PH02 shotgun [2,2,3] total12 vs Logan Def19 with couch missed, ammo7. PH02 now guards 3m at OPEN front threshold, PH03 HP12 P1 with restraint carrier guards offset lane, PH04 exterior guards transport and cannot shoot inside. Nell moved ~5m from table toward bedroom utility recess, panel unopened. Logan still behind couch HP11/16, Def17 +2 light cover, P1, Guard9, Stress0, Strain1, ammo12+45, credits263. Case09 0/6, Phenom clock4/4. Eligible attacks require Logan player dice, Keeper rolls for Phenoms only.",
     "dice_roll_pending": null
   },
   "emergent_threads": {
@@ -5558,12 +5726,12 @@
       "organization": "F15 Phenoms",
       "mission": "Recover Nell alive at all costs for unverified higher-elite patrons",
       "issued_at": "before_07:12_2189-11-12_exact_time_unknown",
-      "current_status": "PH01_marshal_aiming_armed_Logan_after_PH03_wounded",
-      "current_time": "2189-11-12T07:25:01",
+      "current_status": "Round1_complete_Phenom_guards_entry_Nell_moving_toward_hatch",
+      "current_time": "2189-11-12T07:25:07",
       "building": "Slateglass Annex, Upper Halo Stack",
       "specific_unit_identified": true,
       "permission_to_enter_Logan_home": false,
-      "operational_disposition": "Commander braced Logan's shot without injury, technical operator lost4HP and armor1; marshal currently spends first own action Aim after ~2m free sidestep to acquire firing angle, declared second rifle action pending player's reaction.",
+      "operational_disposition": "Marshal and breacher fired at Logan and missed, 29/7 respective ammo. Breacher and technician Guard approach lanes, overwatch holds exterior transport. Mission remains retrieve Nell alive without firing toward her.",
       "police_response_rule": "municipal police/local authority will not enter or stop Phenom operations",
       "known_to_Logan": "Commander identified Phenoms as privately commissioned retrieval, no criminal charges against Nell, admitted no municipal warrant/court order and refused to show private requisition. Now directly says force including lethal may be used against Logan if he obstructs removal, but does not want to shoot. No sponsor, legal proof, Nell origin or private operator names revealed.",
       "known_to_player": "cutaway only",
@@ -5581,7 +5749,7 @@
           "primary_weapon": "Northstar AR",
           "weapon_damage": 6,
           "attack_bonus": 7,
-          "ammo_loaded": 30,
+          "ammo_loaded": 29,
           "ammo_spare": 30,
           "close_techniques": [
             "Restraint Thread",
@@ -5593,7 +5761,7 @@
           ],
           "actions_per_turn": 2,
           "reactions_per_round": 1,
-          "position": "~8m down east hall after 2m lateral free sidestep, rifle Aim at Logan through still-open loft doorway, 1 paid action remaining"
+          "position": "~8m in east corridor at narrow line toward open loft, rifle fired and missed"
         },
         {
           "id": "PH-02",
@@ -5608,7 +5776,7 @@
           "primary_weapon": "Rainmaker 8",
           "weapon_damage": 7,
           "attack_bonus": 5,
-          "ammo_loaded": 8,
+          "ammo_loaded": 7,
           "ammo_spare": 8,
           "close_techniques": [
             "Restraint Thread",
@@ -5620,7 +5788,7 @@
           ],
           "actions_per_turn": 2,
           "reactions_per_round": 1,
-          "position": "~2m at open front door, shotgun low-ready, held by commander"
+          "position": "open apartment threshold after free 2m move, Guard 3m prepared crossing lane, shotgun ammo7"
         },
         {
           "id": "PH-03",
@@ -5647,7 +5815,7 @@
           ],
           "actions_per_turn": 2,
           "reactions_per_round": 1,
-          "position": "~6m down east hall, HP12 P1 after penetrating critical and GHOST bullet, own turn pending",
+          "position": "offset east corridor alongside entry, HP12 P1, containment carrier drawn, 3m Guard lane readied, PDW not currently held",
           "armor_wear": [
             {
               "scene_id": "S01-040",
@@ -5655,7 +5823,9 @@
               "old": 2,
               "new": 1
             }
-          ]
+          ],
+          "held_item": "nonlethal containment carrier",
+          "prepared_restraint_carrier": true
         },
         {
           "id": "PH-04",
@@ -5682,7 +5852,7 @@
           ],
           "actions_per_turn": 2,
           "reactions_per_round": 1,
-          "position": "exterior ground vehicle, no hallway LOS"
+          "position": "exterior loading transport, Guard ordinary external approach, no interior or secret service exit LOS"
         }
       ],
       "offsite_handler": {
@@ -5708,7 +5878,7 @@
       "demand_issued": true,
       "combat_started": true,
       "last_warning_at": "2189-11-12T07:24:50",
-      "last_contact_at": "2189-11-12T07:25:01",
+      "last_contact_at": "2189-11-12T07:25:07",
       "current_objective": "Prevent Nell reaching escape and recover her alive. Logan is active obstruction; may use lethal force but subject to turn order, geometry, ammo and dice."
     }
   }
