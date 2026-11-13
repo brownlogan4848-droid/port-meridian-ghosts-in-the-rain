@@ -1,4 +1,6 @@
 # A01 — Glass Cradle / The Phenoms (EMERGENT THREAD, KEEPER ONLY)
+**ACTIVE SCENE OVERRIDE (S01-047):** The Phenom squad is ALREADY inside Logan's loft and Round4 Logan acts first; all opening transport/approach descriptions below are historical setup, not present positions. Use the compact live handoff and world_state. Player-authorized Keeper NPC dice exception covers PH01–PH04 this encounter; Logan has one shared player roll for all his legal Attack actions each turn. Sealed secrets and Nell's autonomy remain unchanged.
+
 **Status:** Unsolicited personal-threat arc, not a contracted case and not a forced next quest. Established by the player at 07:12 on 2189-11-12 during active open-world Case09. **Primary district:** Halo Stack, at Logan Brown's personally owned Slateglass Annex Detective's Loft and possible later routes outside it. Consult `08_KEEPER/PHENOMS_NELL_ASSET_RECOVERY.md` for locked secrets, armed team roster, equipment and police stand-down mandate. Do not overwrite 50 authored cases or Case09's original murder/firmware facts.
 
 ## Opening threat (player-defined)
