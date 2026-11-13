@@ -8,7 +8,14 @@
     "faces": 6,
     "initial": "unset",
     "accept_only_complete_triplets": true,
-    "auto_roll": false
+    "auto_roll": false,
+    "logan_single_3d6_for_all_attack_actions_in_same_turn": true,
+    "reuse_first_attack_triplet_for_second_attack_action": true,
+    "reapply_second_attack_penalty": -2,
+    "per_attack_critical_and_GHOST": true,
+    "applies_to": "Logan legal paid Attack actions within one turn only; not NPC attacks, nonattack checks, Grapple resistance or initiative",
+    "player_provides_nonattack_dice_separately": true,
+    "source_rule": "01_RULES/COMBAT.md S01-047 player-approved one-attack-roll per turn"
   },
   "submit": {
     "direct_new_chat_message": true,
