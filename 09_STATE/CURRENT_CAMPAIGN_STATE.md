@@ -1,4 +1,24 @@
 # CURRENT CAMPAIGN STATE — Session 1 active; Case 09, Anna petition pending, exterior descent hazard
+## SESSION 1 — FREE MOVE RULE AND NATURAL-18 SWEEP (07:25:01, Nov 12, 2189)
+
+**Exact player:** Logan dice: 6, 6, 6 (natural 18)
+Action 1: Move
+Action 2: Draw / Swap
+Reaction: Parry
+Logan draws his gun as he jumps back through the door and let's loose two shots at the Phenoms as he slides and rolls to the side. Moving should not cost an action. It's redundant because most actions require movement to do them regardless.
+
+**Player-approved house rule adopted in the repository:** Once per own turn EVERY mobile combatant gets free basic normal movement (6m on safe ground, 3m difficult) split around exactly two PAID actions and one reaction. Sprint costs one action and extends total movement to 10m, not additive; Draw, Attack, door Interact still cost actions. This supersedes older paid Move references, and has been added to `01_RULES/COMBAT.md`, `01_RULES/TACTICAL_EDGE_CASES.md`, companion tracker and companion config.
+
+**Logan actions:** FREE movement ~4m backward across OPEN loft threshold, sightline maintained while firing then slides beside angled couch (conditional light cover +2). PAID action1 Draw NOCTURNE, PAID action2 Two-Silhouette Sweep. Door remains OPEN: he did not spend an Interact to close it. He shouts his previously player-written warning to Nell about the bedroom-hall removable floor panel, which she hears without automatically moving or confirming anything.
+
+**User's physical attack dice:** [6,6,6], natural18 critical, matching triple activates GHOST. Original Standard Sweep one shared attack total 18+AGI3+Sidearms3+accuracy1−Sweep2−untreated rib wound1=**22**. PH03 technical ~6m (primary) and PH01 commander ~8m (secondary) line up within 3m in hall, both in visible shot lanes before Logan retreats into cover. Enemy pre-roll reactions: commander **Brace** (+2 Protection P3→P5), technician **Dodge** (+2 Defense 16→18). Critical damage base4−Sweep1+Crit2=**raw5 on each of two ordinary bullets**. Commander hit but armored Brace blocks all five (HP18/18, P3 intact). Technician still hit despite Dodge, loses 3HP (16→13), and natural18 penetrating damage wears armor P2→P1. GHOST automatically fires third cartridge into already-hit PRIMARY PH03 same action, raw floor(4/2)=2, vs worn P1 = 1 more HP. Technician final **HP12/16 and armor P1**, no single hit reaches wound threshold. Logan spends **3 rounds** from 15→**12 loaded (+45 spare)** and **+1 Strain** 0→1; HP11/16, Stress0. Three spent casings and physical impact traces remain uncollected. No extra GHOST attack action.
+
+**Next in initiative:** PH01 commander (initiative18, tiebreak winner) refreshes his earlier Brace reaction as his own turn starts. FREE movement ~2m lateral to gain narrow line through still-open loft entrance, paid **Action1 Aim (+2)** toward Logan behind diagonal couch. **Action2 Northstar AR rifle attack is DECLARED BUT NOT ROLLED**. Stop for defender reaction: player previously selected **Parry**, ineligible vs ranged gunfire; they may choose **Dodge** (+2 Defense vs one attack), **Brace** (+2 armor Protection vs one hit) or keep **Parry** ready for potential later melee, with no effect on rifle. Reactions must be chosen BEFORE the Keeper makes any Phenom attack roll. PH02 breacher ~2m by open door, PH03 wounded tech ~6m, PH04 exterior all still have pending turns. Nell still at turned dining table (+2 light cover conditional); utility panel bedroom hall unopened; no police intervention. Round1 not complete.
+
+**Live:** S01-040 at 07:25:01, Round1 marshal Action2 reaction window. Logan HP11/16, Def17 (+2 couch conditional), Guard9 P1, Stress0 Strain1, NOCTURNE drawn 12/15+45, credits263; Case09 pressure0/6, Phenom4/4. Fair Keeper rolls only Phenom NPCs per express prior authorization; Logan dice remain player's. All rules/continuity saved on `main`. Full companion ALWAYS LAST.
+
+---
+
 ## SESSION 1 — PHENOM INITIATIVE RESOLVED BY PLAYER-AUTHORIZED FAIR NPC ROLLS (07:24:57, Nov 12, 2189)
 
 **User directive:** "Are you able to roll dice fairly without being one sided, if so, Roll for them and initiative". This is permission for Keeper to roll Phenom NPC checks **for the current encounter**, using cryptographically strong independent uniform Python secrets.randbelow(6)+1; original PC user-owned dice and all action rules unchanged. No stealth fabricated results. Every roll shown with individual faces and modifiers.
