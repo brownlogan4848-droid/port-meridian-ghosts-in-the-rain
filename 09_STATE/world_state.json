@@ -4493,6 +4493,149 @@
         "Nell": "inside behind table"
       },
       "immutable_starting_choices_preserved": true
+    },
+    {
+      "scene_id": "S01-039",
+      "session": 1,
+      "in_world_timestamp": "2189-11-12T07:24:57",
+      "pc_location_id": "Slateglass Annex, upper east corridor outside open loft",
+      "player_action_exact": "Are you able to roll dice fairly without being one sided, if so, Roll for them and initiative",
+      "event_type": "Player_authorizes_impartial_NPC_dice_Phenom_initiative_resolved",
+      "description": "User explicitly authorized impartial Keeper 3d6 for Phenom NPCs. Used Python cryptographic secrets.randbelow(6)+1 independent dice. PH01 [3,4,5]+6=18; PH02 [6,4,4]+4=18; PH03 [3,4,2]+6=15; PH04 [1,5,1]+6=13. Tie PH01 [5,3,5]+6=19 beats PH02 [2,3,2]+4=11. Logan already rolled [6,5,6]+6=23 and goes first. No in-world passage of time; no movement, attack or door closure yet; will need legal priorities, pistol holstered.",
+      "rolls": [
+        {
+          "actor": "PH01",
+          "purpose": "NPC initiative",
+          "dice": [
+            3,
+            4,
+            5
+          ],
+          "natural": 12,
+          "agility": 3,
+          "perception": 3,
+          "modifier": 6,
+          "total": 18,
+          "source": "Keeper secure RNG authorized by user"
+        },
+        {
+          "actor": "PH02",
+          "purpose": "NPC initiative",
+          "dice": [
+            6,
+            4,
+            4
+          ],
+          "natural": 14,
+          "agility": 2,
+          "perception": 2,
+          "modifier": 4,
+          "total": 18,
+          "source": "Keeper secure RNG authorized by user"
+        },
+        {
+          "actor": "PH03",
+          "purpose": "NPC initiative",
+          "dice": [
+            3,
+            4,
+            2
+          ],
+          "natural": 9,
+          "agility": 3,
+          "perception": 3,
+          "modifier": 6,
+          "total": 15,
+          "source": "Keeper secure RNG authorized by user"
+        },
+        {
+          "actor": "PH04",
+          "purpose": "NPC initiative",
+          "dice": [
+            1,
+            5,
+            1
+          ],
+          "natural": 7,
+          "agility": 3,
+          "perception": 3,
+          "modifier": 6,
+          "total": 13,
+          "source": "Keeper secure RNG authorized by user"
+        },
+        {
+          "actor": "PH01",
+          "purpose": "NPC tie-break",
+          "dice": [
+            5,
+            3,
+            5
+          ],
+          "natural": 13,
+          "modifier": 6,
+          "total": 19,
+          "source": "Keeper secure RNG authorized by user"
+        },
+        {
+          "actor": "PH02",
+          "purpose": "NPC tie-break",
+          "dice": [
+            2,
+            3,
+            2
+          ],
+          "natural": 7,
+          "modifier": 4,
+          "total": 11,
+          "source": "Keeper secure RNG authorized by user"
+        }
+      ],
+      "combat": {
+        "rounds": 0,
+        "participants": [
+          "Logan",
+          "PH01",
+          "PH02",
+          "PH03",
+          "PH04"
+        ],
+        "objectives_completed": [],
+        "people_rescued_or_harmed": [],
+        "evidence_secured_or_lost": [],
+        "initiative_order": [
+          "Logan",
+          "PH01",
+          "PH02",
+          "PH03",
+          "PH04"
+        ],
+        "next_actor": "Logan",
+        "player_rolls_Logan": true,
+        "keeper_rolls_phenom_NPCs_current_encounter": true
+      },
+      "world": {
+        "sites_changed": [],
+        "clocks_changed": [],
+        "faction_observers": [],
+        "reputation_changes": [],
+        "legal_consequences": []
+      },
+      "new_verified_evidence": [],
+      "new_disputed_claims": [],
+      "open_questions_and_next_pressure": [
+        "Logan first; choose any legal two actions with pistol currently holstered",
+        "No attacks, movement, Nell actions, ammunition spent, or clock ticks yet",
+        "Only scope Keeper NPC dice in current encounter; preserve original rulebook text"
+      ],
+      "changes": {
+        "scene_id": "S01-039",
+        "initiative_finalized": true,
+        "current_actor": "Logan",
+        "pc_actions_available": 2,
+        "pc_reaction_ready": true,
+        "combat_active": true
+      },
+      "immutable_starting_choices_preserved": true
     }
   ],
   "reference_version": "2.0",
@@ -4550,9 +4693,9 @@
   },
   "active_session_number": 1,
   "current_scene": {
-    "scene_id": "S01-038",
+    "scene_id": "S01-039",
     "session": 1,
-    "status": "Logan_rejects_Phenom_ultimatum_declares_armed_breakout_combat_initiative_started_awaiting_NPC_dice",
+    "status": "Initiative_resolved_Logan_first_waiting_legal_actions",
     "district": "Halo Stack",
     "site_name": "Logan Brown's privately owned Detective's Loft, Slateglass Annex",
     "site_id": null,
@@ -4585,7 +4728,7 @@
         }
       ],
       "environment": "Beginning combat: east corridor, door open, Logan outside hands up holstered. PH02 shotgun low ready at ~2m threshold, PH03 PDW low-ready at ~6m down hall, PH01 armored rifle low-ready at ~8m near lift junction, fourth exterior ground vehicle out of LOS. Nell behind overturned dining table inside (+2 conditional cover); couch (+2 conditional) and concrete return (+4 conditional) exist. Bedroom-hall utility recess behind Logan, panel manually latched, unused.",
-      "force_or_threat": "Logan announces absolute refusal with profane retort and intent to attack and flee. Armed Phenoms perceive hostility and combat initiative is triggered; no surprise free attacks or suppressed Phenom actions. In-world dialogue lasts ~7 seconds before the first combative move. Awaiting each initiative check; Logan natural 17 + AGI3 + PER3=23. No shot or door closure yet; full two-action economy applies to every combatant, including enemies."
+      "force_or_threat": "Initiative resolved, Logan acts before all visible Phenoms. All positions unchanged. Player authorized impartial Keeper physical NPC dice simulation, logged in initiative. No unrolled attacks, imposed enemy moves, extra combat actions, damage, resource loss, or captured Nell."
     },
     "hazard": {
       "type": "minor fall injury",
@@ -4618,7 +4761,7 @@
     "pending_anna_request_ids": [
       "ANNA-S01-C09-002"
     ],
-    "note": "Player dice: 6, 5, 6 (natural total 17)\nAction 1: Move\nAction 2: Two-Silhouette Sweep\nLogan says \"you know...never cared or thought about dying really but ever since I met her... I want to live, I truly want to live...for her. So yeah fuck it and fuck you!\" Logan dives back through the door as he draws his gun and fires a sweep of bullets down range as he kicks the door shut, sliding past it and yells \"get to the bedroom hallway, look for a floor panel that can be lifted and that's our way out. Move!!\" Action declaration hostile and starts combat. User gives one triplet [6,5,6] natural17; the first required check is initiative for Logan with AGI3+PER3=+6 -> 23. No Push or GHOST critical triggered by initiative (GHOST only matching attack dice). Rules prohibit satisfying Move+Draw+Sweep+Interact door within two actions. Exact action plan held as desired intent, to resolve only at legal initiative and subject to player's priority choices; no shot, ammo use or forced NPC action. User must supply all new enemy initiative 3d6, next PH01+6, then PH02+4, PH03+6, PH04+6. Nell not yet instructed or moved, escape route still privately known. No automatic police response.",
+    "note": "Player dice: 6, 5, 6 (natural total 17)\nAction 1: Move\nAction 2: Two-Silhouette Sweep\nLogan says \"you know...never cared or thought about dying really but ever since I met her... I want to live, I truly want to live...for her. So yeah fuck it and fuck you!\" Logan dives back through the door as he draws his gun and fires a sweep of bullets down range as he kicks the door shut, sliding past it and yells \"get to the bedroom hallway, look for a floor panel that can be lifted and that's our way out. Move!!\" Action declaration hostile and starts combat. User gives one triplet [6,5,6] natural17; the first required check is initiative for Logan with AGI3+PER3=+6 -> 23. No Push or GHOST critical triggered by initiative (GHOST only matching attack dice). Rules prohibit satisfying Move+Draw+Sweep+Interact door within two actions. Exact action plan held as desired intent, to resolve only at legal initiative and subject to player's priority choices; no shot, ammo use or forced NPC action. User must supply all new enemy initiative 3d6, next PH01+6, then PH02+4, PH03+6, PH04+6. Nell not yet instructed or moved, escape route still privately known. No automatic police response. OOC rule authorization and initiative: Player explicitly authorized neutral Keeper random dice for Phenom NPCs in current encounter. Cryptographic unbiased generator produced PH01 3,4,5(+6)=18; PH02 6,4,4(+4)=18; PH03 3,4,2(+6)=15; PH04 1,5,1(+6)=13. Tie reroll PH01 5,3,5(+6)=19 beats PH02 2,3,2(+4)=11. Logan 6,5,6(+6)=23 FIRST. No move/shot/draw/close has occurred; this is a purely procedural dice resolution, time unchanged. Player dice only for Logan; scoped override for PH NPC this encounter. Need choose legal two-action priorities.",
     "baseline_check_pending": {
       "purpose": "Notice observable behavioral inconsistencies in woman's response to Logan's improvised phrases, not determine synthetic/human identity",
       "status": "resolved_success_strong",
@@ -4803,7 +4946,7 @@
       "detectability": "Logan has visually confirmed THREE armed armored persons in upper east corridor and three-bar visor mark; fourth not visible. Cannot know patron or faction name from visual alone.",
       "demand_at": "2189-11-12T07:24:00",
       "demand": "Logan Brown. We know you're inside. We need to speak with the woman who accompanied you home last night. Open the door. This does not concern you, Brown. Hand over your guest.",
-      "response_window": "COMBAT: initiative in progress. Logan 23 rolled by player; all four Phenom initiatives still require player dice before determining first actor. No attacks resolved until order established.",
+      "response_window": "Logan turn 1: 2 actions and 1 reaction; no action spent yet. Move and Two-Silhouette Sweep without Draw invalid from holstered pistol. Enemy order commander, shotgun operator, PDW operator, exterior operator. All NPC dice Keeper-generated for this encounter only by user approval.",
       "last_warning_at": "2189-11-12T07:24:50",
       "private_unit_door": "voluntarily_opened_by_Logan",
       "player_known_claims": {
@@ -4914,10 +5057,16 @@
       }
     },
     "combat_state": {
-      "status": "initiative_active_waiting_for_player_supplied_enemy_3d6",
+      "status": "initiative_resolved_Logan_turn_1",
       "round": 1,
-      "turn_index": null,
-      "initiative_order": [],
+      "turn_index": 0,
+      "initiative_order": [
+        "Logan",
+        "PH01",
+        "PH02",
+        "PH03",
+        "PH04"
+      ],
       "initiative_rolls": {
         "Logan": {
           "dice": [
@@ -4931,10 +5080,54 @@
           "modifier": 6,
           "total": 23
         },
-        "PH01": null,
-        "PH02": null,
-        "PH03": null,
-        "PH04": null
+        "PH01": {
+          "dice": [
+            3,
+            4,
+            5
+          ],
+          "natural": 12,
+          "agility": 3,
+          "perception": 3,
+          "modifier": 6,
+          "total": 18
+        },
+        "PH02": {
+          "dice": [
+            6,
+            4,
+            4
+          ],
+          "natural": 14,
+          "agility": 2,
+          "perception": 2,
+          "modifier": 4,
+          "total": 18
+        },
+        "PH03": {
+          "dice": [
+            3,
+            4,
+            2
+          ],
+          "natural": 9,
+          "agility": 3,
+          "perception": 3,
+          "modifier": 6,
+          "total": 15
+        },
+        "PH04": {
+          "dice": [
+            1,
+            5,
+            1
+          ],
+          "natural": 7,
+          "agility": 3,
+          "perception": 3,
+          "modifier": 6,
+          "total": 13
+        }
       },
       "next_roll": {
         "actor": "PH01 / Phenom armored marshal",
@@ -4953,7 +5146,7 @@
           "Kick and close open front door (costs Interact action)",
           "Shout short route warning to Nell when legal"
         ],
-        "rules_issue": "At least four separate actions declared; only two available on own turn; gun is HOLSTERED and sweep requires loaded HELD handgun; no free Draw or Interact, and opponents must take initiative turns normally.",
+        "rules_issue": "Move+Two-Silhouette Sweep is not executable from holster. Drawing costs action. Door close costs separate Interact. Logan has two actions; ask which pairing matters, no automatic reinterpretation.",
         "held_attack_roll": null
       },
       "applied_actions": [],
@@ -4975,7 +5168,48 @@
         "escape": "manual panel in utility recess off bedroom hall; still closed; ladder two floors down; only Logan knows"
       },
       "enemy_action_budget": "2 actions and 1 reaction each; NPC dice provided by player; no offscreen auto-attacks",
-      "advance_clock": "end of each completed round only, not per chat turn"
+      "advance_clock": "end of each completed round only, not per chat turn",
+      "initiative_tiebreaks": [
+        {
+          "actors": [
+            "PH01",
+            "PH02"
+          ],
+          "tied_score": 18,
+          "rolls": {
+            "PH01": {
+              "dice": [
+                5,
+                3,
+                5
+              ],
+              "natural": 13,
+              "modifier": 6,
+              "total": 19
+            },
+            "PH02": {
+              "dice": [
+                2,
+                3,
+                2
+              ],
+              "natural": 7,
+              "modifier": 4,
+              "total": 11
+            }
+          },
+          "winner": "PH01"
+        }
+      ],
+      "current_actor": "Logan Brown",
+      "randomness_policy": {
+        "generator": "Python secrets.randbelow(6)+1 independently per d6",
+        "scope": "PH01 PH02 PH03 PH04 NPC rolls in present encounter only",
+        "player_authorization": "Are you able to roll dice fairly without being one sided, if so, Roll for them and initiative",
+        "log_all_faces": true,
+        "player_continues_to_roll_for_Logan": true,
+        "no_permanent_rules_edit": true
+      }
     }
   },
   "pending_ai_requests": [
@@ -5109,16 +5343,8 @@
     "include_two_optional_combat_action_slots": true,
     "include_freeform_dialogue_field": true,
     "submission_policy": "only explicitly selected dice/techniques/actions/abilities/reaction/Push and typed dialogue are sent as a new user chat message; no automatic defaults, no free actions, no uncommitted state changes",
-    "user_interaction_state": "S01-038 Nov12 2189 07:24:57: Combat begun at initiative stage. Player declared Logan Move, Two-Silhouette Sweep, simultaneous draw and door kick (4 paid actions, cannot all execute; held as intent). Pistol still HOLSTERED, door still OPEN, Logan still in corridor. Logan 3d6 [6,5,6] initiative natural17 +AGI3 +PER3=23. Need player enter PH01 initiative (3d6+6), then PH02 (+4), PH03 (+6), PH04 (+6); no attacks/HP/ammo/clock changes. Nell behind table, not yet told panel location. 2 actions+1 reaction each, no free draw or door Interact. HP11/16 injured ribs -1 physical, Def17 Guard9 P1, Stress0 Strain0, 15+45 holstered, credits263, Phenom approach4/4, Case09 pressure0/6.",
-    "dice_roll_pending": {
-      "actor": "PH01 Phenom field marshal",
-      "type": "combat_initiative",
-      "dice_required": 3,
-      "formula": "3d6 + Agility 3 + Perception 3",
-      "modifier": 6,
-      "reason": "Determine initiative order before any combatant acts",
-      "note": "Logan's supplied [6,5,6] used for Logan initiative 23, not Attack. PH02 +4, PH03 +6, PH04 +6 queued; all rolled by player."
-    }
+    "user_interaction_state": "S01-039 initiative resolved by unbiased Keeper rolls for Phenom NPCs, with user permission scoped this fight. Order Logan 23 > PH01 18 (tiebreak19) > PH02 18 (tiebreak11) > PH03 15 > PH04 13. Logan turn first, 2 actions/1 reaction, no actions resolved, holstered pistol, open doorway, Nell hidden behind table. Need player to choose 2-action priority: Move+Draw vs Draw+Sweep; door needs separate Interact. HP11/16 -1 relevant physical, Def17 Guard9 P1, Stress0 Strain0 ammo15+45 credits263, Case09 0/6, Phenom4/4. Player dice remain Logan's.",
+    "dice_roll_pending": null
   },
   "emergent_threads": {
     "A01": {
@@ -5141,7 +5367,7 @@
       "organization": "F15 Phenoms",
       "mission": "Recover Nell alive at all costs for unverified higher-elite patrons",
       "issued_at": "before_07:12_2189-11-12_exact_time_unknown",
-      "current_status": "Logan_declares_shooting_retreat_against_elite_recovery_squad_initiative_pending",
+      "current_status": "Round1_initiative_resolved_Logan_acts_first",
       "current_time": "2189-11-12T07:24:57",
       "building": "Slateglass Annex, Upper Halo Stack",
       "specific_unit_identified": true,
