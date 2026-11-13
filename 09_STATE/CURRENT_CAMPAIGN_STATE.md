@@ -1,4 +1,22 @@
 # CURRENT CAMPAIGN STATE — Session 1 active; Case 09, Anna petition pending, exterior descent hazard
+## SESSION 1 — LOGAN GUARD HIT AND PH02 GRAPPLE CONTEST (07:25:16, NOV 12, 2189)
+
+**Player exact:** Reaction: Fire NOCTURNE Guard shot at shotgun operator crossing bedroom hallway; use Guard reaction instead of Dodge.
+Logan dice: 5, 4, 6 (natural 15, attack modifier +4, total 19 vs Defense 17)
+Next-turn planned action 1: Duster-Line Wall Glide
+Next-turn planned action 2: Split-Frame Shot-to-Throw
+Logan quickly looks back and down at Nell as he says "don't stop moving...I'll find you where it all began for us, ok? Don't stop moving!" Logan reaches down and closes the hatch as he stands as he fires a shot down the hall and yells out "you entered 6 home! You shot at me! And you come for my friend....you're all going to die here!"
+
+Logan spends one previously prepared Guard reaction to shoot PH02 crossing 3m bedroom lane. Player dice [5,4,6] natural15 +Agility3 +Sidearms3 +accuracy1 -rib wound1 -Guard penalty2 = **19** against PH02 predeclared Dodge Defense15+2=**17**. Hit for pistol raw4 -armor P2 = **2HP**: PH02 from18 to**16/18**. Bullet spent, NOCTURNE now **11 loaded** (+45 spare). No matching dice => no GHOST shot/Strain. Logan's sole reaction spent; PH02 Dodge reaction spent.
+
+Logan tells Nell not to stop and promises to find her at the place they first met; Nell recognizes the **Blue Stair**. His angry threat against invaders is audible. The user's described attempt to CLOSE hatch is NOT executed: Logan already spent both paid actions and current Guard reaction, and Nell has not descended. Hatch stays OPEN; she is at first rung and still inside. No shortcut escape, no forced capture, no newly revealed secrets.
+
+PH02 completes remaining paid Sprint travel up to total10m from front threshold, coming ~1.5m from Logan, then paid Action2 **Grapple** using free hand while retaining shotgun (no shot fired). REAL secure Python NPC randomness produced **[6,1,6] natural13 +Might2 +Brawling3 = 18**. Opposed check is NOT decided yet. Ask player for NEW Logan physical 3d6 using either **Agility3 + Evasion3 -rib1 = +5** or **Might2+Brawling3-rib1=+4**. TIES FAVOR DEFENDER LOGAN, so total >=18 resists. This resistance is a normal contested defense, not a reaction; usable even though Guard reaction spent. On loss Logan becomes Held, but not disarmed, damaged, forcibly pushed into shaft or captured automatically. On win no Held. Stop before further enemy turns until player roll.
+
+**Freeze S01-045 07:25:16 Round2 PH02 grapple awaiting player dice:** Logan HP11/16, Def17 Guard9 P1 Stress0 Strain1, pistol11/15+45, reaction spent, paid actions spent. PH02 HP16 P2 at1.5m, no reactions remaining, grapple attacker18. PH01 guarding open living room entry, HP18 P3 rifle29; PH03 HP12 P1 with restraint carrier near loft entry, PH04 exterior and no LOS, both yet to act Round2. Nell at OPEN service hatch, two-floor ladder below not yet traversed, lower landing not known clear. Case09 pressure0/6, Phenom approach4/4, police do not intervene. Next-turn Wall Glide and Split-Frame are provisional plans only, cannot trigger in this grapple contest. All files state synced on main. Full companion footer mandatory.
+
+---
+
 ## SESSION 1 — LOGAN OPENS HATCH; NELL ANSWERS; BREACHER ENTERS LOGAN'S GUARD ARC (07:25:13, NOV 12, 2189)
 
 **Player exact:** Round 2 remaining action: Interact: Open maintenance panel
