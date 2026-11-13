@@ -1,4 +1,23 @@
 # CURRENT CAMPAIGN STATE — Session 1 active; Case 09, Anna petition pending, exterior descent hazard
+## SESSION 1 — LOGAN RETREATS TOWARD NELL; DISTANT MELEE AND BLOCKED SWEEP NOT EXECUTED (07:25:09, NOV 12, 2189)
+
+**Exact player:** Logan dice: 2, 3, 3 (natural 8)
+Free movement: Move toward Nell and bedroom hallway, up to 6m
+Action 1: Duster-Line Wall Glide
+Action 2: Two-Silhouette Sweep
+Reaction preference: Dodge
+Logan used his training and comes out of cover and uses the wall as he leaps off from it and delivers a brutal strike upon the commander and then runs, sliding past the doorway into the bedroom hallway and holds that for cover
+
+**Geometry and action resolution:** Logan's explicitly selected free move **toward Nell and bedroom hall** succeeds: approximately 6m from his couch position to the inner bedroom-hall corner / return wall near Nell at the utility recess, out of direct front-door line of fire. No crossing of the 3m Guard lanes at the OPEN front entrance because he moves AWAY from them, so no free hostile reaction shot. The door stays OPEN; Nell remains at the CLOSED manually latched maintenance panel, has not opened it or entered the shaft.
+
+**Requested paid Action1:** Duster-Line Wall Glide explicitly against **PH01 commander** outside ~8m past doorway (original Logan ~4m INSIDE; ~12m separated). His 6m free move cannot reach this target, and the actual movement was toward Nell, not out toward commander. A wall launch does not teleport or ignore distance; the technique's melee-range and adjacent cover prerequisites fail before an Attack roll. Do NOT substitute another target without user direction. **Action1 not consumed.**
+
+**Requested paid Action2:** Two-Silhouette Sweep from bedroom-hall return wall has NO line of sight to two hallway targets within3m of each other. Cannot shoot through intervening interior walls or silently undo the user's retreat to reach prior line of sight. **Action2 not consumed.** The user's dice **[2,3,3] natural8** are **void for an attack that cannot legally be attempted, NOT a miss or a generated NPC roll, and cannot be repurposed for another action after seeing the faces**. No GHOST trigger, no cartridge spent, no HP damage, no Strain, no cover breach.
+
+**Live freeze:** S01-042 **07:25:09**, Round2 **Logan still active**, free move allowance **6/6m spent**, **2 paid actions available**, Dodge reaction **ready**. Logan near Nell in bedroom hallway behind a solid return wall, no corridor sightline. Nell near the utility recess, panel still manually closed; a physically reachable **Interact** may open it if Logan chooses. Open loft front door guarded by PH02 with shotgun and PH03 wounded with restraint carrier, PH01 rifle ~8m corridor, PH04 exterior. None has advanced on this partial PC turn. Logan HP11/16, Def17 (+cover only when actual geometry), Guard9, P1, Stress0, Strain1, ammo12 loaded+45 spare, credits263. Case09 pressure0/6, Phenom approach4/4. No police. Await legal paid action choices; don't jump to Phenom turn or prompt a new attack die until user declares a feasible attack. Continue full player-companion at bottom.
+
+---
+
 ## SESSION 1 — ROUND 1 ENDS; NELL TO THE BEDROOM HALL (07:25:07, NOV 12, 2189)
 
 **Exact player:** "Reaction: Dodge against Phenom commander's aimed rifle shot. Next-turn planned action 1: Duster-Line Wall Glide. Next-turn planned action 2: Guard. Logan waits for his moment, using the couch as defense as he yells to Nell 'get moving towards the hallway panel'."
