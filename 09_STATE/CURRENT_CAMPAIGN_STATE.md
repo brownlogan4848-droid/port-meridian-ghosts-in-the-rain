@@ -1,4 +1,22 @@
 # CURRENT CAMPAIGN STATE — Session 1 active; Case 09, Anna petition pending, exterior descent hazard
+## SESSION 1 — GRAPPLE RESISTED; PHENOM REPOSITIONING; NELL ON LADDER; ROUND3 LOGAN (07:25:21 NOV12 2189)
+
+**Exact player:** Logan opposed grapple defense: Agility + Evasion
+Logan dice: 6, 4, 6 (natural 16, modifier +5, total 21 versus Phenom grapple 18)
+Outcome by total: Logan resists grapple, ties favor defender
+Next-turn planned action 1: Duster-Line Wall Glide
+Next-turn planned action 2: Split-Frame Shot-to-Throw
+
+**Contested check:** Logan physical [6,4,6] natural16 + Agility3 + Evasion3 − already untreated rib wound1 = **21**, breacher PH02 actual attack [6,1,6] natural13 + Might2 + Brawling3=**18**. **LOGAN WINS by3**, not Held, arm and pistol free. This defensive contest costs **zero reactions**, causes zero damage, uses no ammo, and does not trigger the GHOST matching-dice ATTACK rider. PH02's paid Action2 Grapple is consumed; PH02 stays ~1.5m from Logan HP16/18 P2, shotgun retained, and its prior Round2 Dodge reaction is still spent until start of its own NEXT turn (which occurs AFTER Logan's Round3 initiative23).
+
+**Remaining Round2 combatants:** PH03 wounded technical operator free moves ~6m through open front entry into living room, spends paid Action1 **Draw/Swap** nonlethal restraint carrier for Liminal PDW and paid Action2 **Guard** a physically credible 3m approach in living room near bedroom passage (from ~4m outside inner hall corner), NOT a shot into Logan behind inner solid wall; HP12/16 P1, PDW24 rounds, requires real crossing and LOS for reaction. PH04 exterior overwatch, no interior LOS or secret hatch information, free moves up to6m along ground-side ordinary loading/service approach; paid Action1 **Interact** conventional access coordination, paid Action2 **Guard** lower exterior lane. No teleport from vehicle to secret ladder, no shot or fake dice. PH01 marshal remains ~2m inside living room near front door, having spent Sprint+Guard Round2, rifle29, HP18 P3.
+
+**Nell independent scene movement:** The open old service hatch is real and remains **OPEN** (Logan requested closure previously but lacked an extra Interact). Nell voluntarily lowers herself approximately **3m onto the intact fixed ladder** using difficult-terrain climbing movement, no player roll needed for uncomplicated stable rungs. She is a level/segment below the opening but NOT yet at the lower service landing two floors down (6m+; actual exit beyond unknown). She has not been seized, followed by Phenom through the hatch, confirmed her real identity, or automatically escaped. Can still hear some shouted speech upward, below room firing angle.
+
+**Round2 COMPLETE; Round3 Logan FIRST** at **07:25:21**, round initiative order Logan23 > PH01 18 > PH02 18 > PH03 15 > PH04 13. Logan HP11/16 untreated rib −1 physical, Defense17, Guard9, Armor P1, Stress0/6 Strain1/6, NOCTURNE drawn **11 loaded +45 spare**, credits263. His free6m normal movement, TWO paid actions and ONE Dodge-preference reaction all REFRESH. PH02 breacher in melee reach ~1.5m, no ready reaction until own Round3 turn; adjacent inner return wall is genuine cover within1m. The user planned **Action1 Duster-Line Wall Glide** and **Action2 Split-Frame Shot-to-Throw**. Do NOT automatically take those actions or spend cartridges. Wall Glide is LEGAL at melee reach against PH02 (requires player NEW 3d6 +Might2+Brawling3 -rib1 = **3d6+4** vs PH02 Defense15; hit trades1 melee damage to shift1m into existing cover). GHOST only if matching attack dice AND successful hit, not from defensive check. Split-Frame as SECOND ATTACK ACTION would carry −2 additional hit penalty, require held loaded pistol + free control hand, real range0–2m, separate NEW player dice and defender 3d6 resistance if it hits. Wall Glide's actual shift and available reach may affect whether Split-Frame remains legal, so adjudicate first roll before requesting second. PC can choose different actions. No retaliation fire from PH03 through the return wall, and no police. Phenom phase4/4, Case09 pressure0/6 unchanged. All live state files only, permanent sheet unchanged. Append full companion widget last.
+
+---
+
 ## SESSION 1 — LOGAN GUARD HIT AND PH02 GRAPPLE CONTEST (07:25:16, NOV 12, 2189)
 
 **Player exact:** Reaction: Fire NOCTURNE Guard shot at shotgun operator crossing bedroom hallway; use Guard reaction instead of Dodge.
