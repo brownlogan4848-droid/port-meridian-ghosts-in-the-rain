@@ -7,14 +7,14 @@
 
 This is an **original world and ruleset**, inspired by the moral tensions, restrained high technology, power structures, atmosphere and investigative play of cyberpunk fiction. Port Meridian is **not** the city or continuity of any licensed videogame or film. Neither supernatural powers nor teleportation exist.
 
-## Read in this order (Keeper)
+## Keeper / AI fast start (active Session 1)
 
-1. [`00_START_HERE/KEEPER_FAST_INDEX.md`](00_START_HERE/KEEPER_FAST_INDEX.md) — shortest lookup path, then [`KEEPER_BOOTSTRAP.md`](00_START_HERE/KEEPER_BOOTSTRAP.md) for session protocol.
-2. [`01_RULES/CORE_3D6.md`](01_RULES/CORE_3D6.md), [`01_RULES/COMBAT.md`](01_RULES/COMBAT.md), [`TACTICAL_EDGE_CASES.md`](01_RULES/TACTICAL_EDGE_CASES.md), [`01_RULES/INVESTIGATION.md`](01_RULES/INVESTIGATION.md).
-3. [`03_PLAYER/CHARACTER_CREATION.md`](03_PLAYER/CHARACTER_CREATION.md), [`04_EQUIPMENT/WEAPONS_AND_MODS.md`](04_EQUIPMENT/WEAPONS_AND_MODS.md), [`04_EQUIPMENT/CYBERWARE_AND_GEAR.md`](04_EQUIPMENT/CYBERWARE_AND_GEAR.md), [`MELEE_AND_CAPTURE_MODS.md`](04_EQUIPMENT/MELEE_AND_CAPTURE_MODS.md), and [`VEHICLES_AND_PURSUIT_KITS.md`](04_EQUIPMENT/VEHICLES_AND_PURSUIT_KITS.md).
-4. [`02_WORLD/CITY_BIBLE.md`](02_WORLD/CITY_BIBLE.md), [`LIVING_CITY_OPERATIONS.md`](02_WORLD/LIVING_CITY_OPERATIONS.md), [`EMERGENT_PERSONHOOD.md`](02_WORLD/EMERGENT_PERSONHOOD.md), [`02_WORLD/districts/`](02_WORLD/districts/), [`06_FACTIONS/FACTION_BIBLE.md`](06_FACTIONS/FACTION_BIBLE.md).
-5. [`07_CASES/CASE_BOARD_PLAYER.md`](07_CASES/CASE_BOARD_PLAYER.md) for public leads. Only open a particular `07_CASES/keeper/CASE_XX.md` when that case is found or actively interlocks. Keep its solution hidden from players.
-6. [`08_KEEPER/RUNNING_THE_CITY.md`](08_KEEPER/RUNNING_THE_CITY.md), [`CONSEQUENCE_ENGINE.md`](08_KEEPER/CONSEQUENCE_ENGINE.md), [`08_KEEPER/CAMPAIGN_SECRETS.md`](08_KEEPER/CAMPAIGN_SECRETS.md), and state templates before starting.
+**This campaign is ALREADY UNDERWAY.** For an AI Keeper, start with **[`AGENTS.md`](AGENTS.md)** and then **[`09_STATE/CURRENT_CAMPAIGN_STATE.md`](09_STATE/CURRENT_CAMPAIGN_STATE.md)**, the concise current Round/scene handoff. Use [`00_START_HERE/KEEPER_FAST_INDEX.md`](00_START_HERE/KEEPER_FAST_INDEX.md) to locate the *specific* rule, opponent, character, case or location needed. Read the full [`09_STATE/world_state.json`](09_STATE/world_state.json) for exact stats, rolls and before every write. **Do not reread all 50 case dossiers or the long signed character sheet each turn.**
+
+- Full protocols are in [`00_START_HERE/KEEPER_BOOTSTRAP.md`](00_START_HERE/KEEPER_BOOTSTRAP.md).
+- Rulebooks are in `01_RULES/`; active Phenom dossier is `08_KEEPER/PHENOMS_NELL_ASSET_RECOVERY.md` and `07_CASES/keeper/A01_GLASS_CRADLE.md`.
+- The previous huge accumulating handoff and earlier scene/event records have been preserved verbatim in `09_STATE/ARCHIVE/`, referenced by `world_state.session_event_history`. The live handoff is **replace-on-progress** and the machine JSON holds a short event tail, preserving speed and all archived actual history.
+- Logan's two paid actions, one reaction, free normal movement, ONE shared natural3d6 across all his legal attack actions in a turn, per-attack second-action penalty/critical/GHOST, and the **scoped Phenom NPC Keeper dice exception** are the active user-approved rules. They override superseded pre-start examples. Player continues rolling every Logan check.
 
 ## Repository content
 
@@ -34,9 +34,9 @@ This is an **original world and ruleset**, inspired by the moral tensions, restr
 
 Synthetics genuinely develop inner lives, attachments and responsibility over time, **not** because of a universal awakening signal or a player-granted upgrade. This is a grounded exploration of personhood through lived experiences, choice, and consequence. There is no Soul Point statistic. Their growing individuality, and whether the detective recognizes it, becomes visible in **decisions made under pressure and combat**. See [`EMERGENT_PERSONHOOD.md`](02_WORLD/EMERGENT_PERSONHOOD.md).
 
-## Starting the campaign
+## Campaign status and optional new characters
 
-**Current campaign:** Logan Brown's nine character-creation stages and Decisions 1–74 have been finalized and signed. The `09_STATE` files are authoritative; his true origin was fixed SYNTHETIC in D61 (only the player knows), and D73 establishes the NOCTURNE-15 accompanied him at creation (also not yet known to Logan). **His character is ready but no campaign has begun.** Begin a scene ONLY on a later separate explicit player START instruction. `PLAYER_GUIDE.md`, `QUICKSTART_BUILDS.md` and `03_PLAYER/STARTING_DETECTIVE.md` are generic optional guides for new PCs, NOT instructions to rebuild Logan. The optional opening is **CASE 01: The Unreturned Hand**, but may be declined, deferred or replaced with any player-led emerging situation. Read `08_KEEPER/OPENING_SCENE.md` only when such a start is authorized. Do not preselect Logan's actions or roll in advance.
+Logan Brown's nine creation stages and Decisions 1–74 are completed, approved and signed. **Session 1 is ACTIVE** and current events have already advanced to an in-world scene; no further start authorization is necessary for continuing the campaign. The current action prompt, wounds, money, ammo, locations, case clocks and NPC knowledge are in the two live state files, NOT in pre-session examples. His true D61 origin remains concealed in character, D73 weapon provenance sealed to his knowledge. Do not rebuild Logan or force a Case01 acceptance. Generic optional new PCs can still use `03_PLAYER/CHARACTER_CREATION.md` and `STARTING_DETECTIVE.md`. `08_KEEPER/OPENING_SCENE.md` is archived preparation for a first scene, **not** a repeatable active-scene prompt.
 
 ## Run locally
 
