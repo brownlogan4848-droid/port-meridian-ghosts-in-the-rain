@@ -1,4 +1,24 @@
 # CURRENT CAMPAIGN STATE — Session 1 active; Case 09, Anna petition pending, exterior descent hazard
+## SESSION 1 — ROUND 1 ENDS; NELL TO THE BEDROOM HALL (07:25:07, NOV 12, 2189)
+
+**Exact player:** "Reaction: Dodge against Phenom commander's aimed rifle shot. Next-turn planned action 1: Duster-Line Wall Glide. Next-turn planned action 2: Guard. Logan waits for his moment, using the couch as defense as he yells to Nell 'get moving towards the hallway panel'."
+
+**Keeper NPC roll, PH01:** Logan declares **Dodge** before rifle attack. Actual independently uniform 3d6 **[3,3,2]**, natural8 + rifle7 + prior Aim2 = **17** vs Logan Defense17 + light couch cover2 + Dodge2 = **21**. **MISS**, one Northstar rifle round spent: PH01 **29** loaded. Logan reaction spent round1. Couch upholstery ripped on missed line, light cover intact and still +2, 6 cover HP not automatically lost.
+
+**PH02 shotgun breacher (initiative18):** free normal movement ~2m into the still-open loft threshold; action1 Rainmaker shotgun attack from valid range against Logan behind couch. Actual fair Phenom NPC 3d6 **[2,2,3]**, natural7 + attack5 = **12** vs Logan Defense17 + couch cover2 = **19**. **MISS**. Shotgun8→**7** loaded. Action2 **Guard**, controlling a real 3m entry zone, one reaction Attack at -2 if an actual hostile crosses with LOS, no automatic hit.
+
+**PH03 technician (initiative15):** Already wounded HP12/16, armorP1 from earlier Logan critical. Free lateral reposition outside doorway, action1 Draw established nonlethal restraint carrier, action2 **Guard** its offset 3m zone. Held restraint carrier is not the PDW: a Guard reaction needs a physically legal held weapon/attack and LOS. Does not magically shoot and seize Nell simultaneously. Recoverable requisition wafer remains unrecovered.
+
+**PH04 exterior overwatch (initiative13):** Ground transport at lower level, no hall LOS, free reposition on ordinary exterior approach; action1 Interact coordinate/ready extraction vehicle, action2 Guard ground-side approach; no knowledge of the secret service route, no attack or municipal interference.
+
+**Nell independent action:** She listens to Logan's shouted instruction and moves ~5m while staying low from the flipped dining table toward the bedroom hallway and old utility recess. She does not enter shaft or open the manually latched floor-level maintenance access; no special ability, pregnancy revelation, or forced capture. Loft door stays **OPEN**.
+
+**Round1 now COMPLETE. Round2 Logan initiative23 FIRST.** Logan remains around 4m inside the open entry, behind angled couch (light cover +2 if intervening geometry), NOCTURNE drawn **12 loaded +45 spare**, HP11/16 with untreated rib −1 physical, Defense17, Guard9, P1, Stress0/6, Strain1/6, Credits263; Case09 pressure0/6, Phenom approach clock4/4 (capped). PH01 HP18 P3, ammo29; PH02 HP18 P2 ammo7 and Guard at threshold; PH03 HP12 P1 with nonlethal restraint carrier/Guard outside; PH04 ground transport external. No municipal police intervention.
+
+**User NEXT-TURN PLANS:** Duster-Line Wall Glide (paid melee Attack, requires real target in melee reach, physical cover within1m; on successful melee hit −1 primary damage and shift1m into that cover) and Guard (second paid action, 3m zone + one reaction at −2 against crossing enemy) are provisional **plans**, not executed. Basic normal free move up to6m (3m difficult) available; crossing an enemy's prepared 3m Guard lanes with LOS may trigger reaction fire. Logan's own reaction refreshes at start of this turn. Request the player's concrete target and dice if attacking; DO NOT roll Logan dice or force the pending technique. Narrate realistically and retain Nell's independent agency. No extra time, case pressure, HP, or ammo from simply selecting the next two actions. Always-on interactive companion LAST.
+
+---
+
 ## SESSION 1 — FREE MOVE RULE AND NATURAL-18 SWEEP (07:25:01, Nov 12, 2189)
 
 **Exact player:** Logan dice: 6, 6, 6 (natural 18)
