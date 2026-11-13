@@ -9,7 +9,7 @@
 **If combat:**
 - **Objective & scene clock:** e.g., save the apprentice 0/4; protect evidence until evac arrives 0/3.
 - **Battlefield:** distances in meters, cover, hazards, allies, enemies, vulnerable people and interactive objects.
-- **Turn:** `PC 16/16 HP | ammo 12/15 | Stress 0/6 | Strain 0/6 | 2 actions left | reaction ready`.
+- **Turn:** `Logan [live HP/max] | NOCTURNE [live loaded+spare] | Stress [live] | Strain [live] | paid actions [live] | free movement [live] | reaction [live]`.
 - **Enemy known threat:** visible weapon and behavior, not hidden stats unless established by scan or successful check.
 - **Dice and effects:** show roll dice, applied attribute/skill, TN/Defense, damage/protection, wound and clock impact.
 
