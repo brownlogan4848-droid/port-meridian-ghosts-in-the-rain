@@ -15,7 +15,7 @@ This is a combat-first investigative campaign. Fights must change the truth avai
 - **Capture alive:** the witness must survive and willingly speak; nonlethal attacks are still dangerous.
 - **Protect infrastructure:** two opponents are less urgent than a collapsing coolant line.
 - **Stop an execution:** shoot, disarm, persuade or disable power within the same 2-action rhythm.
-- **Chase:** each action can close a distance band, aim, fire, throw cover, or move a witness.
+- **Chase:** use free normal movement to close legal distance, with paid Sprint, Aim, Attack, cover/Interact, and moving a witness consuming their proper action budgets.
 - **Hold a public hearing:** keep doors open and delegates alive against a raid; legal victory requires protected procedure afterward.
 
 ## Example: container-yard firefight with evidence
@@ -25,7 +25,7 @@ The client hired a detective to retrieve Toma-B. At Harbor Nine, Toma is hiding 
 The first beat establishes a credible threat; by round 2–3 the enemy goal becomes visible. If opponents are behind impenetrable cover for a long time, move the environment or their objective rather than granting them extra turns. Around rounds 3–5, force an actual choice between pursuing the target and protecting a dependent or piece of evidence. Most urban fights last 3–7 rounds; extending a fight solely to expend HP weakens the story. Afterward give space for triage, interviews, damaged places and moral interpretation. A major case can sustain two or more battles with genuinely different purposes.
 
 ## Dice ownership and action submission
-The player always enters the THREE physical D6 faces via the permanent chat companion footer; the Keeper never rolls or invents them. Request the player's new 3d6 for Logan, opposed NPCs or other rolled agents when required, then apply official attributes, skill, second attack -2, cover, wounds, ammunition and GHOST pair/triple triggers to the **actual user-provided natural dice**. Display the result and effects, never determine a character's action merely from a clicked technique without meeting prerequisites. Always append all four technique quick picks and the input footer even outside combat.
+Logan always enters THREE actual physical D6 faces through the permanent companion for his own check. **Only ONE 3d6 triplet is requested for ALL of Logan's legal paid Attack actions during one combat turn**: reuse the faces for a second Attack with its own skill/weapon/technique and mandatory -2 second-attack penalty, with critical and GHOST evaluated separately on each successful legal attack. His nonattack opposed checks need fresh player dice. Default all actors' rolls belong to the player, **except** when the player authorizes an encounter-scoped fair Keeper NPC dice policy; the active Phenom PH01–PH04 encounter has this express exception and Keeper must log each unbiased enemy die. No one invents Logan's dice. Display the result and effects, never determine a character's action merely from a clicked technique without meeting prerequisites. Always append all four technique quick picks and the input footer even outside combat.
 
 ## Combat fairness audit (run each fight)
 1. Are there **two actions and one reaction** for every combatant, bosses included?
