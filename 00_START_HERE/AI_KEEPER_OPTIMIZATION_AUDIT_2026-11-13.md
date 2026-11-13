@@ -27,7 +27,7 @@
 
 ## Integrity checks actually performed
 **Through authenticated GitHub fetches on `main` (not claims of executing Python scripts):**
-- Git tree fetched recursively without truncation: **131 tracked file objects** at verification time (plus directory tree nodes), including **50** numbered Keeper case dossiers, **8** keyed district dossiers and the complete active-state/archival structure.
+- Git tree fetched recursively without truncation: **133 tracked file objects** at final verification (plus directory tree nodes), including **50** numbered Keeper case dossiers, **8** keyed district dossiers and the complete active-state/archival structure.
 - All **50/50** numbered `CASE_01`–`CASE_50` dossiers fetched. All have the 12 established original/v2 sections checked. Across all files, **183/183** explicit local `CASE_*.md` cross-reference links resolve. No missing case dossiers or required sections were found.
 - Valid JSON parsed in 10 structured catalog/config sources; unique IDs verified in eight item/case/location catalogs. Counts: **88 locations**, **50 cases**, **28 ranged weapon frames**, **47 firearm mods**, **12 melee weapon frames**, **18 melee attachments**, **24 cyberware entries**, **32 field tools**. Checked case cross-links, site ID/name references and location-backed case IDs, no invalid references found.
 - Root README links all resolve to tracked files/directories. Root `AGENTS.md` and all core AI first-read sources exist.
