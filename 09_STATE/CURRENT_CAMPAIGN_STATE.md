@@ -1,4 +1,23 @@
 # CURRENT CAMPAIGN STATE — Session 1 active; Case 09, Anna petition pending, exterior descent hazard
+## SESSION 1 — LOGAN OPENS HATCH; NELL ANSWERS; BREACHER ENTERS LOGAN'S GUARD ARC (07:25:13, NOV 12, 2189)
+
+**Player exact:** Round 2 remaining action: Interact: Open maintenance panel
+Reaction preference: Dodge
+Logan says "who the hell are those guys and why do they want you!"
+
+Logan's Round2 paid Action1 was Guard defending 3m bedroom hall zone (already committed in S01-043). His final paid **Action2 INTERACT** physically manipulates the two established manual retaining latches and lifts the old maintenance panel, now **OPEN** (no roll needed). The shaft and iron ladder descend two floor levels to a service landing, ground beyond NOT VERIFIED CLEAR. Nell crouches at opening and reaches first rung; she hasn't yet descended or entered the shaft on this incomplete round.
+
+**Nell's direct answer to Logan:** She says **"I don't know their names. I went to Saint Coil because someone was supposed to meet me. I thought they'd explain what was happening. They never came. I don't know what those men think I am. But I know I don't want to go with them. And I didn't tell them where we were going. Logan, I swear."** Her statement is personal testimony, not authenticated records or species identification, consistent with her unspecified expected Saint Coil contact. Do NOT reveal to Logan Nell's locked synthetic origin/gestational capacity, secret Quiet Table, confirmed current pregnancy (NOT established), or anything beyond her chosen account. Logan's question is spoken while opening panel; no dice/check required.
+
+**Enemy initiative Round2** after Logan's two actions: PH01 commander starts ~8m down outside hall, spends **paid Sprint** to move **10m TOTAL** from east corridor to ~2m inside OPEN loft's front entry, then paid **Guard** a 3m living room entry zone. No shots, damage, free teleport, or entry into inner bedroom guard zone. He cannot target Logan through intervening bedroom wall. PH02 breacher at front threshold uses **Action1 Sprint** (up to10m TOTAL), moving ~7m along cleared living-room walkway until **immediately about to enter** Logan's already prepared 3m bedroom Guard lane. Its intended crossing would trigger **Logan's one Guard reaction at −2**. **STOP HERE BEFORE COMPLETING CROSSING OR ENEMY SHOT** to offer Logan a real choice:
+
+- If Logan chooses **GUARD SHOT**, his held NOCTURNE-15 has 12 loaded; user supplies fresh **3d6 + Agility3 + Sidearms3 + native accuracy1 − rib wound1 − Guard reaction2 = 3d6 +4**. PH02 sees the drawn pistol and predeclares **Dodge** on this particular shot, increasing Defense15→**17**, BEFORE seeing the user die result. Spend Logan's one reaction and one cartridge only if attack taken; GHOST extra shot +1 cartridge/+1 Strain if a successful matching pair/triple, applies armor P2 and legal damages.
+- If Logan instead **HOLDS GUARD SHOT**, his previously chosen **Dodge reaction** remains available against the breacher's subsequent legal attack, if any. PH02 may then continue its Sprint into the lane and still has Action2 available after Sprint, but no automatic attack before action declaration; apply proper range/LOS and penalties. No automatic crossing hit or surprise third action.
+
+**Incomplete Round2 state:** S01-044, 07:25:13, current actor PH02 at interior lane crossing, 1 paid Sprint in progress, second action unused. Logan at bedroom hall near Nell and open hatch, both paid actions spent, free6m used, reaction unspent (Dodge preferred unless changed to Guard shot), HP11/16, Def17 + only real cover, Guard9 P1, Stress0 Strain1, ammo12/15+45 reserve, credits263. PH01 inside front of living room at ~2m, Guard set, rifle29 rounds HP18 P3. PH02 ~3m from Logan at boundary of inner zone, shotgun loaded7, HP18 P2, declares Dodge+2 Def17 if attacked. PH03 wounded HP12 P1 outside at front offset, nonlethal carrier held; PH04 exterior vehicle no loft LOS. These and Nell still have their round2 turns pending. Front door OPEN. Maintenance hatch OPEN. Case09 pressure0, original Phenom approach4/4. City police nonintervention. No new roll made; NPCs in present encounter can be openly rolled by Keeper only when needed, per user authorization, never fabricate Logan dice. Full interactive companion footer mandatory at end of response; do not update permanent character sheet.
+
+---
+
 ## SESSION 1 — LOGAN HOLDS BEDROOM HALL; COMMANDER SHOT LACKS LINE OF SIGHT (07:25:11, NOV 12, 2189)
 
 **Exact player:** Round 2 action 1: Guard (protect bedroom hallway)
