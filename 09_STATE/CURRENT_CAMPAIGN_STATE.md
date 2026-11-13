@@ -1,4 +1,19 @@
 # CURRENT CAMPAIGN STATE — Session 1 active; Case 09, Anna petition pending, exterior descent hazard
+## SESSION 1 — LOGAN DECLARES HOSTILE BREAKOUT, INITIATIVE BEGINS (07:24:57, Nov 12, 2189)
+
+**Exact player:** Player dice: 6, 5, 6 (natural total 17)
+Action 1: Move
+Action 2: Two-Silhouette Sweep
+Logan says "you know...never cared or thought about dying really but ever since I met her... I want to live, I truly want to live...for her. So yeah fuck it and fuck you!" Logan dives back through the door as he draws his gun and fires a sweep of bullets down range as he kicks the door shut, sliding past it and yells "get to the bedroom hallway, look for a floor panel that can be lifted and that's our way out. Move!!"
+
+Logan rejects the commander's ultimatum, explicitly voices that he wants to live with Nell, and declares aggressive withdrawal into the loft, a Two-Silhouette Sweep down the corridor, simultaneous drawing of his holstered NOCTURNE, kicking closed the OPEN front door, and ordering Nell to the hidden floor panel off the bedroom hall. Combat **STARTS as an intention/hostility declaration**, with all combatants' initiative rolled BEFORE ANY movement/attack. The supplied physical **3d6 [6,5,6] natural17** is used for the **first required combat check: Logan's initiative**, formula 3d6+Agility3+Perception3 = **23**. This was NOT an Attack roll and does not activate GHOST matching-contact. No Push, wound modifier, or skill added to initiative. Player-owned 3d6 still needed for PH01 initiative **+6**, PH02 **+4**, PH03 **+6**, PH04 **+6** (PH04 exterior and no hall LOS).
+
+**Rules audit:** Move (1 action), Draw/Swap for HOLSTERED gun (1), Two-Silhouette Sweep (1 Attack), door closure (1 Interact) total **FOUR actions**, of which only **TWO** can occur on Logan's turn; this cannot be converted into a free draw, shot, third Move, or automatic door close. The user-selected order Move+Sweep cannot fire from holstered gun. Keep full desired plan as intention without stealth action substitution; ask which two Logan prioritizes as appropriate when his turn arises. If Draw+Sweep are chosen, require a NEW physical player 3d6 Attack roll, two visible enemies within 3m of one another, -2 technique attack and -1 on relevant physical wound check, separate defense/cover/reactions; 2 cartridges (3 if matching attack dice trigger GHOST). PH01 ~8m and PH03 ~6m appear potential pairing in a clear corridor subject to actual LOS; PH02 ~2m, likely not within 3m of PH03. Do not resolve attack pre-initiative.
+
+**At freeze:** S01-038 **07:24:57**: open apartment door, Logan in hall hands raised / gun HOLSTERED, PH02 shotgun ~2m, PH03 PDW ~6m, PH01 commander rifle ~8m, PH04 external vehicle no corridor sightline; all weapons have remained low-ready, no attacks/movement/seizures. Nell in loft behind overturned table conditional +2 light cover, **has NOT YET received the route directions** as part of an elapsed combat turn. Her agency remains hers. Escape off bedroom hall is not unlocked or entered. HP11/16 rib -1 relevant physical, Defense17 Guard9 P1, Stress0/6 Strain0/6, 15/15 +45 ammo, credits263. Case09 pressure0/6, Phenom approach clock4/4. No external police. Round 1 initiative calculation pending PH01/2/3/4 player dice; do not give anyone free surprise attacks or partial extra turn. Anna and Case09 petitions unchanged. **Save only world_state.json and CURRENT_CAMPAIGN_STATE.md**, not permanent sheet; full companion last.
+
+---
+
 ## SESSION 1 — LOGAN ASKS IF REFUSAL MEANS HE GETS SHOT (07:24:50, Nov 12, 2189)
 
 **Exact player:** Logan says "and if don't, you shoot me and take her anyways huh?"
