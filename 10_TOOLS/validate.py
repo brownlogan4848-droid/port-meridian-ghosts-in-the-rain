@@ -180,9 +180,9 @@ if state.get('campaign_status') == 'active':
  check(pc.get('name')=='Logan Brown' and pc.get('character_creation_last_confirmed_decision')==74, 'Approved creation decisions absent in active campaign')
  check(pc.get('combat_actions_per_turn')==2 and pc.get('combat_reactions_per_round')==1, 'Active PC action/reaction economy invalid')
  check(pc.get('origin_truth_locked') and pc.get('origin')=='SYNTHETIC', 'D61 immutable origin changed')
- check(not pc.get('origin_revealed_to_character'), 'Protected origin incorrectly marked disclosed')
+ check(isinstance(pc.get('origin_revealed_to_character'),bool), 'Origin knowledge flag must be explicit true/false; a legitimately earned future reveal is allowed')
  hp=pc.get('hp',0)
- check(isinstance(hp,int) and 0<=hp<=16, 'Active Logan HP outside 0–16 baseline without explicit new max')
+ check(isinstance(hp,int) and 0<=hp<=pc.get('health_max',16), 'Active Logan HP outside earned current health maximum')
  check(isinstance(pc.get('stress'),int) and 0<=pc.get('stress')<=6, 'Active Stress outside 0–6')
  check(isinstance(pc.get('strain'),int) and 0<=pc.get('strain')<=6, 'Active Strain outside 0–6')
  guns=[x for x in pc.get('inventory',[]) if x.get('id')=='LOGAN-NOCTURNE-15-UNIQUE']
