@@ -61,7 +61,6 @@
     ]
   },
   "actions": [
-    "Move",
     "Sprint",
     "Attack: NOCTURNE-15",
     "Attack: Brawling",
@@ -93,5 +92,16 @@
   "source_rule": "08_KEEPER/LIVE_COMPANION_TRACKER.md",
   "primary_state": "09_STATE/world_state.json",
   "dynamic_check_source": "world_state.current_scene for an actual active check; do not use this static config to create or repeat rolls",
-  "dynamic_resources_source": "world_state.primary_pc, world_state.case_status, world_state.pending_ai_requests"
+  "dynamic_resources_source": "world_state.primary_pc, world_state.case_status, world_state.pending_ai_requests",
+  "movement": {
+    "rule": "free_once_per_turn",
+    "normal_m": 6,
+    "difficult_m": 3,
+    "splittable": true,
+    "costs_action": false,
+    "applies_to": "all_mobile_combatants",
+    "sprint": "paid action; 10m TOTAL this turn",
+    "source": "01_RULES/COMBAT.md S01-040 amendment"
+  },
+  "encounter_npc_dice_exception": "Explicitly authorized in world_state for Phenoms active encounter; Logan player roll remains enforced"
 }
