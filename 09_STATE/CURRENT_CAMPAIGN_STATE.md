@@ -1,4 +1,19 @@
 # CURRENT CAMPAIGN STATE — Session 1 active; Case 09, Anna petition pending, exterior descent hazard
+## SESSION 1 — PHENOM INITIATIVE RESOLVED BY PLAYER-AUTHORIZED FAIR NPC ROLLS (07:24:57, Nov 12, 2189)
+
+**User directive:** "Are you able to roll dice fairly without being one sided, if so, Roll for them and initiative". This is permission for Keeper to roll Phenom NPC checks **for the current encounter**, using cryptographically strong independent uniform Python secrets.randbelow(6)+1; original PC user-owned dice and all action rules unchanged. No stealth fabricated results. Every roll shown with individual faces and modifiers.
+
+- Logan previously physical dice [6,5,6] natural17 + AGI3 + PER3 = **23**.
+- PH01 [3,4,5]+6 = **18**.
+- PH02 [6,4,4]+4 = **18**.
+- PH03 [3,4,2]+6 = **15**.
+- PH04 [1,5,1]+6 = **13**.
+- Tie PH01 vs PH02 reroll: PH01 [5,3,5]+6=**19**; PH02 [2,3,2]+4=**11**. PH01 wins tied slot.
+
+**Fixed Round 1:** Logan23 → PH01 18 (tiebreaker winner) → PH02 18 → PH03 15 → PH04 13. Logan **acts first**, with two actions and one reaction. Original player command Move+Two-Silhouette Sweep is NOT legal with HOLSTERED pistol: moving costs one, drawing one, sweep one, closing door a further Interact. Await player priority choice (Move+Draw or Draw+Sweep or any legal alternative); no actions yet executed. Logan outside OPEN door, 3 operatives at ~2m, 6m, 8m and 4th at exterior transport no hallway LOS. Nell inside behind overturned dining table cover, not yet instructed on escape, manual bedroom recess panel closed. HP11/16 rib wound -1 physical, Def17 Guard9 P1 Stress0 Strain0, ammo15+45, credits263, Phenom approach4/4, Case09 pressure0/6. Clock/time remains 07:24:57, no gunfire or damage. No permanent character-sheet or rules-file edits. Always include full companion last.
+
+---
+
 ## SESSION 1 — LOGAN DECLARES HOSTILE BREAKOUT, INITIATIVE BEGINS (07:24:57, Nov 12, 2189)
 
 **Exact player:** Player dice: 6, 5, 6 (natural total 17)
