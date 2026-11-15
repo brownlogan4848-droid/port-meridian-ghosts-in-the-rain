@@ -2758,6 +2758,87 @@
         "phenomClock": 4
       },
       "immutable_starting_choices_preserved": true
+    },
+    {
+      "scene_id": "S01-049",
+      "session": 1,
+      "in_world_timestamp": "2189-11-12T07:25:29",
+      "player_action_exact": "Resume S01-048, Round 4. Logan has one paid action left, his Brace reaction is spent, and his attack roll is already 6,5,6 natural 17.\nRemaining free movement: Other movement described in dialogue\nRound 4 paid Action 2: Turnstile Leg Reap\nTarget: PH03. Reuse existing 6,5,6 for this second Attack with the mandatory -2 repeated Attack modifier, independent GHOST effects.\nSeparate nonattack check dice, if required: 5, 4, 6 natural 15\nLogan's own dialogue and tactical intentions: Logan says \"I'm defending my fucking home\" Logan does his leg sweep and makes the technician go crashing down the ladder.\nThis happens if the sweep happens and doesn't need a roll because it's movement: Logan jumps down and lands on top of the man as he stands slowly and looks up the ladder like a badass.",
+      "event_type": "Logan_Turnstile_leg_reap_preliminary_hit_pending_Push",
+      "description": "Round4 Action2 Turnstile Leg Reap against PH03, reusing paid Attack triplet [6,5,6] natural17. Melee 17+Might2+Brawling3-rib1-mandatory second Attack2=19 vs PH03 Def16 preliminary HIT margin3. PH03 reaction spent. Stop before consequences for mandatory optional player Push window; yes raises 21 margin5 and costs 1 Stress, no remains19. Standard effect may Ground PH03 only on clear solid upper hall floor; no 6m shaft fall or automatic collision with Logan. User's conditional jump/landing atop lower PH03 cannot occur as described; separate nonattack 5,4,6 is unspent. GHOST matched sixes eligible follow-up raw1 vs P1 (0HP), +1 Strain only after Push resolved. No in-world change or enemy turn yet.",
+      "rolls": [
+        {
+          "actor": "Logan Brown",
+          "type": "Round4 paid Attack2 preliminary after reuse",
+          "action_slot": 2,
+          "technique": "Turnstile Leg Reap (Standard)",
+          "target": "PH03 technical operator",
+          "dice": [
+            6,
+            5,
+            6
+          ],
+          "natural": 17,
+          "modifiers": {
+            "Might": 2,
+            "Brawling": 3,
+            "untreated_left_rib_wound": -1,
+            "second_paid_Attack": -2
+          },
+          "pre_Push_total": 19,
+          "defense": 16,
+          "margin": 3,
+          "hit": true,
+          "natural_critical": false,
+          "Push": {
+            "eligible": true,
+            "player_choice": "pending",
+            "if_chosen": {
+              "Stress_cost": 1,
+              "attack_total": 21,
+              "margin": 5,
+              "strong_success_small_edge": true
+            }
+          },
+          "consequences": "NOT_YET_APPLIED_AWAITING_PUSH",
+          "pending_primary": "Grounded on actual clear solid hallway floor; no default HP damage",
+          "pending_GHOST": "matched sixes, eligible single melee palm contact at base raw2/2=1 vs PH03 P1=>0HP, +1 Strain if executes; not applied",
+          "conditional_jump": "technician cannot be forced six meters down open shaft by Standard Turnstile; target remains upper floor if Grounded; intended landing atop him lower shaft impossible; hold conditional leap and supplied nonattack [5,4,6] unused",
+          "pre_attack_defender_reaction": "PH03 already spent Round4 Guard reaction"
+        }
+      ],
+      "combat": {
+        "round": 4,
+        "current_actor": "Logan Brown",
+        "action2_status": "committed_pending_Push",
+        "actions_completed": 1,
+        "remaining_free_movement_m": 5,
+        "reaction": "spent_Brace",
+        "preliminary_attack_hit": true,
+        "PH03_grounded": false,
+        "PH03HP": 9,
+        "Strain": 4,
+        "ammo_loaded": 7
+      },
+      "world": {
+        "clocks_changed": [],
+        "positions_changed": [],
+        "NPC_actions_resolved": false,
+        "conditional_hazard_jump": "not_executed"
+      },
+      "changes": {
+        "scene_id": "S01-049",
+        "time": "2189-11-12T07:25:29",
+        "HP": 11,
+        "Stress": 0,
+        "Strain": 4,
+        "ammo": 7,
+        "PH03HP": 9,
+        "grounded": false,
+        "case09pressure": 0,
+        "phenomclock": 4
+      },
+      "immutable_starting_choices_preserved": true
     }
   ],
   "reference_version": "2.0",
@@ -2816,16 +2897,16 @@
   },
   "active_session_number": 1,
   "current_scene": {
-    "scene_id": "S01-048",
+    "scene_id": "S01-049",
     "session": 1,
-    "status": "Round4_Logan_Split_Frame_hits_PH03_GHOST_throw_resisted_conditional_action2_awaiting",
+    "status": "Round4_Logan_action2_Turnstile_roll_hits_pending_player_Push_before_consequences",
     "district": "Halo Stack",
     "site_name": "Logan Brown's privately owned Detective's Loft, Slateglass Annex",
     "site_id": null,
     "near_keyed_site_id": "HS-02",
     "time_local": "2189-11-12T07:25:29",
     "weather": "Morning light through clearing rain, distant mist around upper towers",
-    "location_basis": "Logan at solid bedroom-hall shaft rim ~1m from wounded PH03 technician, both standing in loft, hatch OPEN, Nell already lower service landing ~6m below, unconfirmed escape. Logan action1 Split-Frame fired two actual NOCTURNE cartridges, wound PH03 from12HP to9HP while P1 armor intact; resisted throw TN14 with actual 15 so cannot be thrown down shaft, Logan also does NOT fall. Logan action2 declared conditional point-blank shot on landing atop PH03 below: prerequisite not met, held unspent for player decision. ONE paid action remains, free normal movement ~5m left; Brace reaction spent on technician's missed preemptive Guard. PH03 Guard reaction spent until its own Round4 turn, still holding nonlethal carrier. PH01 commander knife Guard beyond bedroom corner, PH02 wounded shotgun further out, PH04 exterior ground service.",
+    "location_basis": "Same physical positions as S01-048 until Push choice: Logan and PH03 ~1m apart on upper solid bedroom-hall floor beside open 6m shaft. Logan declared Turnstile Leg Reap action2 with shared [6,5,6]; preliminary melee total19 vs PH03 Def16 HIT. Push choice pending (1 Stress for +2, reaching margin5+). No grounded outcome, GHOST, Strain change, fall, movement or NPC action applied yet. Standard Turnstile Grounded only on clear solid floor; cannot force PH03 down shaft; conditional Logan landing atop falling PH03 not physically possible. Separate [5,4,6] nonattack dice not consumed.",
     "pc_action_committed": "Previous Round3 completed; awaiting voluntary Logan Round4 actions, with one fresh shared 3d6 if attacking",
     "combat_active": true,
     "active_case_ids": [
@@ -2850,8 +2931,8 @@
           "relationship_to_case": "F15 civilian information source; not an accomplice by default"
         }
       ],
-      "environment": "Round4 partial action1: Bedroom-hall hatch OPEN, Logan in solid foothold at rim facing wounded PH03 ~1m, both upstairs and upright. Nell at lower maintenance landing ~6m down, stair door unlatched; remains independent and not confirmed escaped. PH01 still ~3m beyond bedroom-hall corner in living room with boot knife Guard; PH02 ~4m from Logan P0 HP9, shotgun6 rounds; PH03 HP9/16 P1 carrier, its 3m Guard reaction already spent vs Logan charge; PH04 ground-level service normal stairs, no interior LOS. Real shaft is a severe open fall hazard.",
-      "force_or_threat": "PH03's Guard attack missed Logan (15 vs17), Logan's preferred Brace spent. Logan Split-Frame shot 23 hit technician for 2HP + matched GHOST physical extra 1HP, two pistol rounds and +1 Strain. Technician resisted TN14 throw with actual15. No fall, no automatic precision execution or free extra movement into shaft. One Logan paid action and approx5m free normal movement remain, his Round4 reaction spent; PH03 reaction spent, other enemies prepared Guard at real sightlines."
+      "environment": "Unchanged pending Push decision. Logan and PH03 upstairs by OPEN shaft at ~1m; PH03 standing HP9 P1, no Round4 reaction; Nell lower landing ~6m below; PH01 and PH02 beyond real bedroom return wall, PH04 exterior. No new movement or effects until Push choice.",
+      "force_or_threat": "Logan declares Round4 Action2 Turnstile reap, shares [6,5,6] at 19 vs PH03 Def16 preliminary hit. Before consequences ask player optional Push; no damage, Grounded, Strain, movement, ammo, action resolution, NPC turns yet."
     },
     "alternate_egress": {
       "discovered_at": "2189-11-12T07:24:30",
@@ -2974,7 +3055,7 @@
       "private_unit_entered": true
     },
     "combat_state": {
-      "status": "Round4_Logan_one_paid_action_left_after_split_frame_throw_resisted",
+      "status": "Round4_Logan_action2_reap_hit_Push_choice_pending",
       "round": 4,
       "turn_index": 0,
       "current_actor": "Logan Brown",
@@ -3238,10 +3319,45 @@
           }
         },
         "Logan_action2": {
-          "status": "pending_player_after_conditional_failure",
-          "choice_required": "new conditional action, ordinary close pistol attack at current standing PH03, other legal action or move",
-          "same_roll_available": true,
-          "preliminary_attack_total_ordinary_pistol": 21
+          "status": "attack_hit_pending_player_Push_before_consequences",
+          "attack": {
+            "actor": "Logan Brown",
+            "action_slot": 2,
+            "technique": "Turnstile Leg Reap (Standard)",
+            "target": "PH03 technical operator",
+            "dice": [
+              6,
+              5,
+              6
+            ],
+            "natural": 17,
+            "modifiers": {
+              "Might": 2,
+              "Brawling": 3,
+              "untreated_left_rib_wound": -1,
+              "second_paid_Attack": -2
+            },
+            "pre_Push_total": 19,
+            "defense": 16,
+            "margin": 3,
+            "hit": true,
+            "natural_critical": false,
+            "Push": {
+              "eligible": true,
+              "player_choice": "pending",
+              "if_chosen": {
+                "Stress_cost": 1,
+                "attack_total": 21,
+                "margin": 5,
+                "strong_success_small_edge": true
+              }
+            },
+            "consequences": "NOT_YET_APPLIED_AWAITING_PUSH",
+            "pending_primary": "Grounded on actual clear solid hallway floor; no default HP damage",
+            "pending_GHOST": "matched sixes, eligible single melee palm contact at base raw2/2=1 vs PH03 P1=>0HP, +1 Strain if executes; not applied",
+            "conditional_jump": "technician cannot be forced six meters down open shaft by Standard Turnstile; target remains upper floor if Grounded; intended landing atop him lower shaft impossible; hold conditional leap and supplied nonattack [5,4,6] unused",
+            "pre_attack_defender_reaction": "PH03 already spent Round4 Guard reaction"
+          }
         }
       },
       "pc_turn": {
@@ -3326,16 +3442,67 @@
         "single_attack_roll_this_turn": null,
         "planned_actions": [],
         "held_weapon": "NOCTURNE-15 drawn",
-        "pending_target_selection": true,
+        "pending_target_selection": false,
         "action2_declared_conditional": {
           "action": "Attack: NOCTURNE-15",
           "target": "PH03",
           "condition": "after Logan and PH03 fall to bottom and Logan lands atop him",
           "condition_met": false,
-          "status": "not_executed",
+          "status": "superseded_by_explicit_Turnstile_Action2_declaration",
           "action_spent": false,
           "reason": "PH03 resisted technique throw; 1m legal grounding effect never causes 6m shaft fall",
           "alternate_legal_attack_total_if_shot_now": 21
+        },
+        "pending_push_choice": true,
+        "action2_declared": {
+          "technique": "Turnstile Leg Reap",
+          "target": "PH03",
+          "attack": {
+            "actor": "Logan Brown",
+            "action_slot": 2,
+            "technique": "Turnstile Leg Reap (Standard)",
+            "target": "PH03 technical operator",
+            "dice": [
+              6,
+              5,
+              6
+            ],
+            "natural": 17,
+            "modifiers": {
+              "Might": 2,
+              "Brawling": 3,
+              "untreated_left_rib_wound": -1,
+              "second_paid_Attack": -2
+            },
+            "pre_Push_total": 19,
+            "defense": 16,
+            "margin": 3,
+            "hit": true,
+            "natural_critical": false,
+            "Push": {
+              "eligible": true,
+              "player_choice": "pending",
+              "if_chosen": {
+                "Stress_cost": 1,
+                "attack_total": 21,
+                "margin": 5,
+                "strong_success_small_edge": true
+              }
+            },
+            "consequences": "NOT_YET_APPLIED_AWAITING_PUSH",
+            "pending_primary": "Grounded on actual clear solid hallway floor; no default HP damage",
+            "pending_GHOST": "matched sixes, eligible single melee palm contact at base raw2/2=1 vs PH03 P1=>0HP, +1 Strain if executes; not applied",
+            "conditional_jump": "technician cannot be forced six meters down open shaft by Standard Turnstile; target remains upper floor if Grounded; intended landing atop him lower shaft impossible; hold conditional leap and supplied nonattack [5,4,6] unused",
+            "pre_attack_defender_reaction": "PH03 already spent Round4 Guard reaction"
+          },
+          "action_status": "committed_unresolved_pending_Push",
+          "movement_goal": "landing on PH03 lower than hatch, condition not achievable from Standard Grounded",
+          "nonattack_dice": [
+            5,
+            4,
+            6
+          ],
+          "nonattack_dice_status": "unused_no_feasible_conditional_jump"
         }
       },
       "reactions": {
@@ -3377,19 +3544,12 @@
       },
       "last_completed_round": 3,
       "last_result": {
-        "scene_id": "S01-047",
-        "player_natural_dice": [
-          6,
-          6,
-          6
-        ],
-        "logan_action_1": "Wall Glide critical, GHOST melee",
-        "logan_action_2": "Split-Frame critical, GHOST firearm, resisted throw",
-        "breacher_hp_after": 9,
-        "breacher_armor_after": 0,
-        "logan_strain_after": 3,
-        "ammo_after": 9,
-        "Nell": "lower service landing, unlatches stair door"
+        "scene_id": "S01-049",
+        "type": "Turnstile reap reused physical dice preliminary hit",
+        "roll_total": 19,
+        "vs_PH03_Defense": 16,
+        "push_choice": "pending",
+        "all_consequences": "held"
       },
       "archive_previous_scene": "09_STATE/ARCHIVE/SCENE_S01-047_FULL_PRECOMPACTION.json",
       "attack_log": [
@@ -3484,8 +3644,64 @@
           "logan_strain_before": 3,
           "logan_strain_after": 4,
           "position": "Logan ~1m from PH03 at open shaft rim on solid bedroom-hall floor; both standing and not in shaft"
+        },
+        {
+          "actor": "Logan Brown",
+          "action_slot": 2,
+          "technique": "Turnstile Leg Reap (Standard)",
+          "target": "PH03 technical operator",
+          "dice": [
+            6,
+            5,
+            6
+          ],
+          "natural": 17,
+          "modifiers": {
+            "Might": 2,
+            "Brawling": 3,
+            "untreated_left_rib_wound": -1,
+            "second_paid_Attack": -2
+          },
+          "pre_Push_total": 19,
+          "defense": 16,
+          "margin": 3,
+          "hit": true,
+          "natural_critical": false,
+          "Push": {
+            "eligible": true,
+            "player_choice": "pending",
+            "if_chosen": {
+              "Stress_cost": 1,
+              "attack_total": 21,
+              "margin": 5,
+              "strong_success_small_edge": true
+            }
+          },
+          "consequences": "NOT_YET_APPLIED_AWAITING_PUSH",
+          "pending_primary": "Grounded on actual clear solid hallway floor; no default HP damage",
+          "pending_GHOST": "matched sixes, eligible single melee palm contact at base raw2/2=1 vs PH03 P1=>0HP, +1 Strain if executes; not applied",
+          "conditional_jump": "technician cannot be forced six meters down open shaft by Standard Turnstile; target remains upper floor if Grounded; intended landing atop him lower shaft impossible; hold conditional leap and supplied nonattack [5,4,6] unused",
+          "pre_attack_defender_reaction": "PH03 already spent Round4 Guard reaction"
         }
-      ]
+      ],
+      "pending_player_push": {
+        "scene_id": "S01-049",
+        "actor": "Logan Brown",
+        "check": "Round4 second paid Attack, Turnstile Leg Reap vs PH03",
+        "dice": [
+          6,
+          5,
+          6
+        ],
+        "pre_Push_total": 19,
+        "defense": 16,
+        "pre_Push_margin": 3,
+        "choice_required": true,
+        "spend_stress_if_yes": 1,
+        "bonus_if_yes": 2,
+        "strong_success_if_yes": true,
+        "consequences_not_applied": true
+      }
     },
     "current_decision": {
       "actor": "Logan Brown",
@@ -3630,7 +3846,7 @@
     "include_two_optional_combat_action_slots": true,
     "include_freeform_dialogue_field": true,
     "submission_policy": "only explicitly selected dice/techniques/actions/abilities/reaction/Push and typed dialogue are sent as a new user chat message; no automatic defaults, no free actions, no uncommitted state changes",
-    "user_interaction_state": "S01-048 2189-11-12 07:25:29 Round4 Logan midturn. User SHARED 3d6 [6,5,6] natural17, not crit, matching GHOST. Free move1m toward PH03 to within1m at upstairs OPEN shaft rim, remaining free move5m safe (only3m total if difficult climbing). PH03 previously prepared Guard counterstrike actual Keeper dice [5,4,4]+Might1+Brawling3-Guard2=15 vs Logan Def17 MISS, Logan declared Brace and expended reaction, no damage. Logan paid Action1 Split-Frame Shot-to-Throw 17+AGI3+Sidearms3+accuracy1-rib1=23 vs PH03 Def16 HIT, primary pistol raw3-P1=2HP, GHOST extra physical bullet raw2-P1=1HP, PH03 HP12->9/16 P1; ammo9->7, Strain3->4 (implant checks -2 at4), GHOST +1. PH03 resisted physical throw actual NPC [6,3,1]+Agility3+Evasion2=15 vs TN14, so NOT Grounded. Technique never throws down 2-floor shaft. Both upstairs and standing, Nell at lower landing. Logan declared Action2 ordinary NOCTURNE shot only IF landed on PH03 at bottom, prerequisite FALSE, so remaining one paid Action UNEXECUTED and no additional ammo. Next choose whether fire normal standing shot with SAME [6,5,6] natural17 and -2 second Attack (total21 vs PH03 Def16; GHOST still possible at Strain4 with legal second shot), or other action/free move; player controls decision. PH03 has no Round4 reaction, PH01/PH02/PH04 not acted. Logan HP11/16 Def17 Guard9 P1 Stress0 Strain4/6, NOCTURNE7+45, credits263. Case09 pressure0, Phenom approach4/4. Must show full companion, no need a second Logan attack roll this turn.",
+    "user_interaction_state": "S01-049 Round4 Logan second paid Attack DECLARED Turnstile Leg Reap PH03. Shared user [6,5,6] natural17 +Might2+Brawling3-rib1-secondAttack2=19 vs Def16 HIT (margin3). Mandatory opportunity for optional Push +2 for1 Stress BEFORE consequences: yes =>21 margin5 strong success minor positional edge; no =>19 margin3. PH03 currently still standing upstairs HP9 P1 while Push pending, no HP, Grounded or GHOST yet; matched sixes would permit one GHOST melee palm contact raw1-P1=0HP, +1 Strain from4->5. User desired PH03 to fall six meters down ladder and Logan land atop him; Standard Turnstile grants only Grounded on clear upper hall floor, no shaft displacement; conditional jump not executed and separate user nonattack [5,4,6] unused. Logan HP11 Def17 Guard9 P1 minor rib wound-1 Stress0 Strain4 pistol7/15 +45 credits263; Reaction spent Brace, action1 completed, action2 committed awaiting Push, free movement5m safe/terrain limits. Phenom approach4/4, Case09pressure0/6. NO NPC turn yet. After Push choice apply controlled effect and GHOST, finish Logan turn, then run NPC rounds to next meaningful decision. No new Logan attack dice.",
     "dice_roll_pending": null,
     "logan_one_roll_per_attack_turn": true,
     "keeper_npc_roll_exception": "PH01–PH04 present encounter only, explicit player authorization",
@@ -3851,8 +4067,8 @@
       }
     ],
     "archived_event_count": 48,
-    "live_tail_count": 6,
-    "total_events_preserved": 54,
+    "live_tail_count": 7,
+    "total_events_preserved": 55,
     "rollover_policy": "Keep last 5–12 event records in live world_state; archive older events into a new immutable dated/scene-bounded JSON file before trimming, verify archival equality first. Never discard actual rolls or sealed events.",
     "history_handoff_archive": "09_STATE/ARCHIVE/SESSION_01_HANDOFF_THROUGH_S01-047.md",
     "previous_scene_snapshot": "09_STATE/ARCHIVE/SCENE_S01-047_FULL_PRECOMPACTION.json"
