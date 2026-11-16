@@ -1,6 +1,6 @@
 {
   "campaign_status": "active",
-  "in_world_datetime": "2189-11-12T07:25:35",
+  "in_world_datetime": "2189-11-12T07:25:47",
   "primary_pc": {
     "name": "Logan Brown",
     "origin": "SYNTHETIC",
@@ -70,7 +70,7 @@
         "budget_allocation_credits": 2500,
         "magazines_owned": 4,
         "magazine_inserted": true,
-        "rounds_loaded": 7,
+        "rounds_loaded": 5,
         "loose_ammunition": 0,
         "ready_to_fire": true,
         "source": "04_EQUIPMENT/LOGAN_NOCTURNE_15_SIGNATURE_PISTOL.md",
@@ -78,7 +78,7 @@
         "extra_magazines": 3,
         "reserve_rounds_in_spare_magazines": 45,
         "inserted_magazine_id": "N15-MAG-01",
-        "total_owned_ammo_rounds": 60,
+        "total_owned_ammo_rounds": 50,
         "ammo_magazine_ids": [
           "N15-MAG-01",
           "N15-MAG-02",
@@ -1403,8 +1403,8 @@
       "mechanical_readiness_audited": true,
       "separate_explicit_start_instruction_received": true
     },
-    "current_location_id": "Slateglass Annex",
-    "current_location_description": "Privately owned Detective's Loft in Slateglass Annex, Upper Halo Stack, near Trellis Tower; morning inside bedroom."
+    "current_location_id": "SLATEGLASS-ANNEX-LOWER-GROUND-VEHICLE-SERVICE-ACCESS",
+    "current_location_description": "Lower-ground vehicle-access corridor, 6m along safe passage from lower maintenance junction; Nell with Logan, industrial vehicle gate farther ahead."
   },
   "story_axes": {
     "concordance_mandate": 1,
@@ -2121,15 +2121,25 @@
       "id": "NELL-S01",
       "name": "Nell",
       "character": "Logan Brown",
-      "relation": "voluntary romantic overnight guest, no assumed commitment",
+      "relation": "emerging voluntary romantic connection; consensual overnight intimacy and independently chosen current companionship, no assumed commitment",
       "baseline": "Met at public Blue Stair, guarded but mutual trust and warmth developed over conversation; she invited herself to see his loft, they spent mutually consensual private night together",
-      "trust": "emerging, can change through independent choices",
-      "status": "alive, in loft bedroom by window at 07:14; self-reported name only",
-      "last_contact": "2189-11-12T07:12:00",
-      "current_location": "Slateglass Annex, Upper Halo Stack",
+      "trust": "emerging through conversation, breakfast, armed escape and Logan's Round7 explicit protective promise; Nell's future trust remains her choice",
+      "status": "alive; main recurring companion; independently following Logan along lower-ground vehicle-service access, Round7",
+      "last_contact": "2189-11-12T07:25:47",
+      "current_location": "Slateglass Annex lower-ground vehicle-service access corridor",
       "outstanding_favors": [],
       "known_hostilities": [],
-      "notes": "KEEPER ONLY origin synthetic and unprecedented reproductive potential; public display identity/romantic status unverified. Nell still has independent agency and unnamed missing hospital contact."
+      "notes": "Confirmed night: outside Saint Coil Hospital, suspicion/questioning, Logan detoured to crime scene and returned, dinner and talk, Nell proposed a drink at loft, mutually consensual intimacy. Missed fallible possible-synthetic alert read next morning AFTER intimacy; breakfast and closeness followed. Phenoms demand her alive. KEEPER ONLY: synthetic and hybrid gestational potential are sealed; no current pregnancy established. See main companion sheet and Keeper sealed profile.",
+      "milestones": [
+        {
+          "id": "NELL-BOND-S01-R07-PROMISE",
+          "at": "2189-11-12T07:25:47",
+          "kind": "relationship_milestone",
+          "player_speech": "listen, we gotta keep moving...if they surround us, they have a better shot at taking you so we have to stay ahead. I promise I'll give my all to protect you but we need to keep moving",
+          "Nell_observed_response": "She chose to continue with Logan; does not guarantee exclusive romance, automatic obedience or full trust.",
+          "locked_consent_and_autonomy": true
+        }
+      ]
     }
   ],
   "session_events": [
@@ -2953,6 +2963,33 @@
         "phenom_approach": 4
       },
       "immutable_starting_choices_preserved": true
+    },
+    {
+      "scene_id": "S01-051",
+      "session": 1,
+      "in_world_timestamp": "2189-11-12T07:25:47",
+      "player_action_exact": "Round7: Logan urges Nell to keep moving so they cannot be surrounded, promises to give his all to protect her; both move toward vehicle access and he begins calling 'his car' (unestablished). Then player explicitly creates Nell as main companion, confirms shared hospital/night/breakfast history, sets her formidable unarmed/throws/blades skill and fixes hidden synthetic full-term human–synthetic hybrid gestational capacity.",
+      "event_type": "main_companion_Nell_created_relationship_promise_and_R5_R7_chat_state_checkpoint",
+      "description": "Major continuity checkpoint. Created full player-safe and sealed Keeper Nell companion profiles. Updated live resources/positions from R5–R7 chat. Nell now independent main combat-capable companion. No unearned in-character pregnancy/origin reveal or forced romance; current pregnancy unknown.",
+      "combat": {
+        "round": 7,
+        "Logan_actions_remaining": 2,
+        "Logan_free_move_spent": true,
+        "Logan_reaction_ready": true,
+        "Logan_ammo": 5,
+        "PH03_HP": 0,
+        "PH03_deterioration": "1/3",
+        "Nell_HP": 18,
+        "positions": "Logan and Nell lower vehicle access, PH01 closed upper stair Guard, PH02 upper hatch, PH04 conventional approach"
+      },
+      "world": {
+        "Nell_main_companion": true,
+        "sheet": "05_CHARACTERS/NELL_COMPANION_CHARACTER.md",
+        "sealed_sheet": "08_KEEPER/NELL_COMPANION_SEALED_PROFILE.md",
+        "relationship_promise_heard": true,
+        "vehicle_call_pending_no_free_car": true
+      },
+      "immutable_starting_choices_preserved": true
     }
   ],
   "reference_version": "2.0",
@@ -2966,8 +3003,8 @@
       "max": 4,
       "started_at": "2189-11-12T07:12:00",
       "last_advanced_at": "2189-11-12T07:24:00",
-      "location": "Slateglass Annex loft, Round4: PH01/02/03 inside residence, PH04 groundside exterior, Nell descended old service shaft",
-      "phase": "approach_completed_fight_round4_active",
+      "location": "Arrival clock complete at4/4; live R7: PH01 near closed upper stair, PH02 loft upper hatch, PH03 Down lower shared landing, PH04 conventional service, Nell/Logan lower vehicle access",
+      "phase": "approach_completed_active_fight_round7",
       "progression": [
         "armed team inbound",
         "arrived lower building concourse",
@@ -2988,12 +3025,12 @@
     {
       "id": "PH-NELL-S01",
       "person": "Nell",
-      "status": "Nell_hears_armed_men_demand_her_alive_and_possessive_claims_from_inside_cover",
-      "location": "Slateglass Annex Detective's Loft",
+      "status": "escaping lower ground with Logan, not yet outside or secured; Phenom live recovery still active",
+      "location": "Slateglass Annex lower-ground vehicle-access corridor",
       "danger": "F15 armed elite retrieval team inbound to recover alive",
       "triggered_at": "2189-11-12T07:14:00",
       "public_to_Logan": true,
-      "rescue_status": "ongoing_armed_standoff_no_capture",
+      "rescue_status": "ongoing_armed_escape_not_captured",
       "agency": "Nell has independent decisions, is not automatically compliant or captured",
       "source": "new explicit player-directed Phenom threat"
     }
@@ -3013,12 +3050,12 @@
   "current_scene": {
     "scene_id": "S01-050",
     "session": 1,
-    "status": "Round5_Logan_first_lower_service_landing_PH03_wounded_Guard_Nell_in_ordinary_stair",
+    "status": "Round7_Logan_midturn_vehicle_access_Nell_main_companion_two_actions_unspent",
     "district": "Halo Stack",
     "site_name": "Logan Brown's privately owned Detective's Loft, Slateglass Annex",
     "site_id": null,
     "near_keyed_site_id": "HS-02",
-    "time_local": "2189-11-12T07:25:35",
+    "time_local": "2189-11-12T07:25:47",
     "weather": "Morning light through clearing rain, distant mist around upper towers",
     "location_basis": "Round5 Logan first on lower shared service landing ~6m beneath OPEN loft maintenance hatch after a successful leap onto PH03. Logan standing, NOCTURNE drawn, HP11 Strain5, next round 2 paid actions/1 reaction/free movement. PH03 wounded HP4 P1 ~2m from Logan, standing and Guarding 3m toward him with nonlethal restraint carrier. Nell autonomously moved through already unlatched maintenance stair door and ~3m down first difficult stair section, still within building. PH01 directly above upper loft hatch ~6m vertical, AR28 loaded; PH02 upper loft near lip shotgun6 and Guard; PH04 ordinary ground-side service/stair corridor ~6m farther into facility, no direct view of current landing.",
     "pc_action_committed": "Round4 Turnstile and hazardous jump completed; Round5 Logan first, no new action preselected.",
@@ -3033,7 +3070,7 @@
         {
           "id": "SC10-OBS2",
           "name": "Woman calling herself Nell (identity unverified; silver umbrella)",
-          "description": "Nell autonomously passes the unlatched maintenance-stair access at lower shared service landing and descends approx3m down first difficult stair flight, still inside building and not yet outside; does not approach falling PH03, keeps moving as Logan instructed. No secret revealed.",
+          "description": "Nell independently accompanies Logan, both 6m along lower-ground vehicle-access corridor. No contact or revealed origin. Unarmed; competent physical capability present but no confirmed biological identification to Logan.",
           "identity_known": false,
           "relationship_to_case": "unknown"
         },
@@ -3057,7 +3094,7 @@
       "route": "narrow old vertical service corridor/ladder down two floor levels to shared service landing and building maintenance stair",
       "accessible": true,
       "traversed": true,
-      "lower_levels_clear": "Shared lower landing observed and occupied Logan/PH03; next ordinary stair flight partly used by Nell; remainder and groundside exit unverified/PH04 guarding conventional access",
+      "lower_levels_clear": "Lower-ground vehicle access corridor reached by Logan and Nell in Round6; separate conventional exit still watched by PH04; safe exterior escape NOT established.",
       "guaranteed_escape": false,
       "turns_or_actions": "requires physical movement and Interact; ordinary climbing hazards/position rules if pressured",
       "roll": {
@@ -3082,10 +3119,10 @@
       ],
       "Nell_progress": {
         "vertical_distance_down_m": 6,
-        "position": "~3m down first ordinary maintenance stair flight beyond the lower shared service landing door",
-        "stair_access_door": "open/unlatched behind Nell",
-        "current_exit_status": "not fully escaped, still inside Slateglass Annex",
-        "contact_visibility": "not visible up vertical shaft, may be visible from lower landing stair door depending angle"
+        "position": "Alongside Logan, 6m into lower-ground vehicle access service corridor beyond lower maintenance junction",
+        "stair_access_door": "lower service-level door open; upper shared landing maintenance-stair entrance closed by PH01 during Round6",
+        "current_exit_status": "still inside Slateglass Annex lower-ground service level, not safely outdoors",
+        "contact_visibility": "No PH01/02/04 current direct LOS through concrete/closed door; PH04 may approach independent conventional access"
       },
       "known_to_phenoms": {
         "PH01": "informed by PH03 verbal observation late Round3, no direct view or exact lower landing data",
@@ -3104,10 +3141,10 @@
       "classification": "KEEPER ONLY—DO NOT ANNOUNCE AS LOGAN-KNOWN",
       "Nell": {
         "actual_origin": "synthetic_person",
-        "pregnancy_capacity": "physiologically capable of conceiving/gestating full human pregnancy and delivering viable living newborn; unprecedented in this world's known history",
-        "currently_pregnant": "UNDETERMINED_NOT_ESTABLISHED",
-        "prior_childbirth": "NONE_ESTABLISHED",
-        "knows_capability": "UNDETERMINED",
+        "pregnancy_capacity": "LOCKED: viable engineered synthetic physiology capable of conception, full-term gestation, and delivery of a viable human–synthetic hybrid child under appropriate conditions. No child's specific genetics/parents/sex/fate fixed; supersedes older 'fully human fetal pregnancy' phrasing.",
+        "currently_pregnant": "UNDETERMINED_NOT_ESTABLISHED; prior consensual intercourse with Logan is not proof of conception",
+        "prior_childbirth": "NOT_ESTABLISHED",
+        "knows_capability": "UNDETERMINED_NOT_ESTABLISHED",
         "authentic_identity_model_maker": "SEALED_UNKNOWN",
         "the_hospital_contact": "UNKNOWN_UNNAMED",
         "prior_legacy_behavioral_screen": "FAILED, nonconfirmatory; no biological proof to Logan"
@@ -3130,10 +3167,10 @@
       "codename": "GLASS_CRADLE",
       "clock_id": "PH-S01-GLASS-CRADLE",
       "phase": 4,
-      "phase_label": "Round5_Logan_first_lower_landing_PH03_Guard_Nell_in_stairs",
+      "phase_label": "Round7_Logan_two_actions_left_Nell_lower_vehicle_access_PH01_guard_upper_stair_PH03_Down",
       "first_arrival_at": "2189-11-12T07:14:00",
       "mission": "retrieve Nell alive",
-      "location": "Three Fenoms inside Slateglass Annex loft: PH01 and PH03 at living-room/bedroom approach, PH02 at inner hallway; PH04 exterior ordinary loading entrance. Nell on old lower service landing.",
+      "location": "PH01 lower landing behind closed maintenance stair door; PH02 upper loft hatch; PH03 Down at lower landing; PH04 conventional ground service access; Nell and Logan at lower vehicle-access corridor.",
       "unit_located": true,
       "private_unit_breached": false,
       "combat_started": true,
@@ -3171,8 +3208,8 @@
       "private_unit_entered": true
     },
     "combat_state": {
-      "status": "Round5_Logan_turn_ready",
-      "round": 5,
+      "status": "active_Round7_Logan_midturn_two_actions_free_move_spent",
+      "round": 7,
       "turn_index": 0,
       "current_actor": "Logan Brown",
       "initiative_order": [
@@ -3658,50 +3695,59 @@
       "pc_turn": {
         "actions_spent": [],
         "actions_remaining": 2,
-        "free_movement_m": 0,
-        "free_movement_remaining_m": 6,
-        "position": "lower shared maintenance landing, ~2m from PH03 standing under shaft; stair door nearby, PH01 vertically above",
+        "free_movement_m": 6,
+        "free_movement_remaining_m": 0,
+        "position": "lower-ground vehicle access corridor 6m beyond maintenance junction, Nell alongside",
         "reaction_ready": true,
-        "reaction_preference": "Brace (last chosen; can change before any incoming roll)",
+        "reaction_preference": "Dodge",
         "single_attack_roll_this_turn": null,
-        "held_weapon": "NOCTURNE-15 drawn",
-        "planned_actions": [],
+        "held_weapon": "NOCTURNE-15 drawn, 5/15 loaded",
+        "planned_actions": [
+          "Intended to call a personal car; vehicle ownership and remote summon unrecorded, no paid action spent"
+        ],
         "pending_push_choice": false
       },
       "reactions": {
         "Logan": {
           "ready": true,
-          "preferred": "Brace",
-          "refreshed_at": "start Logan Round5 turn"
+          "preferred": "Dodge",
+          "refreshed_at": "start Logan Round7 turn"
         },
         "PH01": {
           "ready": true,
-          "refreshed_at": "PH01 Round4 start"
+          "prepared_guard": true,
+          "guard_lane": "3m real upper maintenance-stair entrance on lower shared service landing",
+          "refreshed_at": "PH01 Round6 turn"
         },
         "PH02": {
           "ready": true,
-          "prepared_guard": true
+          "prepared_guard": true,
+          "guard_lane": "3m loft upper hatch",
+          "refreshed_at": "PH02 Round6 turn"
         },
         "PH03": {
-          "ready": true,
-          "prepared_guard": true,
-          "refreshed_at": "PH03 Round4 start"
+          "ready": false,
+          "reason": "Down 0 HP"
         },
         "PH04": {
           "ready": true,
-          "prepared_guard": true
+          "prepared_guard": true,
+          "guard_lane": "conventional groundside service access; not lower maintenance route"
         }
       },
       "pending_player_reaction": null,
       "current_round_attack_roll": null,
-      "last_completed_round": 4,
+      "last_completed_round": 6,
       "last_result": {
-        "scene_id": "S01-049",
-        "type": "Turnstile reap reused physical dice preliminary hit",
-        "roll_total": 19,
-        "vs_PH03_Defense": 16,
-        "push_choice": "pending",
-        "all_consequences": "held"
+        "scene_id": "S01-051",
+        "type": "Round7 movement and major companion creation checkpoint",
+        "round": 7,
+        "Logan_position": "lower ground service vehicle corridor",
+        "actions_remaining": 2,
+        "free_move_remaining_m": 0,
+        "reaction": "Dodge ready",
+        "companion": "Nell independently accompanying Logan",
+        "pending": "car clarification; no vehicle or Interact charged"
       },
       "archive_previous_scene": "09_STATE/ARCHIVE/SCENE_S01-047_FULL_PRECOMPACTION.json",
       "attack_log": [
@@ -3936,54 +3982,136 @@
           "ammo_after": 28,
           "source": "Actual fair cryptographically sampled 3d6 via Python secrets in this active Phenom encounter, same tool session",
           "note": "Narrow hatch LOS to Logan at bottom, shot strikes ladder support; no invented through-wall fire"
+        },
+        {
+          "actor": "Logan Brown",
+          "round": 5,
+          "action": 1,
+          "weapon": "NOCTURNE-15",
+          "target": "PH03",
+          "dice": [
+            6,
+            4,
+            5
+          ],
+          "natural": 15,
+          "modifiers": {
+            "Agility": 3,
+            "Sidearms": 3,
+            "weapon_accuracy": 1,
+            "minor_rib_wound": -1
+          },
+          "total": 21,
+          "defense": 18,
+          "defender_reaction": "Dodge",
+          "hit": true,
+          "raw": 4,
+          "protection": 1,
+          "damage_hp": 3,
+          "hp_before": 4,
+          "hp_after": 1,
+          "ammo_before": 7,
+          "ammo_after": 6,
+          "GHOST": false
+        },
+        {
+          "actor": "Logan Brown",
+          "round": 5,
+          "action": 2,
+          "weapon": "NOCTURNE-15",
+          "target": "PH03",
+          "dice": [
+            6,
+            4,
+            5
+          ],
+          "natural": 15,
+          "modifiers": {
+            "Agility": 3,
+            "Sidearms": 3,
+            "weapon_accuracy": 1,
+            "minor_rib_wound": -1,
+            "second_attack": -2
+          },
+          "total": 19,
+          "defense": 16,
+          "defender_reaction": "spent on first shot",
+          "hit": true,
+          "raw": 4,
+          "protection": 1,
+          "damage_hp": 3,
+          "hp_before": 1,
+          "hp_after": 0,
+          "ammo_before": 6,
+          "ammo_after": 5,
+          "GHOST": false,
+          "status": "Down 0 HP"
         }
       ],
       "pending_player_push": null,
       "round5": {
         "current_actor": "Logan Brown",
-        "actions_remaining": 2,
-        "free_movement_remaining_m": 6,
-        "reaction_ready": true,
-        "attack_roll_pending": true,
-        "one_fresh_3d6_for_all_Logan_paid_Attacks": "required only if attacking; reuse same faces with separate modifiers and -2 second Attack",
-        "PH03": {
-          "HP": 4,
-          "protection": 1,
-          "distance_m": 2,
-          "minor_wound": true,
-          "reaction_ready": true,
-          "guard": true,
-          "weapon": "nonlethal restraint carrier"
+        "status": "completed",
+        "shared_attack_roll": [
+          6,
+          4,
+          5
+        ],
+        "action1": {
+          "type": "NOCTURNE-15 Attack",
+          "target": "PH03",
+          "total": 21,
+          "defense_after_Dodge": 18,
+          "damage_hp": 3,
+          "ammo_spent": 1
         },
-        "PH01": {
-          "HP": 18,
-          "protection": 3,
-          "distance_vertical_m": 6,
-          "AR_ammo": 28
+        "action2": {
+          "type": "NOCTURNE-15 Attack",
+          "target": "PH03",
+          "total": 19,
+          "defense": 16,
+          "damage_hp": 3,
+          "second_attack_modifier": -2,
+          "ammo_spent": 1
         },
-        "PH02": {
-          "HP": 9,
-          "protection": 0,
-          "location": "upper shaft",
-          "ammo": 6
-        },
-        "PH04": {
-          "HP": 16,
-          "location": "ordinary groundside service route",
-          "guard": true
-        },
-        "Nell": "down ~3m into ordinary maintenance stair from lower landing",
-        "location": "lower shared landing"
+        "PH03": "Down 0 HP after second bullet",
+        "Logan_ammo_after": 5,
+        "Strain_after": 5,
+        "free_move": "3m down difficult maintenance stair toward Nell"
+      },
+      "round6": {
+        "status": "completed",
+        "free_move": "3m farther down difficult maintenance stairs, PH01 LOS blocked",
+        "attempted_attacks": "Two NOCTURNE attacks against PH01 illegal due solid return and therefore unspent; shared dice [3,1,3] nat7 expire unused",
+        "paid_action1": "Sprint, total move10m including earlier3m; final-step roll no bonus distance",
+        "paid_action2": "Interact: open lower service-level door",
+        "Logan_and_Nell": "reached lower ground maintenance vehicle access",
+        "PH01": "free descend final3m ladder, paid close upper maintenance-stair door, paid Guard doorway",
+        "PH02": "Guard loft hatch",
+        "PH04": "moves conventional service route, no direct LOS",
+        "PH03": "Down 0HP, deterioration1/3"
+      },
+      "round7": {
+        "status": "Logan midturn",
+        "Logan_free_move_used_m": 6,
+        "Logan_free_move_remaining_m": 0,
+        "Logan_paid_actions_remaining": 2,
+        "Logan_reaction": "Dodge ready",
+        "Logan_attack_roll": null,
+        "Nell": "moves voluntarily with Logan in lower vehicle access corridor; new main companion sheet created",
+        "relationship_milestone": "Logan's promise of protection and Nell's independent continued companionship",
+        "vehicle_call": "intent announced, no paid Interact, no owned vehicle or summon established",
+        "Nell_pending_initiative": "independent 3d6 must be supplied by player if her initiative needs exact placement"
       }
     },
     "current_decision": {
       "actor": "Logan Brown",
-      "round": 5,
-      "turn_order": "Logan > PH01 > PH02 > PH03 > PH04",
-      "prompt": "You stand over shattered PH03 below maintenance shaft. Choose up to2 paid actions and free movement toward Nell or PH03 while PH01 holds upper opening and PH04 waits ordinary groundside stairs. New physical attack dice once for all legal Round5 paid attacks.",
+      "round": 7,
+      "turn_order": "Logan first; Nell independent initiative to be established; PH01/02/03/04 existing initiative",
+      "prompt": "Both paid actions unspent, free move6m safe already used. Logan began calling his car but no personally owned vehicle or remote summon capability is recorded. Clarify vehicle/contact and choose up to two legal paid actions. Do not invent vehicle or charge action until plausible.",
       "available_actions": 2,
       "available_reactions": 1,
-      "free_normal_move_m": 6,
+      "free_normal_move_m": 0,
       "player_dice_pending": false
     },
     "note": "ACTIVE S01-050 Round5 first 2189-11-12T07:25:35. Logan resumed with no optional Push (Stress0). Round4 Action2 previously hit Turnstile [6,5,6] natural17 +2Might+3Brawling-1rib-2secondAttack=19 vs PH03 Defense16. Canon amended: target placed down open 6m shaft without placement contest; Turnstile forgoes primary damage. Matched dice GHOST automatic raw1 vs P1=0HP, +1 Strain Logan4->5. PH03 6m uncontrolled fall raw6-P1=5HP (precedent S01-006), HP9->4, minor wound, Grounded at landing. Logan follows by deliberate 6m leap, actual separately provided dice [5,4,6] natural15 +Agility3+untrainedAthletics0-rib1 =17 vs severe hazard TN16 SUCCESS, landing across wounded PH03 then standing facing upward, NOCTURNE still held, no Logan damage and no bonus attack; finishes free movement allowance. PH01 free move~3m to upper hatch, paid Draw rifle, paid rifle attack actual independent NPC [3,5,1]+7=16 vs Logan Def17 misses, AR29->28, impacts ladder support; no Logan reaction required or available. PH02 upper free approach ~3m, paid Interact tactical comm to PH04 report lower stair route (no exact Nell position), paid Guard3m upper hatch, shotgun6 unchanged. PH03 starts own Round4 turn, rises from Grounded with paid Stand/Interact and uses free ~2m move along landing; paid Guard3m facing Logan with restraint carrier, does not reach Nell. PH04 free advances~6m via ordinary ground loading entrance, paid Interact tactical comm, paid Guard conventional service stairs; no magical arrival at lower landing. Nell independently moves through unlatched ordinary stair door ~3m down difficult maintenance stairs, not outside or caught. Round4 completes, Round5 Logan first, 2 paid actions +6m safe/3m difficult free movement +one reaction ready. Shared attack dice from Round4 not reused on Round5. Case09 pressure0/6, Phenom approach4/4 complete; no police intervention or secret reveal."
@@ -4119,13 +4247,13 @@
     "include_two_optional_combat_action_slots": true,
     "include_freeform_dialogue_field": true,
     "submission_policy": "only explicitly selected dice/techniques/actions/abilities/reaction/Push and typed dialogue are sent as a new user chat message; no automatic defaults, no free actions, no uncommitted state changes",
-    "user_interaction_state": "S01-050 at 2189-11-12 07:25:35. Round4 Turnstile Logan shared attack [6,5,6] natural17 19 vs PH03 Def16 HIT, player override permits chosen 6m shaft drop; user resumed play no Push, Stress0. Primary no damage, GHOST melee raw1-P1=0HP +1Strain Logan4->5. PH03 uncontrolled 6m fall impact raw6-P1=5HP, 9->4/16, new minor wound, Grounded at lower landing. Logan follows jump user separate [5,4,6] natural15 +Agility3 +untrained Athletics0 -rib1 =17 vs severe TN16 succeeds, lands atop PH03 and stands looking up, keeps pistol, no HP damage, Round4 free movement ends. PH01 moves3m to upper hatch, draws rifle with paid Action1, paid Attack roll actually fair independent [3,5,1] natural9+attack7=16 vs Logan Def17 MISS, AR29->28. PH02 free moves near top, paid Interact comm+Guard top. PH03 Stand paid then free reposition2m then paid Guard 3m facing Logan at lower landing, HP4 P1, reaction ready. PH04 free moves6m into conventional ground service route, paid Interact+Guard conventional stairs, no direct lower-landing LOS. Nell autonomously moves through ordinary stair access and ~3m down first difficult flight, not yet outside; lower landing currently Logan near PH03 2m, upper commander6m vertical. Round5 Logan first: HP11/16 Def17 Guard9 P1 rib minor -1, Stress0/6 Strain5/6 NOCTURNE7/15+45, credits263. Two paid actions, 6m safe/3m difficult free, one reaction ready (last preference Brace), NEW attack triplet required if attacks; prior Round4 [6,5,6] not carried. Analog Archivist available, Street Index expended scene, Anna lawful. Case09 pressure0/6, Phenom approach4/4. No police, no secrets disclosed. Keep companion last.",
+    "user_interaction_state": "S01-051: Round7 Logan midturn; free 6m safe move spent toward vehicle access, both paid actions unspent, Dodge ready. HP11/16 Def17 Guard9 P1 minor ribs -1, Stress0/6 Strain5/6, NOCTURNE5/15+45, credits263. Nell is active main recurring companion with own 18HP Def18 Guard10 P0 and independent agency, see 05_CHARACTERS/NELL_COMPANION_CHARACTER.md and sealed keeper file. PH03 Down0 HP deterioration1/3; PH01 Guard behind closed upper stair; PH02 upper hatch Guard; PH04 convention exit. Logan's declared 'my car' call unresolved: no owned vehicle or remote summon in finalized inventory, no paid action/ammo charged. No Round7 dice yet. Logan's Round7 verbal promise to protect Nell is a lasting bond milestone, not a secret reveal. Case09 pressure0/6, Phenom approach4/4.",
     "dice_roll_pending": null,
     "logan_one_roll_per_attack_turn": true,
     "keeper_npc_roll_exception": "PH01–PH04 present encounter only, explicit player authorization",
     "active_roll_owner": "Player for Logan, Keeper secure RNG for Phenoms in active fight",
     "hot_handoff_file": "09_STATE/CURRENT_CAMPAIGN_STATE.md",
-    "current_round": 5
+    "current_round": 7
   },
   "emergent_threads": {
     "A01": {
@@ -4148,8 +4276,8 @@
       "organization": "F15 Phenoms",
       "mission": "Recover Nell alive at all costs for unverified higher-elite patrons",
       "issued_at": "before_07:12_2189-11-12_exact_time_unknown",
-      "current_status": "PH03_wounded_on_lower_landing_Nell_descending_maintenance_stairs_Logan_lower_landing_beneath_commander",
-      "current_time": "2189-11-12T07:25:35",
+      "current_status": "Round7: Logan and Nell lower vehicle-access corridor; PH01 guarding closed upper stair entrance, PH02 upper hatch, PH03 Down 0 HP, PH04 conventional ground service access",
+      "current_time": "2189-11-12T07:25:47",
       "building": "Slateglass Annex, Upper Halo Stack",
       "specific_unit_identified": true,
       "permission_to_enter_Logan_home": false,
@@ -4183,7 +4311,7 @@
           ],
           "actions_per_turn": 2,
           "reactions_per_round": 1,
-          "position": "Upper loft bedroom maintenance hatch rim ~6m vertically above Logan, Northstar AR drawn (28 loaded), shot once down clear open shaft and missed",
+          "position": "Lower shared landing under 6m shaft, 3m stairwell entrance now CLOSED; paid Guard real doorway Round6; no LOS to Logan/Nell in lower vehicle corridor",
           "held_item": "Northstar AR",
           "prepared_guard_round3": false
         },
@@ -4212,7 +4340,7 @@
           ],
           "actions_per_turn": 2,
           "reactions_per_round": 1,
-          "position": "Inside upper loft ~1m from open hatch, wounded HP9 P0, Rainmaker shotgun with 6 shells, prepared Guard 3m against approach at upper entrance",
+          "position": "Upper loft near open service shaft hatch, Guard upper approach, no lower-corridor LOS",
           "reaction_choice_if_guard_fired": "Dodge (+2 Defense to17) declared before Logan rolls",
           "reaction_spent_round2": "Dodge versus Logan Guard shot",
           "held_target": null,
@@ -4241,7 +4369,7 @@
           "name": "Iri Sen",
           "role": "Technical recovery",
           "tier": 3,
-          "hp": 4,
+          "hp": 0,
           "hp_max": 16,
           "defense": 16,
           "armor": 1,
@@ -4260,7 +4388,7 @@
           ],
           "actions_per_turn": 2,
           "reactions_per_round": 1,
-          "position": "Two-level-lower shared service landing ~6m below loft, ~2m from Logan after rising and retreating across landing, HP4 P1 with new minor wound, restraint carrier held, paid Guard 3m facing Logan; Nell has moved through stair door beyond",
+          "position": "Down at lower shared service landing near shaft after Logan's two Round5 NOCTURNE hits, not stabilized, death/core-failure deterioration1/3",
           "armor_wear": [
             {
               "scene_id": "S01-040",
@@ -4269,7 +4397,7 @@
               "new": 1
             }
           ],
-          "held_item": "nonlethal restraint carrier",
+          "held_item": null,
           "prepared_restraint_carrier": true,
           "shaft_discovered_round3": true,
           "reaction_spent_round4": "Prior Guard counterstrike before his own Round4 turn; refreshed at start PH03 turn, new paid Guard covers 3m toward Logan on lower landing",
@@ -4287,7 +4415,14 @@
               "physical_check_penalty": -1,
               "status": "untreated"
             }
-          ]
+          ],
+          "down_deterioration": {
+            "current": 1,
+            "max": 3,
+            "stabilized": false,
+            "first_downed_round": 5
+          },
+          "reaction_ready": false
         },
         {
           "id": "PH-04",
@@ -4314,7 +4449,7 @@
           ],
           "actions_per_turn": 2,
           "reactions_per_round": 1,
-          "position": "Ordinary ground-level service-loading entry/stair corridor ~6m further inside, Guard 3m normal exit, no line of sight to lower shared landing or secret shaft",
+          "position": "Conventional groundside service-loading/stair access, repositioning toward possible lower exits after PH01 warning, no direct lower vehicle-corridor LOS",
           "prepared_guard_round4": true
         }
       ],
@@ -4342,7 +4477,7 @@
       "combat_started": true,
       "last_warning_at": "2189-11-12T07:24:50",
       "last_contact_at": "2189-11-12T07:25:35",
-      "current_objective": "Prevent Nell reaching escape and recover her alive. Logan is active obstruction; may use lethal force but subject to turn order, geometry, ammo and dice."
+      "current_objective": "Recover Nell alive; Logan an obstruction. Must physically reach lower vehicle-access route and preserve LOS/turn economy. No automatic capture."
     }
   },
   "session_event_history": {
@@ -4363,7 +4498,7 @@
     "history_handoff_archive": "09_STATE/ARCHIVE/SESSION_01_HANDOFF_THROUGH_S01-047.md",
     "previous_scene_snapshot": "09_STATE/ARCHIVE/SCENE_S01-047_FULL_PRECOMPACTION.json"
   },
-  "world_state_schema_note": "Only current combat state lives in current_scene. Historical scene snapshot S01-047 and older session events are in immutable 09_STATE/ARCHIVE files; CURRENT_CAMPAIGN_STATE.md is compact human-readable live handoff. Never reconstruct live status from archived status fields.",
+  "world_state_schema_note": "Current tactical state and resource edits reflect newest chat consolidation at S01-051. Older archived snapshots are historical. Nell main companion mechanics are in persistent_companions, user-visible sheet in 05_CHARACTERS, hidden origin/reproductive capacity in keeper_only_truths and 08_KEEPER sheet. Never reveal secrets in public HUD. Do not reconstruct live status from archived events.",
   "rules_amendments": [
     {
       "out_of_game": true,
@@ -4374,6 +4509,95 @@
       "new_effect": "Forfeit damage; put the target wherever you choose, including down shafts or into hazards.",
       "retroactive_to_pending_attack": true,
       "advances_campaign_time": false
+    }
+  ],
+  "persistent_companions": [
+    {
+      "id": "NELL-S01-MAIN",
+      "name": "Nell",
+      "pronouns": "she/her",
+      "role": "main_recurring_companion",
+      "keeper_controls_agency": true,
+      "player_controls_Logan_only": true,
+      "public_sheet": "05_CHARACTERS/NELL_COMPANION_CHARACTER.md",
+      "sealed_profile": "08_KEEPER/NELL_COMPANION_SEALED_PROFILE.md",
+      "identity_player_known": "Nell (self-reported), adult, other legal/biological details unverified in character",
+      "attributes": {
+        "Might": 3,
+        "Agility": 4,
+        "Endurance": 3,
+        "Perception": 2,
+        "Logic": 1,
+        "Nerve": 2,
+        "Presence": 2
+      },
+      "skills": {
+        "Brawling": 3,
+        "Athletics": 3,
+        "Evasion": 3,
+        "Blades": 2,
+        "Stealth": 2,
+        "Empathy": 2,
+        "Streetwise": 1,
+        "Survival": 1,
+        "Investigation": 1,
+        "Persuasion": 1,
+        "Deception": 1
+      },
+      "unlisted_skills_default": 0,
+      "hp": 18,
+      "hp_max": 18,
+      "defense": 18,
+      "guard": 10,
+      "protection": 0,
+      "stress": 0,
+      "strain": 0,
+      "wounds": [],
+      "unarmed_base_raw": 2,
+      "unarmed_attack_modifier": 6,
+      "grapple_modifier": 6,
+      "blades_modifier_without_weapon": 5,
+      "initiative_modifier": 6,
+      "combat_actions_per_turn": 2,
+      "combat_reactions_per_round": 1,
+      "free_move_safe_m": 6,
+      "free_move_difficult_m": 3,
+      "paid_sprint_total_m": 10,
+      "close_techniques_equipped": [
+        {
+          "id": "GF-C09",
+          "name": "Dockside Shoulder Cast",
+          "tier": "Standard",
+          "effect": "on paid successful adjacent Attack, forfeit damage; throw target up to2m clear traversable floor, Off-Balance -1 next Attack; no automatic hazard"
+        },
+        {
+          "id": "CLOSE-GUARD-CATCH",
+          "name": "Guard-Catch",
+          "tier": "Standard",
+          "effect": "replace one eligible melee Parry reaction: +2 Defense; if attacker misses, Off-Balance -1 next Attack"
+        }
+      ],
+      "ranged_techniques_equipped": [],
+      "ranged_slots_unfilled": 2,
+      "equipment": {
+        "held_weapon": null,
+        "armor": null,
+        "carried_blade": null,
+        "firearm": null,
+        "personal_vehicle": null,
+        "other_items": "unknown unless observed or acquired",
+        "credits": "unknown; independent of Logan"
+      },
+      "current_position": "Lower-ground vehicle-access corridor, alongside Logan 6m from junction",
+      "current_status": "unarmed; moving with Logan voluntarily; no established wounds",
+      "reaction_ready": "pending her own turn refresh",
+      "narrative_history_ref": "05_CHARACTERS/NELL_COMPANION_CHARACTER.md",
+      "relationship_to_Logan": "consensual overnight intimacy, breakfast companionship, Logan protective promise; no forced permanent bond",
+      "new_initiative_needed": true,
+      "initiative_roll_owner": "PLAYER by default; PH01-PH04-only Keeper NPC dice exception does not apply",
+      "no_GHOST": true,
+      "no_extra_actions": true,
+      "biological_truth_communication": "KEEPer_SEALED separate profile; do not expose in player HUD"
     }
   ]
 }
