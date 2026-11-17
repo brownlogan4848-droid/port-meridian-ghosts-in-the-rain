@@ -162,8 +162,8 @@ if state.get('campaign_status') == 'not_started' and pc.get('name') == 'Logan Br
  check(pc.get('historical_medical_records',{}).get('status')=='PROTECTED_UNKNOWN', 'Medical record secrecy prematurely resolved')
  check(pc.get('personal_nonproperty_obligations',{}).get('choice')=='A', 'Known personal debts invented')
 
-# Active-campaign fast-state and archival integrity checks.
-# Historical archives are lossless; they must not replace the current scene.
+# Active campaign: handoff is sole live source; JSON plus archived events are frozen historical integrity checks.
+# Never compare a NEW handoff scene/round or resource total against historical snapshot current_scene.
 if state.get('campaign_status') == 'active':
  check((root/'AGENTS.md').is_file(), 'Missing AGENTS.md root AI routing instructions')
  hot_file=root/'09_STATE/CURRENT_CAMPAIGN_STATE.md'
@@ -172,7 +172,9 @@ if state.get('campaign_status') == 'active':
  current=state.get('current_scene') or {}
  scene_id=current.get('scene_id')
  check(isinstance(scene_id,str) and bool(scene_id), 'Active scene_id missing')
- check(scene_id in hot, 'Active handoff scene_id disagrees with machine current_scene')
+ check('CURRENT CAMPAIGN STATE' in hot and 'SINGLE-FILE' in hot.upper(), 'Sole active handoff contract missing')
+  check(state.get('live_state_migration',{}).get('status')=='FROZEN_HISTORICAL_SNAPSHOT_NOT_LIVE', 'Historical JSON snapshot lacks freeze marker')
+  check(state.get('live_state_migration',{}).get('authoritative_live_file')=='09_STATE/CURRENT_CAMPAIGN_STATE.md', 'Sole active authority metadata mismatch')
  check(current.get('time_local')==state.get('in_world_datetime'), 'Current scene time differs from world timestamp')
  check(current.get('combat_active') is True or isinstance(current.get('combat_active'),bool), 'Combat active flag absent/invalid')
  check(current.get('combat_state',{}).get('current_actor') is not None or not current.get('combat_active'), 'Active combat actor missing')
@@ -221,7 +223,7 @@ if state.get('campaign_status') == 'active':
   tail=state.get('session_events',[])
   check(archive_total==hist.get('archived_event_count'), 'Archive record count diverges from pointer index')
   check(len(tail)+archive_total==hist.get('total_events_preserved'), 'Live+archived event total diverges')
-  check(not tail or tail[-1].get('scene_id')==scene_id, 'Latest structured event differs from active scene')
+  check(not tail or tail[-1].get('scene_id')==scene_id, 'Frozen historical tail must align with frozen snapshot scene')
   check(len(tail)<=12, 'Live event tail should be rotated at 12 records for fast lookups')
   for source in [hist.get('history_handoff_archive'),hist.get('previous_scene_snapshot')]:
    if source: check((root/source).is_file(),f'Historical source missing: {source}')
