@@ -108,8 +108,12 @@ check(len(hot)<20000, 'Live state file must stay compact (<20KB), not an accumul
 check('CURRENT CAMPAIGN STATE' in hot and 'SINGLE-FILE' in hot.upper(), 'Live state file lost its header or single-file contract')
 check('not started' not in hot.lower(), 'Stale unstarted-campaign claim in the live state file')
 check(not (root/'09_STATE/world_state.json').exists(), 'world_state.json is archived; it must not reappear as a second live tracker')
-ledger=(root/'09_STATE/LOGAN_BROWN_CHARACTER.md').read_text(encoding='utf-8')
-check('Decision 74' in ledger and 'GHOST' in ledger, 'Signed character ledger lost Decisions 1-74')
+sheet=(root/'09_STATE/LOGAN_BROWN_CHARACTER.md').read_text(encoding='utf-8')
+for part in ['## Attributes','## Skills','## Combat techniques','## Equipment','GF-C13','GF-C10','GF-R10','GF-R11','NOCTURNE-15']:
+ check(part in sheet, f'Character sheet missing {part}')
+check(len(sheet)<20000, 'Character sheet should stay a compact sheet, not a decision log')
+log=root/'09_STATE/ARCHIVE/LOGAN_BROWN_CREATION_LOG_D1-D74.md'
+check(log.is_file() and 'Decision 74' in log.read_text(encoding='utf-8'), 'Signed creation log (Decisions 1-74) missing from the archive')
 for p in sorted((root/'09_STATE/ARCHIVE').glob('*')):
  if p.suffix=='.json':
   try: json.loads(p.read_text(encoding='utf-8'))

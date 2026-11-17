@@ -14,6 +14,6 @@
 
 **Decision 73 later continuity (supplement to D61):** The already-owned NOCTURNE-15, which is also the one D72 personal artifact, accompanied Logan when his still-unknown maker/manufacturing system created him and remained with him upon his street reawakening. Logan thinks it came from Johns; Johns remembers joint customization, not original manufacture. The weapon's own maker, reason for creation-time possession and any link to GHOST are still UNDETERMINED. This fact must not be revealed to Logan by the Keeper without lawful evidence. See the weapon's canonical equipment reference, `04_EQUIPMENT/LOGAN_NOCTURNE_15_SIGNATURE_PISTOL.md`.
 
-**Sources:** `03_PLAYER/CHARACTER_CREATION.md` Stage 8; `08_KEEPER/CAMPAIGN_SECRETS.md` origin protocol; `09_STATE/LOGAN_BROWN_CHARACTER.md`; `09_STATE/CURRENT_CAMPAIGN_STATE.md`.
+**Sources:** `03_PLAYER/CHARACTER_CREATION.md` Stage 8; `08_KEEPER/CAMPAIGN_SECRETS.md` origin protocol; `09_STATE/LOGAN_BROWN_CHARACTER.md`; `09_STATE/ARCHIVE/LOGAN_BROWN_CREATION_LOG_D1-D74.md`; `09_STATE/CURRENT_CAMPAIGN_STATE.md`.
 
 **Stage 9 Decision 62 confirmed:** S-RED expiration/renewal details are protected/unknown; current credential validity persists. The confirmed GHOST trainer/street-awakening/false-memory/future-callback facts above are locked as player-established continuity, without choosing a manufacturer, badge issuer, exact fabrication method, or callback timing. **Next Decision 63:** firearm carry legality (existing NOCTURNE-15, active S-RED, real site/legal limitations).

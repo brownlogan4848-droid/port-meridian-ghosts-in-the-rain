@@ -23,7 +23,7 @@
 
 ## Where things live
 - `09_STATE/CURRENT_CAMPAIGN_STATE.md`: the one live file.
-- `09_STATE/LOGAN_BROWN_CHARACTER.md`: signed character-creation ledger (read only when permanent identity matters).
+- `09_STATE/LOGAN_BROWN_CHARACTER.md`: Logan's character sheet (stats, techniques, gear, background). His full creation history, Decisions 1–74, is archived in `09_STATE/ARCHIVE/LOGAN_BROWN_CREATION_LOG_D1-D74.md`.
 - `09_STATE/ARCHIVE/`: Session 1 history (earlier handoffs, event logs, migration snapshot). Use it to look up past details, never for current values.
 - `11_APP/`: the Port Meridian Keeper web app. It packs these sources into one page; rebuild with `python 11_APP/build.py` after sources change.
 

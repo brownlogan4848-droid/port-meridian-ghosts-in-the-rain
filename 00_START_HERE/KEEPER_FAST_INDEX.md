@@ -1,6 +1,6 @@
 # KEEPER FAST INDEX — which file answers which question
 
-Read `09_STATE/CURRENT_CAMPAIGN_STATE.md` first, then `AGENTS.md` for the play contract. Use this table to open only the one or two sources a reply actually needs. Don't load all 50 case dossiers or the ~135KB signed character ledger for a routine turn.
+Read `09_STATE/CURRENT_CAMPAIGN_STATE.md` first, then `AGENTS.md` for the play contract. Use this table to open only the one or two sources a reply actually needs. Don't load all 50 case dossiers for a routine turn.
 
 ## Startup
 1. `09_STATE/CURRENT_CAMPAIGN_STATE.md`: the live scene, resources and pending decision. Its scene and timestamp outrank older memory.
@@ -20,7 +20,7 @@ Read `09_STATE/CURRENT_CAMPAIGN_STATE.md` first, then `AGENTS.md` for the play c
 | **Companion, dice entry, action slots, techniques** | `08_KEEPER/LIVE_COMPANION_TRACKER.md` + `LIVE_COMPANION_CONFIG.json` |
 | **Reply shape** | `08_KEEPER/OUTPUT_FORMAT.md` |
 | **NIGHTSHADE-9 car, summon and routing roll** | `04_EQUIPMENT/LOGAN_NIGHTSHADE_9_SIGNATURE_VEHICLE.md` |
-| **Logan's creation decisions D1–74 and lasting facts** | `09_STATE/LOGAN_BROWN_CHARACTER.md` (only when needed); protected origin `08_KEEPER/LOGAN_BROWN_ORIGIN_LOCK_D61.md` |
+| **Logan's stats, techniques, gear, background** | `09_STATE/LOGAN_BROWN_CHARACTER.md`; how a choice was made `09_STATE/ARCHIVE/LOGAN_BROWN_CREATION_LOG_D1-D74.md`; protected origin `08_KEEPER/LOGAN_BROWN_ORIGIN_LOCK_D61.md` |
 | **Nell** | public sheet `05_CHARACTERS/NELL_COMPANION_CHARACTER.md`; Keeper-only `08_KEEPER/NELL_COMPANION_SEALED_PROFILE.md` |
 | **Phenoms and the Nell retrieval** | `08_KEEPER/PHENOMS_NELL_ASSET_RECOVERY.md`, `07_CASES/keeper/A01_GLASS_CRADLE.md` |
 | **Case 09, case pressure, Anna petitions** | live state file for current status; `07_CASES/keeper/CASE_09_A_MEMORY_OF_RAIN.md`; `01_RULES/ANNA_REMOTE_CASEWORK.md` for the rules |
