@@ -1,5 +1,7 @@
 # The combat-to-story procedure — central Keeper training
 
+> **Live combat adjudication:** Read `01_RULES/COMBAT_FASTFLOW_V3.md` first. Its named-zone E/C/M/F band system and concise turn script govern routine play from Round 7; preserve all listed hard physical limits, underlying gear numbers, checks, conditions and user-approved exceptions.
+
 This is a combat-first investigative campaign. Fights must change the truth available to the player and who can act on it. They are not just rewards between dialogue scenes.
 
 ## Build every important fight as five connected layers
@@ -30,7 +32,7 @@ Logan always enters THREE actual physical D6 faces through the permanent compani
 ## Combat fairness audit (run each fight)
 1. Are there **two actions and one reaction** for every combatant, bosses included?
 2. Are the participants' two close and two ranged technique loadouts fixed and legal?
-3. Are distances, cover, ammunition, wounds and clocks tracked?
+3. Are named zones, E/C/M/F range bands, actual line-of-sight, cover, ammunition, wounds and trigger-based clocks tracked?
 4. Did each enemy get a sensible objective, equipment and reason to be present?
 5. Is the PC allowed to improvise, withdraw, use nonlethal force or negotiate?
 6. Will any essential evidence still be discoverable if a roll or objective fails?
