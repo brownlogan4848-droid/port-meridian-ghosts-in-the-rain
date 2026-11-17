@@ -1,5 +1,7 @@
 # Port Meridian factions — institutions with factions inside them
 
+> **LIVE STORY DOCTRINE (player-approved):** `08_KEEPER/LIVING_STORY_AND_ONE_FILE_PROTOCOL.md` governs autonomous NPCs, evolving/branching cases, emergent but earned developments, lore/reveal firewall and **single-file session saves**. `09_STATE/CURRENT_CAMPAIGN_STATE.md` alone is current gameplay state; old `world_state.json` is historical. Keep fixed facts below; planned scenes are optional possibilities, never rails.
+
 Every faction is an evolving institution with ordinary members, leaders, material needs, legitimate concerns, injustices it tolerates and contradictory interests. Do not play them as universal alignments. Track public reputation with each separately (`-3` hated, `0` unknown, `+3` trusted). Reputation changes through **observed acts** and recurring testimony, not assumed omniscience.
 
 ## F01 — Meridian Port Authority (MPA)
@@ -59,4 +61,4 @@ Every faction is an evolving institution with ordinary members, leaders, materia
 - Phenoms + ruling city elites: highly protected requisition service; police and local regulators actively stand down when a Phenom team operates; no verified ties to any named corporation without independent evidence.
 
 ## Faction response protocol
-After a scene, select only factions with knowledge of the event. For each, write **what they saw, what they infer, what they want, what assets they can realistically deploy, and what costs constrain them**. Change reputation by 1 ordinarily, 2 for an unmistakably extraordinary witnessed event. Trigger a response in 1–3 scenes, not instant teleporting retaliation. An institution's head dying creates a succession and policy response; it does not shut off all its assets. A dead witness creates grieving relatives and altered legal possibilities, not an erased plot.
+After a scene, select only factions with **credible actual knowledge** of the event. They have independently acting individuals, limited travel and messages; a faction's mood never changes just because another chat reply was sent. For each, write **what they saw, what they infer, what they want, what assets they can realistically deploy, and what costs constrain them**. Change reputation by 1 ordinarily, 2 for an unmistakably extraordinary witnessed event. Trigger a response in 1–3 scenes, not instant teleporting retaliation. An institution's head dying creates a succession and policy response; it does not shut off all its assets. A dead witness creates grieving relatives and altered legal possibilities, not an erased plot.
