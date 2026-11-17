@@ -38,7 +38,7 @@
 
 **Other conditions:** Held blocks movement until paid Escape; Grounded can feasibly act but paid **Stand/Interact** before Sprint, crawl short difficult free step; Off-Balance −1 next Attack. Throws/shoves of only 1–3m are *local*, never a free full-zone move. A specifically named Guard covers a **narrow threshold**, not a 360° circle.
 
-**Different progress ladder:** Pursuit `Contact / Near / Far / Escaping / Gone` is **chase lead**, not Engaged/Close/Medium/Far shooting distance. The NIGHTSHADE-9 road summon needs paid Interact and real travel; no instant arrival or flying car.
+**Different progress ladder:** Pursuit `Contact / Near / Far / Escaping / Gone` is **chase lead**, not Engaged/Close/Medium/Far shooting distance. The NIGHTSHADE-9 road summon is always available: paid Interact plus a fresh player routing roll (3d6+5 console, or 3d6+4 service routes with Street Index +2) vs route TN12/14/16; the result scales the Keeper-set base ETA (×½ / ×1 / ×1.5 / ×2). Real travel, no instant arrival or flying car. Full table: `04_EQUIPMENT/LOGAN_NIGHTSHADE_9_SIGNATURE_VEHICLE.md`.
 
 ## Screen 4: ending and player handoff
 

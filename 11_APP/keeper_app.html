@@ -302,6 +302,7 @@ APP RULES
  "dice_request":{"who":"none|Logan|Nell","reason":"what the roll is for","modifier":"+6","tn":"14"},
  "push_eligible":false,
  "abilities":{"analog_archivist":"available|spent","street_index":"available|spent"},
+ "vehicle":{"status":"parked|en route|arrived|blocked","where":"where the car is now","pickup":"pickup point or empty","eta":"time left, e.g. 2 min 15 s","arrives_at":"in-world clock time or empty"},
  "anna":"Anna petition status in one line","clocks":["label n/m"],"npc_dice_used":[]}
  - beat: one plain past-tense sentence (under 140 characters) of what happened this turn, for the app's case log. Example: Logan summoned the car while Nell watched the stairwell and PH01 reopened the upper door.
  - notes: up to 6 short lines of what Logan knows or suspects that matters now (this replaces OUTPUT_FORMAT's "What is known / suspected" section). Only what Logan could know.
@@ -312,7 +313,8 @@ APP RULES
 2. Player messages arrive as lines built by the companion: "Free move:", "Action 1:", "Action 2:", "Logan dice: [a,b,c] natural N", "Nell's dice:", "Push:", "Reaction:", "Ability:", "Anna:", and "Logan:" for his own words and actions. Treat each as a declaration to adjudicate; an illegal action is not spent. Absent lines were not chosen. Never invent Logan's speech, choices, thoughts or dice. If a needed roll is missing, resolve what you legally can, stop, and set dice_request.
 3. Phenom PH01-PH04 dice in the active encounter: if a roll_phenom_dice tool is available, call it for every PH01-PH04 roll and use exactly the faces it returns. Otherwise a PHENOM DICE POOL appears at the end of this brief: consume it left to right, never skip or reorder, and list each set used in npc_dice_used as {"actor":"PH01","purpose":"AR28 attack","faces":[a,b,c]}. Every face goes in the rolls block. No Keeper dice for Logan, Nell, Anna or any other NPC.
 4. Reference library: everything is listed in LIBRARY INDEX. Use the read_reference tool (if available) to read a file or part only when this reply needs it, per KEEPER_FAST_INDEX. 02_WORLD/CULTURE_AND_EVERYDAY_LIFE.md, 02_WORLD/CITY_BIBLE.md and the district files are good sources of texture for a new location. Keeper-only secrets never appear as narration.
-5. Continuity comes from LIVE STATE (the last saved CURRENT_CAMPAIGN_STATE.md), the turns in this conversation, and CURRENT HUD. The app saves the state file only when the player asks for a checkpoint; never claim you saved anything to GitHub.
+5. NIGHTSHADE-9 summon (player-approved rule; full table in 04_EQUIPMENT/LOGAN_NIGHTSHADE_9_SIGNATURE_VEHICLE.md, summary in the quick card). "Summon NIGHTSHADE-9" is always a legal choice: one paid Interact in combat, no action outside combat, plus a fresh player-supplied routing roll sent on a "Routing dice:" line (never the attack triplet). Console routing is 3d6 + Perception 3 + Vehicles 2 = +5; service-route routing is 3d6 + Perception 3 + Streetwise 1 = +4, plus 2 if Street Index is used (then spent for the scene). Before applying the roll, set the base ETA from real geography (same complex 6 rounds, same district 3 minutes, neighboring district 15 minutes, across the city 35 or 75 in closures) and the route TN from real conditions (12 clear, 14 contested, 16 hostile). Natural 18 or beat by 5+ halves the ETA; meet or beat by 1-4 is on time; miss by 1-3 is x1.5 with one named obstacle; miss by 4+ or natural 3 is x2 with a complication. Put base ETA, TN, the roll and the final ETA in the rolls block, keep the car in the hud vehicle field, and count down in in-world time (six-second rounds in combat). The car arrives only when the time has passed and the route still holds; boarding is physical. In the prose, let the summon feel like part of the city: the console's chirp, the route resolving, traffic somewhere far off making room or not.
+6. Continuity comes from LIVE STATE (the last saved CURRENT_CAMPAIGN_STATE.md), the turns in this conversation, and CURRENT HUD. The app saves the state file only when the player asks for a checkpoint; never claim you saved anything to GitHub.
 </script>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/marked/12.0.2/marked.min.js"></script>
@@ -325,6 +327,7 @@ const BUNDLE = /*__BUNDLE__*/null;
 const ACTION_GROUPS = [
   ["Attack", ["Attack: NOCTURNE-15", "Attack: Brawling"]],
   ["Technique", ["tech:GF-R10", "tech:GF-R11", "tech:GF-C13", "tech:GF-C10"]],
+  ["Vehicle", ["Summon NIGHTSHADE-9"]],
   ["Move", ["Sprint", "Disengage"]],
   ["Tactical", ["Aim", "Reload", "Draw / Swap", "Guard", "Grapple / Shove", "Help"]],
   ["Interact", ["Interact / Stand / Console / Door", "Hack local device", "Stabilize", "Recover", "Meaningful social offer"]],
@@ -335,6 +338,8 @@ const TECHS = [
   { id: "GF-C13", name: "Duster-Line Wall Glide", short: "Wall Glide", range: "C", act: "Attack: Brawling", d: "Engaged melee hit: −1 raw, shift into real adjacent cover." },
   { id: "GF-C10", name: "Turnstile Leg Reap", short: "Leg Reap", range: "C", act: "Attack: Brawling", d: "Engaged melee hit: forfeit damage, choose placement incl. real shafts/hazards." },
 ];
+const SUMMON = "Summon NIGHTSHADE-9";
+const ROUTES = { console: { label: "Console routing", mod: 5, detail: "Perception + Vehicles +5" }, service: { label: "Service routes", mod: 4, detail: "Perception + Streetwise +4" } };
 const REACTIONS = ["Dodge", "Brace", "Parry", "Guard reaction"];
 const MOVES = ["Step to adjacent zone (6m safe)", "Difficult step (3m)", "Hold position"];
 const SEED_HUD = {
@@ -355,6 +360,7 @@ const SEED_HUD = {
   shared_attack_dice: null, dice_request: { who: "none" }, push_eligible: false,
   abilities: { analog_archivist: "available", street_index: "spent" },
   anna: "No response due · ANNA-S01-C09-002 conditional SC-10 access", clocks: ["Phenom approach 4/4 complete", "Case09 pressure 0/6"],
+  vehicle: { status: "parked", where: "Upper Halo Stack public parking near Trellis Tower", pickup: "", eta: "", arrives_at: "" },
   npc_dice_used: [],
 };
 
@@ -362,7 +368,7 @@ const SEED_HUD = {
 const S = { hud: structuredClone(SEED_HUD), stateMd: BUNDLE ? BUNDLE.state : "", stateSavedAt: "repository", turns: [], lastSaveSeq: 0, tier: "default" };
 const F = blankForm();
 const U = { status: false, turn: null, more: false };   // which drawers are open (null = automatic)
-function blankForm() { return { move: "", moveNote: "", slots: [{ act: "", target: "", tech: "" }, { act: "", target: "", tech: "" }], dice: [0,0,0], nell: [0,0,0], push: false, reaction: "", archivist: false, street: false, anna: "", text: "", ooc: false, confirmSkipRoll: false }; }
+function blankForm() { return { move: "", moveNote: "", slots: [{ act: "", target: "", tech: "" }, { act: "", target: "", tech: "" }], dice: [0,0,0], nell: [0,0,0], route: "console", routeDice: [0,0,0], push: false, reaction: "", archivist: false, street: false, anna: "", text: "", ooc: false, confirmSkipRoll: false }; }
 let sample = null, toolsOK = false, downloads = null, busy = false, ctl = null, streamEl = null, lastError = null;
 let store = null;
 let recentView = 1;   // exchanges kept in the main story view
@@ -753,10 +759,13 @@ function validate() {
   if (F.ooc) return { issues: F.text.trim() ? [] : ["empty"], missingReq: false, locked, attacks: [] };
   if (partial(F.dice)) issues.push("Finish all three of Logan's dice, or clear them.");
   if (partial(F.nell)) issues.push("Finish all three of Nell's dice, or clear them.");
+  const summons = used.filter(s => s.act === SUMMON).length;
+  if (summons > 1) issues.push("One summon at a time. Pick it in one slot.");
+  if (summons && !F.routeDice.every(Boolean)) issues.push("The summon needs your routing roll (3d6).");
   if (attacks.length && !locked && !F.dice.every(Boolean)) issues.push("Attacks need your 3d6 triplet.");
   if (used.filter(s => s.act === "Sprint").length > 1) issues.push("Sprint covers 10m total for the turn. Pick it once.");
   if (h.combat && used.length > (h.actions_remaining ?? 2)) issues.push("You have " + (h.actions_remaining ?? 2) + " paid action(s) left this turn.");
-  const anything = F.move || used.length || F.dice.some(Boolean) || F.nell.some(Boolean) || F.reaction || F.archivist || F.street || F.anna.trim() || F.text.trim() || F.push;
+  const anything = F.move || F.routeDice.some(Boolean) || used.length || F.dice.some(Boolean) || F.nell.some(Boolean) || F.reaction || F.archivist || F.street || F.anna.trim() || F.text.trim() || F.push;
   if (!anything) issues.push("empty");
   const req = h.dice_request?.who;
   const missingReq = (req === "Logan" && !F.dice.every(Boolean) && !(attacks.length && locked)) || (req === "Nell" && !F.nell.every(Boolean));
@@ -770,8 +779,13 @@ function composeMessage(locked) {
   F.slots.forEach((s, i) => {
     if (!s.act) return;
     const t = TECHS.find(x => x.id === s.tech);
-    L.push("Action " + (i + 1) + ": " + s.act + (s.target.trim() ? " → " + s.target.trim() : "") + (t ? " [technique: " + t.name + " (" + t.id + ")]" : ""));
+    const detail = s.target.trim() ? (s.act === SUMMON ? " → pickup: " : " → ") + s.target.trim() : "";
+    L.push("Action " + (i + 1) + ": " + s.act + detail + (t ? " [technique: " + t.name + " (" + t.id + ")]" : ""));
   });
+  if (F.slots.some(s => s.act === SUMMON) && F.routeDice.every(Boolean)) {
+    const r = ROUTES[F.route], si = F.route === "service" && F.street;
+    L.push("Routing dice: [" + F.routeDice.join(",") + "] natural " + F.routeDice.reduce((a, b) => a + b, 0) + " (" + r.label.toLowerCase() + ": " + r.detail + (si ? ", Street Index +2" : "") + ")");
+  }
   const attacking = F.slots.some(slotHasAttack);
   if (F.dice.every(Boolean)) L.push("Logan dice: [" + F.dice.join(",") + "] natural " + F.dice.reduce((a, b) => a + b, 0) + (attacking ? " (attack triplet for this turn)" : h.dice_request?.who === "Logan" && h.dice_request.reason ? " (for: " + h.dice_request.reason + ")" : ""));
   else if (attacking && locked) L.push("Logan dice: reuse this turn's locked attack triplet [" + h.shared_attack_dice.join(",") + "]");
@@ -804,7 +818,9 @@ function renderCompanion() {
     el("span", { class: "chip " + ((h.actions_remaining ?? 0) > 0 ? "on" : "off") }, (h.actions_remaining ?? 0) + " action" + (h.actions_remaining === 1 ? "" : "s")),
     el("span", { class: "chip " + (h.free_move === "ready" ? "on" : "off") }, "move " + (h.free_move || "?")),
     el("span", { class: "chip " + (/ready/i.test(h.reaction || "") ? "on" : "off") }, h.reaction || "reaction ?"),
-    Array.isArray(h.shared_attack_dice) ? el("span", { class: "chip amber" }, "triplet [" + h.shared_attack_dice.join(",") + "]") : null));
+    Array.isArray(h.shared_attack_dice) ? el("span", { class: "chip amber" }, "triplet [" + h.shared_attack_dice.join(",") + "]") : null,
+    carChip(h)));
+  else if (carChip(h)) inner.append(el("div", { class: "chips" }, carChip(h)));
 
   // Status drawer
   const actors = [...(h.enemies || []), ...(h.allies || [])];
@@ -819,6 +835,7 @@ function renderCompanion() {
         el("dt", {}, "Gear"), el("dd", {}, "NOCTURNE " + (h.ammo_loaded ?? "–") + "/" + (h.ammo_capacity || 15) + " + " + (h.ammo_spare ?? "–") + " spare · " + (h.credits ?? "–") + " cr"),
         h.zone ? [el("dt", {}, "Zone"), el("dd", {}, h.zone)] : null,
         h.cover_los ? [el("dt", {}, "Sightlines"), el("dd", {}, h.cover_los)] : null,
+        h.vehicle ? [el("dt", {}, "Car"), el("dd", {}, carLine(h.vehicle))] : null,
         h.anna ? [el("dt", {}, "Anna"), el("dd", {}, h.anna)] : null,
         (h.clocks || []).length ? [el("dt", {}, "Clocks"), el("dd", {}, h.clocks.join(" · "))] : null,
         el("dt", {}, "Abilities"), el("dd", {}, "Archivist " + (ab.analog_archivist || "?") + " · Street Index " + (ab.street_index || "?"))),
@@ -856,13 +873,26 @@ function renderCompanion() {
           select("f-a" + i, ACTION_GROUPS, slotValue(s), x => {
             if (x.startsWith("tech:")) { s.tech = x.slice(5); s.act = TECHS.find(t => t.id === s.tech).act; }
             else { s.act = x; s.tech = ""; }
+            if (!F.slots.some(z => z.act === SUMMON)) F.routeDice = [0,0,0];
             renderCompanion();
           }, off, "No action", actionLabel),
-          el("input", { type: "text", id: "f-t" + i, placeholder: "target / detail", value: s.target, disabled: off || !s.act, oninput: e => { s.target = e.target.value; } }))));
+          el("input", { type: "text", id: "f-t" + i, placeholder: s.act === SUMMON ? "pickup point" : "target / detail", value: s.target, disabled: off || !s.act, oninput: e => { s.target = e.target.value; } }))));
     });
     turnBody.push(el("div", { class: "tchips", role: "group", "aria-label": "Equipped techniques" }, TECHS.map(t => el("button", {
       class: "tchip", type: "button", "aria-pressed": F.slots.some(s => s.tech === t.id) ? "true" : "false", disabled: busy, title: t.name + " — " + t.d,
-      onclick: () => toggleTech(t, slotsLeft) }, el("i", {}, t.range === "R" ? "PISTOL" : "MELEE"), t.short))));
+      onclick: () => toggleTech(t, slotsLeft) }, el("i", {}, t.range === "R" ? "PISTOL" : "MELEE"), t.short)),
+      el("button", { class: "tchip", type: "button", "aria-pressed": F.slots.some(s => s.act === SUMMON) ? "true" : "false", disabled: busy,
+        title: "Summon NIGHTSHADE-9: paid Interact in combat plus a routing roll that sets the ETA",
+        onclick: () => toggleSummon(slotsLeft) }, el("i", {}, "CAR"), "Summon NIGHTSHADE-9")));
+    if (F.slots.some(s => s.act === SUMMON)) {
+      const siAvail = ab.street_index !== "spent";
+      const r = ROUTES[F.route];
+      turnBody.push(el("div", { class: "line" }, el("span", { class: "lbl" }, "Route", el("small", {}, r.detail.split(" ").pop() + (F.route === "service" && F.street ? " +2" : ""))),
+        select("f-route", ["console", "service"], F.route, x => { F.route = x || "console"; if (F.route !== "service") F.street = false; renderCompanion(); }, busy, null, x => ROUTES[x].label + " (" + ROUTES[x].detail + ")")));
+      if (F.route === "service") turnBody.push(el("label", { class: "check" }, el("input", { type: "checkbox", id: "f-street-route", checked: F.street, disabled: busy || !siAvail, onchange: e => { F.street = e.target.checked; renderCompanion(); } }), siAvail ? "Use Street Index (+2, spends it this scene)" : "Street Index already spent this scene"));
+      turnBody.push(el("div", { class: "line" }, el("span", { class: "lbl" }, "Routing", el("small", {}, "sets the ETA")), diceSelects(F.routeDice, "routeDice", busy, "Routing roll")));
+      turnBody.push(el("div", { class: "hint ok" }, "Fresh dice, separate from any attack triplet. The Keeper sets base ETA and route TN from where the car is and what's on the roads."));
+    }
     const attacking = v.attacks.length > 0;
     if (attacking && v.locked) turnBody.push(el("div", { class: "line" }, el("span", { class: "lbl" }, "Dice"), el("span", { class: "locked" }, "Locked [" + h.shared_attack_dice.join(", ") + "] for this turn")));
     else turnBody.push(el("div", { class: "line" }, el("span", { class: "lbl" }, "Dice", el("small", {}, attacking ? "all attacks" : req?.who === "Logan" ? "requested" : "your 3d6")), diceSelects(F.dice, "dice", busy, "Logan's dice")));
@@ -899,6 +929,27 @@ function renderCompanion() {
   if (keepFocus && c.contains(document.getElementById(keepFocus))) document.getElementById(keepFocus).focus({ preventScroll: true });
 }
 
+function carLine(v) {
+  if (!v) return "";
+  return [v.status, v.where, v.pickup ? "pickup: " + v.pickup : "", v.eta ? "ETA " + v.eta : "", v.arrives_at ? "arrives " + v.arrives_at : ""].filter(Boolean).join(" · ");
+}
+function carChip(h) {
+  const v = h.vehicle;
+  if (!v || !/route|arriv|block/i.test(v.status || "")) return null;
+  const txt = /arriv/i.test(v.status) ? "Car arrived" : /block/i.test(v.status) ? "Car blocked" : "Car ETA " + (v.eta || "?");
+  return el("span", { class: "chip " + (/arriv/i.test(v.status) ? "on" : "amber"), title: carLine(v) }, txt);
+}
+function toggleSummon(slotsLeft) {
+  const idx = F.slots.findIndex(s => s.act === SUMMON);
+  if (idx >= 0) { F.slots[idx].act = ""; F.slots[idx].target = ""; F.routeDice = [0,0,0]; }
+  else {
+    const free = F.slots.findIndex((s, i) => i < slotsLeft && !s.act);
+    if (free < 0) { const hnt = $("#submitHint"); if (hnt) { hnt.className = "hint"; hnt.textContent = slotsLeft ? "Both action slots are taken. Clear one to summon the car." : "No paid actions left this turn. Summon on your next turn."; } return; }
+    F.slots[free].act = SUMMON; F.slots[free].tech = "";
+  }
+  U.turn = true;
+  renderCompanion();
+}
 function toggleTech(t, slotsLeft) {
   const idx = F.slots.findIndex(s => s.tech === t.id);
   if (idx >= 0) { F.slots[idx].tech = ""; }

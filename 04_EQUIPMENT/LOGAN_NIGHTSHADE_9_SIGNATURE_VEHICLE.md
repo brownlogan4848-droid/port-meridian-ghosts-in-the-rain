@@ -79,9 +79,39 @@ The trunk is a physically lockable, armored-lined weapons **storage module**, wi
 
 1. **Declare** the desired reachable pickup point. Sending a route/remote-retrieval order with Logan's paired wrist console costs **one paid Interact action in combat**. Short speech alone does not open a gate or teleport a car.
 2. The vehicle checks ordinary public-road routing, signal/credential validity, charge and road constraints. Clear mapped trips can be conducted by baseline autonomous-driving software; hostile roadblocks, corporate gates, jams, electronic attacks, civilians, flooding, police traffic and Phenom interference remain real obstacles and may call for a separate player-supplied vehicle/technical check or actual detour.
-3. **The vehicle must physically drive from offsite parking.** Arrival has real in-world elapsed time and a route, not guaranteed within the current six-second Round7 or even the next round. The Keeper should establish/telegraph the actual ETA once the destination is known and reachable. The current open service grille may close; NIGHTSHADE-9 cannot drive through sealed steel or a 3m Guard lane by narrator fiat.
+3. **The vehicle must physically drive from where it is parked, and every summon takes a routing roll** (below) that sets its ETA. Arrival has real in-world elapsed time and a route, never instant. The Keeper sets the base ETA and route TN from actual geography and conditions before the roll and telegraphs them. The current open service grille may close; NIGHTSHADE-9 cannot drive through sealed steel or a 3m Guard lane by narrator fiat.
 4. If it reaches a valid pickup, stopping and passenger boarding require real access and movement. Opening locked doors, transferring gear, starting a contested chase and taking the driver's seat use relevant actual actions.
 5. The autonomous system is **not a second combatant**. It cannot make its own attacks, ram without legitimate driver/vehicle actions, supply free initiative turns, or create extra Logan/Nell movement. If a contested vehicle chase occurs, use the actual Vehicles rules and fair required dice.
+
+### Summon routing roll (player-approved out-of-game rule, 2026-11-17)
+
+**Summon NIGHTSHADE-9 is always on Logan's action menu.** Sending it costs one paid **Interact** in combat and no action outside combat. Every summon, and every re-route of a car already en route, takes one **routing roll** with fresh player-supplied 3d6. It never reuses the turn's shared attack triplet.
+
+- **Console routing:** `3d6 + Perception 3 + Vehicles 2` = **+5** (Logan reads the traffic grid and picks the line on his wrist console).
+- **Service-route routing** (back lanes, loading ramps, maintenance roads): `3d6 + Perception 3 + Streetwise 1` = **+4**. **Street Index** adds **+2** if still unspent this scene, and is then spent.
+- Situational modifiers follow `01_RULES/CORE_3D6.md` (net cap ±3). The rib-wound −1 does not apply because routing is not a physical check. Push (+2 for +1 Stress) is allowed as normal.
+
+**Route TN** (Keeper sets it from real conditions): clear public roads **TN12** · contested (storm traffic, checkpoints, lockouts, a level change through a stack) **TN14** · hostile (roadblocks, flooding, active Phenom or corporate interference along the route) **TN16**.
+
+**Base ETA** (Keeper sets it from real geography between the car and the pickup point):
+
+| Car to pickup | Base ETA |
+| --- | --- |
+| Same complex, or within about 500 m by road | 6 rounds (about 36 seconds) |
+| Same district | 3 minutes (30 rounds) |
+| Neighboring district | 15 minutes |
+| Across the city | 35 minutes (75 during lockouts or flood closures) |
+
+**Result:**
+
+| Routing roll | ETA | Effect |
+| --- | --- | --- |
+| Natural 18, or TN beaten by 5+ | Half base | Clean run: the car arrives early and quietly |
+| TN met, or beaten by 1–4 | Base | On time |
+| Missed by 1–3 | Base × 1.5 | Delayed: the Keeper names one real obstacle on the route |
+| Missed by 4+, or natural 3 | Base × 2 | Snarled: delayed, plus one complication (a blocked route that needs a new pickup point, a camera or security flag, or someone who matters notices the car) |
+
+Arrival stays physical: the pickup must be reachable by road, the car stops where it can, and boarding takes real movement and actions. Hostile action can stop or damage the car in transit. Re-routing an en-route car is another paid Interact and a new routing roll, with base ETA measured from the car's current position. Only one summon is active at a time. The Keeper counts down in in-world time (six-second rounds in combat) and keeps the ETA on the live HUD.
 
 ## Security, vulnerability, and story consequences
 

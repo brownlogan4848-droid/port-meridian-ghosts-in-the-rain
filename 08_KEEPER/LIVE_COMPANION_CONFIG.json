@@ -84,6 +84,7 @@
     "Reload",
     "Draw / Swap",
     "Interact / Stand / Console / Door",
+    "Summon NIGHTSHADE-9",
     "Help",
     "Grapple / Shove",
     "Stabilize",
@@ -152,5 +153,24 @@
       "archives"
     ],
     "source": "player_authorized_2026-11-17"
+  },
+  "vehicle_summon": {
+    "always_selectable": true,
+    "cost": "one paid Interact in combat; none outside combat",
+    "roll": "fresh player 3d6 routing roll, never the shared attack triplet",
+    "console_routing": "3d6 + Perception 3 + Vehicles 2 = +5",
+    "service_routing": "3d6 + Perception 3 + Streetwise 1 = +4, Street Index +2 if unspent this scene",
+    "route_tn": {
+      "clear": 12,
+      "contested": 14,
+      "hostile": 16
+    },
+    "eta_multiplier": {
+      "nat18_or_beat_by_5": 0.5,
+      "meet_or_beat_by_1_4": 1,
+      "miss_by_1_3": 1.5,
+      "miss_by_4_or_nat3": 2
+    },
+    "source": "04_EQUIPMENT/LOGAN_NIGHTSHADE_9_SIGNATURE_VEHICLE.md"
   }
 }
