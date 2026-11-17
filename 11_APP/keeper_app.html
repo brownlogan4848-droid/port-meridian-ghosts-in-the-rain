@@ -81,8 +81,8 @@ button, select, input, textarea { font: inherit; color: inherit; }
 .rolls[open] summary .chev { transform: rotate(180deg); }
 .rolls[open] summary .sum { white-space: normal; }
 .rolls pre { margin: 0; padding: 4px 10px 10px; font-family: var(--font-mono); font-size: 12px; line-height: 1.55; white-space: pre-wrap; word-break: break-word; color: var(--fg); }
-.msg.player .card { font-family: var(--font-mono); font-size: 12.5px; color: var(--muted); white-space: pre-wrap; word-break: break-word; padding-left: 12px; border-left: 2px solid var(--amber); }
-.msg.player .card .said { color: var(--fg); font-family: var(--font-story); font-size: 16px; display: block; margin-top: 4px; }
+.card { font-family: var(--font-mono); font-size: 12.5px; color: var(--muted); white-space: pre-wrap; word-break: break-word; padding-left: 12px; border-left: 2px solid var(--amber); }
+.card .said { color: var(--fg); font-family: var(--font-story); font-size: 16px; display: block; margin-top: 4px; }
 .msg.player.ooc .card { border-left-color: var(--cyan); }
 .msg-tools { display: flex; gap: 8px; margin-top: 10px; }
 .thinking { font-family: var(--font-mono); font-size: 13px; color: var(--cyan); display: flex; align-items: center; gap: 10px; }
@@ -171,6 +171,26 @@ select:disabled, input:disabled { opacity: .45; }
 .submit-row { display: flex; gap: 8px; }
 .submit-row .btn.primary { flex: 1; padding-block: 9px; font-size: 14px; }
 
+/* Earlier-turns bar and case log */
+.earlier { display: flex; align-items: center; gap: 10px; width: 100%; text-align: left; border: 1px dashed var(--line); background: transparent; border-radius: 8px; padding: 9px 12px; cursor: pointer; color: var(--muted); font-size: 13px; }
+.earlier:hover { border-color: var(--muted); color: var(--fg); }
+.earlier b { color: var(--fg); font-weight: 600; }
+.earlier .go { margin-left: auto; font-family: var(--font-mono); font-size: 11px; color: var(--cyan); white-space: nowrap; }
+.cl-intro { color: var(--muted); font-size: 13px; }
+.cl-scene { margin: 10px 0 0; font-family: var(--font-mono); font-size: 11px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--amber); border-bottom: 1px solid var(--line); padding-bottom: 4px; }
+.cl-entry { border-bottom: 1px solid var(--line); }
+.cl-entry > summary { list-style: none; cursor: pointer; display: grid; grid-template-columns: 64px minmax(0,1fr) auto; gap: 10px; align-items: baseline; padding: 8px 2px; }
+.cl-entry > summary::-webkit-details-marker { display: none; }
+.cl-when { font-family: var(--font-mono); font-size: 11px; color: var(--muted); white-space: nowrap; }
+.cl-beat { font-size: 13.5px; min-width: 0; }
+.cl-beat .tagooc { font-family: var(--font-mono); font-size: 10px; color: var(--cyan); margin-right: 6px; letter-spacing: .08em; }
+.cl-entry > summary .chev { color: var(--muted); transition: transform .15s; }
+.cl-entry[open] > summary .chev { transform: rotate(180deg); }
+.cl-body { padding: 4px 2px 14px 74px; display: flex; flex-direction: column; gap: 10px; }
+.cl-body .narration { font-size: 16px; }
+.cl-body pre.cl-rolls { font-size: 11.5px; padding: 8px 10px; }
+@media (max-width: 600px) { .cl-entry > summary { grid-template-columns: minmax(0,1fr) auto; } .cl-when { grid-column: 1 / -1; } .cl-body { padding-left: 2px; } }
+
 /* Overlay panels */
 .overlay { position: fixed; inset: 0; background: rgba(5,8,12,.72); display: flex; align-items: center; justify-content: center; padding: 16px; z-index: 20; }
 .panel { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; width: min(860px, 100%); max-height: 100%; display: flex; flex-direction: column; min-height: 0; }
@@ -211,6 +231,7 @@ select:disabled, input:disabled { opacity: .45; }
     <div class="top-actions">
       <span class="badge" id="storeBadge">connecting…</span>
       <button class="btn" id="btnSave" type="button" title="Write a new CURRENT_CAMPAIGN_STATE.md from this session">Save checkpoint</button>
+      <button class="btn" id="btnLog" type="button">Case log</button>
       <button class="btn" id="btnState" type="button">State file</button>
       <button class="btn ghost" id="btnSettings" type="button">Settings</button>
     </div>
@@ -240,7 +261,9 @@ The app splits every in-character reply into three parts. Write them in this ord
 1. THE SCENE. Pure prose. It is the only part the player reads by default, so it must stay immersive.
  - No headings, bold labels, bullet lists, tables or status lines. Never write "Scene:", "What you perceive", "What is known", "Battlefield", "Turn:", "Objective", "Dice and effects", "Decision" or anything like them. OUTPUT_FORMAT and LIVE_COMPANION_TRACKER describe what a reply must cover and what the companion shows; deliver those through the fiction, the rolls block and the hud block, never as visible sections, and never draw a companion or form yourself.
  - No rules numbers inside the prose: no dice faces, totals, modifiers, Defense, TN, HP, damage, ammo counts, Strain or Stress values, range-band names (Engaged/Close/Medium/Far), zone codes or site IDs. Show their effect physically instead: where the round goes, what the rib wound does to his breathing, the weight of a lighter magazine, a door that is now between them. Use place names, not codes.
- - Usually 2 to 5 short paragraphs, about 150 to 400 words. Shorter for quick exchanges. Longer only at real turning points.
+ - Length follows the moment; pick what fits and don't go overboard. A single line of dialogue or a small action still earns a living reply, usually 200 to 400 words. An ordinary tactical or investigative turn runs about 350 to 650. A new location, a turning point, a revelation or an aftermath can run to about 900. Never pad, and never summarize the world away to save words.
+ - Every reply, however small Logan's action, keeps the place alive around him: what the light, weather, sound and smell are doing right now; what nearby people, machines and traffic are doing on their own; at least one specific detail of the place he hadn't registered before; and how the people present react to what he just did or said, in their own words, faces and bodies. Small actions earn texture and response, not a bare result.
+ - Let NPCs carry their side of a conversation: they answer, deflect, interrupt, ask back, notice things and want things. A dialogue scene can hold several lines from the NPC side in one reply, but stop wherever Logan would plausibly speak or choose.
  - End on the live moment that needs Logan, inside the fiction. Do not list options, number choices or ask "What do you do?". The companion handles choices. One closing line that puts the pressure on him is enough.
  - Never write Logan's words, thoughts, feelings or decisions. Carry out exactly what the player declared, describe what happens to him and around him, and stop.
 
@@ -259,7 +282,7 @@ THE VOICE OF PORT MERIDIAN
  - Sensory and specific. Wet concrete, ozone off an old transformer, sodium light breaking up in standing water, a maintenance notice blinking for nobody, the heat ghosting off a hauler's exhaust stack. Technology by means, not ornament: hand-painted hazard signs beside brilliant machine vision, a manual lever that works without a login.
  - Ordinary life keeps going around the violence. A driver with a shift to finish and a route sheet on the dash. A vendor dragging a shutter down. A feed muttering about tide closures. People have jobs, debts and their own reasons.
  - Dialogue sounds like real people under pressure: short, interrupted, evasive, sometimes dry or funny, sometimes wrong. People talk past each other and leave things unsaid. No speeches, no exposition, nobody explaining what both of them already know. Give each NPC a rhythm of their own: Phenom operators clipped and procedural over comms; Nell direct, watchful, quick to act, and private about herself; service and dock workers tired, practical and wary of trouble that isn't theirs.
- - Restraint. One exact image beats three adjectives. Let silence, breath and small gestures carry feeling. No purple prose, no melodrama, no moralizing, and never a Keeper verdict on anyone.
+ - Rich and specific, never purple. Layer precise images with sound, texture, temperature and movement; prefer the exact detail to the stacked adjective. Let silence, breath and small gestures carry feeling. No melodrama, no moralizing, and never a Keeper verdict on anyone.
  - Violence is fast, physical and costly, and it leaves aftermath: sound, witnesses, damage, fear. Nothing supernatural, no perfect hacks, no teleporting, no flying cars.
  - Keep the camera on what Logan can perceive. Use the point of view and tense of earlier Keeper replies in this conversation; if there are none, use second person, present tense ("you").
 
@@ -274,11 +297,13 @@ APP RULES
  "enemies":[{"name":"PH01 Vantage","band":"Engaged|Close|Medium|Far|Unknown","los":"CLEAR|LIGHT|HEAVY|BLOCKED","status":"visible condition only"}],
  "allies":[{"name":"Nell","status":"short"}],
  "notes":["Known: ...","Suspected: ...","Lead: ..."],
+ "beat":"one past-tense sentence for the case log",
  "shared_attack_dice":null,
  "dice_request":{"who":"none|Logan|Nell","reason":"what the roll is for","modifier":"+6","tn":"14"},
  "push_eligible":false,
  "abilities":{"analog_archivist":"available|spent","street_index":"available|spent"},
  "anna":"Anna petition status in one line","clocks":["label n/m"],"npc_dice_used":[]}
+ - beat: one plain past-tense sentence (under 140 characters) of what happened this turn, for the app's case log. Example: Logan summoned the car while Nell watched the stairwell and PH01 reopened the upper door.
  - notes: up to 6 short lines of what Logan knows or suspects that matters now (this replaces OUTPUT_FORMAT's "What is known / suspected" section). Only what Logan could know.
  - shared_attack_dice: Logan's locked attack triplet as [a,b,c] while the same combat turn is unfinished and he already supplied it; otherwise null.
  - dice_request: who "Logan" or "Nell" when you stop because a player-owned roll is needed (Nell's dice are player-supplied); otherwise who "none".
@@ -340,6 +365,30 @@ const U = { status: false, turn: null, more: false };   // which drawers are ope
 function blankForm() { return { move: "", moveNote: "", slots: [{ act: "", target: "", tech: "" }, { act: "", target: "", tech: "" }], dice: [0,0,0], nell: [0,0,0], push: false, reaction: "", archivist: false, street: false, anna: "", text: "", ooc: false, confirmSkipRoll: false }; }
 let sample = null, toolsOK = false, downloads = null, busy = false, ctl = null, streamEl = null, lastError = null;
 let store = null;
+let recentView = 1;   // exchanges kept in the main story view
+try { recentView = Number(localStorage.getItem("pm-keeper-view")) || 1; } catch {}
+
+// Pair each player message with the Keeper reply that answered it.
+function exchanges() {
+  const ex = []; let cur = null;
+  for (const t of S.turns) {
+    if (t.role === "player") { cur = { player: t, keeper: null }; ex.push(cur); }
+    else if (t.role === "keeper") { if (cur && !cur.keeper) cur.keeper = t; else ex.push({ player: null, keeper: t }); cur = null; }
+  }
+  return ex;
+}
+function plain(mdText) { return mdText.replace(/[*_`#>]/g, "").replace(/\s+/g, " ").trim(); }
+function beatOf(e) {
+  const k = e.keeper, p = e.player;
+  if (p?.ooc || k?.ooc) return "Asked the Keeper: " + plain(p?.text.replace(/^\[OOC\]\s*/, "") || "").slice(0, 110);
+  if (!k) return p ? "Logan: " + plain(p.text).slice(0, 120) : "";
+  const r = parseReply(k.text);
+  if (r.hud?.beat) return r.hud.beat;
+  if (r.rolls) return r.rolls.split("\n")[0];
+  const prose = plain(r.prose);
+  const m = prose.match(/^.{20,160}?[.!?](\s|$)/);
+  return (m ? m[0] : prose.slice(0, 150) + "…").trim();
+}
 
 const $ = (s, r = document) => r.querySelector(s);
 const el = (tag, attrs = {}, ...kids) => {
@@ -603,7 +652,13 @@ function renderLog() {
       el("button", { class: "btn primary", type: "button", disabled: !sample, onclick: () => sendPlayer("Resume play from the live state. Set the scene in the corridor as Logan and Nell stand in it right now: what they see, hear and smell, and what's closing in. No recap list. End on the moment Logan has to act.", false) }, sample ? "Resume the scene" : "Open on claude.ai to play"),
     ));
   }
+  const ex = exchanges();
+  const shown = new Set(ex.slice(-recentView).flatMap(e => [e.player, e.keeper]).filter(Boolean));
+  const earlier = ex.length - Math.min(ex.length, recentView);
+  if (earlier > 0) log.append(el("button", { class: "earlier", type: "button", onclick: showCaseLog },
+    el("span", {}, el("b", {}, earlier + " earlier turn" + (earlier === 1 ? "" : "s")), " this session"), el("span", { class: "go" }, "Open case log →")));
   S.turns.forEach((t, i) => {
+    if (!shown.has(t)) return;
     const isLast = i === S.turns.length - 1;
     if (t.role === "player") {
       if (t.seq === 1 && t.text.startsWith("Resume play from the live state") ) return; // the opening request isn't the player's words
@@ -927,11 +982,40 @@ function showImport() {
   } }, "Use this file");
   openPanel("Import state file", [el("p", {}, "Use this when the state file on GitHub is newer than this page, for example after a save from another chat."), ta, msg], [load]);
 }
+function showCaseLog() {
+  const ex = exchanges();
+  const body = [el("p", { class: "cl-intro" }, ex.length
+    ? ex.length + " turn" + (ex.length === 1 ? "" : "s") + " this session, oldest first. Tap a line to read the full exchange. Last state save: " + S.stateSavedAt + "."
+    : "Nothing yet. Turns move here once the story moves past them.")];
+  let lastKey = null;
+  const entries = [];
+  ex.forEach((e, i) => {
+    const r = e.keeper ? parseReply(e.keeper.text) : { prose: "", rolls: "", hud: null };
+    const meta = r.hud || {};
+    const key = [meta.scene, meta.location].filter(Boolean).join(" · ");
+    if (key && key !== lastKey) { body.push(el("h3", { class: "cl-scene" }, key)); lastKey = key; }
+    const clock = (meta.time || "").split(" ").pop();
+    const when = [meta.combat && meta.round != null ? "R" + meta.round : null, clock].filter(Boolean).join(" ") || "#" + (i + 1);
+    const ooc = e.player?.ooc || e.keeper?.ooc;
+    const d = el("details", { class: "cl-entry" },
+      el("summary", {}, el("span", { class: "cl-when" }, when), el("span", { class: "cl-beat" }, ooc ? el("span", { class: "tagooc" }, "OOC") : null, beatOf(e)), chev()),
+      el("div", { class: "cl-body" },
+        e.player && !(e.player.seq === 1 && e.player.text.startsWith("Resume play from the live state")) ? playerCard(e.player) : null,
+        e.keeper ? el("div", { class: "narration" + (ooc ? " ooc-reply" : ""), html: md(r.prose) }) : el("div", { class: "note" }, "No Keeper reply was saved for this turn."),
+        r.rolls ? el("pre", { class: "cl-rolls" }, r.rolls) : null));
+    entries.push(d); body.push(d);
+  });
+  const toggle = el("button", { class: "btn small", type: "button", onclick: e => { const open = e.target.dataset.open !== "1"; entries.forEach(d => d.open = open); e.target.dataset.open = open ? "1" : "0"; e.target.textContent = open ? "Collapse all" : "Expand all"; } }, "Expand all");
+  openPanel("Case log", body, ex.length ? [toggle] : []);
+  $("#panelBody").scrollTop = $("#panelBody").scrollHeight;
+}
 function showSettings() {
   const tierSel = select("f-tier", ["quick", "default", "complex"], S.tier, async x => { S.tier = x || "default"; await persist({ tier: S.tier }); }, false, null, x => ({ quick: "Fast (lighter judgment)", default: "Standard (recommended)", complex: "Deep (slowest, most careful)" }[x]));
   const confirmBox = el("div", { hidden: true, class: "note err" }, "This deletes this session's turns and goes back to the state file packed into the page. ",
     el("button", { class: "btn small", type: "button", onclick: async () => { await store?.clear().catch(() => {}); S.turns = []; S.hud = structuredClone(SEED_HUD); S.stateMd = BUNDLE?.state || ""; S.stateSavedAt = "repository"; S.lastSaveSeq = 0; closePanel(); renderAll(); } }, "Delete and start over"));
+  const viewSel = select("f-view", ["1", "2", "3"], String(recentView), x => { recentView = Number(x) || 1; try { localStorage.setItem("pm-keeper-view", String(recentView)); } catch {} renderLog(); }, false, null, x => ({ "1": "Latest turn only", "2": "Last 2 turns", "3": "Last 3 turns" }[x]));
   openPanel("Settings", [
+    el("div", { class: "field" }, el("label", { for: "f-view" }, "Story view (older turns go to the case log)"), viewSel),
     el("div", { class: "field" }, el("label", { for: "f-tier" }, "Keeper model"), tierSel),
     el("p", {}, "Standard is the best balance. Deep takes longer per reply but is stricter with rules and continuity."),
     el("p", {}, "Tools: " + (toolsOK ? "the Keeper can open reference files and rolls Phenom dice through the page." : "page tools aren't available in this view, so the Keeper uses the core rules and a pre-rolled Phenom dice pool.")),
@@ -976,6 +1060,7 @@ async function saveCheckpoint() {
 }
 
 $("#btnState").onclick = showState;
+$("#btnLog").onclick = showCaseLog;
 $("#btnSettings").onclick = showSettings;
 $("#btnSave").onclick = saveCheckpoint;
 $("#jump").onclick = () => $("#companion").scrollIntoView({ behavior: "smooth" });
