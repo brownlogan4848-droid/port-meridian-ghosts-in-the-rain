@@ -1,6 +1,6 @@
 # Port Meridian — Combat Fastflow v3 / Keeper Quick Card
 
-**FIRST for each fight.** Full authority, exceptions and scenario tests: [`COMBAT_FASTFLOW_V3.md`](COMBAT_FASTFLOW_V3.md). Live stats and scene: `09_STATE/world_state.json`, `09_STATE/CURRENT_CAMPAIGN_STATE.md`. Combat is a dramatic engine for investigation, not a series of abstract hit points. **Use from S1 Round7 onward; don't retcon past turns.**
+**FIRST for each fight.** Full authority, exceptions and scenario tests: [`COMBAT_FASTFLOW_V3.md`](COMBAT_FASTFLOW_V3.md). Live stats and scene: **`09_STATE/CURRENT_CAMPAIGN_STATE.md` plus this chat's resolved actions**, NOT the frozen historical `world_state.json`. Combat is a dramatic engine for investigation, not a series of abstract hit points. **Use from S1 Round7 onward; don't retcon past turns.**
 
 ## Screen 1: what Logan can see
 
