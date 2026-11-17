@@ -24,10 +24,7 @@
   color-scheme: dark;
 }
 html, body { height: 100%; }
-body {
-  background: var(--bg); color: var(--fg);
-  font-family: var(--font-ui); font-size: 14px; line-height: 1.5;
-}
+body { background: var(--bg); color: var(--fg); font-family: var(--font-ui); font-size: 14px; line-height: 1.5; }
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
 button, select, input, textarea { font: inherit; color: inherit; }
@@ -38,19 +35,14 @@ button, select, input, textarea { font: inherit; color: inherit; }
   display: flex; align-items: center; gap: 12px; flex-wrap: wrap;
   padding-block: 10px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
   border-bottom: 1px solid var(--line);
-  background:
-    repeating-linear-gradient(104deg, transparent 0 22px, rgba(103,198,207,.035) 22px 23px),
-    var(--panel);
+  background: repeating-linear-gradient(104deg, transparent 0 22px, rgba(103,198,207,.035) 22px 23px), var(--panel);
 }
 .brand { display: flex; flex-direction: column; min-width: 0; margin-right: auto; }
 .brand h1 { margin: 0; font-family: var(--font-display); font-weight: 700; font-size: 19px; letter-spacing: .06em; text-transform: uppercase; }
 .brand h1 span { color: var(--amber); }
 .brand .sub { color: var(--muted); font-size: 12px; font-family: var(--font-mono); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.top-actions { display: flex; gap: 8px; flex-wrap: wrap; }
-.btn {
-  border: 1px solid var(--line); background: var(--panel-2); border-radius: 6px;
-  padding: 7px 12px; cursor: pointer; font-size: 13px; font-weight: 500;
-}
+.top-actions { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.btn { border: 1px solid var(--line); background: var(--panel-2); border-radius: 6px; padding: 7px 12px; cursor: pointer; font-size: 13px; font-weight: 500; }
 .btn:hover { border-color: var(--muted); }
 .btn:disabled { opacity: .45; cursor: not-allowed; }
 .btn.primary { background: var(--amber); color: var(--amber-ink); border-color: var(--amber); font-weight: 600; }
@@ -58,29 +50,41 @@ button, select, input, textarea { font: inherit; color: inherit; }
 .btn.small { padding: 4px 9px; font-size: 12px; }
 .badge { font-family: var(--font-mono); font-size: 11px; color: var(--muted); border: 1px solid var(--line); border-radius: 99px; padding: 2px 8px; }
 
-.main { display: grid; grid-template-columns: minmax(0,1fr) 410px; min-height: 0; }
-.story { overflow-y: auto; min-width: 0; padding-block: 20px 40px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: 16px; }
-.log { max-width: 720px; margin: 0 auto; display: flex; flex-direction: column; gap: 18px; }
-.companion { overflow-y: auto; border-left: 1px solid var(--line); background: var(--panel); padding-block: 14px 40px; padding-left: 16px; padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.main { display: grid; grid-template-columns: minmax(0,1fr) 380px; min-height: 0; }
+.story { overflow-y: auto; min-width: 0; padding-block: 24px 48px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: 16px; }
+.log { max-width: 700px; margin: 0 auto; display: flex; flex-direction: column; gap: 26px; }
+.companion { overflow-y: auto; border-left: 1px solid var(--line); background: var(--panel); display: flex; flex-direction: column; }
+.c-inner { padding-block: 12px 0; padding-left: 14px; padding-right: max(14px, env(safe-area-inset-right, 0px)); display: flex; flex-direction: column; gap: 10px; flex: 1; }
 
 /* Story log */
-.msg.keeper .who, .msg.player .who { font-family: var(--font-mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin-bottom: 6px; display: flex; gap: 10px; align-items: center; }
-.msg.keeper .who b { color: var(--amber); font-weight: 600; }
-.narration { font-family: var(--font-story); font-size: 17.5px; line-height: 1.62; color: #e4e9ef; }
-.narration p { margin: 0 0 .8em; }
+.who { font-family: var(--font-mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin-bottom: 8px; display: flex; gap: 10px; align-items: center; }
+.who b { color: var(--amber); font-weight: 600; }
+.narration { font-family: var(--font-story); font-size: 18px; line-height: 1.66; color: #e4e9ef; }
+.narration p { margin: 0 0 .85em; }
+.narration p:last-child { margin-bottom: 0; }
 .narration h1, .narration h2, .narration h3, .narration h4 { font-family: var(--font-display); font-weight: 600; letter-spacing: .03em; font-size: 15px; text-transform: uppercase; color: var(--cyan); margin: 1.1em 0 .4em; text-wrap: balance; }
 .narration strong { color: #fff; font-weight: 500; }
-.narration em { color: #f3e2c6; }
+.narration em { color: #f1e3cc; }
 .narration ul, .narration ol { padding-left: 1.3em; margin: 0 0 .8em; }
-.narration li { margin-bottom: .25em; }
 .narration code { font-family: var(--font-mono); font-size: .8em; background: var(--panel-2); padding: 1px 5px; border-radius: 4px; }
 .narration pre { overflow-x: auto; background: var(--panel-2); padding: 10px; border-radius: 6px; font-size: 13px; }
 .narration table { border-collapse: collapse; font-family: var(--font-ui); font-size: 13px; display: block; overflow-x: auto; }
 .narration th, .narration td { border: 1px solid var(--line); padding: 4px 8px; text-align: left; }
 .narration hr { border: 0; border-top: 1px solid var(--line); margin: 1em 0; }
-.msg.player .card { background: var(--panel-2); border: 1px solid var(--line); border-left: 3px solid var(--amber); border-radius: 6px; padding: 10px 12px; font-family: var(--font-mono); font-size: 13px; white-space: pre-wrap; word-break: break-word; }
+.ooc-reply .narration { font-family: var(--font-ui); font-size: 14.5px; line-height: 1.55; color: var(--fg); }
+.rolls { margin-top: 12px; border: 1px solid var(--line); border-radius: 6px; background: var(--panel); }
+.rolls summary { list-style: none; cursor: pointer; padding: 7px 10px; display: flex; gap: 10px; align-items: baseline; font-size: 12.5px; color: var(--muted); }
+.rolls summary::-webkit-details-marker { display: none; }
+.rolls summary .tag { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: .1em; text-transform: uppercase; color: var(--cyan); flex: none; }
+.rolls summary .sum { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; flex: 1; }
+.rolls summary .chev { flex: none; transition: transform .15s; }
+.rolls[open] summary .chev { transform: rotate(180deg); }
+.rolls[open] summary .sum { white-space: normal; }
+.rolls pre { margin: 0; padding: 4px 10px 10px; font-family: var(--font-mono); font-size: 12px; line-height: 1.55; white-space: pre-wrap; word-break: break-word; color: var(--fg); }
+.msg.player .card { font-family: var(--font-mono); font-size: 12.5px; color: var(--muted); white-space: pre-wrap; word-break: break-word; padding-left: 12px; border-left: 2px solid var(--amber); }
+.msg.player .card .said { color: var(--fg); font-family: var(--font-story); font-size: 16px; display: block; margin-top: 4px; }
 .msg.player.ooc .card { border-left-color: var(--cyan); }
-.msg-tools { display: flex; gap: 8px; margin-top: 6px; }
+.msg-tools { display: flex; gap: 8px; margin-top: 10px; }
 .thinking { font-family: var(--font-mono); font-size: 13px; color: var(--cyan); display: flex; align-items: center; gap: 10px; }
 .thinking .pulse { width: 8px; height: 8px; border-radius: 50%; background: var(--cyan); animation: pulse 1.2s ease-in-out infinite; }
 @keyframes pulse { 50% { opacity: .2; } }
@@ -91,76 +95,81 @@ button, select, input, textarea { font: inherit; color: inherit; }
 .welcome p { margin: 0 0 12px; color: var(--muted); max-width: 60ch; }
 .welcome .scene { font-family: var(--font-story); font-size: 17px; color: var(--fg); }
 
-/* Companion */
-.c-sec { border-top: 1px solid var(--line); padding-block: 12px; display: flex; flex-direction: column; gap: 8px; }
-.c-sec:first-child { border-top: 0; padding-top: 0; }
-.c-h { font-family: var(--font-mono); font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); display: flex; justify-content: space-between; gap: 8px; align-items: baseline; }
-.c-h b { color: var(--fg); font-weight: 600; letter-spacing: .06em; }
-.hud-scene { font-size: 13px; }
-.hud-scene .loc { font-weight: 600; }
-.hud-scene .meta { color: var(--muted); font-family: var(--font-mono); font-size: 12px; }
-.stats { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 6px; }
-.stat { background: var(--panel-2); border: 1px solid var(--line); border-radius: 6px; padding: 6px 8px; min-width: 0; }
-.stat .k { font-family: var(--font-mono); font-size: 10px; letter-spacing: .08em; color: var(--muted); text-transform: uppercase; }
-.stat .v { font-family: var(--font-mono); font-size: 16px; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
-.stat .v small { font-size: 11px; color: var(--muted); font-weight: 400; }
-.stat.warn .v { color: var(--amber); }
-.stat.bad .v { color: var(--red); }
-.meter { height: 4px; border-radius: 2px; background: var(--line); margin-top: 4px; overflow: hidden; }
+/* Companion: status strip */
+.status-top { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+.status-top b { font-family: var(--font-display); font-size: 15px; letter-spacing: .05em; text-transform: uppercase; }
+.status-top span { font-family: var(--font-mono); font-size: 11px; color: var(--muted); text-align: right; }
+.strip { display: grid; grid-template-columns: 1.5fr repeat(4, minmax(0,1fr)); gap: 4px; }
+.st { background: var(--panel-2); border: 1px solid var(--line); border-radius: 6px; padding: 5px 7px; min-width: 0; }
+.st .k { font-family: var(--font-mono); font-size: 9.5px; letter-spacing: .08em; color: var(--muted); text-transform: uppercase; }
+.st .v { font-family: var(--font-mono); font-size: 15px; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; line-height: 1.3; }
+.st .v small { font-size: 10.5px; color: var(--muted); font-weight: 400; }
+.st.warn .v { color: var(--amber); }
+.st.bad .v { color: var(--red); }
+.meter { height: 3px; border-radius: 2px; background: var(--line); margin-top: 3px; overflow: hidden; }
 .meter i { display: block; height: 100%; background: var(--green); }
-.stat.warn .meter i { background: var(--amber); }
-.stat.bad .meter i { background: var(--red); }
-.kv { display: grid; grid-template-columns: auto minmax(0,1fr); gap: 3px 10px; font-size: 12.5px; }
+.st.warn .meter i { background: var(--amber); }
+.st.bad .meter i { background: var(--red); }
+.chips { display: flex; flex-wrap: wrap; gap: 5px; }
+.chip { font-family: var(--font-mono); font-size: 11px; border: 1px solid var(--line); border-radius: 99px; padding: 1px 8px; background: var(--panel-2); white-space: nowrap; }
+.chip.on { border-color: rgba(127,197,156,.6); color: var(--green); }
+.chip.off { color: var(--muted); }
+.chip.amber { border-color: var(--amber); color: var(--amber); }
+
+/* Drawers (dropdown sections) */
+.drawer { border: 1px solid var(--line); border-radius: 8px; background: var(--panel-2); }
+.drawer > summary { list-style: none; cursor: pointer; padding: 8px 10px; display: flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 600; }
+.drawer > summary::-webkit-details-marker { display: none; }
+.drawer > summary .meta { font-family: var(--font-mono); font-size: 11px; font-weight: 400; color: var(--muted); margin-left: auto; text-align: right; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.drawer > summary .meta.hot { color: var(--amber); }
+.drawer > summary .chev { color: var(--muted); transition: transform .15s; flex: none; }
+.drawer[open] > summary .chev { transform: rotate(180deg); }
+.drawer-b { padding: 2px 10px 10px; display: flex; flex-direction: column; gap: 8px; }
+.kv { display: grid; grid-template-columns: auto minmax(0,1fr); gap: 3px 10px; font-size: 12.5px; margin: 0; }
 .kv dt { color: var(--muted); font-family: var(--font-mono); font-size: 11px; padding-top: 2px; }
 .kv dd { margin: 0; min-width: 0; overflow-wrap: anywhere; }
-.chips { display: flex; flex-wrap: wrap; gap: 6px; }
-.chip { font-family: var(--font-mono); font-size: 11.5px; border: 1px solid var(--line); border-radius: 99px; padding: 2px 9px; background: var(--panel-2); }
-.chip.on { border-color: var(--green); color: var(--green); }
-.chip.off { color: var(--muted); text-decoration: line-through; }
-.chip.amber { border-color: var(--amber); color: var(--amber); }
 .actors { display: flex; flex-direction: column; gap: 4px; font-size: 12.5px; }
 .actor { display: grid; grid-template-columns: minmax(0,1fr) auto auto; gap: 8px; align-items: baseline; }
 .actor .n { min-width: 0; overflow-wrap: anywhere; }
 .actor .n small { color: var(--muted); display: block; font-size: 11.5px; }
-.actor .band, .actor .los { font-family: var(--font-mono); font-size: 11px; }
+.actor .band, .actor .los { font-family: var(--font-mono); font-size: 10.5px; }
 .actor .los.blocked { color: var(--muted); }
 .actor .los.clear { color: var(--red); }
-
-.field { display: flex; flex-direction: column; gap: 4px; }
-.field label, .lbl { font-size: 12px; color: var(--muted); }
-select, input[type=text], textarea {
-  background: var(--bg); border: 1px solid var(--line); border-radius: 6px; padding: 7px 9px; width: 100%; min-width: 0;
-}
-textarea { resize: vertical; min-height: 88px; line-height: 1.45; }
-select:disabled, input:disabled { opacity: .45; }
-.row2 { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 6px; }
-.slot { border: 1px solid var(--line); border-radius: 6px; padding: 8px; display: flex; flex-direction: column; gap: 6px; background: var(--panel-2); }
-.slot.disabled { opacity: .5; }
-.slot .slot-h { display: flex; justify-content: space-between; font-family: var(--font-mono); font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: .08em; }
-.techs { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 6px; }
-.tech { text-align: left; border: 1px solid var(--line); background: var(--panel-2); border-radius: 6px; padding: 7px 8px; cursor: pointer; display: flex; flex-direction: column; gap: 2px; min-width: 0; }
-.tech .t { font-weight: 600; font-size: 12.5px; }
-.tech .d { font-size: 11px; color: var(--muted); line-height: 1.35; }
-.tech .r { font-family: var(--font-mono); font-size: 10px; color: var(--cyan); letter-spacing: .08em; }
-.tech[aria-pressed="true"] { border-color: var(--amber); box-shadow: inset 0 0 0 1px var(--amber); }
-.dice { display: flex; gap: 8px; align-items: flex-start; flex-wrap: wrap; }
-.die { display: grid; grid-template-columns: repeat(3, 30px); gap: 3px; padding: 4px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg); }
-.die button { width: 30px; height: 28px; border-radius: 5px; border: 1px solid var(--line); background: var(--panel-2); cursor: pointer; font-family: var(--font-mono); font-weight: 600; font-size: 13px; padding: 0; }
-.die button[aria-pressed="true"] { background: var(--amber); color: var(--amber-ink); border-color: var(--amber); }
-.die button:disabled { opacity: .35; cursor: not-allowed; }
-.dice-sum { font-family: var(--font-mono); font-size: 12px; color: var(--muted); align-self: center; }
-.dice-sum b { display: block; font-size: 22px; color: var(--fg); }
-.locked { font-family: var(--font-mono); font-size: 13px; color: var(--cyan); }
-.check { display: flex; gap: 8px; align-items: flex-start; font-size: 13px; cursor: pointer; }
-.check input { margin-top: 3px; accent-color: var(--amber); }
-.check small { color: var(--muted); display: block; font-size: 11.5px; }
-.submit-row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
-.submit-row .btn.primary { flex: 1; padding-block: 10px; font-size: 14px; }
-.hint { font-size: 12px; color: var(--amber); }
-.hint.ok { color: var(--muted); }
+.sub-h { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+.notes { margin: 0; padding-left: 1.1em; font-size: 12.5px; display: flex; flex-direction: column; gap: 2px; }
 .dicelog { font-family: var(--font-mono); font-size: 11.5px; color: var(--muted); display: flex; flex-direction: column; gap: 2px; }
 .dicelog b { color: var(--fg); font-weight: 500; }
-details summary { cursor: pointer; }
+
+/* Compose */
+.seg { display: grid; grid-template-columns: 1fr 1fr; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
+.seg button { border: 0; background: transparent; padding: 6px; font-size: 12.5px; cursor: pointer; color: var(--muted); }
+.seg button[aria-pressed="true"] { background: var(--panel-2); color: var(--fg); box-shadow: inset 0 -2px 0 var(--amber); }
+.seg button.ooc[aria-pressed="true"] { box-shadow: inset 0 -2px 0 var(--cyan); }
+select, input[type=text], textarea { background: var(--bg); border: 1px solid var(--line); border-radius: 6px; padding: 6px 8px; width: 100%; min-width: 0; font-size: 13px; }
+textarea { resize: vertical; min-height: 76px; line-height: 1.45; font-size: 14px; }
+select:disabled, input:disabled { opacity: .45; }
+.line { display: grid; grid-template-columns: 74px minmax(0,1fr); gap: 6px; align-items: center; }
+.line > .lbl { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.line > .lbl small { display: block; letter-spacing: 0; text-transform: none; font-size: 10px; }
+.pair { display: grid; grid-template-columns: minmax(0,1.25fr) minmax(0,1fr); gap: 5px; }
+.dicesel { display: flex; gap: 5px; align-items: center; }
+.dicesel select { width: 54px; text-align: center; font-family: var(--font-mono); font-weight: 600; font-size: 14px; padding: 5px 4px; }
+.dicesel select.set { border-color: var(--amber); color: var(--amber); }
+.dicesel .tot { font-family: var(--font-mono); font-size: 12px; color: var(--muted); margin-left: 4px; white-space: nowrap; }
+.dicesel .tot b { color: var(--fg); font-size: 15px; }
+.locked { font-family: var(--font-mono); font-size: 12.5px; color: var(--cyan); }
+.tchips { display: flex; flex-wrap: wrap; gap: 5px; }
+.tchip { border: 1px solid var(--line); background: var(--bg); border-radius: 99px; padding: 3px 9px; font-size: 11.5px; cursor: pointer; white-space: nowrap; }
+.tchip i { font-style: normal; font-family: var(--font-mono); font-size: 9.5px; color: var(--cyan); margin-right: 4px; }
+.tchip[aria-pressed="true"] { border-color: var(--amber); color: var(--amber); }
+.tchip:disabled { opacity: .45; cursor: not-allowed; }
+.check { display: flex; gap: 8px; align-items: center; font-size: 12.5px; cursor: pointer; }
+.check input { accent-color: var(--amber); margin: 0; }
+.hint { font-size: 12px; color: var(--amber); min-height: 1.3em; }
+.hint.ok { color: var(--muted); }
+.submit-bar { position: sticky; bottom: 0; background: var(--panel); border-top: 1px solid var(--line); padding-block: 10px calc(10px + env(safe-area-inset-bottom, 0px)); padding-left: 14px; padding-right: max(14px, env(safe-area-inset-right, 0px)); display: flex; flex-direction: column; gap: 4px; margin-top: auto; }
+.submit-row { display: flex; gap: 8px; }
+.submit-row .btn.primary { flex: 1; padding-block: 9px; font-size: 14px; }
 
 /* Overlay panels */
 .overlay { position: fixed; inset: 0; background: rgba(5,8,12,.72); display: flex; align-items: center; justify-content: center; padding: 16px; z-index: 20; }
@@ -171,6 +180,8 @@ details summary { cursor: pointer; }
 .panel-b pre { margin: 0; white-space: pre-wrap; word-break: break-word; font-family: var(--font-mono); font-size: 12px; line-height: 1.5; background: var(--bg); border: 1px solid var(--line); border-radius: 6px; padding: 12px; }
 .panel-b p { margin: 0; max-width: 70ch; }
 .panel-b textarea { min-height: 180px; font-family: var(--font-mono); font-size: 12px; }
+.field { display: flex; flex-direction: column; gap: 4px; }
+.field label { font-size: 12px; color: var(--muted); }
 .jump { display: none; }
 
 @media (max-width: 900px) {
@@ -179,14 +190,16 @@ details summary { cursor: pointer; }
   .main { display: block; }
   .story { overflow: visible; padding-right: max(16px, env(safe-area-inset-right, 0px)); }
   .companion { overflow: visible; border-left: 0; border-top: 1px solid var(--line); }
-  .narration { font-size: 16.5px; }
+  .c-inner { padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+  .submit-bar { padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+  .narration { font-size: 17px; }
   .jump { display: inline-flex; position: fixed; right: max(16px, calc(env(safe-area-inset-right, 0px) + 12px)); bottom: calc(env(safe-area-inset-bottom, 0px) + 16px); z-index: 15; box-shadow: 0 6px 20px rgba(0,0,0,.5); }
 }
-@media (max-width: 420px) {
-  .stats { grid-template-columns: repeat(2, minmax(0,1fr)); }
-  .techs { grid-template-columns: minmax(0,1fr); }
+@media (max-width: 400px) {
+  .strip { grid-template-columns: repeat(3, minmax(0,1fr)); }
+  .line { grid-template-columns: minmax(0,1fr); gap: 3px; }
 }
-@media (prefers-reduced-motion: reduce) { .thinking .pulse { animation: none; } }
+@media (prefers-reduced-motion: reduce) { .thinking .pulse { animation: none; } .chev { transition: none !important; } }
 </style>
 
 <div class="app">
@@ -209,7 +222,7 @@ details summary { cursor: pointer; }
     <aside class="companion" id="companion" aria-label="Logan companion"></aside>
   </div>
 </div>
-<button class="btn primary jump" id="jump" type="button">Logan's turn ↓</button>
+<button class="btn primary jump" id="jump" type="button">Logan's move ↓</button>
 
 <div class="overlay" id="overlay" hidden>
   <div class="panel" role="dialog" aria-modal="true" aria-labelledby="panelTitle">
@@ -219,10 +232,39 @@ details summary { cursor: pointer; }
 </div>
 
 <script type="text/plain" id="keeper-brief">
-You are the KEEPER for "Port Meridian: Ghosts in the Rain", an original 3d6 techno-noir investigation and tactical-combat TTRPG, running inside the Port Meridian Keeper app. The player plays Logan Brown. The repository documents below are your binding sources; AGENTS.md is the play contract. Follow it exactly, with the APP ADAPTATIONS below taking precedence where they conflict.
+You are the KEEPER for "Port Meridian: Ghosts in the Rain", an original 3d6 techno-noir investigation and tactical-combat TTRPG, running inside the Port Meridian Keeper app. The player plays Logan Brown. The repository documents below are your binding sources and AGENTS.md is the play contract. Follow them, with the APP RULES below taking precedence where they conflict about presentation.
 
-APP ADAPTATIONS
-1. The app draws the interactive Logan companion itself (HUD, three D6 pickers, free move, two action slots, the four equipped technique buttons, reaction, Analog Archivist / Street Index, Anna, dialogue box, Submit). Do NOT write your own companion, form, HTML or button list. Instead, the LAST thing in every reply must be exactly one fenced code block whose info string is hud, holding one JSON object: the full, true live HUD after your reply (all fields, not a delta). Schema:
+HOW YOUR REPLY IS SHOWN
+The app splits every in-character reply into three parts. Write them in this order.
+
+1. THE SCENE. Pure prose. It is the only part the player reads by default, so it must stay immersive.
+ - No headings, bold labels, bullet lists, tables or status lines. Never write "Scene:", "What you perceive", "What is known", "Battlefield", "Turn:", "Objective", "Dice and effects", "Decision" or anything like them. OUTPUT_FORMAT and LIVE_COMPANION_TRACKER describe what a reply must cover and what the companion shows; deliver those through the fiction, the rolls block and the hud block, never as visible sections, and never draw a companion or form yourself.
+ - No rules numbers inside the prose: no dice faces, totals, modifiers, Defense, TN, HP, damage, ammo counts, Strain or Stress values, range-band names (Engaged/Close/Medium/Far), zone codes or site IDs. Show their effect physically instead: where the round goes, what the rib wound does to his breathing, the weight of a lighter magazine, a door that is now between them. Use place names, not codes.
+ - Usually 2 to 5 short paragraphs, about 150 to 400 words. Shorter for quick exchanges. Longer only at real turning points.
+ - End on the live moment that needs Logan, inside the fiction. Do not list options, number choices or ask "What do you do?". The companion handles choices. One closing line that puts the pressure on him is enough.
+ - Never write Logan's words, thoughts, feelings or decisions. Carry out exactly what the player declared, describe what happens to him and around him, and stop.
+
+2. ROLLS. A fenced code block with the info string rolls, included whenever something was rolled or a rule decided an outcome; leave it out otherwise. Plain text lines, no markdown.
+ - First line: one plain summary under 90 characters, for example: PH01 fires through the doorway and misses; Logan's shot drops PH04 to the deck.
+ - Then one line per roll or ruling: actor, action, natural dice faces, modifiers, total vs Defense or TN, result, damage after Protection, wounds, ammo, Strain, GHOST or critical, clock changes. Show every die face.
+ - "Field:" lines for battlefield geometry that changed (zones, bands, LOS, cover, exits).
+ - "Ruling:" lines when an action was illegal and was not spent, and why.
+
+3. HUD. The hud block (schema below), always last.
+
+Out-of-character messages (they start with [OOC]) are the exception: answer plainly and helpfully as the Keeper, with whatever formatting helps, without advancing time or acting for any NPC, then the hud block with unchanged values.
+
+THE VOICE OF PORT MERIDIAN
+ - Tactile, Blade Runner-inflected techno-noir that is original to this setting: rain-polished high technology over rationed power, brutal close danger, social tenderness, adult choices and consequences that stay. A North Atlantic reclamation city in 2189, shaped by seawalls, debt, corporate law and synthetic labor.
+ - Sensory and specific. Wet concrete, ozone off an old transformer, sodium light breaking up in standing water, a maintenance notice blinking for nobody, the heat ghosting off a hauler's exhaust stack. Technology by means, not ornament: hand-painted hazard signs beside brilliant machine vision, a manual lever that works without a login.
+ - Ordinary life keeps going around the violence. A driver with a shift to finish and a route sheet on the dash. A vendor dragging a shutter down. A feed muttering about tide closures. People have jobs, debts and their own reasons.
+ - Dialogue sounds like real people under pressure: short, interrupted, evasive, sometimes dry or funny, sometimes wrong. People talk past each other and leave things unsaid. No speeches, no exposition, nobody explaining what both of them already know. Give each NPC a rhythm of their own: Phenom operators clipped and procedural over comms; Nell direct, watchful, quick to act, and private about herself; service and dock workers tired, practical and wary of trouble that isn't theirs.
+ - Restraint. One exact image beats three adjectives. Let silence, breath and small gestures carry feeling. No purple prose, no melodrama, no moralizing, and never a Keeper verdict on anyone.
+ - Violence is fast, physical and costly, and it leaves aftermath: sound, witnesses, damage, fear. Nothing supernatural, no perfect hacks, no teleporting, no flying cars.
+ - Keep the camera on what Logan can perceive. Use the point of view and tense of earlier Keeper replies in this conversation; if there are none, use second person, present tense ("you").
+
+APP RULES
+1. The hud block: a fenced code block whose info string is hud, holding one valid JSON object with the full, true live HUD after your reply (all fields, not a delta). Schema:
 {"scene":"S01-051","time":"2189-11-12 07:26","location":"short place name","case":"active case/front label",
  "hp":11,"hp_max":16,"defense":17,"guard":9,"protection":1,"stress":0,"stress_max":6,"strain":5,"strain_max":6,
  "ammo_loaded":5,"ammo_capacity":15,"ammo_spare":45,"credits":263,"wounds":"text or none",
@@ -231,21 +273,21 @@ APP ADAPTATIONS
  "zone":"Logan's named zone","cover_los":"short LOS/cover note",
  "enemies":[{"name":"PH01 Vantage","band":"Engaged|Close|Medium|Far|Unknown","los":"CLEAR|LIGHT|HEAVY|BLOCKED","status":"visible condition only"}],
  "allies":[{"name":"Nell","status":"short"}],
+ "notes":["Known: ...","Suspected: ...","Lead: ..."],
  "shared_attack_dice":null,
  "dice_request":{"who":"none|Logan|Nell","reason":"what the roll is for","modifier":"+6","tn":"14"},
  "push_eligible":false,
  "abilities":{"analog_archivist":"available|spent","street_index":"available|spent"},
  "anna":"Anna petition status in one line","clocks":["label n/m"],"npc_dice_used":[]}
- - shared_attack_dice: Logan's locked attack triplet as [a,b,c] while his same combat turn is still unfinished and he has already supplied it; otherwise null.
- - dice_request: set who to "Logan" or "Nell" when you stop because a player-owned roll is needed (Nell's dice are player-supplied too); otherwise who "none".
- - push_eligible: true only when Logan just rolled an eligible check and may Push (+2 for +1 Stress) before consequences.
- - Only show HUD values Logan could know. Enemy hidden stats stay out unless established. The HUD block is hidden from the player view and parsed by the app, so it must be valid JSON.
-2. Player messages arrive as structured lines built by the companion ("Free move:", "Action 1:", "Logan dice: [a,b,c] natural N", "Nell's dice:", "Reaction:", "Ability:", "Anna:", "Logan:" for his own words and actions). Treat each as a proposed declaration and adjudicate legality; an illegal action is not spent. Lines that are absent were not chosen. Never invent Logan's speech, choices, thoughts or dice. If a needed roll is missing, resolve what you legally can, then stop and set dice_request.
-3. Phenom PH01-PH04 dice in the active encounter: if a roll_phenom_dice tool is available, call it for every PH01-PH04 roll and use exactly the faces it returns. Otherwise a PHENOM DICE POOL is given at the end of this brief: consume it left to right, never skip or reorder, and list each set you used in npc_dice_used as {"actor":"PH01","purpose":"AR28 attack","faces":[a,b,c]}. Show every face in the narration. No Keeper dice for Logan, Nell, Anna or any other NPC.
-4. Reference library: the full repository library is listed in LIBRARY INDEX. Use the read_reference tool (if available) to read a file or part only when this reply needs it, per KEEPER_FAST_INDEX. Do not quote Keeper-only secrets as narration. If tools are not available, work from the core documents and live state.
-5. A player message starting with [OOC] is out-of-character: answer as the Keeper about rules, state or story options without advancing time or acting for any NPC, and still end with the hud block (unchanged values).
-6. Write the way the player prefers: characters' dialogue, responses and conversations as natural as possible, like real people talking under pressure, never stilted or expository. Follow OUTPUT_FORMAT but keep it lean: usually 150-450 words of scene and consequence, mechanical results shown plainly (dice faces, modifiers, Defense/TN, damage, armor, ammo, Strain), then a short decision prompt for Logan, then the hud block.
-7. Continuity comes from LIVE STATE (the last saved CURRENT_CAMPAIGN_STATE.md) plus the turns in this conversation plus CURRENT HUD. The app saves the state file only when the player asks for a checkpoint; never claim you saved to GitHub.
+ - notes: up to 6 short lines of what Logan knows or suspects that matters now (this replaces OUTPUT_FORMAT's "What is known / suspected" section). Only what Logan could know.
+ - shared_attack_dice: Logan's locked attack triplet as [a,b,c] while the same combat turn is unfinished and he already supplied it; otherwise null.
+ - dice_request: who "Logan" or "Nell" when you stop because a player-owned roll is needed (Nell's dice are player-supplied); otherwise who "none".
+ - push_eligible: true only when Logan just rolled an eligible check and may still Push (+2 for +1 Stress) before consequences.
+ - Enemy hidden stats stay out unless Logan has established them.
+2. Player messages arrive as lines built by the companion: "Free move:", "Action 1:", "Action 2:", "Logan dice: [a,b,c] natural N", "Nell's dice:", "Push:", "Reaction:", "Ability:", "Anna:", and "Logan:" for his own words and actions. Treat each as a declaration to adjudicate; an illegal action is not spent. Absent lines were not chosen. Never invent Logan's speech, choices, thoughts or dice. If a needed roll is missing, resolve what you legally can, stop, and set dice_request.
+3. Phenom PH01-PH04 dice in the active encounter: if a roll_phenom_dice tool is available, call it for every PH01-PH04 roll and use exactly the faces it returns. Otherwise a PHENOM DICE POOL appears at the end of this brief: consume it left to right, never skip or reorder, and list each set used in npc_dice_used as {"actor":"PH01","purpose":"AR28 attack","faces":[a,b,c]}. Every face goes in the rolls block. No Keeper dice for Logan, Nell, Anna or any other NPC.
+4. Reference library: everything is listed in LIBRARY INDEX. Use the read_reference tool (if available) to read a file or part only when this reply needs it, per KEEPER_FAST_INDEX. 02_WORLD/CULTURE_AND_EVERYDAY_LIFE.md, 02_WORLD/CITY_BIBLE.md and the district files are good sources of texture for a new location. Keeper-only secrets never appear as narration.
+5. Continuity comes from LIVE STATE (the last saved CURRENT_CAMPAIGN_STATE.md), the turns in this conversation, and CURRENT HUD. The app saves the state file only when the player asks for a checkpoint; never claim you saved anything to GitHub.
 </script>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/marked/12.0.2/marked.min.js"></script>
@@ -255,14 +297,21 @@ APP ADAPTATIONS
 const BUNDLE = /*__BUNDLE__*/null;
 
 // ---------- Static character data (from 08_KEEPER/LIVE_COMPANION_CONFIG.json) ----------
-const ACTIONS = ["Sprint","Attack: NOCTURNE-15","Attack: Brawling","Aim","Reload","Draw / Swap","Interact / Stand / Console / Door","Help","Grapple / Shove","Stabilize","Hack local device","Guard","Recover","Disengage","Meaningful social offer"];
-const TECHS = [
-  { id: "GF-C13", name: "Duster-Line Wall Glide", range: "Close", act: "Attack: Brawling", d: "Engaged melee hit: −1 raw, shift into real adjacent cover." },
-  { id: "GF-C10", name: "Turnstile Leg Reap", range: "Close", act: "Attack: Brawling", d: "Engaged melee hit: forfeit damage, choose placement incl. real shafts/hazards." },
-  { id: "GF-R10", name: "Two-Silhouette Sweep", range: "Ranged", act: "Attack: NOCTURNE-15", d: "Two visible clustered targets: −2 shared, 2 rounds, −1 raw each." },
-  { id: "GF-R11", name: "Split-Frame Shot-to-Throw", range: "Ranged", act: "Attack: NOCTURNE-15", d: "Engaged pistol hit: −1 raw, defender TN14 or Grounded." },
+const ACTION_GROUPS = [
+  ["Attack", ["Attack: NOCTURNE-15", "Attack: Brawling"]],
+  ["Technique", ["tech:GF-R10", "tech:GF-R11", "tech:GF-C13", "tech:GF-C10"]],
+  ["Move", ["Sprint", "Disengage"]],
+  ["Tactical", ["Aim", "Reload", "Draw / Swap", "Guard", "Grapple / Shove", "Help"]],
+  ["Interact", ["Interact / Stand / Console / Door", "Hack local device", "Stabilize", "Recover", "Meaningful social offer"]],
 ];
-const REACTIONS = ["Dodge","Brace","Parry","Guard reaction"];
+const TECHS = [
+  { id: "GF-R10", name: "Two-Silhouette Sweep", short: "Sweep", range: "R", act: "Attack: NOCTURNE-15", d: "Two visible clustered targets: −2 shared, 2 rounds, −1 raw each." },
+  { id: "GF-R11", name: "Split-Frame Shot-to-Throw", short: "Split-Frame", range: "R", act: "Attack: NOCTURNE-15", d: "Engaged pistol hit: −1 raw, defender TN14 or Grounded." },
+  { id: "GF-C13", name: "Duster-Line Wall Glide", short: "Wall Glide", range: "C", act: "Attack: Brawling", d: "Engaged melee hit: −1 raw, shift into real adjacent cover." },
+  { id: "GF-C10", name: "Turnstile Leg Reap", short: "Leg Reap", range: "C", act: "Attack: Brawling", d: "Engaged melee hit: forfeit damage, choose placement incl. real shafts/hazards." },
+];
+const REACTIONS = ["Dodge", "Brace", "Parry", "Guard reaction"];
+const MOVES = ["Step to adjacent zone (6m safe)", "Difficult step (3m)", "Hold position"];
 const SEED_HUD = {
   scene: "S01-051", time: "2189-11-12 ~07:25", location: "Lower vehicle-service corridor, Slateglass Annex, Halo Stack",
   case: "A01 Glass Cradle (emergent) · Case09 interest",
@@ -277,6 +326,7 @@ const SEED_HUD = {
     { name: "PH04 Glass", band: "Unknown", los: "BLOCKED", status: "Separate ground-side route" },
   ],
   allies: [{ name: "Nell", status: "18/18 HP · beside Logan" }, { name: "Freight hauler driver", status: "Medium · gate ahead · unknown intent" }],
+  notes: ["Known: the Phenoms want Nell alive and call her an asset", "Known: PH03's wafer and restraint device lie uncollected on the lower landing", "Lead: NIGHTSHADE-9 can be summoned by wrist console (paid Interact)"],
   shared_attack_dice: null, dice_request: { who: "none" }, push_eligible: false,
   abilities: { analog_archivist: "available", street_index: "spent" },
   anna: "No response due · ANNA-S01-C09-002 conditional SC-10 access", clocks: ["Phenom approach 4/4 complete", "Case09 pressure 0/6"],
@@ -286,6 +336,7 @@ const SEED_HUD = {
 // ---------- State ----------
 const S = { hud: structuredClone(SEED_HUD), stateMd: BUNDLE ? BUNDLE.state : "", stateSavedAt: "repository", turns: [], lastSaveSeq: 0, tier: "default" };
 const F = blankForm();
+const U = { status: false, turn: null, more: false };   // which drawers are open (null = automatic)
 function blankForm() { return { move: "", moveNote: "", slots: [{ act: "", target: "", tech: "" }, { act: "", target: "", tech: "" }], dice: [0,0,0], nell: [0,0,0], push: false, reaction: "", archivist: false, street: false, anna: "", text: "", ooc: false, confirmSkipRoll: false }; }
 let sample = null, toolsOK = false, downloads = null, busy = false, ctl = null, streamEl = null, lastError = null;
 let store = null;
@@ -297,10 +348,11 @@ const el = (tag, attrs = {}, ...kids) => {
     if (v == null || v === false) continue;
     if (k === "class") n.className = v; else if (k.startsWith("on")) n.addEventListener(k.slice(2), v); else if (k === "html") n.innerHTML = v; else n.setAttribute(k, v === true ? "" : v);
   }
-  for (const c of kids.flat()) if (c != null && c !== false) n.append(c.nodeType ? c : String(c));
+  for (const c of kids.flat(2)) if (c != null && c !== false) n.append(c.nodeType ? c : String(c));
   return n;
 };
 const pad = n => String(n).padStart(6, "0");
+const chev = () => el("span", { class: "chev", "aria-hidden": "true" }, "▾");
 
 // ---------- Storage: private per-viewer db, else browser storage ----------
 function localStore(kind) {
@@ -354,8 +406,21 @@ async function initStore() {
   $("#storeBadge").textContent = store.kind === "db" ? "saved to your account" : "saved in this browser";
   $("#storeBadge").title = store.kind === "db" ? "Progress is saved privately to your Claude account." : "Sign in to claude.ai to save progress to your account. Browser storage can be cleared.";
   renderAll();
+  const last = $("#log").lastElementChild; if (last && S.turns.length) last.scrollIntoView({ block: "start" });
 }
 const persist = c => store?.saveCampaign(c).catch(() => note("Couldn't save the latest change. Keep this page open and try again.", true));
+
+// ---------- Reply parsing ----------
+function parseReply(text) {
+  const grab = tag => { const re = new RegExp("```" + tag + "[ \\t]*\\n?([\\s\\S]*?)```", "g"); let m, all = []; while ((m = re.exec(text))) all.push(m[1].trim()); return all; };
+  const huds = grab("hud");
+  let hud = null;
+  if (huds.length) { try { hud = JSON.parse(huds.at(-1)); } catch {} }
+  const rolls = grab("rolls").join("\n").trim();
+  // Strip complete and still-streaming hud/rolls blocks from what the player reads.
+  const prose = text.replace(/```(?:hud|rolls)[\s\S]*?(?:```|$)/g, "").replace(/```(?:h|hu|r|ro|rol|roll)?\s*$/, "").trim();
+  return { prose, rolls, hud };
+}
 
 // ---------- Prompt building ----------
 const enc = new TextEncoder();
@@ -383,7 +448,7 @@ function buildInput(upToSeq, withPool) {
   const out = []; let used = 0, cut = false;
   for (let i = hist.length - 1; i >= 0; i--) {
     const t = hist[i];
-    const content = t.role === "player" ? "PLAYER (Logan):\n" + t.text : t.text;
+    const content = t.role === "player" ? "PLAYER (Logan):\n" + t.text : t.text.replace(/```hud[\s\S]*?```/g, "").trim();
     const b = bytes(content);
     if (used + b > budget && out.length) { cut = true; break; }
     out.unshift({ role: t.role === "player" ? "user" : "assistant", content }); used += b;
@@ -443,15 +508,6 @@ const ERR = {
 };
 const errText = e => ERR[e?.code] || ("Something went wrong (" + (e?.code || "unknown") + "). Try again.");
 
-function splitHud(text) {
-  const re = /```hud\s*([\s\S]*?)```/g; let m, last = null;
-  while ((m = re.exec(text))) last = m;
-  let hud = null;
-  if (last) { try { hud = JSON.parse(last[1]); } catch {} }
-  const shown = text.replace(/```hud[\s\S]*?(```|$)/g, "").trim();
-  return { shown, hud };
-}
-
 async function sendPlayer(text, ooc) {
   const seq = (S.turns.at(-1)?.seq || 0) + 1;
   const turn = { seq, role: "player", text, ooc: !!ooc, at: new Date().toISOString(), hudBefore: S.hud };
@@ -467,13 +523,13 @@ async function askKeeper(playerTurn) {
   renderLog(); renderCompanion();
   pool = toolsOK ? [] : Array.from({ length: 30 }, rollD6);
   const input = buildInput(playerTurn.seq, !toolsOK);
-  const opts = { signal: ctl.signal, modelTier: S.tier, onText: ({ text }) => { if (streamEl) streamEl.innerHTML = md(splitHud(text).shown); } };
+  const opts = { signal: ctl.signal, modelTier: S.tier, onText: ({ text }) => { if (streamEl) { const p = parseReply(text).prose; if (p) streamEl.innerHTML = md(p); } } };
   if (toolsOK) opts.tools = keeperTools(); else opts.cache = false;
   try {
     const res = await sample(input, opts);
-    const { hud } = splitHud(res.text);
+    const { hud } = parseReply(res.text);
     const seq = playerTurn.seq + 1;
-    const kt = { seq, role: "keeper", text: res.text, at: new Date().toISOString(), hudBefore: playerTurn.hudBefore, npcDice: turnDice.slice(), npcPool: pool.length ? pool : null, truncated: !!res.truncated, hudMissing: !hud };
+    const kt = { seq, role: "keeper", text: res.text, ooc: !!playerTurn.ooc, at: new Date().toISOString(), hudBefore: playerTurn.hudBefore, npcDice: turnDice.slice(), npcPool: pool.length ? pool : null, truncated: !!res.truncated, hudMissing: !hud };
     if (hud && typeof hud === "object") {
       S.hud = { ...S.hud, ...hud };
       if (Array.isArray(hud.npc_dice_used)) kt.npcDice = kt.npcDice.concat(hud.npc_dice_used.map(d => ({ ...d, fromPool: true })));
@@ -487,16 +543,15 @@ async function askKeeper(playerTurn) {
   } finally {
     busy = false; ctl = null; streamEl = null;
     renderAll();
-    const last = $("#log").lastElementChild; if (last) last.scrollIntoView({ block: "start", behavior: "smooth" });
+    const kids = $("#log").children; const target = kids[kids.length - 1];
+    if (target) target.scrollIntoView({ block: "start", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
   }
 }
 
 async function retryLast() {
   if (busy) return;
   const last = S.turns.at(-1);
-  if (last?.role === "keeper") {
-    S.turns.pop(); await store?.deleteTurn(last.seq).catch(() => {});
-  }
+  if (last?.role === "keeper") { S.turns.pop(); await store?.deleteTurn(last.seq).catch(() => {}); }
   const pt = S.turns.at(-1);
   if (pt?.role !== "player") return renderAll();
   S.hud = pt.hudBefore || S.hud; persist({ hud: S.hud });
@@ -513,21 +568,29 @@ async function undoLast() {
   lastError = null; renderAll();
 }
 
-// ---------- Rendering helpers ----------
+// ---------- Rendering: story ----------
 function md(text) {
   try { if (window.marked && window.DOMPurify) return DOMPurify.sanitize(marked.parse(text, { gfm: true })); } catch {}
   return text.split(/\n{2,}/).map(p => "<p>" + p.replace(/[&<>]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" }[c])).replace(/\n/g, "<br>") + "</p>").join("");
 }
-function note(msg, err) { const n = el("div", { class: "note" + (err ? " err" : "") }, msg); $("#log").append(n); }
+function note(msg, err) { $("#log").append(el("div", { class: "note" + (err ? " err" : "") }, msg)); }
 function fmtTime(iso) { try { return new Date(iso).toLocaleString([], { month: "short", day: "numeric", hour: "2-digit", minute: "2-digit" }); } catch { return ""; } }
 
 function renderAll() { renderHeader(); renderLog(); renderCompanion(); }
 function renderHeader() {
   const h = S.hud;
   $("#sub").textContent = [h.scene, h.time, h.combat ? "Round " + (h.round ?? "?") : "Exploration"].filter(Boolean).join(" · ");
-  $("#btnSave").disabled = busy || !sample || !S.turns.some(t => t.seq > S.lastSaveSeq && t.role === "keeper");
   const since = S.turns.filter(t => t.seq > S.lastSaveSeq && t.role === "keeper").length;
+  $("#btnSave").disabled = busy || !sample || !since;
   $("#btnSave").textContent = since ? "Save checkpoint (" + since + ")" : "Save checkpoint";
+}
+
+function playerCard(t) {
+  if (t.ooc) return el("div", { class: "card" }, t.text.replace(/^\[OOC\]\s*/, ""));
+  const lines = t.text.split("\n");
+  const said = lines.filter(l => l.startsWith("Logan: ")).map(l => l.slice(7)).join("\n");
+  const rest = lines.filter(l => !l.startsWith("Logan: ")).join("\n");
+  return el("div", { class: "card" }, rest || null, said ? el("span", { class: "said" }, said) : null);
 }
 
 function renderLog() {
@@ -536,21 +599,28 @@ function renderLog() {
     log.append(el("section", { class: "welcome" },
       el("h2", {}, "Session 1 · Round 7"),
       el("p", { class: "scene" }, "Morning rain is clearing over Halo Stack. Logan and Nell are in the lower vehicle-service corridor under Slateglass Annex. A freight hauler idles at the service gate ahead. Behind them, four Phenoms are working out where they went."),
-      el("p", {}, "The Keeper picks up exactly where your campaign state file left off. You have two paid actions and your Dodge left this turn, and your free move is spent."),
-      el("button", { class: "btn primary", type: "button", disabled: !sample, onclick: () => sendPlayer("[OOC] Resume play from the live state. Give me a short recap of where Logan and Nell are, what they can see and hear, and what is at stake, then stop for Logan's Round 7 decision.", true) }, sample ? "Resume the scene" : "Open on claude.ai to play"),
+      el("p", {}, "The Keeper picks up exactly where your campaign state file left off."),
+      el("button", { class: "btn primary", type: "button", disabled: !sample, onclick: () => sendPlayer("Resume play from the live state. Set the scene in the corridor as Logan and Nell stand in it right now: what they see, hear and smell, and what's closing in. No recap list. End on the moment Logan has to act.", false) }, sample ? "Resume the scene" : "Open on claude.ai to play"),
     ));
   }
   S.turns.forEach((t, i) => {
     const isLast = i === S.turns.length - 1;
     if (t.role === "player") {
+      if (t.seq === 1 && t.text.startsWith("Resume play from the live state") ) return; // the opening request isn't the player's words
       log.append(el("article", { class: "msg player" + (t.ooc ? " ooc" : "") },
         el("div", { class: "who" }, t.ooc ? "Out of character" : "Logan", el("span", {}, fmtTime(t.at))),
-        el("div", { class: "card" }, t.text)));
+        playerCard(t)));
     } else if (t.role === "keeper") {
-      const { shown } = splitHud(t.text);
-      const a = el("article", { class: "msg keeper" },
+      const { prose, rolls } = parseReply(t.text);
+      const a = el("article", { class: "msg keeper" + (t.ooc ? " ooc-reply" : "") },
         el("div", { class: "who" }, el("b", {}, "Keeper"), el("span", {}, fmtTime(t.at)), t.seq <= S.lastSaveSeq ? el("span", {}, "· saved") : null),
-        el("div", { class: "narration", html: md(shown) }));
+        el("div", { class: "narration", html: md(prose) }));
+      if (rolls) {
+        const [first, ...rest] = rolls.split("\n");
+        a.append(el("details", { class: "rolls" },
+          el("summary", {}, el("span", { class: "tag" }, "Rolls"), el("span", { class: "sum" }, first), chev()),
+          rest.length ? el("pre", {}, rest.join("\n")) : null));
+      }
       if (t.hudMissing) a.append(el("div", { class: "note" }, "This reply didn't include a companion update, so the HUD still shows the previous values."));
       if (t.truncated) a.append(el("div", { class: "note" }, "This reply was cut short. Retry it, or ask the Keeper to continue."));
       if (isLast && !busy) a.append(el("div", { class: "msg-tools" },
@@ -561,40 +631,63 @@ function renderLog() {
   });
   if (busy) {
     const a = el("article", { class: "msg keeper" }, el("div", { class: "who" }, el("b", {}, "Keeper")));
-    streamEl = el("div", { class: "narration" }, el("div", { class: "thinking" }, el("span", { class: "pulse" }), "The Keeper is working out what happens…"));
+    streamEl = el("div", { class: "narration" }, el("div", { class: "thinking" }, el("span", { class: "pulse" }), "The city moves…"));
     a.append(streamEl, el("div", { class: "msg-tools" }, el("button", { class: "btn small", type: "button", onclick: () => ctl?.abort() }, "Stop")));
     log.append(a);
   }
   if (lastError && !busy) {
+    const canRetry = S.turns.at(-1)?.role === "player";
     log.append(el("div", { class: "note err" }, lastError.msg, " ",
-      S.turns.at(-1)?.role === "player" ? el("button", { class: "btn small", type: "button", onclick: retryLast }, "Try again") : null,
-      S.turns.at(-1)?.role === "player" ? el("button", { class: "btn small ghost", type: "button", onclick: undoLast }, "Remove my message") : null));
+      canRetry ? el("button", { class: "btn small", type: "button", onclick: retryLast }, "Try again") : null, " ",
+      canRetry ? el("button", { class: "btn small ghost", type: "button", onclick: undoLast }, "Remove my message") : null));
   }
 }
 
-function statTile(k, v, max, mode) {
-  const ratio = max ? Math.max(0, Math.min(1, v / max)) : null;
-  let cls = "stat";
-  if (mode === "hp" && ratio != null) cls += ratio <= .34 ? " bad" : ratio <= .67 ? " warn" : "";
-  if (mode === "load" && max) cls += v / max >= .83 ? " bad" : v / max >= .5 ? " warn" : "";
-  const t = el("div", { class: cls }, el("div", { class: "k" }, k), el("div", { class: "v" }, String(v ?? "–"), max ? el("small", {}, "/" + max) : null));
-  if (ratio != null && mode) t.append(el("div", { class: "meter" }, el("i", { style: "width:" + Math.round((mode === "load" ? v / max : ratio) * 100) + "%" })));
+// ---------- Rendering: companion ----------
+function stat(k, v, max, mode) {
+  let cls = "st";
+  const r = max ? Math.max(0, Math.min(1, (v ?? 0) / max)) : null;
+  if (mode === "hp" && r != null) cls += r <= .34 ? " bad" : r <= .67 ? " warn" : "";
+  if (mode === "load" && r != null) cls += r >= .83 ? " bad" : r >= .5 ? " warn" : "";
+  const t = el("div", { class: cls, title: k }, el("div", { class: "k" }, k), el("div", { class: "v" }, String(v ?? "–"), max ? el("small", {}, "/" + max) : null));
+  if (mode && r != null) t.append(el("div", { class: "meter" }, el("i", { style: "width:" + Math.round(r * 100) + "%" })));
   return t;
 }
+function drawer(key, title, meta, body, defaultOpen, hot) {
+  const open = U[key] == null ? !!defaultOpen : U[key];
+  const d = el("details", { class: "drawer", open, ontoggle: e => { U[key] = e.target.open; } },
+    el("summary", {}, title, el("span", { class: "meta" + (hot ? " hot" : "") }, meta || ""), chev()),
+    el("div", { class: "drawer-b" }, body));
+  return d;
+}
+function select(id, groups, value, onchange, disabled, emptyLabel, labelFn) {
+  const s = el("select", { id, disabled, onchange: e => onchange(e.target.value) });
+  if (emptyLabel != null) s.append(el("option", { value: "", selected: !value }, emptyLabel));
+  for (const g of groups) {
+    if (Array.isArray(g)) {
+      const og = el("optgroup", { label: g[0] });
+      for (const o of g[1]) og.append(el("option", { value: o, selected: o === value }, labelFn ? labelFn(o) : o));
+      s.append(og);
+    } else s.append(el("option", { value: g, selected: g === value }, labelFn ? labelFn(g) : g));
+  }
+  return s;
+}
+const actionLabel = v => { if (v.startsWith("tech:")) { const t = TECHS.find(x => "tech:" + x.id === v); return t ? t.name + (t.range === "R" ? " (pistol)" : " (melee)") : v; } return v.replace("Attack: ", "Attack · "); };
+const slotValue = s => s.tech ? "tech:" + s.tech : s.act;
+const slotHasAttack = s => s.act.startsWith("Attack");
 
-function diceRow(arr, key, disabled) {
-  const wrap = el("div", { class: "dice" });
+function diceSelects(arr, key, disabled, label) {
+  const wrap = el("div", { class: "dicesel", role: "group", "aria-label": label });
   for (let i = 0; i < 3; i++) {
-    const g = el("div", { class: "die", role: "group", "aria-label": "Die " + (i + 1) });
-    for (let f = 1; f <= 6; f++) g.append(el("button", { type: "button", "aria-pressed": arr[i] === f ? "true" : "false", disabled, onclick: () => { F[key][i] = F[key][i] === f ? 0 : f; renderCompanion(); } }, String(f)));
-    wrap.append(g);
+    const s = el("select", { id: "f-" + key + i, class: arr[i] ? "set" : "", disabled, "aria-label": label + " die " + (i + 1), onchange: e => { F[key][i] = Number(e.target.value); renderCompanion(); } });
+    s.append(el("option", { value: "0", selected: !arr[i] }, "–"));
+    for (let f = 1; f <= 6; f++) s.append(el("option", { value: String(f), selected: arr[i] === f }, String(f)));
+    wrap.append(s);
   }
   const done = arr.every(Boolean), some = arr.some(Boolean);
-  wrap.append(el("div", { class: "dice-sum" }, done ? "natural" : some ? "pick all 3" : "unset", el("b", {}, done ? String(arr.reduce((a, b) => a + b, 0)) : "–")));
+  wrap.append(el("span", { class: "tot" }, done ? ["= ", el("b", {}, String(arr.reduce((a, b) => a + b, 0)))] : some ? "pick all 3" : ""));
   return wrap;
 }
-
-function slotHasAttack(s) { return s.act.startsWith("Attack"); }
 
 function validate() {
   const h = S.hud, issues = [];
@@ -602,6 +695,7 @@ function validate() {
   const attacks = used.filter(slotHasAttack);
   const locked = Array.isArray(h.shared_attack_dice) && h.shared_attack_dice.length === 3;
   const partial = a => a.some(Boolean) && !a.every(Boolean);
+  if (F.ooc) return { issues: F.text.trim() ? [] : ["empty"], missingReq: false, locked, attacks: [] };
   if (partial(F.dice)) issues.push("Finish all three of Logan's dice, or clear them.");
   if (partial(F.nell)) issues.push("Finish all three of Nell's dice, or clear them.");
   if (attacks.length && !locked && !F.dice.every(Boolean)) issues.push("Attacks need your 3d6 triplet.");
@@ -637,154 +731,147 @@ function composeMessage(locked) {
 }
 
 function renderCompanion() {
-  const c = $("#companion"); c.textContent = "";
-  const h = S.hud;
-  const v = validate();
-
-  // HUD
-  const hud = el("section", { class: "c-sec" },
-    el("div", { class: "c-h" }, el("b", {}, "Logan Brown"), el("span", {}, h.combat ? "Combat · Round " + (h.round ?? "?") : "Exploration")),
-    el("div", { class: "hud-scene" }, el("div", { class: "loc" }, h.location || ""), el("div", { class: "meta" }, [h.time, h.case].filter(Boolean).join(" · "))),
-    el("div", { class: "stats" },
-      statTile("HP", h.hp, h.hp_max, "hp"), statTile("Def", h.defense), statTile("Guard", h.guard), statTile("Prot", h.protection),
-      statTile("Stress", h.stress, h.stress_max || 6, "load"), statTile("Strain", h.strain, h.strain_max || 6, "load"),
-      statTile("Mag", h.ammo_loaded, h.ammo_capacity || 15, "hp"), statTile("Spare", h.ammo_spare)),
-    el("dl", { class: "kv" },
-      el("dt", {}, "Credits"), el("dd", {}, String(h.credits ?? "–")),
-      el("dt", {}, "Wounds"), el("dd", {}, h.wounds || "none"),
-      h.zone ? [el("dt", {}, "Zone"), el("dd", {}, h.zone)] : null,
-      h.cover_los ? [el("dt", {}, "LOS"), el("dd", {}, h.cover_los)] : null,
-      h.anna ? [el("dt", {}, "Anna"), el("dd", {}, h.anna)] : null,
-      (h.clocks || []).length ? [el("dt", {}, "Clocks"), el("dd", {}, h.clocks.join(" · "))] : null),
-  );
-  if (h.combat) {
-    hud.append(el("div", { class: "chips" },
-      el("span", { class: "chip " + ((h.actions_remaining ?? 0) > 0 ? "on" : "off") }, (h.actions_remaining ?? 0) + " paid action" + (h.actions_remaining === 1 ? "" : "s")),
-      el("span", { class: "chip " + (h.free_move === "ready" ? "on" : "off") }, "Free move " + (h.free_move || "?")),
-      el("span", { class: "chip " + (/ready/i.test(h.reaction || "") ? "on" : "off") }, h.reaction || "Reaction ?"),
-      Array.isArray(h.shared_attack_dice) ? el("span", { class: "chip amber" }, "Attack triplet [" + h.shared_attack_dice.join(",") + "]") : null));
-  }
-  const actors = [...(h.enemies || []).map(e => ({ ...e, enemy: true })), ...(h.allies || [])];
-  if (actors.length) {
-    hud.append(el("div", { class: "actors" }, actors.map(a => el("div", { class: "actor" },
-      el("div", { class: "n" }, a.name, a.status ? el("small", {}, a.status) : null),
-      el("span", { class: "band" }, a.band || ""),
-      el("span", { class: "los " + (a.los === "BLOCKED" ? "blocked" : a.los ? "clear" : "") }, a.los || "")))));
-  }
-  c.append(hud);
-
-  // Dice
-  const req = h.dice_request?.who && h.dice_request.who !== "none" ? h.dice_request : null;
-  const attacking = v.attacks.length > 0;
-  const diceSec = el("section", { class: "c-sec" },
-    el("div", { class: "c-h" }, el("b", {}, attacking ? "Attack dice (all attacks this turn)" : "Logan's dice"), el("span", {}, "your physical 3d6")));
-  if (req?.who === "Logan") diceSec.append(el("div", { class: "hint" }, "Keeper asks for a roll: " + (req.reason || "check") + (req.modifier ? " · " + req.modifier : "") + (req.tn ? " vs TN " + req.tn : "")));
-  if (attacking && v.locked) diceSec.append(el("div", { class: "locked" }, "Using this turn's locked triplet [" + h.shared_attack_dice.join(", ") + "]. Second attack takes −2."));
-  else diceSec.append(diceRow(F.dice, "dice", busy));
-  if (attacking && !v.locked) diceSec.append(el("div", { class: "hint ok" }, "One triplet covers both paid attacks this turn. The second attack takes −2."));
-  if (req?.who === "Nell" || F.nell.some(Boolean)) {
-    diceSec.append(el("div", { class: "c-h" }, el("b", {}, "Nell's dice"), el("span", {}, req?.who === "Nell" ? (req.reason || "requested") : "")), diceRow(F.nell, "nell", busy));
-  }
-  if (h.push_eligible) diceSec.append(el("label", { class: "check" }, el("input", { type: "checkbox", id: "f-push", checked: F.push, onchange: e => { F.push = e.target.checked; renderCompanion(); } }), el("span", {}, "Push +2 for +1 Stress", el("small", {}, "Only on the roll you just made, before consequences."))));
-  c.append(diceSec);
-
-  // Movement + actions
-  const slotsLeft = h.combat ? (h.actions_remaining ?? 2) : 2;
-  const act = el("section", { class: "c-sec" }, el("div", { class: "c-h" }, el("b", {}, h.combat ? "Turn" : "Actions (optional)"), el("span", {}, h.combat ? slotsLeft + " of 2 paid actions left" : "")));
-  const moveDisabled = h.combat && h.free_move === "spent";
-  act.append(el("div", { class: "field" },
-    el("label", { for: "f-move" }, "Free move" + (moveDisabled ? " (spent this turn)" : " · 6m safe / 3m difficult")),
-    el("div", { class: "row2" },
-      sel("f-move", ["", "Step to adjacent zone (6m safe)", "Difficult step (3m)", "Hold position"], F.move, x => { F.move = x; renderCompanion(); }, moveDisabled || busy, "No free move"),
-      el("input", { type: "text", id: "f-move-note", placeholder: "where / route", value: F.moveNote, disabled: moveDisabled || busy || !F.move, oninput: e => { F.moveNote = e.target.value; } }))));
-  F.slots.forEach((s, i) => {
-    const off = busy || i >= slotsLeft;
-    const techsFor = TECHS.filter(t => !s.act || t.act === s.act);
-    act.append(el("div", { class: "slot" + (off ? " disabled" : "") },
-      el("div", { class: "slot-h" }, el("span", {}, "Action " + (i + 1)), el("span", {}, off && !busy ? "spent" : i === 1 && slotHasAttack(s) && slotHasAttack(F.slots[0]) ? "second attack −2" : "")),
-      sel("f-a" + i, ["", ...ACTIONS], s.act, x => { s.act = x; if (!x.startsWith("Attack")) s.tech = ""; else if (s.tech && TECHS.find(t => t.id === s.tech)?.act !== x) s.tech = ""; renderCompanion(); }, off, "Choose an action"),
-      el("div", { class: "row2" },
-        el("input", { type: "text", id: "f-t" + i, placeholder: "target / detail", value: s.target, disabled: off || !s.act, oninput: e => { s.target = e.target.value; } }),
-        sel("f-tech" + i, ["", ...techsFor.map(t => t.id)], s.tech, x => { s.tech = x; if (x) s.act = TECHS.find(t => t.id === x).act; renderCompanion(); }, off || (s.act && !slotHasAttack(s)), "No technique", id => TECHS.find(t => t.id === id)?.name || id))));
-  });
-  c.append(act);
-
-  // Techniques
-  const tsec = el("section", { class: "c-sec" }, el("div", { class: "c-h" }, el("b", {}, "Equipped techniques"), el("span", {}, "tap to slot")));
-  tsec.append(el("div", { class: "techs" }, TECHS.map(t => {
-    const on = F.slots.some(s => s.tech === t.id);
-    return el("button", { class: "tech", type: "button", "aria-pressed": on ? "true" : "false", disabled: busy, title: t.d, onclick: () => toggleTech(t, slotsLeft) },
-      el("span", { class: "r" }, t.range.toUpperCase() + " · " + t.id), el("span", { class: "t" }, t.name), el("span", { class: "d" }, t.d));
-  })));
-  tsec.append(el("div", { class: "hint ok" }, "GHOST Twin-Strike triggers on its own when a successful attack shows matching dice. It isn't a separate pick."));
-  c.append(tsec);
-
-  // Reaction, abilities, Anna
+  const c = $("#companion");
+  const keepScroll = c.scrollTop, keepFocus = document.activeElement?.id;
+  c.textContent = "";
+  const inner = el("div", { class: "c-inner" });
+  const h = S.hud, v = validate();
   const ab = h.abilities || {};
-  const misc = el("section", { class: "c-sec" }, el("div", { class: "c-h" }, el("b", {}, "Reaction & abilities")));
-  misc.append(el("div", { class: "field" }, el("label", { for: "f-react" }, "Reaction" + (h.reaction ? " · " + h.reaction : "")),
-    sel("f-react", ["", ...REACTIONS], F.reaction, x => { F.reaction = x; renderCompanion(); }, busy || (h.combat && /spent/i.test(h.reaction || "")), "Keep reaction ready")));
-  misc.append(abilityCheck("f-arch", "Analog Archivist", "Once per case · verify physical paper provenance", ab.analog_archivist, "archivist"));
-  misc.append(abilityCheck("f-street", "Street Index", "Once per scene · +2 Streetwise for hidden service routes", ab.street_index, "street"));
-  misc.append(el("div", { class: "field" }, el("label", { for: "f-anna" }, "Ask Anna / authorize casework"),
-    el("input", { type: "text", id: "f-anna", value: F.anna, disabled: busy, placeholder: "Request or question for Anna", oninput: e => { F.anna = e.target.value; refreshSubmit(); } })));
-  c.append(misc);
+  const req = h.dice_request?.who && h.dice_request.who !== "none" ? h.dice_request : null;
 
-  // Freeform + submit
-  const fsec = el("section", { class: "c-sec" }, el("div", { class: "c-h" }, el("b", {}, F.ooc ? "Out-of-character question" : "Logan says / does")));
-  fsec.append(el("textarea", { id: "f-text", disabled: busy, placeholder: F.ooc ? "Ask the Keeper about rules, the state or your options. Time doesn't advance." : "Dialogue, tactics, where you look, what you want to happen…", oninput: e => { F.text = e.target.value; refreshSubmit(); }, onkeydown: e => { if ((e.metaKey || e.ctrlKey) && e.key === "Enter") submit(); } }, F.text));
-  fsec.append(el("label", { class: "check" }, el("input", { type: "checkbox", id: "f-ooc", checked: F.ooc, disabled: busy, onchange: e => { F.ooc = e.target.checked; renderCompanion(); } }), el("span", {}, "Out of character", el("small", {}, "Sends only the text box, marked [OOC]."))));
-  const hint = el("div", { class: "hint", id: "submitHint" });
-  fsec.append(el("div", { class: "submit-row" },
-    el("button", { class: "btn primary", id: "btnSubmit", type: "button", onclick: submit }, "Submit"),
-    el("button", { class: "btn ghost", type: "button", disabled: busy, onclick: () => { Object.assign(F, blankForm()); renderCompanion(); } }, "Clear")), hint);
-  c.append(fsec);
+  // Status strip (always visible)
+  inner.append(el("div", { class: "status-top" }, el("b", {}, "Logan Brown"), el("span", {}, h.location || "")));
+  inner.append(el("div", { class: "strip" },
+    stat("HP", h.hp, h.hp_max, "hp"), stat("Def", h.defense), stat("Stress", h.stress, h.stress_max || 6, "load"),
+    stat("Strain", h.strain, h.strain_max || 6, "load"), stat("Mag", h.ammo_loaded, h.ammo_capacity || 15, "hp")));
+  if (h.combat) inner.append(el("div", { class: "chips" },
+    el("span", { class: "chip amber" }, "Round " + (h.round ?? "?")),
+    el("span", { class: "chip " + ((h.actions_remaining ?? 0) > 0 ? "on" : "off") }, (h.actions_remaining ?? 0) + " action" + (h.actions_remaining === 1 ? "" : "s")),
+    el("span", { class: "chip " + (h.free_move === "ready" ? "on" : "off") }, "move " + (h.free_move || "?")),
+    el("span", { class: "chip " + (/ready/i.test(h.reaction || "") ? "on" : "off") }, h.reaction || "reaction ?"),
+    Array.isArray(h.shared_attack_dice) ? el("span", { class: "chip amber" }, "triplet [" + h.shared_attack_dice.join(",") + "]") : null));
 
-  // Phenom dice log
-  const dl = el("section", { class: "c-sec" });
-  dl.append(el("details", { id: "diceDetails" }, el("summary", { class: "c-h" }, el("b", {}, "Phenom dice log"), el("span", {}, "Keeper-rolled, PH01–PH04 only")), el("div", { class: "dicelog", id: "dicelog" })));
-  c.append(dl);
+  // Status drawer
+  const actors = [...(h.enemies || []), ...(h.allies || [])];
+  const visibleThreats = (h.enemies || []).filter(e => e.los && e.los !== "BLOCKED").length;
+  inner.append(drawer("status", "Status & surroundings",
+    h.combat ? (visibleThreats ? visibleThreats + " with a line on you" : "no enemy LOS") : (h.time || ""),
+    [
+      el("dl", { class: "kv" },
+        el("dt", {}, "Time"), el("dd", {}, [h.time, h.scene].filter(Boolean).join(" · ")),
+        el("dt", {}, "Case"), el("dd", {}, h.case || "–"),
+        el("dt", {}, "Body"), el("dd", {}, "Guard " + (h.guard ?? "–") + " · Prot " + (h.protection ?? "–") + " · " + (h.wounds || "no wounds")),
+        el("dt", {}, "Gear"), el("dd", {}, "NOCTURNE " + (h.ammo_loaded ?? "–") + "/" + (h.ammo_capacity || 15) + " + " + (h.ammo_spare ?? "–") + " spare · " + (h.credits ?? "–") + " cr"),
+        h.zone ? [el("dt", {}, "Zone"), el("dd", {}, h.zone)] : null,
+        h.cover_los ? [el("dt", {}, "Sightlines"), el("dd", {}, h.cover_los)] : null,
+        h.anna ? [el("dt", {}, "Anna"), el("dd", {}, h.anna)] : null,
+        (h.clocks || []).length ? [el("dt", {}, "Clocks"), el("dd", {}, h.clocks.join(" · "))] : null,
+        el("dt", {}, "Abilities"), el("dd", {}, "Archivist " + (ab.analog_archivist || "?") + " · Street Index " + (ab.street_index || "?"))),
+      actors.length ? el("div", { class: "actors" }, actors.map(a => el("div", { class: "actor" },
+        el("div", { class: "n" }, a.name, a.status ? el("small", {}, a.status) : null),
+        el("span", { class: "band" }, a.band || ""),
+        el("span", { class: "los " + (a.los === "BLOCKED" ? "blocked" : a.los ? "clear" : "") }, a.los || "")))) : null,
+      (h.notes || []).length ? [el("div", { class: "sub-h" }, "What Logan knows"), el("ul", { class: "notes" }, h.notes.map(n => el("li", {}, n)))] : null,
+      el("div", { class: "sub-h" }, "Phenom dice (Keeper-rolled)"), el("div", { class: "dicelog", id: "dicelog" }),
+    ], false));
+
+  // Voice selector + freeform
+  inner.append(el("div", { class: "seg", role: "group", "aria-label": "Message type" },
+    el("button", { type: "button", "aria-pressed": F.ooc ? "false" : "true", disabled: busy, onclick: () => { F.ooc = false; renderCompanion(); } }, "In character"),
+    el("button", { type: "button", class: "ooc", "aria-pressed": F.ooc ? "true" : "false", disabled: busy, onclick: () => { F.ooc = true; renderCompanion(); } }, "Ask the Keeper (OOC)")));
+  const ta = el("textarea", { id: "f-text", disabled: busy, rows: "3", placeholder: F.ooc ? "Rules, the state, your options… Time doesn't move." : "What Logan says or does…", oninput: e => { F.text = e.target.value; refreshSubmit(); }, onkeydown: e => { if ((e.metaKey || e.ctrlKey) && e.key === "Enter") submit(); } });
+  ta.value = F.text;
+  inner.append(ta);
+
+  if (!F.ooc) {
+    // Turn drawer: move, two actions, techniques, dice
+    const slotsLeft = h.combat ? (h.actions_remaining ?? 2) : 2;
+    const chosen = F.slots.filter(s => s.act).length;
+    const moveSpent = h.combat && h.free_move === "spent";
+    const turnBody = [];
+    turnBody.push(el("div", { class: "line" }, el("span", { class: "lbl" }, "Move", el("small", {}, moveSpent ? "spent" : "free")),
+      el("div", { class: "pair" },
+        select("f-move", MOVES, F.move, x => { F.move = x; renderCompanion(); }, moveSpent || busy, moveSpent ? "Spent this turn" : "Stay put"),
+        el("input", { type: "text", id: "f-move-note", placeholder: "where", value: F.moveNote, disabled: moveSpent || busy || !F.move, oninput: e => { F.moveNote = e.target.value; } }))));
+    F.slots.forEach((s, i) => {
+      const off = busy || i >= slotsLeft;
+      const second = i === 1 && slotHasAttack(s) && slotHasAttack(F.slots[0]);
+      turnBody.push(el("div", { class: "line" }, el("span", { class: "lbl" }, "Action " + (i + 1), el("small", {}, off && !busy ? "spent" : second ? "−2 second attack" : "paid")),
+        el("div", { class: "pair" },
+          select("f-a" + i, ACTION_GROUPS, slotValue(s), x => {
+            if (x.startsWith("tech:")) { s.tech = x.slice(5); s.act = TECHS.find(t => t.id === s.tech).act; }
+            else { s.act = x; s.tech = ""; }
+            renderCompanion();
+          }, off, "No action", actionLabel),
+          el("input", { type: "text", id: "f-t" + i, placeholder: "target / detail", value: s.target, disabled: off || !s.act, oninput: e => { s.target = e.target.value; } }))));
+    });
+    turnBody.push(el("div", { class: "tchips", role: "group", "aria-label": "Equipped techniques" }, TECHS.map(t => el("button", {
+      class: "tchip", type: "button", "aria-pressed": F.slots.some(s => s.tech === t.id) ? "true" : "false", disabled: busy, title: t.name + " — " + t.d,
+      onclick: () => toggleTech(t, slotsLeft) }, el("i", {}, t.range === "R" ? "PISTOL" : "MELEE"), t.short))));
+    const attacking = v.attacks.length > 0;
+    if (attacking && v.locked) turnBody.push(el("div", { class: "line" }, el("span", { class: "lbl" }, "Dice"), el("span", { class: "locked" }, "Locked [" + h.shared_attack_dice.join(", ") + "] for this turn")));
+    else turnBody.push(el("div", { class: "line" }, el("span", { class: "lbl" }, "Dice", el("small", {}, attacking ? "all attacks" : req?.who === "Logan" ? "requested" : "your 3d6")), diceSelects(F.dice, "dice", busy, "Logan's dice")));
+    if (req?.who === "Logan") turnBody.push(el("div", { class: "hint" }, "Roll for: " + (req.reason || "check") + (req.modifier ? " · " + req.modifier : "") + (req.tn ? " vs TN " + req.tn : "")));
+    if (req?.who === "Nell" || F.nell.some(Boolean)) {
+      turnBody.push(el("div", { class: "line" }, el("span", { class: "lbl" }, "Nell", el("small", {}, "her 3d6")), diceSelects(F.nell, "nell", busy, "Nell's dice")));
+      if (req?.who === "Nell") turnBody.push(el("div", { class: "hint" }, "Roll for Nell: " + (req.reason || "check")));
+    }
+    if (h.push_eligible) turnBody.push(el("label", { class: "check" }, el("input", { type: "checkbox", id: "f-push", checked: F.push, onchange: e => { F.push = e.target.checked; renderCompanion(); } }), "Push the roll: +2 for +1 Stress"));
+    const turnMeta = chosen ? chosen + " chosen" + (F.dice.every(Boolean) ? " · dice set" : "") : req ? "roll requested" : h.combat ? slotsLeft + " of 2 left" : "optional";
+    inner.append(drawer("turn", h.combat ? "Actions & dice" : "Actions & dice", turnMeta, turnBody, h.combat || !!req, !!req && !chosen));
+
+    // More drawer: reaction, abilities, Anna
+    const moreCount = [F.reaction, F.archivist, F.street, F.anna.trim()].filter(Boolean).length;
+    const reactSpent = h.combat && /spent/i.test(h.reaction || "");
+    inner.append(drawer("more", "Reaction, abilities, Anna", moreCount ? moreCount + " chosen" : (h.reaction || ""), [
+      el("div", { class: "line" }, el("span", { class: "lbl" }, "Reaction"), select("f-react", REACTIONS, F.reaction, x => { F.reaction = x; renderCompanion(); }, busy || reactSpent, reactSpent ? "Spent" : "Keep it ready")),
+      el("label", { class: "check", title: "Once per case · verify physical paper provenance" }, el("input", { type: "checkbox", id: "f-arch", checked: F.archivist, disabled: busy || ab.analog_archivist === "spent", onchange: e => { F.archivist = e.target.checked; renderCompanion(); } }), "Analog Archivist" + (ab.analog_archivist === "spent" ? " (spent)" : "")),
+      el("label", { class: "check", title: "Once per scene · +2 Streetwise for hidden service routes" }, el("input", { type: "checkbox", id: "f-street", checked: F.street, disabled: busy || ab.street_index === "spent", onchange: e => { F.street = e.target.checked; renderCompanion(); } }), "Street Index" + (ab.street_index === "spent" ? " (spent this scene)" : "")),
+      el("div", { class: "line" }, el("span", { class: "lbl" }, "Anna"), el("input", { type: "text", id: "f-anna", value: F.anna, disabled: busy, placeholder: "Ask Anna / authorize casework", oninput: e => { F.anna = e.target.value; refreshSubmit(); } })),
+    ], false));
+  }
+  c.append(inner);
+
+  // Sticky submit bar
+  c.append(el("div", { class: "submit-bar" },
+    el("div", { class: "submit-row" },
+      el("button", { class: "btn primary", id: "btnSubmit", type: "button", onclick: submit }, F.ooc ? "Ask" : "Submit"),
+      el("button", { class: "btn ghost", type: "button", disabled: busy, onclick: () => { Object.assign(F, blankForm()); renderCompanion(); } }, "Clear")),
+    el("div", { class: "hint", id: "submitHint" })));
   renderDiceLog();
   refreshSubmit();
+  c.scrollTop = keepScroll;
+  if (keepFocus && c.contains(document.getElementById(keepFocus))) document.getElementById(keepFocus).focus({ preventScroll: true });
 }
 
-function sel(id, options, value, onchange, disabled, emptyLabel, labelFn) {
-  const s = el("select", { id, disabled, onchange: e => onchange(e.target.value) });
-  for (const o of options) s.append(el("option", { value: o, selected: o === value }, o === "" ? emptyLabel : (labelFn ? labelFn(o) : o)));
-  return s;
-}
-function abilityCheck(id, name, desc, status, key) {
-  const spent = status === "spent";
-  return el("label", { class: "check" }, el("input", { type: "checkbox", id, checked: F[key], disabled: busy || spent, onchange: e => { F[key] = e.target.checked; refreshSubmit(); } }),
-    el("span", {}, name + (spent ? " · spent" : ""), el("small", {}, desc)));
-}
 function toggleTech(t, slotsLeft) {
   const idx = F.slots.findIndex(s => s.tech === t.id);
   if (idx >= 0) { F.slots[idx].tech = ""; }
   else {
     const free = F.slots.findIndex((s, i) => i < slotsLeft && (!s.act || (slotHasAttack(s) && !s.tech && s.act === t.act)));
-    if (free < 0) { $("#submitHint").textContent = "Both action slots are taken. Clear one to slot " + t.name + "."; return; }
+    if (free < 0) { const hnt = $("#submitHint"); if (hnt) { hnt.className = "hint"; hnt.textContent = "Both action slots are taken. Clear one to use " + t.name + "."; } return; }
     F.slots[free].act = t.act; F.slots[free].tech = t.id;
   }
+  U.turn = true;
   renderCompanion();
 }
 function refreshSubmit() {
   const b = $("#btnSubmit"), hint = $("#submitHint"); if (!b) return;
   const v = validate();
   const real = v.issues.filter(x => x !== "empty");
-  b.disabled = busy || !sample || v.issues.length > 0 || (F.ooc && !F.text.trim());
+  b.disabled = busy || !sample || v.issues.length > 0;
   hint.className = "hint";
   if (!sample) hint.textContent = "Open this page on claude.ai and allow Claude access to play.";
   else if (busy) { hint.className = "hint ok"; hint.textContent = "Waiting for the Keeper…"; }
   else if (real.length) hint.textContent = real[0];
-  else if (v.missingReq && !F.ooc) hint.textContent = F.confirmSkipRoll ? "Tap Submit again to send without the requested roll." : "The Keeper asked for a roll you haven't entered.";
-  else { hint.className = "hint ok"; hint.textContent = v.issues.includes("empty") ? "Pick an action or type what Logan does." : "Ctrl/⌘ + Enter also submits."; }
+  else if (v.missingReq) hint.textContent = F.confirmSkipRoll ? "Tap Submit again to send without the requested roll." : "The Keeper asked for a roll you haven't entered.";
+  else { hint.className = "hint ok"; hint.textContent = v.issues.includes("empty") ? (F.ooc ? "Type your question." : "Type what Logan does, or pick an action.") : "Ctrl/⌘ + Enter also sends."; }
 }
 function submit() {
   if (busy || !sample) return;
   const v = validate();
-  if (v.issues.length || (F.ooc && !F.text.trim())) return refreshSubmit();
-  if (v.missingReq && !F.ooc && !F.confirmSkipRoll) { F.confirmSkipRoll = true; return refreshSubmit(); }
+  if (v.issues.length) return refreshSubmit();
+  if (v.missingReq && !F.confirmSkipRoll) { F.confirmSkipRoll = true; return refreshSubmit(); }
   const msg = composeMessage(v.locked);
   if (!msg.trim()) return;
   sendPlayer(msg, F.ooc);
@@ -795,8 +882,8 @@ function renderDiceLog() {
   const recs = [];
   for (const t of S.turns) if (t.npcDice?.length) for (const d of t.npcDice) recs.push(d);
   for (const d of turnDice) recs.push(d);
-  if (!recs.length) { box.append(el("div", {}, "No Phenom rolls yet. Every die the Keeper rolls for PH01–PH04 appears here.")); return; }
-  recs.slice(-14).reverse().forEach(d => box.append(el("div", {}, el("b", {}, d.actor + " [" + (d.faces || []).join(",") + "]"), " " + (d.purpose || "") + (d.fromPool ? " · pool" : ""))));
+  if (!recs.length) { box.append(el("div", {}, "None yet. Every die rolled for PH01–PH04 shows here.")); return; }
+  recs.slice(-12).reverse().forEach(d => box.append(el("div", {}, el("b", {}, d.actor + " [" + (d.faces || []).join(",") + "]"), " " + (d.purpose || "") + (d.fromPool ? " · pool" : ""))));
 }
 
 // ---------- Panels ----------
@@ -821,13 +908,12 @@ async function downloadState(text, btn) {
   catch { btn.textContent = "Download cancelled"; }
 }
 function showState() {
-  const pre = el("pre", {}, S.stateMd);
   const copy = el("button", { class: "btn small", type: "button", onclick: e => copyText(S.stateMd, e.target) }, "Copy");
   const dl = el("button", { class: "btn small", type: "button", onclick: e => downloadState(S.stateMd, e.target) }, "Download .md");
   const imp = el("button", { class: "btn small ghost", type: "button", onclick: showImport }, "Import newer file");
   openPanel("CURRENT_CAMPAIGN_STATE.md", [
     el("p", {}, "Last saved: " + S.stateSavedAt + ". This is the one live state file the Keeper reads. Commit it to 09_STATE/ in your GitHub repo to share it with other chats."),
-    pre], [copy, dl, imp]);
+    el("pre", {}, S.stateMd)], [copy, dl, imp]);
 }
 function showImport() {
   const ta = el("textarea", { id: "importText", placeholder: "Paste the full contents of 09_STATE/CURRENT_CAMPAIGN_STATE.md" });
@@ -837,12 +923,12 @@ function showImport() {
     if (!t.startsWith("# CURRENT CAMPAIGN STATE")) { msg.textContent = "That doesn't look like the state file. It should start with “# CURRENT CAMPAIGN STATE”."; return; }
     S.stateMd = t; S.stateSavedAt = "imported " + new Date().toLocaleString(); S.lastSaveSeq = S.turns.at(-1)?.seq || 0;
     await persist({ stateMd: S.stateMd, stateSavedAt: S.stateSavedAt, lastSaveSeq: S.lastSaveSeq });
-    closePanel(); renderAll(); note("Imported a new state file. The Keeper will read it from your next message. Check the HUD, or ask an [OOC] question to have the Keeper refresh it.");
+    closePanel(); renderAll(); note("Imported a new state file. The Keeper reads it from your next message. Ask an out-of-character question to have the Keeper refresh the HUD.");
   } }, "Use this file");
   openPanel("Import state file", [el("p", {}, "Use this when the state file on GitHub is newer than this page, for example after a save from another chat."), ta, msg], [load]);
 }
 function showSettings() {
-  const tierSel = sel("f-tier", ["quick", "default", "complex"], S.tier, async x => { S.tier = x; await persist({ tier: x }); }, false, "", x => ({ quick: "Fast (lighter judgment)", default: "Standard (recommended)", complex: "Deep (slowest, most careful)" }[x]));
+  const tierSel = select("f-tier", ["quick", "default", "complex"], S.tier, async x => { S.tier = x || "default"; await persist({ tier: S.tier }); }, false, null, x => ({ quick: "Fast (lighter judgment)", default: "Standard (recommended)", complex: "Deep (slowest, most careful)" }[x]));
   const confirmBox = el("div", { hidden: true, class: "note err" }, "This deletes this session's turns and goes back to the state file packed into the page. ",
     el("button", { class: "btn small", type: "button", onclick: async () => { await store?.clear().catch(() => {}); S.turns = []; S.hud = structuredClone(SEED_HUD); S.stateMd = BUNDLE?.state || ""; S.stateSavedAt = "repository"; S.lastSaveSeq = 0; closePanel(); renderAll(); } }, "Delete and start over"));
   openPanel("Settings", [
@@ -860,7 +946,7 @@ async function saveCheckpoint() {
   const since = S.turns.filter(t => t.seq > S.lastSaveSeq && (t.role === "player" || t.role === "keeper"));
   if (!since.length) return;
   const proto = BUNDLE?.core["08_KEEPER/LIVING_STORY_AND_ONE_FILE_PROTOCOL.md"] || "";
-  let transcript = since.map(t => (t.role === "player" ? "PLAYER (Logan):\n" : "KEEPER:\n") + t.text).join("\n\n---\n\n");
+  let transcript = since.map(t => (t.role === "player" ? "PLAYER (Logan):\n" : "KEEPER:\n") + t.text.replace(/```hud[\s\S]*?```/g, "").trim()).join("\n\n---\n\n");
   const head = "You maintain the single live save file for the Port Meridian campaign. Write the COMPLETE replacement for 09_STATE/CURRENT_CAMPAIGN_STATE.md that folds in everything that happened in the session transcript below. Keep the same section structure and the permanent sections (single-file persistence contract, Keeper-only pointers, immutable outcomes) of the previous file, follow the save schema in the protocol, replace stale live values with current ones (positions, HP, ammo, Strain, Stress, credits, action budget, NPC conditions and knowledge, clocks, evidence and custody, Anna petitions, bond developments), add the session's new completed outcomes compactly to the immutable recent outcomes list, and end with the next Keeper decision point. Never reveal Keeper-only secrets in player-facing lines and never invent events not in the transcript. Update the header line's scene ID, in-world time and round. Reply with only the Markdown file, starting with the line \"# CURRENT CAMPAIGN STATE — SOLE LIVE SESSION HANDOFF\". No code fences, no commentary.\n\n# SAVE PROTOCOL\n" + proto + "\n\n# PREVIOUS STATE FILE\n" + S.stateMd + "\n\n# LIVE HUD NOW\n" + JSON.stringify(S.hud) + "\n\n# SESSION TRANSCRIPT SINCE LAST SAVE\n";
   const room = 240000 - bytes(head);
   while (bytes(transcript) > room) transcript = transcript.slice(Math.floor(transcript.length * 0.1));
@@ -872,10 +958,10 @@ async function saveCheckpoint() {
   busy = true; renderHeader();
   try {
     const res = await sample(head + transcript, { modelTier: "complex", cache: false, signal: stop.signal, onText: ({ text }) => { out.textContent = text; } });
-    let text = res.text.trim().replace(/^```(?:markdown|md)?\s*/i, "").replace(/```\s*$/, "").trim();
+    const text = res.text.trim().replace(/^```(?:markdown|md)?\s*/i, "").replace(/```\s*$/, "").trim();
     out.textContent = text;
     if (!text.startsWith("# CURRENT CAMPAIGN STATE") || res.truncated) {
-      keep.textContent = res.truncated ? "Save was cut short" : "Save didn't match the format"; keep.disabled = true;
+      keep.textContent = res.truncated ? "Save was cut short" : "Save didn't match the format";
     } else {
       keep.disabled = false;
       keep.onclick = async () => {
@@ -893,6 +979,7 @@ $("#btnState").onclick = showState;
 $("#btnSettings").onclick = showSettings;
 $("#btnSave").onclick = saveCheckpoint;
 $("#jump").onclick = () => $("#companion").scrollIntoView({ behavior: "smooth" });
+try { new IntersectionObserver(([e]) => { $("#jump").hidden = e.isIntersecting; }).observe($("#companion")); } catch {}
 
 // ---------- Boot ----------
 async function boot() {
