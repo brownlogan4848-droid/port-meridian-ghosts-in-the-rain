@@ -102,22 +102,17 @@ for c in cases:
 public=(root/'07_CASES/01_CASE_BOARD_PLAYER.md').read_text()
 check('## What really happened' not in public and '## v2 deep play layer' not in public,'Player-facing case board leaks Keeper truth')
 
-# Active campaign: CURRENT_CAMPAIGN_STATE.md is the one live file; everything in 09_STATE/ARCHIVE is history.
+# Active campaign: CURRENT_CAMPAIGN_STATE.md is the one live file.
 hot=(root/'09_STATE/CURRENT_CAMPAIGN_STATE.md').read_text(encoding='utf-8')
 check(len(hot)<20000, 'Live state file must stay compact (<20KB), not an accumulating transcript')
 check('CURRENT CAMPAIGN STATE' in hot and 'SINGLE-FILE' in hot.upper(), 'Live state file lost its header or single-file contract')
 check('not started' not in hot.lower(), 'Stale unstarted-campaign claim in the live state file')
-check(not (root/'09_STATE/world_state.json').exists(), 'world_state.json is archived; it must not reappear as a second live tracker')
+check(not (root/'09_STATE/world_state.json').exists(), 'world_state.json was retired; it must not reappear as a second live tracker')
 sheet=(root/'09_STATE/LOGAN_BROWN_CHARACTER.md').read_text(encoding='utf-8')
 for part in ['## Attributes','## Skills','## Combat techniques','## Equipment','GF-C13','GF-C10','GF-R10','GF-R11','NOCTURNE-15']:
  check(part in sheet, f'Character sheet missing {part}')
 check(len(sheet)<20000, 'Character sheet should stay a compact sheet, not a decision log')
-log=root/'09_STATE/ARCHIVE/LOGAN_BROWN_CREATION_LOG_D1-D74.md'
-check(log.is_file() and 'Decision 74' in log.read_text(encoding='utf-8'), 'Signed creation log (Decisions 1-74) missing from the archive')
-for p in sorted((root/'09_STATE/ARCHIVE').glob('*')):
- if p.suffix=='.json':
-  try: json.loads(p.read_text(encoding='utf-8'))
-  except Exception as e: fail.append(f'Archive {p.name} is not valid JSON: {e}')
+check(sorted(p.name for p in (root/'09_STATE').iterdir())==['CURRENT_CAMPAIGN_STATE.md','LOGAN_BROWN_CHARACTER.md'], '09_STATE should hold only the live state file and the character sheet')
 conf=j('08_KEEPER/LIVE_COMPANION_CONFIG.json')
 dice=conf.get('dice',{}) if isinstance(conf,dict) else {}
 check(dice.get('logan_single_3d6_for_all_attack_actions_in_same_turn') is True, 'Companion lacks one attack roll per Logan turn')
@@ -129,10 +124,10 @@ check(conf.get('movement',{}).get('costs_action') is False, 'Free normal movemen
 check(conf.get('primary_state')=='09_STATE/CURRENT_CAMPAIGN_STATE.md', 'Companion points at the wrong live file')
 check('Summon NIGHTSHADE-9' in conf.get('actions',[]) and conf.get('vehicle_summon',{}).get('always_selectable') is True, 'NIGHTSHADE-9 summon must always be selectable')
 
-# Every repository path mentioned in a live source must exist (archives may cite old paths).
+# Every repository path mentioned in a source must exist.
 path_re=re.compile(r'((?:0\d|1[01])_[A-Z_]+/[A-Za-z0-9_./\-]+\.(?:md|json|py|html))')
 for src in list(root.glob('*.md'))+[p for d in sorted(root.glob('[01][0-9]_*')) for p in d.rglob('*') if p.suffix in ('.md','.json')]:
- if 'ARCHIVE' in src.parts or 'dist' in src.parts: continue
+ if 'dist' in src.parts: continue
  for ref in set(path_re.findall(src.read_text(encoding='utf-8'))):
   ref=ref.rstrip('.')
   if '*' in ref or 'XX' in ref: continue

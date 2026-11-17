@@ -6,7 +6,7 @@
 >
 > **See also:** 3.2 Character Creation (`03_PLAYER/02_CHARACTER_CREATION.md`) · 9.2 Logan Brown's Character Sheet (`09_STATE/LOGAN_BROWN_CHARACTER.md`)
 
-**GENERIC BLANK TEMPLATE ONLY (not Logan Brown's current character).** Logan's nine-stage creation and D1–D74 choices are already complete, signed and stored in `09_STATE/LOGAN_BROWN_CHARACTER.md`. Do not use the fields below to overwrite his approved sheet. Reserve this template for additional new PCs.
+**GENERIC BLANK TEMPLATE ONLY (not Logan Brown's current character).** Logan's character is complete; his sheet is `09_STATE/LOGAN_BROWN_CHARACTER.md`. Do not use the fields below to overwrite his approved sheet. Reserve this template for additional new PCs.
 
 **Name:** [PLAYER CHOOSES] · **Identity status:** human-presenting, origin unresolved unless player seals choice · **Occupation:** licensed synthetic fugitive/private recovery investigator · **Home district:** [PLAYER CHOOSES] · **Motivation:** [PLAYER CHOOSES]
 

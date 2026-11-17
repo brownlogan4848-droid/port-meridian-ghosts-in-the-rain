@@ -20,7 +20,7 @@
 
 ## 8.9.2 Sealed reproductive-setting interpretation
 
-The prior Keeper file said she could carry a viable 'human fetal pregnancy.' The user's latest statement **clarifies and supersedes the classification of the potential child:** the viable full-term offspring is a **human–synthetic hybrid**. Do **not** interpret the old wording as restricting the newborn to fully human biology. The practical pregnancy must involve plausible advanced biological/engineered tissue and perfusion; exact underlying engineering remains unknown and should emerge only through evidence and consent. Her capacity is not a combat modifier or automatically a public-science discovery. **Her sexual consent and her reproductive consent are separate.** No plot can impose pregnancy, parenthood, pregnancy testing, genetic research or a relationship on her as an unavoidable reward or punishment for intimacy.
+Any viable full-term child she carried would be a **human–synthetic hybrid**. Do **not** interpret the old wording as restricting the newborn to fully human biology. The practical pregnancy must involve plausible advanced biological/engineered tissue and perfusion; exact underlying engineering remains unknown and should emerge only through evidence and consent. Her capacity is not a combat modifier or automatically a public-science discovery. **Her sexual consent and her reproductive consent are separate.** No plot can impose pregnancy, parenthood, pregnancy testing, genetic research or a relationship on her as an unavoidable reward or punishment for intimacy.
 
 **Crucial distinction:** Fixed capacity is not fixed outcome. A previous night of intercourse is **not** proof of conception. No test, private intuition or Phenom claim reveals a pregnancy or her nature without actual legal/physical discovery.
 
@@ -59,4 +59,4 @@ The prior Keeper file said she could carry a viable 'human fetal pregnancy.' The
 2. Update only meaningful durable changes: wounds/healing, equipment acquired/lost, earned techniques, relationship milestones, new revelations and the current handoff. Routine six-second enemy placement can remain in current chat until a checkpoint.
 3. Future combat rounds show Nell's HP/Defense/Protection and ready/spent action/reaction where relevant without exposing origin, pregnancy biology or unearned history.
 4. No assumed pregnancy or child; if such an event is pursued later, it requires deliberate agency, medical evidence and coherent passage of in-world time.
-5. The player's amendment here supersedes any older document calling Nell merely a speculative or possibly pregnant synthetic. Fixed **capacity** and fixed **actual synthetic personhood** coexist with unfixed **current pregnancy** and unfixed **parentage**.
+5. Fixed **capacity** and fixed **actual synthetic personhood** coexist with unfixed **current pregnancy** and unfixed **parentage**.

@@ -39,8 +39,6 @@ LIBRARY_DIRS = [
     "05_CHARACTERS", "06_FACTIONS", "07_CASES", "08_KEEPER",
 ]
 LIBRARY_EXTRA = ["09_STATE/LOGAN_BROWN_CHARACTER.md", "README.md"]
-# Session history: looked up only when the player refers to something earlier.
-HISTORY_DIR = "09_STATE/ARCHIVE"
 CHUNK = 24_000  # characters per lookup part (tool results are capped at 32 KB)
 
 
@@ -55,7 +53,6 @@ def library() -> dict[str, list[str]]:
             if p.is_file() and p.suffix in {".md", ".json"}:
                 paths.append(p.relative_to(ROOT).as_posix())
     paths += [p for p in LIBRARY_EXTRA if (ROOT / p).exists()]
-    paths += sorted(p.relative_to(ROOT).as_posix() for p in (ROOT / HISTORY_DIR).glob("*") if p.is_file())
     lib: dict[str, list[str]] = {}
     for rel in paths:
         text = read(rel)

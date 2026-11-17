@@ -6,7 +6,7 @@
 >
 > **See also:** 3.2 Character Creation (`03_PLAYER/02_CHARACTER_CREATION.md`)
 
-**Generic player guide.** For the current Logan Brown campaign his character is already finalized and case board signed. The build-a-character instructions below apply only to other/new PCs, not to restarting Logan. His current campaign is not started until a separate explicit player instruction.
+**Generic player guide.** For the current Logan Brown campaign his character is already finalized and case board signed. The build-a-character instructions below apply only to other/new PCs, not to restarting Logan.
 
 **Year 2189.** Coastal walls keep out part of the Atlantic, and the city sells the rest of its security as a subscription. Corporate courts recognize synthetic workers as leased industrial property. Some synthetics flee a broken contract. Some commit atrocities. Others are hunted for doing something no registered worker is meant to do: saying *no*.
 

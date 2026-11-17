@@ -6,7 +6,7 @@
 >
 > **See also:** 3.2 Character Creation (`03_PLAYER/02_CHARACTER_CREATION.md`)
 
-**Optional examples for NEW PCs only.** Logan Brown already has a different fully approved custom build and inventory (D1–D74). Do not replace his EX NOCTURNE-15, GHOST equipment, skills, budget, or proven origin with these templates.
+**Optional examples for NEW PCs only.** Logan Brown already has his own approved build and inventory (his sheet is 9.2). Do not replace his EX NOCTURNE-15, GHOST equipment, skills, budget, or proven origin with these templates.
 
 The primary detective is a man with a private retrieval license. **None of these templates chooses his name, history, personality, beliefs, neighborhood, or origin.** They are optional attribute/skill allocations so a solo investigation can begin quickly. Every template uses the legal **13 attribute total, 22 trained skill ranks, two Close and two Ranged techniques, two Standard abilities**, 2 actions and 1 reaction.
 

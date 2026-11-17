@@ -21,7 +21,7 @@
 | Role | Logan Brown's principal recurring companion; a complete person rather than a dependent escort objective. |
 | Appearance | Previously encountered with a silver umbrella outside Saint Coil Hospital; specific build, face, clothing changes, and identifying marks are **not locked** without observed description. |
 | Present condition | **18/18 HP**, no established wounds; unarmed and without confirmed body armor. |
-| Present location | Lower-ground vehicle-access service corridor of Slateglass Annex, alongside Logan, **Round 7**. |
+| Present location | Tracked in `09_STATE/CURRENT_CAMPAIGN_STATE.md` |
 | Relationship to Logan | Emerging mutual warmth, an overnight consensual intimate encounter, and his recent spoken promise to protect her. No automatic commitment, exclusivity, obedience, or guaranteed future romance. |
 
 Nell independently chooses her speech, movements, allegiances, treatment of threats, degree of trust, consent, and what she discloses. Logan controls Logan, not Nell. A meaningful relationship can coexist with disagreement. Do not label her someone's rightful property or make affection a reward for rescuing her.
@@ -101,7 +101,7 @@ Nell has **two close-combat techniques equipped**, each drawn from the existing 
 - **Held weapon:** None. She knows how to fight with her hands and can wield a real blade if subsequently obtained.
 - **Armor:** None verified (Protection 0).
 - **Cyberware combat extras:** None assigned; no GHOST, boosted movement budget or hidden shield.
-- **Personal clothing/possessions:** Only items explicitly seen or collected in play are inventory; prior silver umbrella is an observed historical item, **not automatically held during this escape**.
+- **Personal clothing/possessions:** Only items explicitly seen or collected in play are inventory; the silver umbrella she had earlier is **not automatically held during this escape**.
 - **Credits and financial accounts:** Not established. She does not automatically have access to Logan's **263 credits**.
 - **Communications and transport:** No personal device, vehicle, remote controls, accounts or credentials assumed until established.
 

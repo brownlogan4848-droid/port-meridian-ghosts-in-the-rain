@@ -6,7 +6,7 @@
 >
 > **See also:** 1.4 Combat Quick Card (`01_RULES/04_COMBAT_QUICK_CARD.md`) · 1.5 Tactical Edge Cases (`01_RULES/05_TACTICAL_EDGE_CASES.md`) · 8.4 Combat as Story (`08_KEEPER/04_COMBAT_STORY_PROCEDURE.md`)
 
-**Status:** Player-authorized out-of-game replacement for the *presentation and adjudication* of distance, movement, technique positioning, and combat turn flow. Effective for new decisions from Session 1, Round 7 onward; **do not replay or retcon past rounds**. This document is the first-stop combat authority. Existing sources still govern exact weapon stats, technique tier benefits, injuries, GHOST, permissions, and story, except where this document explicitly replaces an older meter-based procedure. The user's particular later amendments win over generic text.
+**Status:** the first-stop combat authority for distance, movement, technique positioning and turn flow. Never replay or retcon resolved rounds. Weapon stats, technique tiers, injuries, GHOST, permissions and story still come from their own chapters, except where this chapter replaces a meter-based procedure. The player's specific amendments win over generic text.
 
 ## 1.3.1 Design contract — fast but physical
 
@@ -19,7 +19,7 @@
 
 | Band | Fiction and access | Attacks and movement |
 |---|---|---|
-| **ENGAGED (E)** | Hand-to-hand reach: a punch, blade, close grappling control, or point-blank muzzle; historically 0–2m. Actors may share a zone but **not** be Engaged until they actually close. | Melee, Grapple, Split-Frame, contact gun-fu legal when otherwise feasible. Sidearm legal; rifle/heavy point-blank penalty **−2** unless valid retention modification. |
+| **ENGAGED (E)** | Hand-to-hand reach: a punch, blade, close grappling control, or point-blank muzzle; about 0–2m. Actors may share a zone but **not** be Engaged until they actually close. | Melee, Grapple, Split-Frame, contact gun-fu legal when otherwise feasible. Sidearm legal; rifle/heavy point-blank penalty **−2** unless valid retention modification. |
 | **CLOSE (C)** | Same tactical area or one connected ordinary short step away: across a small room, beside adjacent cover, the near end of a landing. Clear reachable approach to Engage. | A normal free move can usually close to E if an actual open path exists. Short-range weapons work. A wall or closed hatch still blocks movement and shots regardless of band. |
 | **MEDIUM (M)** | One or two further meaningful positions, e.g. across a large room, down a service corridor, or a short courtyard; normally 2–3 open zone links away. | Ordinary handguns/SMGs reach their preferred practical combat lane, provided the particular weapon can physically reach. Crossing the whole M distance normally requires more than one free move; exceptions require genuinely small adjoining zones. |
 | **FAR (F)** | Three-plus additional links, a broad concourse, long road/alley or open rooftop line. Some Far targets are farther than others. | Rifles/heavy weapons may be effective; pistols/SMGs generally incur **−2 beyond effective range** if still within their hard maximum, shotguns may be too far. Keeper states reachability before dice. A single free move never erases a long Far distance. |
@@ -38,7 +38,7 @@
 - **Vertical transitions:** Stairs/ladder/shaft count as named DIFFICULT or VERTICAL links; doors require Interact if actually closed/secured. No attack through solid floors, walls, sealed doors or blind corners. Fall heights and damage use established real physical hazard values; old fall events stand.
 - **Ally escort:** Allies choose and spend their **own** free moves/actions. A companion can keep pace voluntarily; the PC's declaration doesn't secretly spend Nell's action or override her agency. Carrying/dragging another person may cost Interact and need a check.
 
-**Legacy movement conversion:** `6m free` → one normal safe movement beat; `3m difficult` → one short difficult beat; `10m Sprint TOTAL` → at most two physically compatible beats total; `1–2m shift` → local micro-shift in same zone; `3m Guard lane` → one specific narrow threshold/crossing; `half Move / reduced Move` → restrict the next traversable step, not the actor's whole turn. When a close call would give a *greater* reach than the exact previous rule, use the previous physical limit. No retroactive movement adjustments.
+**Meters to beats:** `6m free` → one normal safe movement beat; `3m difficult` → one short difficult beat; `10m Sprint TOTAL` → at most two physically compatible beats total; `1–2m shift` → local micro-shift in same zone; `3m Guard lane` → one specific narrow threshold/crossing; `half Move / reduced Move` → restrict the next traversable step, not the actor's whole turn. When a close call would give *greater* reach than the meter limit in 1.2, use the meter limit. No retroactive movement adjustments.
 
 ## 1.3.4 Weapon reach in bands
 

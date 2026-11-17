@@ -13,7 +13,7 @@ The campaign is already underway. An AI Keeper reads [`09_STATE/CURRENT_CAMPAIGN
 
 - **Play in the browser:** the Port Meridian Keeper web app in [`11_APP/`](11_APP/README.md) runs the AI Keeper with the Logan companion, dice, case log and checkpoint saves.
 - Rulebooks are in `01_RULES/`; the active Phenom threat is `08_KEEPER/10_PHENOMS_NELL_ASSET_RECOVERY.md` with `07_CASES/keeper/A01_GLASS_CRADLE.md`.
-- Session 1 history (earlier handoffs, event logs, the migration snapshot) is in `09_STATE/ARCHIVE/`. Only the live state file is updated, at session end or on a player-requested checkpoint.
+- Only the live state file is updated during play, at session end or on a player-requested checkpoint.
 
 ## Repository content
 
@@ -35,7 +35,7 @@ Synthetics genuinely develop inner lives, attachments and responsibility over ti
 
 ## Campaign status and optional new characters
 
-Logan Brown's nine creation stages and Decisions 1–74 are completed, approved and signed. **Session 1 is ACTIVE** and current events have already advanced to an in-world scene; no further start authorization is necessary for continuing the campaign. The current action prompt, wounds, money, ammo, locations, case clocks and NPC knowledge are in the two live state files, NOT in pre-session examples. His true D61 origin remains concealed in character, D73 weapon provenance sealed to his knowledge. Do not rebuild Logan or force a Case01 acceptance. Generic optional new PCs can still use `03_PLAYER/02_CHARACTER_CREATION.md` and `04_STARTING_DETECTIVE.md`.
+Logan Brown's nine creation stages are complete and signed. **Session 1 is ACTIVE** and current events have already advanced to an in-world scene; no further start authorization is necessary for continuing the campaign. The current action prompt, wounds, money, ammo, locations, case clocks and NPC knowledge are in `09_STATE/CURRENT_CAMPAIGN_STATE.md`. His hidden truths stay Keeper-only (8.8). Do not rebuild Logan or force a Case01 acceptance. Generic optional new PCs can still use `03_PLAYER/02_CHARACTER_CREATION.md` and `04_STARTING_DETECTIVE.md`.
 
 ## Run locally
 
@@ -43,4 +43,4 @@ Markdown and JSON are sufficient to run at a table or in chat. `python 10_TOOLS/
 
 **License of this original campaign text:** for the creator's personal tabletop use and modification. References to outside works are descriptive inspirations only.
 
-**Repository status:** the canonical source for tabletop and chat play, plus the Keeper web app in `11_APP/`. The full archive includes Keeper-only spoilers; share only player-safe files with other players.
+**Repository status:** the canonical source for tabletop and chat play, plus the Keeper web app in `11_APP/`. The repository includes Keeper-only spoilers; share only player-safe files with other players.

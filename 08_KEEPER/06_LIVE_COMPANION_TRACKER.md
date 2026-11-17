@@ -21,7 +21,7 @@
 
 Defined in full in `01_RULES/02_COMBAT.md`: one player-supplied 3d6 triplet covers all of Logan's legal paid Attacks in a turn, the second Attack takes −2, and critical and GHOST are checked separately for each successful Attack. Other checks always need their own dice.
 
-## 8.6.3 S01-040 player-approved movement and NPC-rolling exception
+## 8.6.3 Free movement and the Phenom dice exception
 
 Ordinary movement is FREE once per turn, normally one connected safe zone-step or a short difficult stair-step (old 6m safe / 3m difficult **physical caps**); it may be split around the two paid actions. Provide a separate free-movement toggle or path notes rather than costing an action slot. Sprint remains one paid action. The user separately authorized unbiased Keeper dice rolls for Phenom NPCs in this encounter; always log every face and modifier. Logan dice remain user-owned. The encounter-specific dice override does not waive the default rule elsewhere.
 
@@ -49,5 +49,5 @@ Ordinary movement is FREE once per turn, normally one connected safe zone-step o
 - Prefer short headings, compact groupings, two-column technique buttons, three side-by-side dice entries, clearly distinguished selectors, and a large optional narrative field. Keep long definitions out of the main visible footer, available in concise text nearby.
 - Do not guess which controls were tapped or submit automatic defaults. If an ability cannot work in the scene, explain the reason rather than silently spending it.
 - The interface is **rendered anew on each Keeper reply** (not a continuously running external app). Its durable state is the **single live `CURRENT_CAMPAIGN_STATE.md` session handoff**; temporary unsubmitted UI selections are not guaranteed to carry across messages. A browser/phone chat view cannot be promised to pin it outside the message body. The footer is nevertheless required in each Keeper response.
-- The previous practice of generating dice for the player is superseded. No hidden "Keeper rolls" in future; when dangerous complications involve separate NPC checks, request the player's dice or use a legitimate static difficulty.
+- The Keeper never generates dice for the player and makes no hidden rolls; when dangerous complications involve separate NPC checks, request the player's dice or use a legitimate static difficulty.
 - Update the JSON state and live Markdown handoff for actual submitted choices, rolls and lasting consequences; avoid writing the permanent character ledger after every action. Long-term rules are preserved here and in the portable project instructions.

@@ -15,7 +15,7 @@
     "per_attack_critical_and_GHOST": true,
     "applies_to": "Logan legal paid Attack actions within one turn only; not NPC attacks, nonattack checks, Grapple resistance or initiative",
     "player_provides_nonattack_dice_separately": true,
-    "source_rule": "01_RULES/03_COMBAT_FASTFLOW_V3.md and player-approved S01-047",
+    "source_rule": "01_RULES/03_COMBAT_FASTFLOW_V3.md and 01_RULES/02_COMBAT.md (player-approved one-roll-per-turn rule)",
     "show_new_triplet_when": "new_player_owned_check_required_only",
     "reuse_visible_shared_attack_result_while": "same_Logan_combat_turn_unfinished",
     "do_not_request_dice_for": "ordinary movement, unopposed Interact, dialogue, already provided shared attack triplet"
@@ -144,13 +144,10 @@
     "only_live_file": "09_STATE/CURRENT_CAMPAIGN_STATE.md",
     "default_write_interval": "end_of_session_not_every_turn",
     "extra_write_only_if": "player requests cross-chat checkpoint",
-    "historical_snapshot": "09_STATE/ARCHIVE/WORLD_STATE_SNAPSHOT_S01-051.json",
     "story_discipline": "08_KEEPER/01_LIVING_STORY_AND_ONE_FILE_PROTOCOL.md",
     "do_not_update": [
-      "09_STATE/ARCHIVE/",
       "09_STATE/LOGAN_BROWN_CHARACTER.md",
-      "NPC sheets",
-      "archives"
+      "NPC sheets"
     ],
     "source": "player_authorized_2026-11-17"
   },

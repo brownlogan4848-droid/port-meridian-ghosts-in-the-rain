@@ -142,7 +142,7 @@ QUICK_LOOKUP = [
     ("Texture for a scene", "2.3, 2.4"),
     ("An NPC or faction's motive", "5.1, 6.1, 8.3"),
     ("Weapons, cyberware, vehicles", "4.1–4.4 and their data files"),
-    ("Something that happened earlier in Session 1", "9.3 archive"),
+    ("Something that happened earlier in Session 1", "9.1 (recent outcomes and bonds)"),
     ("Campaign-wide secrets", "8.7 (Keeper only)"),
 ]
 
@@ -164,7 +164,6 @@ OTHER = {
     "7.3": ("Case Dossiers", "07_CASES/keeper/"),
     "9.1": ("Current Campaign State", "09_STATE/CURRENT_CAMPAIGN_STATE.md"),
     "9.2": ("Logan Brown's Character Sheet", "09_STATE/LOGAN_BROWN_CHARACTER.md"),
-    "9.3": ("Archive", "09_STATE/ARCHIVE/"),
 }
 
 
@@ -262,12 +261,8 @@ def build_rulebook(texts: dict[str, str]) -> str:
         "The one live file: scene, resources, actors, cases, clocks and the pending decision. Read it first. Updated only at session end or a requested checkpoint.", "",
         "**9.2 Logan Brown's Character Sheet** · `09_STATE/LOGAN_BROWN_CHARACTER.md`  ",
         "Permanent stats, techniques, gear, people and background. Live values stay in 9.1.", "",
-        "**9.3 Archive** · `09_STATE/ARCHIVE/`  ",
-        "Session 1 history, for looking up past details only, never current values:",
     ]
-    for p in sorted((ROOT / "09_STATE/ARCHIVE").glob("*")):
-        out.append(f"- `{p.relative_to(ROOT).as_posix()}`")
-    out += ["",
+    out += [
             "### Part 10 · Tools (`10_TOOLS/`)", "",
             "`validate.py` and `smoke_test.py` check the repository; `rulebook.py` maintains this book; `lookup.py` prints a case, site or item; `roll.py` rolls dice.", "",
             "### Part 11 · Keeper App (`11_APP/`)", "",

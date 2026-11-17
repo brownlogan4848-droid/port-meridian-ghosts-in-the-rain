@@ -1,6 +1,6 @@
 # Logan Brown — character sheet
 
-> **Permanent sheet.** Maximums, stats, techniques, gear and history live here. **Current** HP, ammunition, Stress, Strain, credits, wounds and position live in `09_STATE/CURRENT_CAMPAIGN_STATE.md` (and the app's HUD during play). How each choice was made, Decisions 1–74, is archived in `09_STATE/ARCHIVE/LOGAN_BROWN_CREATION_LOG_D1-D74.md`. Keeper-only truths about his origin are in `08_KEEPER/08_LOGAN_BROWN_ORIGIN_LOCK_D61.md`; nothing on this sheet reveals them.
+> **Permanent sheet.** Maximums, stats, techniques, gear and history live here. **Current** HP, ammunition, Stress, Strain, credits, wounds and position live in `09_STATE/CURRENT_CAMPAIGN_STATE.md` (and the app's HUD during play). Keeper-only truths about his origin are in `08_KEEPER/08_LOGAN_BROWN_ORIGIN_LOCK_D61.md`; nothing on this sheet reveals them.
 
 ## At a glance
 

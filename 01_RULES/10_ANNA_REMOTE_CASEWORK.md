@@ -6,7 +6,7 @@
 >
 > **See also:** 1.8 Investigation (`01_RULES/08_INVESTIGATION.md`) · 2.6 The Specialist Credential (`02_WORLD/06_SPECIALIST_CREDENTIAL.md`)
 
-**Status:** Canonical, player-approved recurring contact capability from Session 1. **Not** a new noncombat ability slot, implant, equipment upgrade, skill rank, companion combatant or universal hack. Source character: Logan Brown's assigned civic-forensic AI **Anna** (D42, named by the player in Session 1). Read alongside `01_RULES/08_INVESTIGATION.md`, `01_RULES/01_CORE_3D6.md`, `01_RULES/02_COMBAT.md`, `02_WORLD/06_SPECIALIST_CREDENTIAL.md`, and `05_CHARACTERS/01_RECURRING_CAST.md`.
+**Status:** Canonical, player-approved recurring contact capability from Session 1. **Not** a new noncombat ability slot, implant, equipment upgrade, skill rank, companion combatant or universal hack. Source character: Logan Brown's assigned civic-forensic AI **Anna**. Read alongside `01_RULES/08_INVESTIGATION.md`, `01_RULES/01_CORE_3D6.md`, `01_RULES/02_COMBAT.md`, `02_WORLD/06_SPECIALIST_CREDENTIAL.md`, and `05_CHARACTERS/01_RECURRING_CAST.md`.
 
 ## 1.10.1 Purpose and player control
 Logan may verbally delegate a **narrow, case-specific official evidence/records request** to Anna through his existing wrist console and continue moving, searching, negotiating or fighting. Anna prepares and routes the request, may submit a **limited authenticated digital S-RED credential proof** at Logan's express authorization, checks legal scope, tracks responses, and relays releasable source-tagged material. She may handle routine procedural follow-up without repeated player commands. **Logan decides the investigation, scope, disclosure, how to use the information and whether to take legal/physical risks.** Anna does not decide to accept a contract, issue a warrant, seize evidence or make an accusation for him.
@@ -17,7 +17,7 @@ Logan may verbally delegate a **narrow, case-specific official evidence/records 
 3. **Prepared field packet** (records already lawfully held, pre-authorized, or publicly accessible but needing sorting/transmission): same dice table, but use **combat rounds** instead of 5-minute casework turns; it cannot request a new controlled-data release, perform forensic miracles or reveal an unreached source clue.
 
 ## 1.10.3 Who supplies the dice
-**The player enters three self-rolled D6 values** for each new Anna dispatch roll via the permanent Logan companion. Do not roll, simulate or invent Anna's dice. The previously completed Case 09 dispatch 5+4+5=14 remains an already-saved historical result; new casework rolls obey player-only dice input. Anna's natural service roll has no Logan attribute/skill modifiers. Unsubmitted requests do not automatically resolve.
+**The player enters three self-rolled D6 values** for each new Anna dispatch roll via the permanent Logan companion. Do not roll, simulate or invent Anna's dice. New casework rolls obey player-only dice input. Anna's natural service roll has no Logan attribute/skill modifiers. Unsubmitted requests do not automatically resolve.
 
 ## 1.10.4 One transparent 3d6 dispatch roll per scope
 The player or Keeper rolls **natural 3d6**, without Logan's Attributes, Skills, situational modifiers, Stress-push, combat technique or GHOST trigger. Anna is a distinct records-service workflow, **not a combatant with attributes or actions**. Read the natural total on this table:
