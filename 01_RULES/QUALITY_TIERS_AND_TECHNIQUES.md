@@ -1,5 +1,7 @@
 # Quality, combat loadouts and abilities
 
+> **FASTFLOW v3 (authoritative, effective Round 7 forward):** `01_RULES/COMBAT_FASTFLOW_V3.md` controls four bands (Engaged / Close / Medium / Far), named zones, movement beats, turn order and meter-to-zone interpretation. Preserve all original numerical limits for genuine reach disputes, exact technique tiers, action economy, ammunition, wounds, GHOST and past outcomes. Older meter-first examples below are historical fallback, not a requirement to measure every routine exchange.
+
 ## Four tiers are meaningful but bounded
 | Tier | Meaning | Game impact | Access and cost |
 |---|---|---|---|
