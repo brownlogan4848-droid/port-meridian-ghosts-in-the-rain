@@ -1,5 +1,5 @@
 {
-  "schema_version": 2,
+  "schema_version": 3,
   "profile": "Port Meridian Logan Brown",
   "always_show_in_keeper_replies": true,
   "user_rolls_all_dice": true,
@@ -106,9 +106,9 @@
   "combat_action_slots": 2,
   "combat_reactions": 1,
   "source_rule": "08_KEEPER/LIVE_COMPANION_TRACKER.md",
-  "primary_state": "09_STATE/world_state.json",
-  "dynamic_check_source": "world_state.current_scene for an actual active check; do not use this static config to create or repeat rolls",
-  "dynamic_resources_source": "world_state.primary_pc, world_state.case_status, world_state.pending_ai_requests",
+  "primary_state": "09_STATE/CURRENT_CAMPAIGN_STATE.md",
+  "dynamic_check_source": "CURRENT_CAMPAIGN_STATE.md and chat's actual resolved actions",
+  "dynamic_resources_source": "CURRENT_CAMPAIGN_STATE.md live resources plus in-chat ledger",
   "movement": {
     "rule": "free_once_per_turn",
     "normal_m": 6,
@@ -138,5 +138,19 @@
     "Far",
     "Escaping",
     "Gone"
-  ]
+  ],
+  "session_save_policy": {
+    "only_live_file": "09_STATE/CURRENT_CAMPAIGN_STATE.md",
+    "default_write_interval": "end_of_session_not_every_turn",
+    "extra_write_only_if": "player requests cross-chat checkpoint",
+    "historical_snapshot": "09_STATE/world_state.json",
+    "story_discipline": "08_KEEPER/LIVING_STORY_AND_ONE_FILE_PROTOCOL.md",
+    "do_not_update": [
+      "09_STATE/world_state.json",
+      "09_STATE/LOGAN_BROWN_CHARACTER.md",
+      "NPC sheets",
+      "archives"
+    ],
+    "source": "player_authorized_2026-11-17"
+  }
 }
