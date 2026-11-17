@@ -95,8 +95,8 @@ if state.get('campaign_status') == 'active':
  assert len(hot)<20000
  scene=state['current_scene']
  assert 'CURRENT CAMPAIGN STATE' in hot and 'SINGLE-FILE' in hot.upper()
-  assert state['live_state_migration']['status']=='FROZEN_HISTORICAL_SNAPSHOT_NOT_LIVE'
-  assert tracker['primary_state']=='09_STATE/CURRENT_CAMPAIGN_STATE.md'
+ assert state['live_state_migration']['status']=='FROZEN_HISTORICAL_SNAPSHOT_NOT_LIVE'
+ assert tracker['primary_state']=='09_STATE/CURRENT_CAMPAIGN_STATE.md'
  assert scene['time_local']==state['in_world_datetime']
  assert tracker['dice']['logan_single_3d6_for_all_attack_actions_in_same_turn'] is True
  assert tracker['dice']['reuse_first_attack_triplet_for_second_attack_action'] is True
