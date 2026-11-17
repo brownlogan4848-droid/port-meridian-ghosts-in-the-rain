@@ -14,6 +14,7 @@ Out-of-game tooling only: it reads sources and never edits campaign files.
 from __future__ import annotations
 
 import json
+import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -24,17 +25,17 @@ OUT = APP / "dist" / "port_meridian_keeper.html"
 # Sent to the Keeper with every request (kept small on purpose).
 CORE = [
     "AGENTS.md",
-    "00_START_HERE/KEEPER_FAST_INDEX.md",
-    "08_KEEPER/LIVING_STORY_AND_ONE_FILE_PROTOCOL.md",
-    "01_RULES/COMBAT_FASTFLOW_QUICK_CARD.md",
-    "08_KEEPER/OUTPUT_FORMAT.md",
+    "RULEBOOK.md",
+    "08_KEEPER/01_LIVING_STORY_AND_ONE_FILE_PROTOCOL.md",
+    "01_RULES/04_COMBAT_QUICK_CARD.md",
+    "08_KEEPER/05_OUTPUT_FORMAT.md",
     "09_STATE/LOGAN_BROWN_CHARACTER.md",
 ]
 STATE = "09_STATE/CURRENT_CAMPAIGN_STATE.md"
 
 # Everything the Keeper may look up on demand.
 LIBRARY_DIRS = [
-    "00_START_HERE", "01_RULES", "02_WORLD", "03_PLAYER", "04_EQUIPMENT",
+    "01_RULES", "02_WORLD", "03_PLAYER", "04_EQUIPMENT",
     "05_CHARACTERS", "06_FACTIONS", "07_CASES", "08_KEEPER",
 ]
 LIBRARY_EXTRA = ["09_STATE/LOGAN_BROWN_CHARACTER.md", "README.md"]
@@ -71,10 +72,19 @@ def library() -> dict[str, list[str]]:
 
 
 def main() -> None:
+    lib = library()
+    # chapter number -> file, read from each chapter's "# 1.2 Title" heading
+    chapters = {}
+    for rel, parts in lib.items():
+        m = re.match(r"# (\d+\.\d+) ", parts[0])
+        if m:
+            chapters[m.group(1)] = rel
+    chapters["9.2"] = "09_STATE/LOGAN_BROWN_CHARACTER.md"
     bundle = {
         "core": {rel: read(rel) for rel in CORE},
         "state": read(STATE),
-        "library": library(),
+        "library": lib,
+        "chapters": chapters,
     }
     payload = json.dumps(bundle, ensure_ascii=False).replace("</", "<\\/")
     html = TEMPLATE.read_text(encoding="utf-8")

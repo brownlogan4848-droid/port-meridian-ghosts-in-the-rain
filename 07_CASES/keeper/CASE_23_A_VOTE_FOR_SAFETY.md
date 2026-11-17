@@ -34,7 +34,7 @@ Councilor Amara Saye wants reform without civil collapse; lobbyist Vada Creel pr
 
 **Field conditions:** Metal detector queue, committee pit and service crawlspace. Put two meaningful cover zones, one dangerous feature with a one-round warning, one interactive object, and at least one civilian or piece of evidence at risk. Range should vary between 3 and 30 meters depending on the room. Do not place every enemy behind the same cover.
 
-**Enemy objectives:** Prevent the protagonists from achieving the mission objective, extract or silence a named witness, or destroy evidence. Enemies surrender, retreat or press the attack according to personality and morale. Do not force every encounter to be lethal. Use `05_CHARACTERS/ADVERSARIES.md` Tier 3 profiles, adjusting headcount to active player characters and available allies.
+**Enemy objectives:** Prevent the protagonists from achieving the mission objective, extract or silence a named witness, or destroy evidence. Enemies surrender, retreat or press the attack according to personality and morale. Do not force every encounter to be lethal. Use `05_CHARACTERS/03_ADVERSARIES.md` Tier 3 profiles, adjusting headcount to active player characters and available allies.
 
 **Action economy:** Every participant gets two actions and one reaction per round. Enemies cannot act on the player’s turn except via their one reaction. Use the wound rules, ammunition, cover, line-of-sight and scene clock; an investigation clue cannot disappear forever because one roll failed.
 ### Combat scene 2: Sleepless Square
@@ -42,7 +42,7 @@ Councilor Amara Saye wants reform without civil collapse; lobbyist Vada Creel pr
 
 **Field conditions:** Fountain steps, stage platforms and vendor trucks. Put two meaningful cover zones, one dangerous feature with a one-round warning, one interactive object, and at least one civilian or piece of evidence at risk. Range should vary between 3 and 30 meters depending on the room. Do not place every enemy behind the same cover.
 
-**Enemy objectives:** Prevent the protagonists from achieving the mission objective, extract or silence a named witness, or destroy evidence. Enemies surrender, retreat or press the attack according to personality and morale. Do not force every encounter to be lethal. Use `05_CHARACTERS/ADVERSARIES.md` Tier 3 profiles, adjusting headcount to active player characters and available allies.
+**Enemy objectives:** Prevent the protagonists from achieving the mission objective, extract or silence a named witness, or destroy evidence. Enemies surrender, retreat or press the attack according to personality and morale. Do not force every encounter to be lethal. Use `05_CHARACTERS/03_ADVERSARIES.md` Tier 3 profiles, adjusting headcount to active player characters and available allies.
 
 **Action economy:** Every participant gets two actions and one reaction per round. Enemies cannot act on the player’s turn except via their one reaction. Use the wound rules, ammunition, cover, line-of-sight and scene clock; an investigation clue cannot disappear forever because one roll failed.
 

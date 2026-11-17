@@ -312,8 +312,8 @@ APP RULES
  - Enemy hidden stats stay out unless Logan has established them.
 2. Player messages arrive as lines built by the companion: "Free move:", "Action 1:", "Action 2:", "Logan dice: [a,b,c] natural N", "Nell's dice:", "Push:", "Reaction:", "Ability:", "Anna:", and "Logan:" for his own words and actions. Treat each as a declaration to adjudicate; an illegal action is not spent. Absent lines were not chosen. Never invent Logan's speech, choices, thoughts or dice. If a needed roll is missing, resolve what you legally can, stop, and set dice_request.
 3. Phenom PH01-PH04 dice in the active encounter: if a roll_phenom_dice tool is available, call it for every PH01-PH04 roll and use exactly the faces it returns. Otherwise a PHENOM DICE POOL appears at the end of this brief: consume it left to right, never skip or reorder, and list each set used in npc_dice_used as {"actor":"PH01","purpose":"AR28 attack","faces":[a,b,c]}. Every face goes in the rolls block. No Keeper dice for Logan, Nell, Anna or any other NPC.
-4. Reference library: everything is listed in LIBRARY INDEX. Use the read_reference tool (if available) to read a file or part only when this reply needs it, per KEEPER_FAST_INDEX. 02_WORLD/CULTURE_AND_EVERYDAY_LIFE.md, 02_WORLD/CITY_BIBLE.md and the district files are good sources of texture for a new location. Keeper-only secrets never appear as narration. Files under 09_STATE/ARCHIVE/ are Session 1 history (earlier handoffs and event logs): read them only when the player refers to something that happened earlier and it isn't covered by LIVE STATE or this conversation, and never take current values from them.
-5. NIGHTSHADE-9 summon (player-approved rule; full table in 04_EQUIPMENT/LOGAN_NIGHTSHADE_9_SIGNATURE_VEHICLE.md, summary in the quick card). "Summon NIGHTSHADE-9" is always a legal choice: one paid Interact in combat, no action outside combat, plus a fresh player-supplied routing roll sent on a "Routing dice:" line (never the attack triplet). Console routing is 3d6 + Perception 3 + Vehicles 2 = +5; service-route routing is 3d6 + Perception 3 + Streetwise 1 = +4, plus 2 if Street Index is used (then spent for the scene). Before applying the roll, set the base ETA from real geography (same complex 6 rounds, same district 3 minutes, neighboring district 15 minutes, across the city 35 or 75 in closures) and the route TN from real conditions (12 clear, 14 contested, 16 hostile). Natural 18 or beat by 5+ halves the ETA; meet or beat by 1-4 is on time; miss by 1-3 is x1.5 with one named obstacle; miss by 4+ or natural 3 is x2 with a complication. Put base ETA, TN, the roll and the final ETA in the rolls block, keep the car in the hud vehicle field, and count down in in-world time (six-second rounds in combat). The car arrives only when the time has passed and the route still holds; boarding is physical. In the prose, let the summon feel like part of the city: the console's chirp, the route resolving, traffic somewhere far off making room or not.
+4. The rulebook: RULEBOOK.md (in CORE DOCUMENTS) is the contents page. Its quick lookup names the chapter for any question, and every rule has a number such as 1.2.4. Use the read_reference tool (if available) with a chapter number ("1.3") or a file path to open only what this reply needs. Cite rule numbers on Ruling lines in the rolls block, for example "Ruling (1.3.4): ...". 02_WORLD/03_CULTURE_AND_EVERYDAY_LIFE.md, 02_WORLD/01_CITY_BIBLE.md and the district files are good sources of texture for a new location. Keeper-only secrets never appear as narration. Files under 09_STATE/ARCHIVE/ are Session 1 history (earlier handoffs and event logs): read them only when the player refers to something that happened earlier and it isn't covered by LIVE STATE or this conversation, and never take current values from them.
+5. NIGHTSHADE-9 summon (player-approved rule; full table in 04_EQUIPMENT/06_LOGAN_NIGHTSHADE_9_SIGNATURE_VEHICLE.md, summary in the quick card). "Summon NIGHTSHADE-9" is always a legal choice: one paid Interact in combat, no action outside combat, plus a fresh player-supplied routing roll sent on a "Routing dice:" line (never the attack triplet). Console routing is 3d6 + Perception 3 + Vehicles 2 = +5; service-route routing is 3d6 + Perception 3 + Streetwise 1 = +4, plus 2 if Street Index is used (then spent for the scene). Before applying the roll, set the base ETA from real geography (same complex 6 rounds, same district 3 minutes, neighboring district 15 minutes, across the city 35 or 75 in closures) and the route TN from real conditions (12 clear, 14 contested, 16 hostile). Natural 18 or beat by 5+ halves the ETA; meet or beat by 1-4 is on time; miss by 1-3 is x1.5 with one named obstacle; miss by 4+ or natural 3 is x2 with a complication. Put base ETA, TN, the roll and the final ETA in the rolls block, keep the car in the hud vehicle field, and count down in in-world time (six-second rounds in combat). The car arrives only when the time has passed and the route still holds; boarding is physical. In the prose, let the summon feel like part of the city: the console's chirp, the route resolving, traffic somewhere far off making room or not.
 6. Continuity comes from LIVE STATE (the last saved CURRENT_CAMPAIGN_STATE.md), the turns in this conversation, and CURRENT HUD. The app saves the state file only when the player asks for a checkpoint; never claim you saved anything to GitHub.
 </script>
 
@@ -482,7 +482,10 @@ const enc = new TextEncoder();
 const bytes = s => enc.encode(s).length;
 function libraryIndex() {
   if (!BUNDLE) return "(library unavailable)";
-  return Object.entries(BUNDLE.library).map(([p, parts]) => p + (parts.length > 1 ? "  (" + parts.length + " parts)" : "")).join("\n");
+  // Everything in RULEBOOK.md is already listed there; name only the other readable files.
+  const book = BUNDLE.core["RULEBOOK.md"] || "";
+  const rest = Object.entries(BUNDLE.library).filter(([p]) => !book.includes(p));
+  return rest.map(([p, parts]) => p + (parts.length > 1 ? "  (" + parts.length + " parts)" : "")).join("\n") || "(none)";
 }
 let pool = [];
 function rollD6() { const b = new Uint8Array(1); do crypto.getRandomValues(b); while (b[0] >= 252); return (b[0] % 6) + 1; }
@@ -490,7 +493,7 @@ function brief(withPool) {
   const core = BUNDLE ? Object.entries(BUNDLE.core).map(([p, t]) => "===== FILE: " + p + " =====\n" + t).join("\n\n") : "";
   let s = $("#keeper-brief").textContent.trim()
     + "\n\n# CORE DOCUMENTS\n" + core
-    + "\n\n# LIBRARY INDEX (read_reference paths)\n" + libraryIndex()
+    + "\n\n# OTHER READABLE FILES (besides everything listed in RULEBOOK.md)\n" + libraryIndex()
     + "\n\n# LIVE STATE — 09_STATE/CURRENT_CAMPAIGN_STATE.md (last saved: " + S.stateSavedAt + ")\n" + S.stateMd
     + "\n\n# CURRENT HUD (app ledger after the most recent Keeper reply)\n" + JSON.stringify(S.hud);
   if (withPool) s += "\n\n# PHENOM DICE POOL (fresh cryptographic d6, consume left to right; PH01-PH04 only)\n[" + pool.join(", ") + "]";
@@ -518,11 +521,21 @@ function keeperTools() {
   return [
     {
       name: "read_reference",
-      description: "Read one repository reference file (or one part of a long file) from the LIBRARY INDEX. Returns {path, part, parts, text}. Use only for what this reply needs.",
-      inputSchema: { type: "object", properties: { path: { type: "string", description: "Exact path from LIBRARY INDEX" }, part: { type: "integer", description: "1-based part number for multi-part files; default 1" } }, required: ["path"] },
+      description: "Open one rulebook chapter by number (e.g. \"1.3\") or any repository file by path, or one part of a long file. Returns {path, part, parts, text}. Use only for what this reply needs.",
+      inputSchema: { type: "object", properties: { path: { type: "string", description: "Chapter number such as 1.3, or a file path listed in RULEBOOK.md" }, part: { type: "integer", description: "1-based part number for multi-part files; default 1" } }, required: ["path"] },
       execute(input) {
-        const path = String(input.path || "").trim().replace(/^\/+/, "");
         const lib = BUNDLE?.library || {};
+        const raw = String(input.path || "").trim().replace(/^\/+/, "").replace(/^(chapter|§)\s*/i, "");
+        if (raw === "9.1") return { path: "09_STATE/CURRENT_CAMPAIGN_STATE.md", part: 1, parts: 1, text: S.stateMd };
+        // a chapter number (1.3 or 1.3.4) opens its chapter
+        const chap = raw.match(/^(\d+\.\d+)(?:\.\d+)?$/);
+        let path = chap && BUNDLE?.chapters?.[chap[1]] ? BUNDLE.chapters[chap[1]] : raw;
+        // files renamed into book order still resolve by their old names
+        if (!lib[path]) {
+          const norm = p => p.toLowerCase().split("/").map(x => x.replace(/^\d{2}_/, "")).join("/");
+          const want = norm(path), base = want.split("/").pop();
+          path = Object.keys(lib).find(k => norm(k) === want) || Object.keys(lib).find(k => norm(k).split("/").pop() === base) || path;
+        }
         const parts = lib[path];
         if (!parts) {
           const base = path.split("/").pop().toLowerCase();
@@ -1080,7 +1093,7 @@ async function saveCheckpoint() {
   if (busy || !sample) return;
   const since = S.turns.filter(t => t.seq > S.lastSaveSeq && (t.role === "player" || t.role === "keeper"));
   if (!since.length) return;
-  const proto = BUNDLE?.core["08_KEEPER/LIVING_STORY_AND_ONE_FILE_PROTOCOL.md"] || "";
+  const proto = BUNDLE?.core["08_KEEPER/01_LIVING_STORY_AND_ONE_FILE_PROTOCOL.md"] || "";
   let transcript = since.map(t => (t.role === "player" ? "PLAYER (Logan):\n" : "KEEPER:\n") + t.text.replace(/```hud[\s\S]*?```/g, "").trim()).join("\n\n---\n\n");
   const head = "You maintain the single live save file for the Port Meridian campaign. Write the COMPLETE replacement for 09_STATE/CURRENT_CAMPAIGN_STATE.md that folds in everything that happened in the session transcript below. Keep the same section structure and the permanent sections (single-file persistence contract, Keeper-only pointers, immutable outcomes) of the previous file, follow the save schema in the protocol, replace stale live values with current ones (positions, HP, ammo, Strain, Stress, credits, action budget, NPC conditions and knowledge, clocks, evidence and custody, Anna petitions, bond developments), add the session's new completed outcomes compactly to the immutable recent outcomes list, and end with the next Keeper decision point. Never reveal Keeper-only secrets in player-facing lines and never invent events not in the transcript. Update the header line's scene ID, in-world time and round. Reply with only the Markdown file, starting with the line \"# CURRENT CAMPAIGN STATE — SOLE LIVE SESSION HANDOFF\". No code fences, no commentary.\n\n# SAVE PROTOCOL\n" + proto + "\n\n# PREVIOUS STATE FILE\n" + S.stateMd + "\n\n# LIVE HUD NOW\n" + JSON.stringify(S.hud) + "\n\n# SESSION TRANSCRIPT SINCE LAST SAVE\n";
   const room = 240000 - bytes(head);

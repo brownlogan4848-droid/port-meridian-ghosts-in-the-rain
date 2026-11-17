@@ -79,13 +79,13 @@ outcomes=collections.Counter(a+b+c for a in range(1,7) for b in range(1,7) for c
 check(sum(outcomes.values())==216 and outcomes[10]==27 and outcomes[11]==27,'Incorrect 3d6 distribution')
 # v2 editorial and playable-campaign checks
 required=[
- 'AGENTS.md','00_START_HERE/KEEPER_FAST_INDEX.md','01_RULES/TACTICAL_EDGE_CASES.md',
- '01_RULES/COMBAT_FASTFLOW_QUICK_CARD.md','01_RULES/COMBAT_FASTFLOW_V3.md',
- '02_WORLD/EMERGENT_PERSONHOOD.md','02_WORLD/LIVING_CITY_OPERATIONS.md',
- '03_PLAYER/QUICKSTART_BUILDS.md','08_KEEPER/CONSEQUENCE_ENGINE.md',
- '08_KEEPER/LIVING_STORY_AND_ONE_FILE_PROTOCOL.md','10_TOOLS/smoke_test.py',
- '04_EQUIPMENT/MELEE_AND_CAPTURE_MODS.md','04_EQUIPMENT/VEHICLES_AND_PURSUIT_KITS.md',
- '04_EQUIPMENT/LOGAN_NIGHTSHADE_9_SIGNATURE_VEHICLE.md',
+ 'AGENTS.md','RULEBOOK.md','10_TOOLS/rulebook.py','01_RULES/05_TACTICAL_EDGE_CASES.md',
+ '01_RULES/04_COMBAT_QUICK_CARD.md','01_RULES/03_COMBAT_FASTFLOW_V3.md',
+ '02_WORLD/05_EMERGENT_PERSONHOOD.md','02_WORLD/04_LIVING_CITY_OPERATIONS.md',
+ '03_PLAYER/03_QUICKSTART_BUILDS.md','08_KEEPER/03_CONSEQUENCE_ENGINE.md',
+ '08_KEEPER/01_LIVING_STORY_AND_ONE_FILE_PROTOCOL.md','10_TOOLS/smoke_test.py',
+ '04_EQUIPMENT/02_MELEE_AND_CAPTURE_MODS.md','04_EQUIPMENT/04_VEHICLES_AND_PURSUIT_KITS.md',
+ '04_EQUIPMENT/06_LOGAN_NIGHTSHADE_9_SIGNATURE_VEHICLE.md',
  '09_STATE/CURRENT_CAMPAIGN_STATE.md','09_STATE/LOGAN_BROWN_CHARACTER.md',
 ]
 for name in required: check((root/name).is_file(),f'Missing source: {name}')
@@ -99,7 +99,7 @@ for c in cases:
    check(section in body,f'Case {c["id"]} missing v2: {section}')
   check('tick' in body.lower() or 'round' in body.lower(),f'Case {c["id"]} missing tactical clock')
   check(len(body.split())>=350,f'Case {c["id"]} suspiciously thin')
-public=(root/'07_CASES/CASE_BOARD_PLAYER.md').read_text()
+public=(root/'07_CASES/01_CASE_BOARD_PLAYER.md').read_text()
 check('## What really happened' not in public and '## v2 deep play layer' not in public,'Player-facing case board leaks Keeper truth')
 
 # Active campaign: CURRENT_CAMPAIGN_STATE.md is the one live file; everything in 09_STATE/ARCHIVE is history.
@@ -138,8 +138,13 @@ for src in list(root.glob('*.md'))+[p for d in sorted(root.glob('[01][0-9]_*')) 
   if '*' in ref or 'XX' in ref: continue
   check((root/ref).exists(), f'{src.relative_to(root)} points at missing {ref}')
 
+# The rulebook (chapter cards, section numbers, RULEBOOK.md) must match its manifest.
+import subprocess
+rb=subprocess.run([sys.executable,str(root/'10_TOOLS/rulebook.py'),'--check'],capture_output=True,text=True)
+check(rb.returncode==0, 'Rulebook out of date; run python 10_TOOLS/rulebook.py: '+rb.stdout.strip().replace('\n',' | '))
+
 # W17 name and CR-01 are unique to this original setting; no accidental use of another campaign's proper name.
-check('Vesper DMR' not in (root/'04_EQUIPMENT/WEAPONS_AND_MODS.md').read_text(),'Unwanted gun name overlap')
+check('Vesper DMR' not in (root/'04_EQUIPMENT/01_WEAPONS_AND_MODS.md').read_text(),'Unwanted gun name overlap')
 check('Vesper Hall' not in (root/'02_WORLD/districts/CR_CROWNLINE.md').read_text(),'Unwanted site name overlap')
 if fail:
  print('FAIL:',len(fail));print('\n'.join('- '+f for f in fail));sys.exit(1)

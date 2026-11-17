@@ -23,7 +23,7 @@ assert len(d6)==216 and min(d6)==3 and max(d6)==18
 # Example shot: 3d6 roll 11 + 2 agility + 2 sidearms = 15 vs Defense14: hit.
 roll=11;agility=2;sidearms=2;defense=14;armor=1
 assert roll+agility+sidearms>=defense
-assert 5-armor==4 # the COMBAT.md sample
+assert 5-armor==4 # the 02_COMBAT.md sample
 assert 5-(armor+2)==2 # declared Brace reaction before roll
 assert (11+3+3)==17 # high-end starting Defense remains finite
 # basic expectation: ability +4 vs Defense14 hits on 3d6 >=10.

@@ -15,7 +15,7 @@
     "per_attack_critical_and_GHOST": true,
     "applies_to": "Logan legal paid Attack actions within one turn only; not NPC attacks, nonattack checks, Grapple resistance or initiative",
     "player_provides_nonattack_dice_separately": true,
-    "source_rule": "01_RULES/COMBAT_FASTFLOW_V3.md and player-approved S01-047",
+    "source_rule": "01_RULES/03_COMBAT_FASTFLOW_V3.md and player-approved S01-047",
     "show_new_triplet_when": "new_player_owned_check_required_only",
     "reuse_visible_shared_attack_result_while": "same_Logan_combat_turn_unfinished",
     "do_not_request_dice_for": "ordinary movement, unopposed Interact, dialogue, already provided shared attack triplet"
@@ -106,7 +106,7 @@
   "anna_option": "Ask Anna / authorize casework",
   "combat_action_slots": 2,
   "combat_reactions": 1,
-  "source_rule": "08_KEEPER/LIVE_COMPANION_TRACKER.md",
+  "source_rule": "08_KEEPER/06_LIVE_COMPANION_TRACKER.md",
   "primary_state": "09_STATE/CURRENT_CAMPAIGN_STATE.md",
   "dynamic_check_source": "CURRENT_CAMPAIGN_STATE.md and chat's actual resolved actions",
   "dynamic_resources_source": "CURRENT_CAMPAIGN_STATE.md live resources plus in-chat ledger",
@@ -118,7 +118,7 @@
     "costs_action": false,
     "applies_to": "all_mobile_combatants",
     "sprint": "one paid action; up to two compatible steps, 10m TOTAL including free move, -1 to subsequent attack",
-    "source": "01_RULES/COMBAT_FASTFLOW_V3.md",
+    "source": "01_RULES/03_COMBAT_FASTFLOW_V3.md",
     "scheme": "named_zone_edges_and_four_relative_bands",
     "bands": [
       "Engaged",
@@ -132,7 +132,7 @@
   },
   "encounter_npc_dice_exception": "Player-authorized Keeper dice for PH01–PH04 in the active Phenom encounter only; Logan's dice stay player-supplied",
   "rules_version": "combat_fastflow_v3",
-  "fastflow_source": "01_RULES/COMBAT_FASTFLOW_V3.md",
+  "fastflow_source": "01_RULES/03_COMBAT_FASTFLOW_V3.md",
   "chase_bands_separate": [
     "Contact",
     "Near",
@@ -145,7 +145,7 @@
     "default_write_interval": "end_of_session_not_every_turn",
     "extra_write_only_if": "player requests cross-chat checkpoint",
     "historical_snapshot": "09_STATE/ARCHIVE/WORLD_STATE_SNAPSHOT_S01-051.json",
-    "story_discipline": "08_KEEPER/LIVING_STORY_AND_ONE_FILE_PROTOCOL.md",
+    "story_discipline": "08_KEEPER/01_LIVING_STORY_AND_ONE_FILE_PROTOCOL.md",
     "do_not_update": [
       "09_STATE/ARCHIVE/",
       "09_STATE/LOGAN_BROWN_CHARACTER.md",
@@ -171,6 +171,6 @@
       "miss_by_1_3": 1.5,
       "miss_by_4_or_nat3": 2
     },
-    "source": "04_EQUIPMENT/LOGAN_NIGHTSHADE_9_SIGNATURE_VEHICLE.md"
+    "source": "04_EQUIPMENT/06_LOGAN_NIGHTSHADE_9_SIGNATURE_VEHICLE.md"
   }
 }

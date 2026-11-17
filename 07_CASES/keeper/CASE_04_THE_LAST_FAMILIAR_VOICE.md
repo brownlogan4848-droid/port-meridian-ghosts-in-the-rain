@@ -34,7 +34,7 @@ Valea wants its voice left intact; widower Piers is grieving and controlling, no
 
 **Field conditions:** Smart-glass walls, split service routes and storm balconies. Put two meaningful cover zones, one dangerous feature with a one-round warning, one interactive object, and at least one civilian or piece of evidence at risk. Range should vary between 3 and 30 meters depending on the room. Do not place every enemy behind the same cover.
 
-**Enemy objectives:** Prevent the protagonists from achieving the mission objective, extract or silence a named witness, or destroy evidence. Enemies surrender, retreat or press the attack according to personality and morale. Do not force every encounter to be lethal. Use `05_CHARACTERS/ADVERSARIES.md` Tier 1 profiles, adjusting headcount to active player characters and available allies.
+**Enemy objectives:** Prevent the protagonists from achieving the mission objective, extract or silence a named witness, or destroy evidence. Enemies surrender, retreat or press the attack according to personality and morale. Do not force every encounter to be lethal. Use `05_CHARACTERS/03_ADVERSARIES.md` Tier 1 profiles, adjusting headcount to active player characters and available allies.
 
 **Action economy:** Every participant gets two actions and one reaction per round. Enemies cannot act on the player’s turn except via their one reaction. Use the wound rules, ammunition, cover, line-of-sight and scene clock; an investigation clue cannot disappear forever because one roll failed.
 ### Combat scene 2: Saint Coil Chapel
@@ -42,7 +42,7 @@ Valea wants its voice left intact; widower Piers is grieving and controlling, no
 
 **Field conditions:** Pews, side aisles and bell stair. Put two meaningful cover zones, one dangerous feature with a one-round warning, one interactive object, and at least one civilian or piece of evidence at risk. Range should vary between 3 and 30 meters depending on the room. Do not place every enemy behind the same cover.
 
-**Enemy objectives:** Prevent the protagonists from achieving the mission objective, extract or silence a named witness, or destroy evidence. Enemies surrender, retreat or press the attack according to personality and morale. Do not force every encounter to be lethal. Use `05_CHARACTERS/ADVERSARIES.md` Tier 1 profiles, adjusting headcount to active player characters and available allies.
+**Enemy objectives:** Prevent the protagonists from achieving the mission objective, extract or silence a named witness, or destroy evidence. Enemies surrender, retreat or press the attack according to personality and morale. Do not force every encounter to be lethal. Use `05_CHARACTERS/03_ADVERSARIES.md` Tier 1 profiles, adjusting headcount to active player characters and available allies.
 
 **Action economy:** Every participant gets two actions and one reaction per round. Enemies cannot act on the player’s turn except via their one reaction. Use the wound rules, ammunition, cover, line-of-sight and scene clock; an investigation clue cannot disappear forever because one roll failed.
 

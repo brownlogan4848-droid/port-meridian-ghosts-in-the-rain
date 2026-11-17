@@ -9,10 +9,10 @@ This is an **original world and ruleset**, inspired by the moral tensions, restr
 
 ## Keeper / AI fast start (active Session 1)
 
-The campaign is already underway. An AI Keeper reads [`09_STATE/CURRENT_CAMPAIGN_STATE.md`](09_STATE/CURRENT_CAMPAIGN_STATE.md) first (the one live state file), then [`AGENTS.md`](AGENTS.md) for the play contract and [`00_START_HERE/KEEPER_FAST_INDEX.md`](00_START_HERE/KEEPER_FAST_INDEX.md) to find the right source for any topic.
+The campaign is already underway. An AI Keeper reads [`09_STATE/CURRENT_CAMPAIGN_STATE.md`](09_STATE/CURRENT_CAMPAIGN_STATE.md) first (the one live state file), then [`AGENTS.md`](AGENTS.md) for the play contract and [`RULEBOOK.md`](RULEBOOK.md), the contents page, to find the right chapter for any topic.
 
 - **Play in the browser:** the Port Meridian Keeper web app in [`11_APP/`](11_APP/README.md) runs the AI Keeper with the Logan companion, dice, case log and checkpoint saves.
-- Rulebooks are in `01_RULES/`; the active Phenom threat is `08_KEEPER/PHENOMS_NELL_ASSET_RECOVERY.md` with `07_CASES/keeper/A01_GLASS_CRADLE.md`.
+- Rulebooks are in `01_RULES/`; the active Phenom threat is `08_KEEPER/10_PHENOMS_NELL_ASSET_RECOVERY.md` with `07_CASES/keeper/A01_GLASS_CRADLE.md`.
 - Session 1 history (earlier handoffs, event logs, the migration snapshot) is in `09_STATE/ARCHIVE/`. Only the live state file is updated, at session end or on a player-requested checkpoint.
 
 ## Repository content
@@ -27,15 +27,15 @@ The campaign is already underway. An AI Keeper reads [`09_STATE/CURRENT_CAMPAIGN
 
 ## What is public vs secret
 
-`03_PLAYER/`, district descriptions, and `07_CASES/CASE_BOARD_PLAYER.md` are safe to show the table. **Never send files from `07_CASES/keeper/` or `08_KEEPER/CAMPAIGN_SECRETS.md` to players.** A Keeper running in chat should share only what characters plausibly know, then ask for their actions; the detective's choices and speech belong to the player.
+`03_PLAYER/`, district descriptions, and `07_CASES/01_CASE_BOARD_PLAYER.md` are safe to show the table. **Never send files from `07_CASES/keeper/` or `08_KEEPER/07_CAMPAIGN_SECRETS.md` to players.** A Keeper running in chat should share only what characters plausibly know, then ask for their actions; the detective's choices and speech belong to the player.
 
 ## The emerging soul: core theme
 
-Synthetics genuinely develop inner lives, attachments and responsibility over time, **not** because of a universal awakening signal or a player-granted upgrade. This is a grounded exploration of personhood through lived experiences, choice, and consequence. There is no Soul Point statistic. Their growing individuality, and whether the detective recognizes it, becomes visible in **decisions made under pressure and combat**. See [`EMERGENT_PERSONHOOD.md`](02_WORLD/EMERGENT_PERSONHOOD.md).
+Synthetics genuinely develop inner lives, attachments and responsibility over time, **not** because of a universal awakening signal or a player-granted upgrade. This is a grounded exploration of personhood through lived experiences, choice, and consequence. There is no Soul Point statistic. Their growing individuality, and whether the detective recognizes it, becomes visible in **decisions made under pressure and combat**. See [`05_EMERGENT_PERSONHOOD.md`](02_WORLD/05_EMERGENT_PERSONHOOD.md).
 
 ## Campaign status and optional new characters
 
-Logan Brown's nine creation stages and Decisions 1–74 are completed, approved and signed. **Session 1 is ACTIVE** and current events have already advanced to an in-world scene; no further start authorization is necessary for continuing the campaign. The current action prompt, wounds, money, ammo, locations, case clocks and NPC knowledge are in the two live state files, NOT in pre-session examples. His true D61 origin remains concealed in character, D73 weapon provenance sealed to his knowledge. Do not rebuild Logan or force a Case01 acceptance. Generic optional new PCs can still use `03_PLAYER/CHARACTER_CREATION.md` and `STARTING_DETECTIVE.md`.
+Logan Brown's nine creation stages and Decisions 1–74 are completed, approved and signed. **Session 1 is ACTIVE** and current events have already advanced to an in-world scene; no further start authorization is necessary for continuing the campaign. The current action prompt, wounds, money, ammo, locations, case clocks and NPC knowledge are in the two live state files, NOT in pre-session examples. His true D61 origin remains concealed in character, D73 weapon provenance sealed to his knowledge. Do not rebuild Logan or force a Case01 acceptance. Generic optional new PCs can still use `03_PLAYER/02_CHARACTER_CREATION.md` and `04_STARTING_DETECTIVE.md`.
 
 ## Run locally
 

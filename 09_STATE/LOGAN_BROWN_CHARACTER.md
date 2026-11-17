@@ -1,6 +1,6 @@
 # Logan Brown — character sheet
 
-> **Permanent sheet.** Maximums, stats, techniques, gear and history live here. **Current** HP, ammunition, Stress, Strain, credits, wounds and position live in `09_STATE/CURRENT_CAMPAIGN_STATE.md` (and the app's HUD during play). How each choice was made, Decisions 1–74, is archived in `09_STATE/ARCHIVE/LOGAN_BROWN_CREATION_LOG_D1-D74.md`. Keeper-only truths about his origin are in `08_KEEPER/LOGAN_BROWN_ORIGIN_LOCK_D61.md`; nothing on this sheet reveals them.
+> **Permanent sheet.** Maximums, stats, techniques, gear and history live here. **Current** HP, ammunition, Stress, Strain, credits, wounds and position live in `09_STATE/CURRENT_CAMPAIGN_STATE.md` (and the app's HUD during play). How each choice was made, Decisions 1–74, is archived in `09_STATE/ARCHIVE/LOGAN_BROWN_CREATION_LOG_D1-D74.md`. Keeper-only truths about his origin are in `08_KEEPER/08_LOGAN_BROWN_ORIGIN_LOCK_D61.md`; nothing on this sheet reveals them.
 
 ## At a glance
 
@@ -16,7 +16,7 @@
 | Age | 27 (official registry) |
 | Legal status | Registered human |
 | Occupation | Independent private detective; synthetic/Replicant fugitive retrieval |
-| License | **S-RED Specialist Hunter** (Directive 14-R): black-glass badge, red illuminated lattice, legend **SPECIALIST**. Limited hazard-cordon priority, 30-minute evidence holds, expedited records petitions, priority dispatch and high-risk restraint within lawful scope; logged and reviewable. Expiry and renewal: protected / unknown. Details: `02_WORLD/SPECIALIST_CREDENTIAL.md` |
+| License | **S-RED Specialist Hunter** (Directive 14-R): black-glass badge, red illuminated lattice, legend **SPECIALIST**. Limited hazard-cordon priority, 30-minute evidence holds, expedited records petitions, priority dispatch and high-risk restraint within lawful scope; logged and reviewable. Expiry and renewal: protected / unknown. Details: `02_WORLD/06_SPECIALIST_CREDENTIAL.md` |
 | Home | **Detective's Loft**, Slateglass Annex (HS-02), Upper Halo Stack near Trellis Tower. Owned outright under his civilian identity; financing and lien records protected / unknown. Also his investigation workspace |
 | Firearm carry | Valid civilian and professional carry authorization |
 | Client intake | Private channel on his wrist console; home address not advertised |
@@ -66,7 +66,7 @@ All are `3d6 + bonus` before situation, cover, wound and second-Attack modifiers
 | Streetwise (Perception) | +4 | +6 with Street Index for hidden service routes |
 | Dangerous movement | +3 | Agility 3 + Athletics 0 |
 
-**One roll per turn for attacks:** one player-supplied 3d6 covers all of Logan's legal paid Attacks in a turn; the second Attack takes −2; critical and GHOST are checked separately for each successful Attack (`01_RULES/COMBAT.md`).
+**One roll per turn for attacks:** one player-supplied 3d6 covers all of Logan's legal paid Attacks in a turn; the second Attack takes −2; critical and GHOST are checked separately for each successful Attack (`01_RULES/02_COMBAT.md`).
 
 ## Combat techniques — all four equipped, Standard tier
 
@@ -92,20 +92,20 @@ All are `3d6 + bonus` before situation, cover, wound and second-Attack modifiers
 
 | Item | Details |
 |---|---|
-| **NOCTURNE-15** (Exquisite pistol) | Damage 4, accuracy +1, magazine 15, range 20/50 m, reload 1 action, 4 attachment slots (empty). **Hand-Fitted Retention Index:** once per scene, +1 to one check to resist being disarmed while holding it. Unregistered, no serial number; two witness marks inside the grip from its customization with Johns. Full profile: `04_EQUIPMENT/LOGAN_NOCTURNE_15_SIGNATURE_PISTOL.md` |
+| **NOCTURNE-15** (Exquisite pistol) | Damage 4, accuracy +1, magazine 15, range 20/50 m, reload 1 action, 4 attachment slots (empty). **Hand-Fitted Retention Index:** once per scene, +1 to one check to resist being disarmed while holding it. Unregistered, no serial number; two witness marks inside the grip from its customization with Johns. Full profile: `04_EQUIPMENT/05_LOGAN_NOCTURNE_15_SIGNATURE_PISTOL.md` |
 | Magazines | Four 15-round magazines (60 rounds at the start of play). Current count: live state |
 | Concealed ballistic lining | Standard, **Protection 1**, sewn into his suit and duster. No Defense or Stealth change |
 | Pocket Clot Pack (G05) | One-use stabilization supply (Medicine TN12). Used or not: live state |
 | Wired Tap Clip (G13) | Physical contact with an exposed network port; doesn't hack anything by itself |
 | Analog Chain Kit (G01) | Paper evidence bags, tamper seals, photos, labels |
 | Wrist console | Calls, client intake, and his channel to Anna |
-| **NIGHTSHADE-9** | Signature armored road car (no flight), Hull 28, Protection 2. Usually parked near Trellis Tower. Summon: paid Interact plus a routing roll. Full profile: `04_EQUIPMENT/LOGAN_NIGHTSHADE_9_SIGNATURE_VEHICLE.md` |
+| **NIGHTSHADE-9** | Signature armored road car (no flight), Hull 28, Protection 2. Usually parked near Trellis Tower. Summon: paid Interact plus a routing roll. Full profile: `04_EQUIPMENT/06_LOGAN_NIGHTSHADE_9_SIGNATURE_VEHICLE.md` |
 | Credits | Started play with 275. Current: live state |
 
 ## People
 
 - **Johns** — black-market dealer in weapons, ammunition, mods and armor, and Logan's genuine friend. Calls to check on him and when new stock arrives. Arranges his implant technician. Not a free supplier or an on-call ally.
-- **Anna** — civic-forensic AI assigned to Logan, reached through his wrist console. Files lawful evidence requests, tracks responses and sends releasable records while he works (`01_RULES/ANNA_REMOTE_CASEWORK.md`). No hacking, warrants or sealed access.
+- **Anna** — civic-forensic AI assigned to Logan, reached through his wrist console. Files lawful evidence requests, tracks responses and sends releasable records while he works (`01_RULES/10_ANNA_REMOTE_CASEWORK.md`). No hacking, warrants or sealed access.
 - **The technician** — unnamed specialist Johns trusts with the GHOST system.
 - **The escaped Replicant** — one he fought on a past retrieval. It got away, and it remembers him and how he fights.
 - **Nell** — met in Session 1. Where things stand between them is tracked in the live state file.
