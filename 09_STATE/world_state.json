@@ -4690,7 +4690,7 @@
     "history_handoff_archive": "09_STATE/ARCHIVE/SESSION_01_HANDOFF_THROUGH_S01-047.md",
     "previous_scene_snapshot": "09_STATE/ARCHIVE/SCENE_S01-047_FULL_PRECOMPACTION.json"
   },
-  "world_state_schema_note": "Current tactical state and resource edits reflect newest chat consolidation at S01-051. Older archived snapshots are historical. Nell main companion mechanics are in persistent_companions, user-visible sheet in 05_CHARACTERS, hidden origin/reproductive capacity in keeper_only_truths and 08_KEEPER sheet. Never reveal secrets in public HUD. Do not reconstruct live status from archived events. S01-051 out-of-game vehicle addendum: signature car in primary_pc.inventory, no time/turn/credits spent, no new automatic vehicle appearance.",
+  "world_state_schema_note": "FROZEN MIGRATION SNAPSHOT (2026-11-17 user-approved): LIVE HP, ammo, actors, case and clock updates now belong ONLY to 09_STATE/CURRENT_CAMPAIGN_STATE.md and current chat. Never treat this old JSON current_scene/primary_pc/case_status/pending_ai_requests as latest after migration. Historical source context only. Current tactical state and resource edits reflect newest chat consolidation at S01-051. Older archived snapshots are historical. Nell main companion mechanics are in persistent_companions, user-visible sheet in 05_CHARACTERS, hidden origin/reproductive capacity in keeper_only_truths and 08_KEEPER sheet. Never reveal secrets in public HUD. Do not reconstruct live status from archived events. S01-051 out-of-game vehicle addendum: signature car in primary_pc.inventory, no time/turn/credits spent, no new automatic vehicle appearance.",
   "rules_amendments": [
     {
       "out_of_game": true,
@@ -4832,5 +4832,20 @@
       "no_extra_actions": true,
       "biological_truth_communication": "KEEPer_SEALED separate profile; do not expose in player HUD"
     }
-  ]
+  ],
+  "live_state_migration": {
+    "migration_id": "STORY-SINGLE-LIVE-FILE-S01-R7-2026-11-17",
+    "status": "FROZEN_HISTORICAL_SNAPSHOT_NOT_LIVE",
+    "snapshot_in_world_time": "2189-11-12T07:25:47",
+    "snapshot_session": 1,
+    "snapshot_round": 7,
+    "authoritative_live_file": "09_STATE/CURRENT_CAMPAIGN_STATE.md",
+    "live_source_priority": "Last resolved current chat actions, then current handoff; this JSON only for historical provenance, static starting facts and schema context",
+    "normal_future_session_writes": false,
+    "normal_session_saving": "ONLY 09_STATE/CURRENT_CAMPAIGN_STATE.md at session close or explicit cross-chat checkpoint",
+    "rules_source": "08_KEEPER/LIVING_STORY_AND_ONE_FILE_PROTOCOL.md",
+    "resources_time_and_all_legacy_fields_preserved_at_freeze": true,
+    "approved_by_player": true,
+    "out_of_game_migration": true
+  }
 }
