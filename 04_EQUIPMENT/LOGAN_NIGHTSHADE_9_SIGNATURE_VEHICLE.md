@@ -1,5 +1,7 @@
 # CALDWELL GLASS BLACKLINE — NIGHTSHADE-9
 
+> **Combat Fastflow v3** (`01_RULES/COMBAT_FASTFLOW_V3.md`): player-approved Engaged/Close/Medium/Far named-zone presentation is active from Round 7, without retroactively changing resolved events or permanent character builds. Existing physical reach, numeric stats, technique tier text, role agency and original dice rules remain binding. 
+
 **Port Meridian: Ghosts in the Rain · Signature vehicle (player-authorized acquisition) · 2189**  
 **Inventory ID:** `LOGAN-NIGHTSHADE-9-SIGNATURE`  
 **Owner:** Logan Brown; owned personal vehicle, not a leased Phenom or police unit.  
