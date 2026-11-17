@@ -1,5 +1,7 @@
 # Recurring cast — biographies, physical habits and conflicts
 
+> **LIVE STORY DOCTRINE (player-approved):** `08_KEEPER/LIVING_STORY_AND_ONE_FILE_PROTOCOL.md` governs autonomous NPCs, evolving/branching cases, emergent but earned developments, lore/reveal firewall and **single-file session saves**. `09_STATE/CURRENT_CAMPAIGN_STATE.md` alone is current gameplay state; old `world_state.json` is historical. Keep fixed facts below; planned scenes are optional possibilities, never rails.
+
 Use these people in unrelated case scenes before they become narratively important. **Never narrate a character's internal feelings as certain unless established by actions, records, or confession.** Synthetics have desires and preferences that cannot be reduced to their original customer service scripts. No NPC should wait motionless until a quest marker appears.
 
 ## Inspector Leonie Marr — human, 44
@@ -66,14 +68,14 @@ Long-serving grief companion whose original owner asked it to reenact another pe
 
 **World function:** Through Johns, the city's hardware economy becomes tangible: counterfeits, manufacturer locks, expiring ammunition allotments, surveillance and traceable serials, ballistic fabric fit, legal classification, supply delays and customers who cannot safely visit an authorized dealer. He can identify practical risks, arrange introductions or explain why a particular item is scarce. He should have personal stakes and may disagree with Logan or refuse particular business. No criminal syndicate ownership, store address, legal identity, age, current stock list, GHOST connection or permanent enemies are established yet.
 
-**Keeper rules:** Use actual catalog tiers (**Lower Quality, Standard, Rare, Exquisite**), prices, mod compatibility, ammo costs, armor ratings, supply and evidence consequences; **no free gear, default discounts, automatic rare-stock availability, extra actions or automatic combat assistance**. A stock alert is a playable lead or opportunity, not a forced shopping encounter. Keep a record of changes in their trust, shipments, threats and recent calls in `09_STATE/world_state.json`.
+**Keeper rules:** Use actual catalog tiers (**Lower Quality, Standard, Rare, Exquisite**), prices, mod compatibility, ammo costs, armor ratings, supply and evidence consequences; **no free gear, default discounts, automatic rare-stock availability, extra actions or automatic combat assistance**. A stock alert is a playable lead or opportunity, not a forced shopping encounter. Keep a record of changes in their trust, shipments, threats and recent calls in the sole live `09_STATE/CURRENT_CAMPAIGN_STATE.md` at the next session checkpoint (interim beats tracked in chat).
 
 ## Unidentified escaped Replicant — Logan Brown's past retrieval opponent
 **Player-established facts:** Logan fought this dangerous Replicant during an earlier retrieval, but it **escaped**. It remembers Logan, the confrontation, and the tactics he used. Those facts may inform its future strategic decisions if they cross paths, but do not grant an automatic combat bonus, perfect intelligence or prewritten victory.
 
 **Keep unresolved:** No identity, model, sex/pronouns, injuries, prior crimes, exact scene, current whereabouts, personal belief or motive for any future contact is known. The Replicant need not be seeking revenge. The legality of the original contract and whether it had acted in self-defense remain open. Its emerging subjective life, attachments and responsibilities should be developed like any other person's, not as a caricature of a malfunctioning assassin.
 
-**Keeper guardrails:** Give this character goals and resources when credible evidence brings it into play. Do not place it on an existing case clock, declare a new hunt underway, determine a link to GHOST or adjudicate Logan's earlier actions without player-established detail. A rematch, negotiation, escape or alliance are possible consequences of actual play, never promised outcomes. Track any observations and developments in `09_STATE/world_state.json` under `UNIDENTIFIED-ESCAPED-REPLICANT-D28`.
+**Keeper guardrails:** Give this character goals and resources when credible evidence brings it into play. Do not place it on an existing case clock, declare a new hunt underway, determine a link to GHOST or adjudicate Logan's earlier actions without player-established detail. A rematch, negotiation, escape or alliance are possible consequences of actual play, never promised outcomes. Track any observations and developments in `09_STATE/world_state.json` under `UNIDENTIFIED-ESCAPED-REPLICANT-D28` in the sole live session handoff only when credible events occur.
 
 ## Additional persistent people
 - **Mae Jun** (human, 68): flood survivor; wants records and enforceable structural repair, not just an apology (07,21,47).
