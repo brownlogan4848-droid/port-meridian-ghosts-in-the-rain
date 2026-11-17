@@ -1,9 +1,5 @@
 # The combat-to-story procedure — central Keeper training
 
-> **LIVE STORY DOCTRINE (player-approved):** `08_KEEPER/LIVING_STORY_AND_ONE_FILE_PROTOCOL.md` governs autonomous NPCs, evolving/branching cases, emergent but earned developments, lore/reveal firewall and **single-file session saves**. `09_STATE/CURRENT_CAMPAIGN_STATE.md` alone is current gameplay state; old `world_state.json` is historical. Keep fixed facts below; planned scenes are optional possibilities, never rails.
-
-> **Live combat adjudication:** Read `01_RULES/COMBAT_FASTFLOW_V3.md` first. Its named-zone E/C/M/F band system and concise turn script govern routine play from Round 7; preserve all listed hard physical limits, underlying gear numbers, checks, conditions and user-approved exceptions.
-
 This is a combat-first investigative campaign. Fights must change the truth available to the player and who can act on it. They are not just rewards between dialogue scenes.
 
 ## Build every important fight as five connected layers

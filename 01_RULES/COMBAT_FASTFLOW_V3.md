@@ -94,7 +94,7 @@ Use the weapon's **original frame damage, accuracy, ammo, effective/max range, r
 - Keeper fully chooses **Nell's own** speech, attacks, tactics, reactions and willingness. She is a recurring capable combatant with her own sheet, not the player's puppet or a shield with free turns. Player controls **only Logan**; no forced romance, knowledge, consent, contracts or discovered secrets.
 - Players may submit a *whole turn* at once: free move, paid Action1, paid Action2, targets, one shared actual Attack triplet, reaction preference, dialogue. Keeper runs feasible orders in sequence, pauses only at **genuinely consequential undecided** choices (e.g. target Down/ran after first hit, alternate shot target, qualifying Push choice) or a required nonattack/resistance roll. On any unexpected loss of target/LOS, preserve the unspent conditional paid action.
 - A short phrase / warning is free. A remote vehicle summon, door control, reload, detailed wrist-console data request or meaningful social test is paid **Interact** or named paid action. A simple passive Anna alert is free; Anna never adds attacks. Dodge preference can stand until spent on a legal incoming attack, then report that reaction spent.
-- Avoid stale copy-pasted turn scripts, giant opponents' hidden-stat dumps, exact distance arithmetic, and per-message GitHub rewrites. Keep six-second positioning in chat; **only checkpoint real cross-chat continuity, lasting bonds/characters, meaningful evidence and session beats** in the sole `09_STATE/CURRENT_CAMPAIGN_STATE.md` handoff at session end or player request. `world_state.json` is frozen historical reference after migration. Permanent character creation sheet changes only by lasting player decision/session-end.
+- Avoid stale copy-pasted turn scripts, giant opponents' hidden-stat dumps, exact distance arithmetic, and per-message GitHub rewrites. Keep six-second positioning in chat; **only checkpoint real cross-chat continuity, lasting bonds/characters, meaningful evidence and session beats** in the sole `09_STATE/CURRENT_CAMPAIGN_STATE.md` handoff at session end or player request. Permanent character creation sheet changes only by lasting player decision/session-end.
 
 ## 9. Chases, vehicles and investigation
 
@@ -102,11 +102,7 @@ Use the weapon's **original frame damage, accuracy, ammo, effective/max range, r
 
 After violence: expose **observable** evidence, salvageable casings, witnesses, injury/custody status, material cover destruction, media/heat and enemy retreat routes; never simply deliver sealed truths through GHOST or a dramatic shot. Distinguish Case09 and Phenom pursuit unless evidence explicitly bridges them. Clocks move on actual triggers and can stop when participants surrender, leave or neutralize the objective.
 
-## 10. Current scene translation — no time advance
-
-**Round 7, Logan midturn, Slateglass Annex.** Named zones: upper loft/hatch (PH02) → lower shared landing (PH03 Down) → **CLOSED upper stairwell door** near PH01 → difficult maintenance-stair segments → lower vehicle-service corridor bend (**Logan + Nell**) → vehicle-service corridor/gate (**freight hauler roughly MEDIUM and visible only along genuine open lane**). PH04 travels a separate ground-side route with **no current LOS**. PH01/PH02 cannot shoot Logan through closed door, wall or return; exact geometry governs any new contact. Logan **2 paid actions remaining, free move spent, Dodge ready**, **11/16HP, Def17, P1, rib minor wound −1, Stress0/6, Strain5/6, NOCTURNE5/15+45, credits263**. Nell autonomous HP18/18 Def18 P0. NIGHTSHADE-9 **offsite** and summon **NOT transmitted**. Converting this snapshot is **out of game** and consumes no action, round, clock or resources.
-
-## 11. Rules QA cases (fast Keeper self-test)
+## 10. Rules QA cases (fast Keeper self-test)
 
 1. *Two shots, [6,5,6]*: both legal paid Attacks share17, second −2; each hit checks GHOST separately, consumes physical cartridge/Strain; cap two actions.
 2. *LOS blocked*: second planned shot against PH01 behind closed stair door **not spent**; can't infer target hit from die value.
@@ -117,8 +113,8 @@ After violence: expose **observable** evidence, salvageable casings, witnesses, 
 7. *Dodge already spent*: no second reaction against following attack, even if different NPC acts first.
 8. *Brace and GHOST*: Brace +2 P against declared one incoming hit; GHOST follow-up is **separate** packet and can't claim that Brace twice absent a text-specific rule.
 9. *Nell acts*: exactly 2 paid + 1 reaction + free move, independent objectives; no Keeper dice without new NPC authorization.
-10. *NIGHTSHADE summon*: paid Interact to send, road travel before arrival, must actually enter/operate; no teleport cover.
+10. *NIGHTSHADE summon*: paid Interact plus a fresh player routing roll that scales the Keeper-set ETA; real road travel before arrival, must actually enter/operate; no teleport cover.
 11. *Wounded actor crossing stairs*: difficult short link and wound penalty to a **required dangerous check**, no invented dice on safe ordinary walking.
 12. *Clock at 4/4 approach*: stays4/4; enemy's actual turn may change live objective/pressure if its trigger occurs, not because the response ends.
 
-**Single-source keeper lookup:** Read this file first, then `01_RULES/COMBAT.md` for original stats/actions and `01_RULES/GUN_FU_AND_CLOSE_QUARTERS_TECHNIQUES.md` for an exact technique when needed. For current live values read `09_STATE/CURRENT_CAMPAIGN_STATE.md` and the current chat's newer resolved actions. `world_state.json` is a frozen migration-era historical snapshot, not competing live HP/clock data. Never load a signed 135KB character ledger just to check a doorway.
+**Single-source keeper lookup:** Read this file first, then `01_RULES/COMBAT.md` for original stats/actions and `01_RULES/GUN_FU_AND_CLOSE_QUARTERS_TECHNIQUES.md` for an exact technique when needed. For current live values read `09_STATE/CURRENT_CAMPAIGN_STATE.md` and the current chat's newer resolved actions. Never load a signed 135KB character ledger just to check a doorway.

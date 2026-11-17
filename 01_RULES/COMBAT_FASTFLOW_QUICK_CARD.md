@@ -1,6 +1,6 @@
 # Port Meridian — Combat Fastflow v3 / Keeper Quick Card
 
-**FIRST for each fight.** Full authority, exceptions and scenario tests: [`COMBAT_FASTFLOW_V3.md`](COMBAT_FASTFLOW_V3.md). Live stats and scene: **`09_STATE/CURRENT_CAMPAIGN_STATE.md` plus this chat's resolved actions**, NOT the frozen historical `world_state.json`. Combat is a dramatic engine for investigation, not a series of abstract hit points. **Use from S1 Round7 onward; don't retcon past turns.**
+**FIRST for each fight.** Full authority, exceptions and scenario tests: [`COMBAT_FASTFLOW_V3.md`](COMBAT_FASTFLOW_V3.md). Live stats and scene: **`09_STATE/CURRENT_CAMPAIGN_STATE.md` plus this chat's resolved actions**. Combat is a dramatic engine for investigation, not a series of abstract hit points. **Use from S1 Round7 onward; don't retcon past turns.**
 
 ## Screen 1: what Logan can see
 
@@ -43,5 +43,3 @@
 ## Screen 4: ending and player handoff
 
 Narrate injury, surrender, escape, witness safety, physical clue opportunity and downstream faction effect. Report a **compact, true live HUD**: Logan `HP/Def/P/Guard/wounds | Stress/Strain | NOCTURNE loaded+spares | credits | named zone / enemy band / LOS | action slots / free step / reaction | clocks`. Show fresh three unselected D6 pickers **only if a new player-owned roll is required**; conditional action and target selectors, four technique shortcuts, reaction, dialogue, Submit. **Stop for Logan's choice**; never fill in his words.
-
-**Current checkpoint (no time advance):** R7 midturn, lower vehicle-service corridor with Nell. Freight gate/hauler **MEDIUM** ahead on genuine lane; PH01/02/04 **BLOCKED LOS**, PH03 Down0. Logan **HP11/16 / Def17 / Guard9 / P1 / minor rib−1 / Stress0/6 / Strain5/6 / pistol5/15+45 / credits263**; **2 paid actions, free move spent, Dodge ready**. NIGHTSHADE offsite, summon **not transmitted**. This paragraph is a **historical checkpoint example**; in later rounds always use current world state instead.

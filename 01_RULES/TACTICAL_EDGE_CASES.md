@@ -1,17 +1,14 @@
 # Tactical edge-case rulings — binding v2 combat supplement
 
-> **FASTFLOW v3 (authoritative, effective Round 7 forward):** `01_RULES/COMBAT_FASTFLOW_V3.md` controls four bands (Engaged / Close / Medium / Far), named zones, movement beats, turn order and meter-to-zone interpretation. Preserve all original numerical limits for genuine reach disputes, exact technique tiers, action economy, ammunition, wounds, GHOST and past outcomes. Older meter-first examples below are historical fallback, not a requirement to measure every routine exchange.
+> **Presentation:** routine combat uses `01_RULES/COMBAT_FASTFLOW_V3.md` (named zones and Engaged / Close / Medium / Far bands). The numbers in this file stay binding for reach disputes, techniques, action economy, ammunition, wounds and GHOST; meter-based examples are the fallback for genuine disputes.
 
 Use with `COMBAT.md`. This clarifies ambiguities without superseding the **two actions and one reaction** rule.
 
 **S01-040 player-approved free movement:** On each own turn every mobile combatant may use or split one free 6 m normal movement allowance (3 m difficult) without spending either paid action. Sprint uses one paid action and raises the TOTAL distance cap to 10 m, not +10 m additive. Ordinary Move is no longer a paid action; drawing, attacking and door Interact remain paid actions. Aim still breaks if moving between Aim and shot. Applies equally to enemies; see the canonical COMBAT.md amendment.
 
-## Player-approved Logan one-roll-per-turn Attack rule (S01-047)
+## Logan's one-roll-per-turn Attack rule
 
-Logan supplies **ONE 3d6 triplet for ALL of his own legal paid Attack actions within a combat turn**. The first triplet used for a legal attack is retained and its same natural faces/sum are reused for the second paid Attack in that turn, whether melee, ranged, or different equipped techniques. Calculate EACH attack separately using its correct attribute, skill, weapon accuracy, technique, range, wounds, target/cover/Defense, defender reactions and the immutable **-2 to the second Attack action**. A defender may use a pre-roll-eligible reaction against each attack if still ready; it does not gain bonus reactions. Do not ask Logan for a second attack roll merely because his second attack uses a different technique. Each new Logan turn starts fresh: no carryover.
-
-**Natural18 critical and matching-pair/triple GHOST trigger separately for each SUCCESSFUL, physically legal Attack that reuses those same faces.** Each Attack applies its own critical damage or eligible alternative and its own one automatic GHOST follow-up (if operational and physically possible), its own armor and wear, separate ammo (including extra GHOST shot) and +1 Strain per executed GHOST follow-up. Multiple eligible attacks in a turn may legitimately produce multiple GHOST follow-ups, but these never add paid actions or reactions, and normal action/target caps apply. A failed/invalid attack does not earn a critical or GHOST hit, no matter what the dice were. No attacker roll is reused for a separate NPC physical defense/resistance to Split-Frame, or a Logan non-Attack check (Grapple defense, Escape, hazards, initiative); those need independent actual rolls by their rightful roller. NPC attacks remain independent unless player explicitly changes their rules. User's separate permission for Keeper to roll Phenom NPC dice remains scoped to the present encounter. Free normal movement and two paid actions/one reaction unchanged. This instruction overrides older wording requiring a new Logan 3d6 roll for every separate Attack.
-
+Defined in full in `01_RULES/COMBAT.md`: one player-supplied 3d6 triplet covers all of Logan's legal paid Attacks in a turn, the second Attack takes −2, and critical and GHOST are checked separately for each successful Attack. Other checks always need their own dice.
 
 ## Order of operations for a shot
 

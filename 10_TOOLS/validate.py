@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Port Meridian repository integrity test. No network or third-party modules.\nSigned starting-sheet invariants apply only before play; earned campaign changes are legal.\n"""
+"""Port Meridian repository integrity test. No network or third-party modules."""
 import json,pathlib,re,sys,collections
 root=pathlib.Path(__file__).resolve().parents[1]
 fail=[]
@@ -79,14 +79,16 @@ outcomes=collections.Counter(a+b+c for a in range(1,7) for b in range(1,7) for c
 check(sum(outcomes.values())==216 and outcomes[10]==27 and outcomes[11]==27,'Incorrect 3d6 distribution')
 # v2 editorial and playable-campaign checks
 required=[
- '00_START_HERE/KEEPER_FAST_INDEX.md','01_RULES/TACTICAL_EDGE_CASES.md',
+ 'AGENTS.md','00_START_HERE/KEEPER_FAST_INDEX.md','01_RULES/TACTICAL_EDGE_CASES.md',
+ '01_RULES/COMBAT_FASTFLOW_QUICK_CARD.md','01_RULES/COMBAT_FASTFLOW_V3.md',
  '02_WORLD/EMERGENT_PERSONHOOD.md','02_WORLD/LIVING_CITY_OPERATIONS.md',
  '03_PLAYER/QUICKSTART_BUILDS.md','08_KEEPER/CONSEQUENCE_ENGINE.md',
- '08_KEEPER/SCENE_PACK_01_HARBOR_NINE.md','10_TOOLS/smoke_test.py',
+ '08_KEEPER/LIVING_STORY_AND_ONE_FILE_PROTOCOL.md','10_TOOLS/smoke_test.py',
  '04_EQUIPMENT/MELEE_AND_CAPTURE_MODS.md','04_EQUIPMENT/VEHICLES_AND_PURSUIT_KITS.md',
- '00_START_HERE/AUDIT_AND_READINESS.md',
+ '04_EQUIPMENT/LOGAN_NIGHTSHADE_9_SIGNATURE_VEHICLE.md',
+ '09_STATE/CURRENT_CAMPAIGN_STATE.md','09_STATE/LOGAN_BROWN_CHARACTER.md',
 ]
-for name in required: check((root/name).is_file(),f'Missing v2 source: {name}')
+for name in required: check((root/name).is_file(),f'Missing source: {name}')
 for c in cases:
  hits=[f for f in files if f.name.startswith(f'CASE_{c["id"]}_')]
  if hits:
@@ -99,138 +101,42 @@ for c in cases:
   check(len(body.split())>=350,f'Case {c["id"]} suspiciously thin')
 public=(root/'07_CASES/CASE_BOARD_PLAYER.md').read_text()
 check('## What really happened' not in public and '## v2 deep play layer' not in public,'Player-facing case board leaks Keeper truth')
-state=j('09_STATE/world_state.json')
-check(isinstance(state,dict) and state.get('reference_version')=='2.0','State version mismatch')
-pc=state.get('primary_pc',{}) if isinstance(state,dict) else {}
-check(isinstance(pc,dict) and (pc.get('name') is None or isinstance(pc.get('name'),str)), 'Character name must be a string or unassigned')
-if state.get('campaign_status') == 'not_started':
- check(not state.get('session_events'), 'No session events should exist before play')
- check(pc.get('recorded_age') is None or (isinstance(pc.get('recorded_age'),int) and 18 <= pc['recorded_age'] <= 100), 'PC official age invalid')
- check(pc.get('height') is None or isinstance(pc.get('height'),str), 'PC height invalid')
- if pc.get('name') == 'Logan Brown':
-  check(pc.get('recorded_age') == 27 and pc.get('physique') == 'lean and wiry' and pc.get('height') == '5\'11"' and pc.get('hair_color') == 'blond' and pc.get('hairstyle') == 'medium-length and swept back with natural layers and loose strands' and pc.get('eye_color') == 'amber', 'Logan Brown confirmed identity values out of sync')
-  check((root/'09_STATE/LOGAN_BROWN_CHARACTER.md').is_file(), 'Missing active character ledger')
-  if pc.get('character_creation_last_confirmed_decision',0) >= 22:
-   ledger=(root/'09_STATE/LOGAN_BROWN_CHARACTER.md').read_text(encoding='utf-8')
-   state_note=(root/'09_STATE/CURRENT_CAMPAIGN_STATE.md').read_text(encoding='utf-8')
-   check(pc.get('background_name')=='GHOST', 'Logan GHOST background missing from JSON state')
-   check(pc.get('background',{}).get('recruited_at_recorded_age')==17, 'Logan GHOST recruitment age mismatch')
-   check(pc.get('background',{}).get('release_timeline','').startswith('unknown'), 'Do not invent Logan release date')
-   check(pc.get('career_motivation',{}).get('primary')=='Searching for GHOST', 'Logan motivation missing')
-   check(pc.get('facial_hair')=='clean-shaven' and pc.get('complexion','').startswith('light;'), 'Logan facial/skin details missing')
-   check(pc.get('home_district') is None or pc['home_district'] in set(counts), 'Logan home district not canonical')
-   check('Decision 22' in ledger and 'GHOST' in ledger and 'GHOST' in state_note, 'Character file, campaign summary out of sync')
-if state.get('campaign_status') == 'not_started':
- check(all(x.get('status')=='unknown' for x in state.get('case_status',{}).values()),'A case was marked discovered before play')
- check(state.get('synthetic_personhood_observations')==[],'Pre-session personhood observations should be empty')
- check(state.get('in_world_datetime') is None, 'In-world time advanced before campaign start')
- check(not state.get('active_scene_clocks'), 'Scene clock active before campaign start')
 
-check(len(state.get('district_heat',{}))==8,'State must track eight districts')
-# Finalized Logan creation baseline, enforced BEFORE first in-world start only.
-# Once play begins, HP, ammo, credits, wounds, cases, evidence and clocks may legitimately change.
-if state.get('campaign_status') == 'not_started' and pc.get('name') == 'Logan Brown' and pc.get('character_creation_complete'):
- check(pc.get('character_creation_stage')==9, 'Logan final stage must be 9')
- check(pc.get('character_creation_last_confirmed_decision')==74, 'Signed Logan must preserve D1-D74')
- check(pc.get('case_board_status')=='SIGNED_CHARACTER_CREATION_COMPLETE_AWAITING_EXPLICIT_CAMPAIGN_START', 'Final approved case board is not signed')
- approval=pc.get('final_character_review_approval',{})
- check(approval.get('approved') and approval.get('case_board_signed') and not approval.get('campaign_start_authorized'), 'Signed review must not start campaign')
- check(pc.get('origin')=='SYNTHETIC' and pc.get('origin_truth_locked') and not pc.get('origin_revealed_to_character'), 'D61 origin fixed but not yet known to Logan')
- lock=pc.get('weapon_provenance_lock_D73',{})
- check(lock.get('decision')==73 and 'created him' in lock.get('objective_truth',''), 'D73 NOCTURNE-15 manufacture-time provenance lost')
- evidence=pc.get('starting_evidence_status',{})
- check(evidence.get('personal_artifact',{}).get('id')=='LOGAN-NOCTURNE-15-UNIQUE' and evidence.get('active_case_evidence_count')==0, 'D72/D73 one existing weapon as artifact, not case evidence')
- check(pc.get('opening_case_board_decision',{}).get('choice')=='C', 'D74 personal note decision changed')
- check(pc.get('equipment_credits_remaining')==275 and pc.get('equipment_credits_spent')==4225, 'Starting equipment accounting changed after signoff')
- check(pc.get('combat_actions_per_turn')==2 and pc.get('combat_reactions_per_round')==1, 'Action economy changed')
- check(pc.get('hp')==16 and not pc.get('wounds') and pc.get('stress')==0 and pc.get('strain')==0, 'PC health/resources changed before play')
- check(pc.get('defense')==17 and pc.get('guard')==9 and pc.get('total_armor_protection')==1, 'PC derived defense/protection changed')
- check(pc.get('skill_ranks_spent')==22 and pc.get('skill_ranks_remaining')==0, 'Final trained skills changed')
- check(len(pc.get('noncombat_abilities_selected',[]))==2, 'Noncombat ability slots incorrect')
- tech=pc.get('combat_techniques_detail',{})
- check(len(tech.get('close',[]))==2 and len(tech.get('ranged',[]))==2, 'Close/ranged combat loadout incorrect')
- ghost=pc.get('installed_cyberware',[{}])[0]
- strike=ghost.get('signature_ability',{})
- check(ghost.get('tier')=='EX' and pc.get('implant_slots_occupied')==2, 'EX GHOST implant or slots changed')
- check(strike.get('mechanically_enabled_for_play') is True and strike.get('co_resolves_with_one_equipped_technique') is True and strike.get('strain_cost')==1, 'GHOST Reflex Twin-Strike not ready with exact rules')
- guns=[x for x in pc.get('inventory',[]) if x.get('id')=='LOGAN-NOCTURNE-15-UNIQUE']
- gun=pc.get('primary_firearm_selected',{})
- check(len(guns)==1 and len(pc.get('inventory',[]))==6, 'Weapon duplicated or equipment count changed')
- check(gun.get('id')=='LOGAN-NOCTURNE-15-UNIQUE' and gun.get('base_damage')==4 and gun.get('base_accuracy')==1, 'NOCTURNE-15 signature stats changed')
- check(gun.get('rounds_loaded')==15 and gun.get('reserve_rounds_in_spare_magazines')==45 and not gun.get('attachments_installed'), 'NOCTURNE-15 initial ammo/attachments changed')
- check(pc.get('residence_ownership',{}).get('financing_status')=='PROTECTED_UNKNOWN', 'Slateglass financing prematurely resolved')
- check(pc.get('historical_medical_records',{}).get('status')=='PROTECTED_UNKNOWN', 'Medical record secrecy prematurely resolved')
- check(pc.get('personal_nonproperty_obligations',{}).get('choice')=='A', 'Known personal debts invented')
+# Active campaign: CURRENT_CAMPAIGN_STATE.md is the one live file; everything in 09_STATE/ARCHIVE is history.
+hot=(root/'09_STATE/CURRENT_CAMPAIGN_STATE.md').read_text(encoding='utf-8')
+check(len(hot)<20000, 'Live state file must stay compact (<20KB), not an accumulating transcript')
+check('CURRENT CAMPAIGN STATE' in hot and 'SINGLE-FILE' in hot.upper(), 'Live state file lost its header or single-file contract')
+check('not started' not in hot.lower(), 'Stale unstarted-campaign claim in the live state file')
+check(not (root/'09_STATE/world_state.json').exists(), 'world_state.json is archived; it must not reappear as a second live tracker')
+ledger=(root/'09_STATE/LOGAN_BROWN_CHARACTER.md').read_text(encoding='utf-8')
+check('Decision 74' in ledger and 'GHOST' in ledger, 'Signed character ledger lost Decisions 1-74')
+for p in sorted((root/'09_STATE/ARCHIVE').glob('*')):
+ if p.suffix=='.json':
+  try: json.loads(p.read_text(encoding='utf-8'))
+  except Exception as e: fail.append(f'Archive {p.name} is not valid JSON: {e}')
+conf=j('08_KEEPER/LIVE_COMPANION_CONFIG.json')
+dice=conf.get('dice',{}) if isinstance(conf,dict) else {}
+check(dice.get('logan_single_3d6_for_all_attack_actions_in_same_turn') is True, 'Companion lacks one attack roll per Logan turn')
+check(dice.get('reuse_first_attack_triplet_for_second_attack_action') is True, 'Companion second-attack reused faces not configured')
+check(dice.get('reapply_second_attack_penalty')==-2, 'Companion lost second Attack -2')
+check(dice.get('auto_roll') is False and conf.get('user_rolls_all_dice') is True, 'Companion must never roll for the player')
+check(conf.get('combat_action_slots')==2 and conf.get('combat_reactions')==1, 'Action economy changed')
+check(conf.get('movement',{}).get('costs_action') is False, 'Free normal movement accidentally made a paid action')
+check(conf.get('primary_state')=='09_STATE/CURRENT_CAMPAIGN_STATE.md', 'Companion points at the wrong live file')
+check('Summon NIGHTSHADE-9' in conf.get('actions',[]) and conf.get('vehicle_summon',{}).get('always_selectable') is True, 'NIGHTSHADE-9 summon must always be selectable')
 
-# Active campaign: handoff is sole live source; JSON plus archived events are frozen historical integrity checks.
-# Never compare a NEW handoff scene/round or resource total against historical snapshot current_scene.
-if state.get('campaign_status') == 'active':
- check((root/'AGENTS.md').is_file(), 'Missing AGENTS.md root AI routing instructions')
- hot_file=root/'09_STATE/CURRENT_CAMPAIGN_STATE.md'
- hot=hot_file.read_text(encoding='utf-8') if hot_file.is_file() else ''
- check(len(hot)<20000, 'Active handoff must remain compact (<20KB), not an accumulating transcript')
- current=state.get('current_scene') or {}
- scene_id=current.get('scene_id')
- check(isinstance(scene_id,str) and bool(scene_id), 'Active scene_id missing')
- check('CURRENT CAMPAIGN STATE' in hot and 'SINGLE-FILE' in hot.upper(), 'Sole active handoff contract missing')
- check(state.get('live_state_migration',{}).get('status')=='FROZEN_HISTORICAL_SNAPSHOT_NOT_LIVE', 'Historical JSON snapshot lacks freeze marker')
- check(state.get('live_state_migration',{}).get('authoritative_live_file')=='09_STATE/CURRENT_CAMPAIGN_STATE.md', 'Sole active authority metadata mismatch')
- check(current.get('time_local')==state.get('in_world_datetime'), 'Current scene time differs from world timestamp')
- check(current.get('combat_active') is True or isinstance(current.get('combat_active'),bool), 'Combat active flag absent/invalid')
- check(current.get('combat_state',{}).get('current_actor') is not None or not current.get('combat_active'), 'Active combat actor missing')
- check('not started' not in hot.lower(), 'Stale unstarted-campaign assertion leaked into active handoff')
- check(pc.get('name')=='Logan Brown' and pc.get('character_creation_last_confirmed_decision')==74, 'Approved creation decisions absent in active campaign')
- check(pc.get('combat_actions_per_turn')==2 and pc.get('combat_reactions_per_round')==1, 'Active PC action/reaction economy invalid')
- check(pc.get('origin_truth_locked') and pc.get('origin')=='SYNTHETIC', 'D61 immutable origin changed')
- check(isinstance(pc.get('origin_revealed_to_character'),bool), 'Origin knowledge flag must be explicit true/false; a legitimately earned future reveal is allowed')
- hp=pc.get('hp',0)
- check(isinstance(hp,int) and 0<=hp<=pc.get('health_max',16), 'Active Logan HP outside earned current health maximum')
- check(isinstance(pc.get('stress'),int) and 0<=pc.get('stress')<=6, 'Active Stress outside 0–6')
- check(isinstance(pc.get('strain'),int) and 0<=pc.get('strain')<=6, 'Active Strain outside 0–6')
- guns=[x for x in pc.get('inventory',[]) if x.get('id')=='LOGAN-NOCTURNE-15-UNIQUE']
- check(len(guns)==1, 'Active state lacks exactly one NOCTURNE-15')
- if guns:
-  check(0<=guns[0].get('rounds_loaded',-1)<=15, 'Current pistol load outside magazine capacity')
-  check(0<=guns[0].get('reserve_rounds_in_spare_magazines',-1), 'Negative spare ammo')
- conf=j('08_KEEPER/LIVE_COMPANION_CONFIG.json')
- check(conf.get('dice',{}).get('logan_single_3d6_for_all_attack_actions_in_same_turn') is True,
-       'Companion lacks one attack roll per Logan turn')
- check(conf.get('dice',{}).get('reuse_first_attack_triplet_for_second_attack_action') is True,
-       'Companion second-attack reused faces not configured')
- check(conf.get('dice',{}).get('reapply_second_attack_penalty')==-2,
-       'Companion lost second Attack -2')
- check(conf.get('movement',{}).get('costs_action') is False,
-       'Free normal movement accidentally made a paid action')
- if current.get('combat_active'):
-  cs=current.get('combat_state',{})
-  check(cs.get('single_3d6_per_Logan_turn',{}).get('enabled') is True,
-        'Active combat lacks player-approved shared-attack-roll policy')
-  check(isinstance(cs.get('round'),int) and cs['round']>=1, 'Active combat round invalid')
- # Live structured event tail only; archived records must be byte-for-byte preserved before rollover.
- hist=state.get('session_event_history')
- if hist:
-  archive_total=0
-  for item in hist.get('archive_files',[]):
-   path=item.get('path','')
-   check(bool(path) and (root/path).is_file(),f'Archived event source missing: {path}')
-   if path and (root/path).is_file():
-    payload=j(path)
-    records=payload.get('source_events',[]) if isinstance(payload,dict) else []
-    check(len(records)==item.get('count'),f'Archived event count mismatch in {path}')
-    check(records[0].get('scene_id')==item.get('from_scene') if records else False, f'Bad archive start {path}')
-    check(records[-1].get('scene_id')==item.get('through_scene') if records else False, f'Bad archive end {path}')
-    archive_total+=len(records)
-  tail=state.get('session_events',[])
-  check(archive_total==hist.get('archived_event_count'), 'Archive record count diverges from pointer index')
-  check(len(tail)+archive_total==hist.get('total_events_preserved'), 'Live+archived event total diverges')
-  check(not tail or tail[-1].get('scene_id')==scene_id, 'Frozen historical tail must align with frozen snapshot scene')
-  check(len(tail)<=12, 'Live event tail should be rotated at 12 records for fast lookups')
-  for source in [hist.get('history_handoff_archive'),hist.get('previous_scene_snapshot')]:
-   if source: check((root/source).is_file(),f'Historical source missing: {source}')
+# Every repository path mentioned in a live source must exist (archives may cite old paths).
+path_re=re.compile(r'((?:0\d|1[01])_[A-Z_]+/[A-Za-z0-9_./\-]+\.(?:md|json|py|html))')
+for src in list(root.glob('*.md'))+[p for d in sorted(root.glob('[01][0-9]_*')) for p in d.rglob('*') if p.suffix in ('.md','.json')]:
+ if 'ARCHIVE' in src.parts or 'dist' in src.parts: continue
+ for ref in set(path_re.findall(src.read_text(encoding='utf-8'))):
+  ref=ref.rstrip('.')
+  if '*' in ref or 'XX' in ref: continue
+  check((root/ref).exists(), f'{src.relative_to(root)} points at missing {ref}')
 
 # W17 name and CR-01 are unique to this original setting; no accidental use of another campaign's proper name.
 check('Vesper DMR' not in (root/'04_EQUIPMENT/WEAPONS_AND_MODS.md').read_text(),'Unwanted gun name overlap')
 check('Vesper Hall' not in (root/'02_WORLD/districts/CR_CROWNLINE.md').read_text(),'Unwanted site name overlap')
 if fail:
  print('FAIL:',len(fail));print('\n'.join('- '+f for f in fail));sys.exit(1)
-print(f'PASS v2: 8 districts, {len(loc)} locations, {len(cases)} enhanced case dossiers, {len(weap)} ranged frames, {len(melee)} close frames, {len(mods)} ranged mods, {len(melee_mods)} close mods, {len(cyber)} cyberware variants, {len(gear)} tools; 3d6, state, secrecy and links verified.')
+print(f'PASS: 8 districts, {len(loc)} locations, {len(cases)} enhanced case dossiers, {len(weap)} ranged frames, {len(melee)} close frames, {len(mods)} ranged mods, {len(melee_mods)} close mods, {len(cyber)} cyberware variants, {len(gear)} tools; 3d6, live state, companion, secrecy and file links verified.')

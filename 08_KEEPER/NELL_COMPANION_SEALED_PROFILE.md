@@ -1,6 +1,6 @@
 # NELL — MAIN COMPANION: SEALED KEEPER PROFILE
 
-**KEEPER ONLY.** This file contains facts the **player established out of character**. They are not discoveries Logan has made. Keep them private in character narration, public status widgets, Anna responses, hospital records without lawful discovery, and public-facing character sheets. Store live resource changes in `09_STATE/world_state.json`; read `05_CHARACTERS/NELL_COMPANION_CHARACTER.md` for the separate mechanical reference.
+**KEEPER ONLY.** This file contains facts the **player established out of character**. They are not discoveries Logan has made. Keep them private in character narration, public status widgets, Anna responses, hospital records without lawful discovery, and public-facing character sheets. Store live resource changes in `09_STATE/CURRENT_CAMPAIGN_STATE.md` at checkpoints; read `05_CHARACTERS/NELL_COMPANION_CHARACTER.md` for the separate mechanical reference.
 
 ## Locked player-authorized truths
 

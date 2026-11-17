@@ -1,7 +1,5 @@
 # CALDWELL GLASS BLACKLINE — NIGHTSHADE-9
 
-> **Combat Fastflow v3** (`01_RULES/COMBAT_FASTFLOW_V3.md`): player-approved Engaged/Close/Medium/Far named-zone presentation is active from Round 7, without retroactively changing resolved events or permanent character builds. Existing physical reach, numeric stats, technique tier text, role agency and original dice rules remain binding. 
-
 **Port Meridian: Ghosts in the Rain · Signature vehicle (player-authorized acquisition) · 2189**  
 **Inventory ID:** `LOGAN-NIGHTSHADE-9-SIGNATURE`  
 **Owner:** Logan Brown; owned personal vehicle, not a leased Phenom or police unit.  
@@ -32,9 +30,7 @@ Inside: charcoal soft-touch composite, deep gray fold-flat seating, a narrow col
 | Protection for occupants | By physically intervening body/window geometry | Can provide actual +2/+4 cover as appropriate; open windows and exposed doors negate it |
 | Registration | Ordinary traceable street vehicle registration | Plates, parking logs, cameras, tolls and paint transfers can identify it; no magical stealth |
 | Current condition | **Maintained** | Not damaged or vandalized unless actual play changes it |
-| Default location | **Offsite Upper Halo Stack public vehicle parking near Trellis Tower** | Not on the lower-ground service apron now; precise bay, barriers and actual road ETA resolved in play |
-| Scene status | **Remote summon NOT YET DISPATCHED** | Logan has declared intent but both Round7 paid actions are still available |
-
+| Usual parking | **Upper Halo Stack public vehicle parking near Trellis Tower** | Where the car is right now lives in the state file |
 **Credit accounting:** The player explicitly authorized **adding an already-owned signature car to inventory** after signed creation. This is a new player-authorized lasting asset, **not** a purchase using Logan's current **263 credits**. No free credit cash, loan, debt, retroactive creation-budget adjustment, ownership trap, GHOST provenance or installment payment is invented. Its acquisition history and fair replacement/insurance valuation can be established when relevant; it cannot be freely sold for a windfall without an actual transaction, buyer, ownership paperwork and consequences.
 
 ## Four installed EX chassis upgrade-bay systems
@@ -65,7 +61,7 @@ The trunk is a physically lockable, armored-lined weapons **storage module**, wi
 **Armory function:**
 
 - Stored firearms and magazines must be **actually acquired** and logged in inventory. **No free guns, ammunition, accessories or spare magazines** are added with this vehicle. Its named slots are capacity, not contents.
-- The NOCTURNE-15 remains in Logan's hand with **5/15 loaded**, and the three recorded 15-round spares remain in their previously tracked possession until physically transferred; they are **not** silently moved into the trunk.
+- Weapons and magazines already carried stay with Logan until physically transferred; nothing moves into the trunk silently.
 - Locking/unlocking the trunk or manipulating the secured compartment requires actual access and normally a paid **Interact** in combat. Drawing stored weapons and transferring magazines follows normal paid Draw/Swap, Reload, movement, reach and carry limits. An unlatched hatch can expose the armory to theft, cameras and gunfire.
 
 **Weapon-modification function:**
@@ -121,8 +117,6 @@ Arrival stays physical: the pickup must be reachable by road, the car stops wher
 - The car's legality, registration, battery condition, prior owner if any, and maintenance history are **not proof of any GHOST program connection**. Do not invent a secret manufacturer link from its noir style.
 - Mobile safehouse is temporary: it does not replace Logan's privately owned Slateglass Annex loft, S-RED credentials, a medical clinic or ordinary shelter for long-term habitation.
 
-## Live Round7 handoff (not a second turn)
-
-At the checkpoint in `09_STATE/CURRENT_CAMPAIGN_STATE.md`, Logan and Nell are **6m into the lower vehicle-access corridor** with the freight-hauler exit approximately **12m ahead**. Logan has **two paid actions, zero free movement and a ready Dodge reaction**; no Round7 attack dice yet. The last personal vehicle attempt was only **intent** because the car was not in inventory at that time. This card now confirms personal ownership and a functional paired remote summon. **The actual summon has NOT been sent or charged.** Logan may spend one legal Interact to dispatch the NIGHTSHADE-9, then the Keeper runs actual travel and enemy pressure in turn order. Logan's credits remain **263**, NOCTURNE remains **5/15 +45**, Strain **5/6**, and no extra item or turn is created.
+## Saving
 
 **Save rule:** Update the live inventory's vehicle hull damage, position, battery/fuel, installed bays, secured contents, legal traces and ownership changes when materially affected. Do not rewrite this permanent vehicle reference on each combat beat; update the short live state and the campaign handoff at major checkpoints.

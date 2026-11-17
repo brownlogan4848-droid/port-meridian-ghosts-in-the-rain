@@ -1,7 +1,5 @@
 # Quality, combat loadouts and abilities
 
-> **FASTFLOW v3 (authoritative, effective Round 7 forward):** `01_RULES/COMBAT_FASTFLOW_V3.md` controls four bands (Engaged / Close / Medium / Far), named zones, movement beats, turn order and meter-to-zone interpretation. Preserve all original numerical limits for genuine reach disputes, exact technique tiers, action economy, ammunition, wounds, GHOST and past outcomes. Older meter-first examples below are historical fallback, not a requirement to measure every routine exchange.
-
 ## Four tiers are meaningful but bounded
 | Tier | Meaning | Game impact | Access and cost |
 |---|---|---|---|
@@ -42,7 +40,7 @@ At the first dangerous scene or after 10 minutes of safe preparation, every PC/N
 | Dead-Reckoning | Perception 2 and Longarms 2, attack | eliminate -1 of low-light modifier | reduce one obscuration penalty by 2 using suitable optics | can track a visible heat signature through thin smoke, not walls | hostile false AR outlines no longer affect this one shot if physical sightline exists |
 
 ## Gun-fu / throws / mixed close-quarters expansion (20 techniques)
-**Authoritative companion:** [`GUN_FU_AND_CLOSE_QUARTERS_TECHNIQUES.md`](GUN_FU_AND_CLOSE_QUARTERS_TECHNIQUES.md) introduces **10 additional Close** techniques and **10 additional Ranged** techniques, each with explicit prerequisites, Standard starting effects, LQ/RA/EX progressions, costs, counterplay and GHOST compatibility. All original **8 Close + 8 Ranged** entries above remain unchanged. **Catalog total: 18 Close and 18 Ranged; the equipped limit remains two of each.** Skill prerequisites still apply, with the same starting Standard quality restriction. For Logan Brown, all 20 additional techniques meet his confirmed trained-skill prerequisites; **his actually selected loadout is recorded in `09_STATE/world_state.json` and `09_STATE/LOGAN_BROWN_CHARACTER.md` (Decisions 45–48)**. Catalog availability does not mean every option is equipped.
+**Authoritative companion:** [`GUN_FU_AND_CLOSE_QUARTERS_TECHNIQUES.md`](GUN_FU_AND_CLOSE_QUARTERS_TECHNIQUES.md) introduces **10 additional Close** techniques and **10 additional Ranged** techniques, each with explicit prerequisites, Standard starting effects, LQ/RA/EX progressions, costs, counterplay and GHOST compatibility. All original **8 Close + 8 Ranged** entries above remain unchanged. **Catalog total: 18 Close and 18 Ranged; the equipped limit remains two of each.** Skill prerequisites still apply, with the same starting Standard quality restriction. For Logan Brown, all 20 additional techniques meet his confirmed trained-skill prerequisites; **his actually selected loadout is recorded in `09_STATE/LOGAN_BROWN_CHARACTER.md` (Decisions 45–48)**. Catalog availability does not mean every option is equipped.
 
 **Fast selection names (details and balance in companion):**
 - **Close:** Dockside Shoulder Cast; Turnstile Leg Reap; Grip-to-Muzzle Rhythm; Low-Ready Clamp; Duster-Line Wall Glide; Evidence Hand Peel; Parry-Line Reversal; Witness-Side Turn; Breakwater Knee Brake; Neon Wrist Spiral.

@@ -1,7 +1,5 @@
 # Social conflict, pursuit, intrusion and recovery
 
-> **FASTFLOW v3 (authoritative, effective Round 7 forward):** `01_RULES/COMBAT_FASTFLOW_V3.md` controls four bands (Engaged / Close / Medium / Far), named zones, movement beats, turn order and meter-to-zone interpretation. Preserve all original numerical limits for genuine reach disputes, exact technique tiers, action economy, ammunition, wounds, GHOST and past outcomes. Older meter-first examples below are historical fallback, not a requirement to measure every routine exchange.
-
 ## Consent and social stakes
 An influence check can convince someone to consider a bargain, not overwrite their agency. A witness may refuse regardless of roll if the request requires betraying an absolute commitment or exposes them to clear death without support. Give a reason. On success, earn access, honest answers, time or negotiated terms. On failure, advance a pressure clock, incur a cost, or demand a different approach. **Empathy** detects emotion and inconsistencies; never reads thoughts, detects synthetic origin with certainty or determines personhood.
 

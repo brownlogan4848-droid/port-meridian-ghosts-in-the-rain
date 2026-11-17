@@ -1,7 +1,5 @@
 # Investigation is a tactical engine, not a locked-door puzzle
 
-> **LIVE STORY DOCTRINE (player-approved):** `08_KEEPER/LIVING_STORY_AND_ONE_FILE_PROTOCOL.md` governs autonomous NPCs, evolving/branching cases, emergent but earned developments, lore/reveal firewall and **single-file session saves**. `09_STATE/CURRENT_CAMPAIGN_STATE.md` alone is current gameplay state; old `world_state.json` is historical. Keep fixed facts below; planned scenes are optional possibilities, never rails.
-
 ## Case loop
 **Possible investigation ingredients, NOT a prescribed order:** lead, scene, essential fact, pressure, confrontation, interpretation, decision and aftermath. A case may branch, reframe, overlap through actual proof, pause, evolve into a new arc or finish without every ingredient. Never require a boss fight or an investigation to return to its original headline. The Keeper authors autonomous NPC developments while Logan chooses his actions. The detective determines what evidence to pursue, whom to confront, what laws to break, who receives protection and what counts as enough proof. The Keeper does not announce case truths or mark a culprit on the first check.
 

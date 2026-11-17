@@ -1,9 +1,5 @@
 # NELL — MAIN COMPANION CHARACTER SHEET
 
-> **LIVE STORY DOCTRINE (player-approved):** `08_KEEPER/LIVING_STORY_AND_ONE_FILE_PROTOCOL.md` governs autonomous NPCs, evolving/branching cases, emergent but earned developments, lore/reveal firewall and **single-file session saves**. `09_STATE/CURRENT_CAMPAIGN_STATE.md` alone is current gameplay state; old `world_state.json` is historical. Keep fixed facts below; planned scenes are optional possibilities, never rails.
-
-> **Combat Fastflow v3** (`01_RULES/COMBAT_FASTFLOW_V3.md`): player-approved Engaged/Close/Medium/Far named-zone presentation is active from Round 7, without retroactively changing resolved events or permanent character builds. Existing physical reach, numeric stats, technique tier text, role agency and original dice rules remain binding. 
-
 **Port Meridian: Ghosts in the Rain · Session 1 · persistent companion**  
 **Character ID:** `NELL-S01-MAIN`  
 **Use:** Keeper-controlled recurring main companion; player-safe mechanical and relationship reference.  
@@ -125,10 +121,6 @@ Nell has **two close-combat techniques equipped**, each drawn from the existing 
 - Do not make her weapon-dependent or helpless in hand-to-hand range, but keep bullets, armor, cover, numbers, falling hazards, and wounds dangerous.
 - Let her challenge Logan, protect him or others, make mistakes, prioritize survival, form relationships beyond Logan and keep personal boundaries.
 - Her underlying training/source, exact private knowledge and medical/origin facts are **not automatically known to Logan or this player-facing sheet**.
-
-## Round 7 live-start reminder — not a permanent stat block
-
-Logan: HP11/16; Defense17; Guard9; Protection1; untreated minor ribs wound; Stress0/6; GHOST Strain5/6; NOCTURNE **5/15+45**; credits263. Free Round7 normal movement spent **6m** toward vehicle access; **both paid actions unspent**, Dodge ready, no Round7 dice. Nell is alongside him and may act autonomously under normal turn order. PH03 is Down at 0 HP with danger clock 1/3; PH01 holds the closed upper maintenance stairwell entrance, PH02 covers the loft hatch, PH04 operates the conventional exterior service approach. Approach 4/4 complete; Case09 pressure 0/6. No confirmed personal vehicle was purchased or registered for Logan; the intended car call remains unresolved pending the player's clarification.
 
 ## Progression and rolls
 

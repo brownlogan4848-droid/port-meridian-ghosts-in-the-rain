@@ -1,8 +1,8 @@
 # Tactical combat — two actions, one reaction, stories through violence
 
-> **FASTFLOW v3 (authoritative, effective Round 7 forward):** `01_RULES/COMBAT_FASTFLOW_V3.md` controls four bands (Engaged / Close / Medium / Far), named zones, movement beats, turn order and meter-to-zone interpretation. Preserve all original numerical limits for genuine reach disputes, exact technique tiers, action economy, ammunition, wounds, GHOST and past outcomes. Older meter-first examples below are historical fallback, not a requirement to measure every routine exchange.
+> **Presentation:** routine combat uses `01_RULES/COMBAT_FASTFLOW_V3.md` (named zones and Engaged / Close / Medium / Far bands). The numbers in this file stay binding for reach disputes, techniques, action economy, ammunition, wounds and GHOST; meter-based examples are the fallback for genuine disputes.
 
-## Player-approved Logan one-roll-per-turn Attack rule (S01-047)
+## Logan's one-roll-per-turn Attack rule (player-approved)
 
 Logan supplies **ONE 3d6 triplet for ALL of his own legal paid Attack actions within a combat turn**. The first triplet used for a legal attack is retained and its same natural faces/sum are reused for the second paid Attack in that turn, whether melee, ranged, or different equipped techniques. Calculate EACH attack separately using its correct attribute, skill, weapon accuracy, technique, range, wounds, target/cover/Defense, defender reactions and the immutable **-2 to the second Attack action**. A defender may use a pre-roll-eligible reaction against each attack if still ready; it does not gain bonus reactions. Do not ask Logan for a second attack roll merely because his second attack uses a different technique. Each new Logan turn starts fresh: no carryover.
 

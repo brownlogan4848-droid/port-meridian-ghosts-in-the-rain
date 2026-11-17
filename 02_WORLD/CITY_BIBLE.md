@@ -1,7 +1,5 @@
 # PORT MERIDIAN: CITY BIBLE — 2189
 
-> **LIVE STORY DOCTRINE (player-approved):** `08_KEEPER/LIVING_STORY_AND_ONE_FILE_PROTOCOL.md` governs autonomous NPCs, evolving/branching cases, emergent but earned developments, lore/reveal firewall and **single-file session saves**. `09_STATE/CURRENT_CAMPAIGN_STATE.md` alone is current gameplay state; old `world_state.json` is historical. Keep fixed facts below; planned scenes are optional possibilities, never rails.
-
 ## The sentence the city will never print
 **Port Meridian was built to survive an ocean, and learned to survive by making people disposable.** The people assigned personhood by law and the people denied personhood by law breathe the same fouled air, wait through the same blackouts, and learn the same terror when something breaks down. The city's central obscenity is that an android's suffering is useful evidence in a service dispute, but not a crime against a person.
 

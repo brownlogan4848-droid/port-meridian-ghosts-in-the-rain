@@ -1,7 +1,5 @@
 # Weapon frames and modular construction — Keeper / Player reference
 
-> **Live combat adjudication:** Read `01_RULES/COMBAT_FASTFLOW_V3.md` first. Its named-zone E/C/M/F band system and concise turn script govern routine play from Round 7; preserve all listed hard physical limits, underlying gear numbers, checks, conditions and user-approved exceptions.
-
 ## System limits
 Weapons are advanced **ballistic** instruments, not magical rayguns. The chassis determines damage, rate, size, capacity and baseline range. Every frame has one of four conditions: pristine, maintained, worn (-1 to attacks after prolonged combat), or broken (requires repair). Lower Quality frames start worn and may jam on natural 3. Standard are maintained, Rare offer one specialized feature from a manufacturer and Exquisite allow one chosen signature upgrade that must be an attachment-like non-action benefit. **No tier provides extra actions.**
 

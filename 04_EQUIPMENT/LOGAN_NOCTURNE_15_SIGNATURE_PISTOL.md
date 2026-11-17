@@ -51,4 +51,4 @@ The pistol's special fit **aligns with Logan's existing bilateral palmar implant
 
 **Decision 52 confirmed. Next Decision 53:** Choose protective armor/protective tailoring. **1,760 credits remain;** no armor, holster, attachments, other firearms or field gear assumed.
 
-**Canon source hierarchy:** `01_RULES/COMBAT.md`, `01_RULES/TACTICAL_EDGE_CASES.md`, `01_RULES/GUN_FU_AND_CLOSE_QUARTERS_TECHNIQUES.md`, `04_EQUIPMENT/WEAPONS_AND_MODS.md`, this unique frame profile, `09_STATE/world_state.json` for player-confirmed choices and financial/equipment authorization. The campaign is not started.
+**Canon source hierarchy:** `01_RULES/COMBAT.md`, `01_RULES/TACTICAL_EDGE_CASES.md`, `01_RULES/GUN_FU_AND_CLOSE_QUARTERS_TECHNIQUES.md`, `04_EQUIPMENT/WEAPONS_AND_MODS.md`, this unique frame profile, `09_STATE/LOGAN_BROWN_CHARACTER.md` for player-confirmed choices and financial/equipment authorization, and `09_STATE/CURRENT_CAMPAIGN_STATE.md` for live ammunition and condition.

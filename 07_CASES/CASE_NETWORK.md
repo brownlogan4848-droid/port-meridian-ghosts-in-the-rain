@@ -1,7 +1,5 @@
 # Interlocking investigation network — Keeper navigation
 
-> **LIVE STORY DOCTRINE (player-approved):** `08_KEEPER/LIVING_STORY_AND_ONE_FILE_PROTOCOL.md` governs autonomous NPCs, evolving/branching cases, emergent but earned developments, lore/reveal firewall and **single-file session saves**. `09_STATE/CURRENT_CAMPAIGN_STATE.md` alone is current gameplay state; old `world_state.json` is historical. Keep fixed facts below; planned scenes are optional possibilities, never rails.
-
 There are 50 distinct **prepared case situations**, with physical sites, at least three independent evidence routes, optional tactical pressure points, possible reveals, case pressure, human stakes, consequences and plausible cross-links. **These are reservoirs of established facts and options, not fifty immutable scripts, required combat sequences, or fixed endings.** Events can redirect a case into a new situation, split or combine earned threads, or let a case end early or unresolved. Arcs describe potential escalations rather than linear quest steps. Case 01 is a suggested opening, but the player may pursue any known lead. Players may have multiple active contracts, and the city changes while they act.
 
 ## Five strategic threads

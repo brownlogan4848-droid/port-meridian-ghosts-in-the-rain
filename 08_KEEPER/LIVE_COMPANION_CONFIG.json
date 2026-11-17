@@ -130,7 +130,7 @@
     "zone_links_require": "open path, real landing and actual vertical/door geometry",
     "physical_caps_still_binding": true
   },
-  "encounter_npc_dice_exception": "Explicitly authorized in world_state for Phenoms active encounter; Logan player roll remains enforced",
+  "encounter_npc_dice_exception": "Player-authorized Keeper dice for PH01–PH04 in the active Phenom encounter only; Logan's dice stay player-supplied",
   "rules_version": "combat_fastflow_v3",
   "fastflow_source": "01_RULES/COMBAT_FASTFLOW_V3.md",
   "chase_bands_separate": [
@@ -144,10 +144,10 @@
     "only_live_file": "09_STATE/CURRENT_CAMPAIGN_STATE.md",
     "default_write_interval": "end_of_session_not_every_turn",
     "extra_write_only_if": "player requests cross-chat checkpoint",
-    "historical_snapshot": "09_STATE/world_state.json",
+    "historical_snapshot": "09_STATE/ARCHIVE/WORLD_STATE_SNAPSHOT_S01-051.json",
     "story_discipline": "08_KEEPER/LIVING_STORY_AND_ONE_FILE_PROTOCOL.md",
     "do_not_update": [
-      "09_STATE/world_state.json",
+      "09_STATE/ARCHIVE/",
       "09_STATE/LOGAN_BROWN_CHARACTER.md",
       "NPC sheets",
       "archives"

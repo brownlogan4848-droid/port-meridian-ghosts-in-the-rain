@@ -39,22 +39,6 @@ assert baton['standard_price']==680 and softcatch['cost']==1400
 assert softcatch['slot'] in baton['allowed_slots']
 assert 680+1400+75==2155
 print('OK: 12 close weapons, 18 compatible modular capture parts, correct baton example')
-# Active signed-character sanity test, without freezing earned post-start progression.
-state=json.loads((R/'09_STATE/world_state.json').read_text())
-pc=state['primary_pc']
-assert pc['combat_actions_per_turn']==2 and pc['combat_reactions_per_round']==1
-if state['campaign_status']=='not_started' and pc.get('character_creation_complete'):
- assert pc['case_board_status'].startswith('SIGNED_')
- assert pc['character_creation_last_confirmed_decision']==74
- assert pc['origin']=='SYNTHETIC'
- assert pc['equipment_credits_remaining']==275
- assert len(pc['combat_techniques_detail']['close'])==2 and len(pc['combat_techniques_detail']['ranged'])==2
- assert pc['installed_cyberware'][0]['signature_ability']['mechanically_enabled_for_play']
- assert pc['starting_evidence_status']['personal_artifact']['id']=='LOGAN-NOCTURNE-15-UNIQUE'
- assert pc['opening_case_board_decision']['choice']=='C'
- assert not state['session_events'] and state['in_world_datetime'] is None
- print('OK: signed Logan character and unstarted campaign baseline')
-
 # Canonical Anna asynchronous evidence-dispatch table and clock tests.
 proto=json.loads((R/'01_RULES/ANNA_REMOTE_CASEWORK.json').read_text())
 assert proto['protocol_id']=='ANNA_R_EDP_V1'
@@ -82,37 +66,21 @@ assert tracker['combat_action_slots']==2 and tracker['combat_reactions']==1
 assert [t['id'] for t in tracker['equipped_techniques']['close']]==['GF-C13','GF-C10']
 assert [t['id'] for t in tracker['equipped_techniques']['ranged']]==['GF-R10','GF-R11']
 assert len(tracker['noncombat_abilities'])==2
-assert state['companion_tracker']['enabled'] and state['companion_tracker']['player_rolls_all_new_dice']
-assert tracker['dynamic_check_source'].startswith('world_state.current_scene')
-assert pc['combat_actions_per_turn']==2 and pc['combat_reactions_per_round']==1
-assert len(pc['combat_techniques_detail']['close'])==2 and len(pc['combat_techniques_detail']['ranged'])==2
-print('OK: Logan companion has 3 independent player dice, 4 equipped techniques, and dynamic active check source')
+assert tracker['primary_state']=='09_STATE/CURRENT_CAMPAIGN_STATE.md'
+assert 'Summon NIGHTSHADE-9' in tracker['actions']
+summon=tracker['vehicle_summon']
+assert summon['route_tn']=={'clear':12,'contested':14,'hostile':16}
+assert summon['eta_multiplier']['nat18_or_beat_by_5']==0.5 and summon['eta_multiplier']['miss_by_4_or_nat3']==2
+print('OK: Logan companion has 3 independent player dice, 4 equipped techniques and the NIGHTSHADE-9 summon')
 
-# Active campaign: sole live handoff, unchanged dice/action rules, frozen historical provenance.
-if state.get('campaign_status') == 'active':
- assert (R/'AGENTS.md').is_file()
- hot=(R/'09_STATE/CURRENT_CAMPAIGN_STATE.md').read_text(encoding='utf-8')
- assert len(hot)<20000
- scene=state['current_scene']
- assert 'CURRENT CAMPAIGN STATE' in hot and 'SINGLE-FILE' in hot.upper()
- assert state['live_state_migration']['status']=='FROZEN_HISTORICAL_SNAPSHOT_NOT_LIVE'
- assert tracker['primary_state']=='09_STATE/CURRENT_CAMPAIGN_STATE.md'
- assert scene['time_local']==state['in_world_datetime']
- assert tracker['dice']['logan_single_3d6_for_all_attack_actions_in_same_turn'] is True
- assert tracker['dice']['reuse_first_attack_triplet_for_second_attack_action'] is True
- assert tracker['dice']['reapply_second_attack_penalty']==-2
- assert tracker['movement']['costs_action'] is False
- assert pc['combat_actions_per_turn']==2 and pc['combat_reactions_per_round']==1
- if scene.get('combat_active'):
-  assert scene['combat_state']['single_3d6_per_Logan_turn']['enabled']
- hist=state.get('session_event_history',{})
- count=0
- for a in hist.get('archive_files',[]):
-  data=json.loads((R/a['path']).read_text(encoding='utf-8'))
-  assert len(data['source_events'])==a['count']
-  count+=len(data['source_events'])
- assert count==hist.get('archived_event_count',0)
- assert count+len(state.get('session_events',[]))==hist.get('total_events_preserved',len(state.get('session_events',[])))
- print('OK: sole live compact handoff, frozen history, shared attack roll, free movement, two actions/one reaction')
-
-
+# Active campaign: one compact live file, unchanged dice/action rules.
+assert (R/'AGENTS.md').is_file()
+hot=(R/'09_STATE/CURRENT_CAMPAIGN_STATE.md').read_text(encoding='utf-8')
+assert len(hot)<20000
+assert 'CURRENT CAMPAIGN STATE' in hot and 'SINGLE-FILE' in hot.upper()
+assert tracker['dice']['logan_single_3d6_for_all_attack_actions_in_same_turn'] is True
+assert tracker['dice']['reuse_first_attack_triplet_for_second_attack_action'] is True
+assert tracker['dice']['reapply_second_attack_penalty']==-2
+assert tracker['movement']['costs_action'] is False
+assert not (R/'09_STATE/world_state.json').exists()
+print('OK: one compact live state file, shared attack roll, free movement, two actions/one reaction')

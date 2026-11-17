@@ -9,13 +9,11 @@ This is an **original world and ruleset**, inspired by the moral tensions, restr
 
 ## Keeper / AI fast start (active Session 1)
 
-**This campaign is ALREADY UNDERWAY.** For an AI Keeper, fetch **[`09_STATE/CURRENT_CAMPAIGN_STATE.md`](09_STATE/CURRENT_CAMPAIGN_STATE.md) FIRST**, the sole live session handoff; then **[`AGENTS.md`](AGENTS.md)** for routing and authority. Use [`00_START_HERE/KEEPER_FAST_INDEX.md`](00_START_HERE/KEEPER_FAST_INDEX.md) to locate the *specific* rule, opponent, character, case or location needed. For the living story use [`08_KEEPER/LIVING_STORY_AND_ONE_FILE_PROTOCOL.md`](08_KEEPER/LIVING_STORY_AND_ONE_FILE_PROTOCOL.md), and for normal combat the [`Fastflow v3 quick card`](01_RULES/COMBAT_FASTFLOW_QUICK_CARD.md). **The old `world_state.json` is a frozen historical snapshot, NOT live current values.** **Do not reread all 50 case dossiers or the long signed character sheet each turn.**
+The campaign is already underway. An AI Keeper reads [`09_STATE/CURRENT_CAMPAIGN_STATE.md`](09_STATE/CURRENT_CAMPAIGN_STATE.md) first (the one live state file), then [`AGENTS.md`](AGENTS.md) for the play contract and [`00_START_HERE/KEEPER_FAST_INDEX.md`](00_START_HERE/KEEPER_FAST_INDEX.md) to find the right source for any topic.
 
-- Full protocols are in [`00_START_HERE/KEEPER_BOOTSTRAP.md`](00_START_HERE/KEEPER_BOOTSTRAP.md).
-- If you use separate **ChatGPT Project Instructions** outside GitHub, a short, updated, paste-ready version is [`00_START_HERE/CHATGPT_PROJECT_INSTRUCTIONS_FAST.md`](00_START_HERE/CHATGPT_PROJECT_INSTRUCTIONS_FAST.md). The repository cannot automatically change your Project Settings.
-- Rulebooks are in `01_RULES/`; active Phenom dossier is `08_KEEPER/PHENOMS_NELL_ASSET_RECOVERY.md` and `07_CASES/keeper/A01_GLASS_CRADLE.md`.
-- The previous huge accumulating handoff and earlier scene/event records have been preserved verbatim in `09_STATE/ARCHIVE/`, referenced by `world_state.session_event_history`. **Only the live handoff is updated at session end or player-requested cross-chat checkpoint**. Routine turns live in chat; the old JSON event tail is frozen historical context.
-- Logan's two paid actions, one reaction, free normal movement, ONE shared natural3d6 across all his legal attack actions in a turn, per-attack second-action penalty/critical/GHOST, and the **scoped Phenom NPC Keeper dice exception** are the active user-approved rules. They override superseded pre-start examples. Player continues rolling every Logan check.
+- **Play in the browser:** the Port Meridian Keeper web app in [`11_APP/`](11_APP/README.md) runs the AI Keeper with the Logan companion, dice, case log and checkpoint saves.
+- Rulebooks are in `01_RULES/`; the active Phenom threat is `08_KEEPER/PHENOMS_NELL_ASSET_RECOVERY.md` with `07_CASES/keeper/A01_GLASS_CRADLE.md`.
+- Session 1 history (earlier handoffs, event logs, the migration snapshot) is in `09_STATE/ARCHIVE/`. Only the live state file is updated, at session end or on a player-requested checkpoint.
 
 ## Repository content
 
@@ -25,7 +23,7 @@ This is an **original world and ruleset**, inspired by the moral tensions, restr
 - **Four item/skill quality tiers:** Lower Quality, Standard, Rare, Exquisite; **two actions per combatant**, **two equipped close-combat techniques** and **two equipped ranged techniques** maximum.
 - **Customizable equipment:** 28 ranged frames, 12 close weapons, 47 firearm mods, 18 melee/capture mods, 24 cyberware tiers, 32 field tools, 12 named vehicle platforms and 10 pursuit packages. All are grounded in the world’s maintenance, legal, cost and forensic systems.
 - **Usable GM systems:** rumor/encounter tables, faction clocks, heat, investigation procedures, character sheet and persistent continuity templates.
-- **Executable Python integrity checks** for cardinality, unique IDs, case references and 3d6 distribution (`python 10_TOOLS/validate.py`).
+- **Executable Python integrity checks** for cardinality, unique IDs, case references and 3d6 distribution (`python 10_TOOLS/validate.py`, `python 10_TOOLS/smoke_test.py`).
 
 ## What is public vs secret
 
@@ -37,7 +35,7 @@ Synthetics genuinely develop inner lives, attachments and responsibility over ti
 
 ## Campaign status and optional new characters
 
-Logan Brown's nine creation stages and Decisions 1–74 are completed, approved and signed. **Session 1 is ACTIVE** and current events have already advanced to an in-world scene; no further start authorization is necessary for continuing the campaign. The current action prompt, wounds, money, ammo, locations, case clocks and NPC knowledge are in the two live state files, NOT in pre-session examples. His true D61 origin remains concealed in character, D73 weapon provenance sealed to his knowledge. Do not rebuild Logan or force a Case01 acceptance. Generic optional new PCs can still use `03_PLAYER/CHARACTER_CREATION.md` and `STARTING_DETECTIVE.md`. `08_KEEPER/OPENING_SCENE.md` is archived preparation for a first scene, **not** a repeatable active-scene prompt.
+Logan Brown's nine creation stages and Decisions 1–74 are completed, approved and signed. **Session 1 is ACTIVE** and current events have already advanced to an in-world scene; no further start authorization is necessary for continuing the campaign. The current action prompt, wounds, money, ammo, locations, case clocks and NPC knowledge are in the two live state files, NOT in pre-session examples. His true D61 origin remains concealed in character, D73 weapon provenance sealed to his knowledge. Do not rebuild Logan or force a Case01 acceptance. Generic optional new PCs can still use `03_PLAYER/CHARACTER_CREATION.md` and `STARTING_DETECTIVE.md`.
 
 ## Run locally
 
@@ -45,4 +43,4 @@ Markdown and JSON are sufficient to run at a table or in chat. `python 10_TOOLS/
 
 **License of this original campaign text:** for the creator's personal tabletop use and modification. References to outside works are descriptive inspirations only.
 
-**Repository status:** Complete as a local Git-ready source archive for tabletop/chat play; it is **not** a deployed app. This GitHub repository is the connected canonical source archive for chat/tabletop play; it is not itself an autonomous application. The full archive includes Keeper-only spoilers for all 50 cases.
+**Repository status:** the canonical source for tabletop and chat play, plus the Keeper web app in `11_APP/`. The full archive includes Keeper-only spoilers; share only player-safe files with other players.
