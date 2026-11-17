@@ -1,5 +1,7 @@
 # Tactical edge-case rulings — binding v2 combat supplement
 
+> **FASTFLOW v3 (authoritative, effective Round 7 forward):** `01_RULES/COMBAT_FASTFLOW_V3.md` controls four bands (Engaged / Close / Medium / Far), named zones, movement beats, turn order and meter-to-zone interpretation. Preserve all original numerical limits for genuine reach disputes, exact technique tiers, action economy, ammunition, wounds, GHOST and past outcomes. Older meter-first examples below are historical fallback, not a requirement to measure every routine exchange.
+
 Use with `COMBAT.md`. This clarifies ambiguities without superseding the **two actions and one reaction** rule.
 
 **S01-040 player-approved free movement:** On each own turn every mobile combatant may use or split one free 6 m normal movement allowance (3 m difficult) without spending either paid action. Sprint uses one paid action and raises the TOTAL distance cap to 10 m, not +10 m additive. Ordinary Move is no longer a paid action; drawing, attacking and door Interact remain paid actions. Aim still breaks if moving between Aim and shot. Applies equally to enemies; see the canonical COMBAT.md amendment.
@@ -49,4 +51,4 @@ A gunfight in public produces spent ammunition, sound, eyewitnesses, cameras and
 Surprise means an unaware defender cannot choose a reaction against an attack they cannot perceive, **not** a free surprise round or third action. A prepared ambush may grant +2 to an opening attack as normal situational advantage and can be countered by scouting. A turret is a separate unit with two actions and one reaction, but it requires power, ammunition and line of sight. A hack of a weapon link or device must identify a reachable device, credential requirement and actual effect; it can disable a local optic without remotely turning every gun against its owner.
 
 ## Encounter creation: 45-second checklist
-Identify two cover zones, one interactive control, distances in meters, each actor's HP/P/Defense/techniques/ammo, a visible **3–6 tick objective clock**, an enemy exit/surrender condition, one clue discoverable under fire, and the concrete city consequence. If any are missing, add them before initiative.
+Identify two real cover zones, named open/door/stair links, actors' relative E/C/M/F bands and actual LOS, one interactive control, each actor's HP/P/Defense/techniques/ammo, a visible **trigger-based objective clock (3–6 ticks when justified)**, an enemy exit/surrender condition, one clue discoverable under fire, and the concrete city consequence. If any are missing, add them before initiative.
