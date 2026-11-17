@@ -1,4 +1,6 @@
 # PHENOMS — The Black Requisition (KEEPER ONLY)
+
+> **Keeper continuity:** The sole live `09_STATE/CURRENT_CAMPAIGN_STATE.md` plus resolved chat turns controls current positions, HP, clocks and NPC knowledge. This dossier preserves fixed secrets, motives and available tactics, not predetermined events. Read `08_KEEPER/LIVING_STORY_AND_ONE_FILE_PROTOCOL.md` for agency and one-file session saves; no automatic captive outcome.
 **ACTIVE SCENE NOTE (as of S01-047):** Read `09_STATE/CURRENT_CAMPAIGN_STATE.md` for CURRENT Round4 positions and resources; the original initial-arrival chronology below is HISTORICAL, not the live setup. User expressly allowed fair Keeper NPC dice for PH01–PH04 in this encounter despite older default "user rolls NPC" language below. Keep one roll per Logan paid Attack TURN, shared across his legal attacks. All sealed Nell truths remain Keeper-only.
 
 **Port Meridian / Campaign continuity addition, 2189-11-12.** Directly authorized by the player after Session 1 scene S01-027. This dossier is binding in conjunction with `06_FACTIONS/FACTION_BIBLE.md`, `01_RULES/COMBAT.md`, `05_CHARACTERS/ADVERSARIES.md`, and the latest `09_STATE/world_state.json`. Never read hidden truths into Logan's mind or publicly identify Nell without earned discovery.
