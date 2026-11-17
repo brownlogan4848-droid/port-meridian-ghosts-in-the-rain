@@ -1,0 +1,93 @@
+#!/usr/bin/env python3
+"""Build the Port Meridian Keeper web app.
+
+Packs the repository's rules, Keeper doctrine, live campaign state and
+reference library into one self-contained HTML page:
+
+    python 11_APP/build.py            -> 11_APP/dist/port_meridian_keeper.html
+
+Re-run it whenever repository sources change (for example after a new
+CURRENT_CAMPAIGN_STATE.md save), then republish the page.
+
+Out-of-game tooling only: it reads sources and never edits campaign files.
+"""
+from __future__ import annotations
+
+import json
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+APP = ROOT / "11_APP"
+TEMPLATE = APP / "keeper_app.html"
+OUT = APP / "dist" / "port_meridian_keeper.html"
+
+# Sent to the Keeper with every request (kept small on purpose).
+CORE = [
+    "AGENTS.md",
+    "00_START_HERE/KEEPER_FAST_INDEX.md",
+    "08_KEEPER/LIVING_STORY_AND_ONE_FILE_PROTOCOL.md",
+    "01_RULES/COMBAT_FASTFLOW_QUICK_CARD.md",
+    "08_KEEPER/OUTPUT_FORMAT.md",
+]
+STATE = "09_STATE/CURRENT_CAMPAIGN_STATE.md"
+
+# Everything the Keeper may look up on demand.
+LIBRARY_DIRS = [
+    "00_START_HERE", "01_RULES", "02_WORLD", "03_PLAYER", "04_EQUIPMENT",
+    "05_CHARACTERS", "06_FACTIONS", "07_CASES", "08_KEEPER",
+]
+LIBRARY_EXTRA = ["09_STATE/LOGAN_BROWN_CHARACTER.md", "README.md"]
+SKIP_NAMES = {
+    # Instructions written for other chat products; they conflict with the app.
+    "CHATGPT_PROJECT_INSTRUCTIONS_FAST.md",
+    "CHATGPT_PROJECT_INSTRUCTIONS_V4.md",
+}
+CHUNK = 24_000  # characters per lookup part (tool results are capped at 32 KB)
+
+
+def read(rel: str) -> str:
+    return (ROOT / rel).read_text(encoding="utf-8")
+
+
+def library() -> dict[str, list[str]]:
+    paths: list[str] = []
+    for d in LIBRARY_DIRS:
+        for p in sorted((ROOT / d).rglob("*")):
+            if p.is_file() and p.suffix in {".md", ".json"} and p.name not in SKIP_NAMES:
+                paths.append(p.relative_to(ROOT).as_posix())
+    paths += [p for p in LIBRARY_EXTRA if (ROOT / p).exists()]
+    lib: dict[str, list[str]] = {}
+    for rel in paths:
+        text = read(rel)
+        parts, start = [], 0
+        while start < len(text):
+            end = min(len(text), start + CHUNK)
+            if end < len(text):  # break on a line boundary
+                nl = text.rfind("\n", start + CHUNK // 2, end)
+                end = nl + 1 if nl > 0 else end
+            parts.append(text[start:end])
+            start = end
+        lib[rel] = parts or [""]
+    return lib
+
+
+def main() -> None:
+    bundle = {
+        "core": {rel: read(rel) for rel in CORE},
+        "state": read(STATE),
+        "library": library(),
+    }
+    payload = json.dumps(bundle, ensure_ascii=False).replace("</", "<\\/")
+    html = TEMPLATE.read_text(encoding="utf-8")
+    marker = "/*__BUNDLE__*/null"
+    if marker not in html:
+        raise SystemExit("bundle marker missing from template")
+    html = html.replace(marker, payload)
+    OUT.parent.mkdir(parents=True, exist_ok=True)
+    OUT.write_text(html, encoding="utf-8")
+    n = len(bundle["library"])
+    print(f"wrote {OUT.relative_to(ROOT)} ({OUT.stat().st_size // 1024} KB, {n} reference files)")
+
+
+if __name__ == "__main__":
+    main()
