@@ -49,7 +49,15 @@ Use the weapon's **original frame damage, accuracy, ammo, effective/max range, r
 
 **Two simple checks before any shot:** (1) real LOS/fire lane? (2) weapon's listed maximum can reach this area? If not, **the Attack never becomes legal and the player retains the attempted action and ammo**. If a known borderline range affects the result, Keeper says “medium lane, outside effective: −2” *before* dice. Even a Far rifle never fires through solid cover. A destructible screen is cover, not a wall unless actually penetrable; cover belongs to a named angle, not automatically all shots. Use `[CLEAR]`, `[LIGHT +2D]`, `[HEAVY +4D]`, or `[BLOCKED]`.
 
-## 5. The only combat turn script (Keeper)
+## 5. Core checks and action menu — one compact reference
+
+**Difficulties under pressure:** routine8, easy10, standard12, difficult14, severe16, exceptional18, near-impossible20. Use `3d6 + Attribute + Skill + relevant modifiers`; meet or beat the stated TN/Defense, opposed totals favor defender on ties. No roll for trivial acts; impossible acts are not made possible by a high die. Natural18 on a genuinely successful feasible check earns its listed critical benefit (typically +2 primary raw damage for Attack). Natural3 introduces a real complication and generally fails. Margin5+ may earn one modest grounded edge, not a free action. **Push only after seeing a result and before consequences:** player may choose +2 on that check for +1 Stress, once; Keeper never silently spends it.
+
+**Paid action menu:** Attack, Sprint, Aim (+2 next visible ranged attack this turn; moving or being damaged forfeits Aim), Reload, Draw/Swap, Interact or Stand, Help, Grapple/Shove, Stabilize (Medicine TN12 + supplies), local Hack, paid Guard (one actual narrow lane), Recover, Disengage, or a meaningful full social offer. Free movement/short speech remain free; moving a nonconsenting subject, opening a closed door or issuing the NIGHTSHADE remote summon isn't. **Initiative once for a contested fight:** `3d6 + Agility + Perception` (Perception attribute, not a skill); independently owned dice, keep order until materially changed. Each actor can forgo actions. An actor reduced to Down cannot act or react.
+
+**Damage/armor recap:** Basic personal Protection0–3 (specialized cap4), cover gives Defense +2 light/+4 heavy only for the actual direction, Brace+2 P for that hit, minimum1 HP only for genuine physical armor penetration. A single postarmor packet causing 5+HP gives a minor wound (−1 relevant physical checks); 9+ gives severe (−2, slower movement/Bleed). Do **not** add independent GHOST packets for wounds. Three minor wounds escalate by existing core rules. Down0HP gets its real three-round deterioration clock unless stabilized, not instant execution. Treating the body takes legal actions and resources. **One reaction per actor**, declared before its incoming attack roll; no superimposed Dodge+Brace.
+
+## 6. The only combat turn script (Keeper)
 
 1. **Frame:** One cinematic beat; name tangible objective, active danger, relevant NPC intent; list each actor's named zone, **E/C/M/F** band from Logan, visible cover, blocked doors/hazards and any meaningful clock triggers.
 2. **Actor chooses:** Logan's free move (if ready), up to TWO paid actions and reaction preference. Check prerequisites **before rolling**: actual target, reach, LOS, ammunition, held gear, footing, technique equipped, open route and enough paid slots. If a conditional cinematic stunt cannot legally happen, do **not** burn its unfulfilled action/ammo; state blocker and offer legal alternatives.
@@ -61,7 +69,7 @@ Use the weapon's **original frame damage, accuracy, ammo, effective/max range, r
 
 **Attack roll memory:** Example user faces [6,5,6]: paid Attack1 and paid Attack2 each use natural17; Attack2 −2; each independently checks target Defense, cover, reaction, wound, technique and GHOST match. A GHOST contact uses no new attacker roll but another cartridge if firearm. A defender's Split-Frame TN14 physical resistance needs its **own** dice, not Logan's 17. Never apply another actor's reaction after learning an attacker roll.
 
-## 6. Exact techniques remain powerful — zone interpretation only
+## 7. Exact techniques remain powerful — zone interpretation only
 
 **Keep Logan's equipped set unchanged:** Close `Duster-Line Wall Glide` + `Turnstile Leg Reap`; Ranged `Two-Silhouette Sweep` + `Split-Frame Shot-to-Throw`. Each Standard technique occupies one Attack if it says Attack. The expansion `GUN_FU_AND_CLOSE_QUARTERS_TECHNIQUES.md` retains all original tier-specific damage/prerequisites and **player-authored amendments**.
 
@@ -81,24 +89,24 @@ Use the weapon's **original frame damage, accuracy, ammo, effective/max range, r
 
 **Grounded:** Still able to shoot/reach/defend when physically possible. Crawling uses short **difficult free movement** (subject to 3m equivalent), and **standing costs one paid Interact/Stand action** before Sprint, not a nonexistent paid “Move action.” **Off-Balance −1 next Attack**, not cumulative. **Held:** cannot move until paid Escape contest succeeds/breaks; no auto-hit. **Down (0HP):** no actions/reactions, worsening 3-round clock when actual combat rounds pass until stabilized; 1 action Medicine TN12 and supplies as before.
 
-## 7. Player choice, NPC independence, speed
+## 8. Player choice, NPC independence, speed
 
 - Keeper fully chooses **Nell's own** speech, attacks, tactics, reactions and willingness. She is a recurring capable combatant with her own sheet, not the player's puppet or a shield with free turns. Player controls **only Logan**; no forced romance, knowledge, consent, contracts or discovered secrets.
 - Players may submit a *whole turn* at once: free move, paid Action1, paid Action2, targets, one shared actual Attack triplet, reaction preference, dialogue. Keeper runs feasible orders in sequence, pauses only at **genuinely consequential undecided** choices (e.g. target Down/ran after first hit, alternate shot target, qualifying Push choice) or a required nonattack/resistance roll. On any unexpected loss of target/LOS, preserve the unspent conditional paid action.
 - A short phrase / warning is free. A remote vehicle summon, door control, reload, detailed wrist-console data request or meaningful social test is paid **Interact** or named paid action. A simple passive Anna alert is free; Anna never adds attacks. Dodge preference can stand until spent on a legal incoming attack, then report that reaction spent.
 - Avoid stale copy-pasted turn scripts, giant opponents' hidden-stat dumps, exact distance arithmetic, and per-message GitHub rewrites. Keep live six-second positioning in chat; **checkpoint real cross-chat continuity, lasting bonds/characters, meaningful evidence and chapter beats** in `world_state.json` + the replaced compact handoff. Permanent character creation sheet changes only by lasting player decision/session-end.
 
-## 8. Chases, vehicles and investigation
+## 9. Chases, vehicles and investigation
 
 **Keep CHASE PROGRESS separate from SHOOTING RANGE.** Pursuit uses its existing five relative states `Contact (0) → Near (1) → Far (2) → Escaping (3) → Gone (4)`, contested Vehicles/Athletics checks, paid Drive, and established road speeds. This is **not** the E/C/M/F bullet-targeting ruler. A vehicle's current chase lead does not tell you whether a passenger can see/shoot another vehicle; define a real firing lane/relative firing band. Collision, entering a car, starting/unlocking remote functions and modifying weapons use paid actions and physical checks when required. No flight or free automatic vehicle attacks. The NIGHTSHADE-9 remote summon is paid Interact and requires actual arrival time; vehicle is an owned shelter/workshop and armory storage, not an instant gun cache.
 
 After violence: expose **observable** evidence, salvageable casings, witnesses, injury/custody status, material cover destruction, media/heat and enemy retreat routes; never simply deliver sealed truths through GHOST or a dramatic shot. Distinguish Case09 and Phenom pursuit unless evidence explicitly bridges them. Clocks move on actual triggers and can stop when participants surrender, leave or neutralize the objective.
 
-## 9. Current scene translation — no time advance
+## 10. Current scene translation — no time advance
 
 **Round 7, Logan midturn, Slateglass Annex.** Named zones: upper loft/hatch (PH02) → lower shared landing (PH03 Down) → **CLOSED upper stairwell door** near PH01 → difficult maintenance-stair segments → lower vehicle-service corridor bend (**Logan + Nell**) → vehicle-service corridor/gate (**freight hauler roughly MEDIUM and visible only along genuine open lane**). PH04 travels a separate ground-side route with **no current LOS**. PH01/PH02 cannot shoot Logan through closed door, wall or return; exact geometry governs any new contact. Logan **2 paid actions remaining, free move spent, Dodge ready**, **11/16HP, Def17, P1, rib minor wound −1, Stress0/6, Strain5/6, NOCTURNE5/15+45, credits263**. Nell autonomous HP18/18 Def18 P0. NIGHTSHADE-9 **offsite** and summon **NOT transmitted**. Converting this snapshot is **out of game** and consumes no action, round, clock or resources.
 
-## 10. Rules QA cases (fast Keeper self-test)
+## 11. Rules QA cases (fast Keeper self-test)
 
 1. *Two shots, [6,5,6]*: both legal paid Attacks share17, second −2; each hit checks GHOST separately, consumes physical cartridge/Strain; cap two actions.
 2. *LOS blocked*: second planned shot against PH01 behind closed stair door **not spent**; can't infer target hit from die value.
