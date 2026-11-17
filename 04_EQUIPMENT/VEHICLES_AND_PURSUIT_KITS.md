@@ -1,5 +1,7 @@
 # Vehicle registry, pursuit hardware and street consequences
 
+> **Live combat adjudication:** Read `01_RULES/COMBAT_FASTFLOW_V3.md` first. Its named-zone E/C/M/F band system and concise turn script govern routine play from Round 7; preserve all listed hard physical limits, underlying gear numbers, checks, conditions and user-approved exceptions.
+
 Port Meridian's automobiles are low, sealed and practical. Polished carbon-composite panels, glass instrumentation, electrochromic windows, near-silent motors, compact hydrogen backup cells and excellent route-assist software coexist with potholes, salt corrosion, intermittent grid access and people priced out of transport. **No flying cars, teleportation, kinetic shields or infinite autonomous combat drones.** All acceleration and roadblocks obey geography. A road vehicle cannot simply drive across flooded Breakwater without a purpose-built chassis.
 
 ## Rules of the road
