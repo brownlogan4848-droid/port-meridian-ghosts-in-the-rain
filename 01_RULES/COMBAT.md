@@ -1,5 +1,7 @@
 # Tactical combat — two actions, one reaction, stories through violence
 
+> **FASTFLOW v3 (authoritative, effective Round 7 forward):** `01_RULES/COMBAT_FASTFLOW_V3.md` controls four bands (Engaged / Close / Medium / Far), named zones, movement beats, turn order and meter-to-zone interpretation. Preserve all original numerical limits for genuine reach disputes, exact technique tiers, action economy, ammunition, wounds, GHOST and past outcomes. Older meter-first examples below are historical fallback, not a requirement to measure every routine exchange.
+
 ## Player-approved Logan one-roll-per-turn Attack rule (S01-047)
 
 Logan supplies **ONE 3d6 triplet for ALL of his own legal paid Attack actions within a combat turn**. The first triplet used for a legal attack is retained and its same natural faces/sum are reused for the second paid Attack in that turn, whether melee, ranged, or different equipped techniques. Calculate EACH attack separately using its correct attribute, skill, weapon accuracy, technique, range, wounds, target/cover/Defense, defender reactions and the immutable **-2 to the second Attack action**. A defender may use a pre-roll-eligible reaction against each attack if still ready; it does not gain bonus reactions. Do not ask Logan for a second attack roll merely because his second attack uses a different technique. Each new Logan turn starts fresh: no carryover.
@@ -20,7 +22,7 @@ Every mobile PC, enemy and ally has **one free normal movement allowance per own
 2. Initiative: roll 3d6 + Agility + Perception (not a skill). Highest first, reroll ties between combatants if it matters, otherwise PCs win tie. Keep order until scene changes materially.
 3. On turn: take any TWO actions in any order and up to one free normal movement allowance (which may be split). A Free utterance is a few words, not a full argument, reload or complex command. You may forgo actions.
 4. Between turns: one reaction, normally **Dodge, Brace, Parry or Suppress**, only where eligible. It refreshes at start of the character's own turn.
-5. At end of round: advance public scene clock, smoke, fire, flooding, moving vehicle or evidence destruction **once**. Telegraph environmental damage one round ahead unless surprise is justified by established fiction.
+5. At the end of an actual round, advance each public scene clock, smoke, fire, flooding, vehicle or evidence-destruction threat **only if its explicit time, round or NPC-action trigger occurs**, and at most once per trigger; never because another chat message was sent. Completed clocks do not re-tick. Telegraph environmental damage one round ahead unless established fiction justifies surprise.
 6. End immediately if attackers retreat/surrender and their objective no longer contests the scene. Don't force cleanup slaughter.
 
 ## Actions (each costs one)
