@@ -1,5 +1,7 @@
 # NELL — MAIN COMPANION CHARACTER SHEET
 
+> **LIVE STORY DOCTRINE (player-approved):** `08_KEEPER/LIVING_STORY_AND_ONE_FILE_PROTOCOL.md` governs autonomous NPCs, evolving/branching cases, emergent but earned developments, lore/reveal firewall and **single-file session saves**. `09_STATE/CURRENT_CAMPAIGN_STATE.md` alone is current gameplay state; old `world_state.json` is historical. Keep fixed facts below; planned scenes are optional possibilities, never rails.
+
 > **Combat Fastflow v3** (`01_RULES/COMBAT_FASTFLOW_V3.md`): player-approved Engaged/Close/Medium/Far named-zone presentation is active from Round 7, without retroactively changing resolved events or permanent character builds. Existing physical reach, numeric stats, technique tier text, role agency and original dice rules remain binding. 
 
 **Port Meridian: Ghosts in the Rain · Session 1 · persistent companion**  
