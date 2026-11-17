@@ -4246,7 +4246,9 @@
       "available_actions": 2,
       "available_reactions": 1,
       "free_normal_move_m": 0,
-      "player_dice_pending": false
+      "player_dice_pending": false,
+      "combat_rules_version": "fastflow_v3",
+      "relative_ranges": "freight gate MEDIUM; PH01/PH02/PH04 LOS BLOCKED; no current legal shots through stairs/walls"
     },
     "note": "ACTIVE S01-050 Round5 first 2189-11-12T07:25:35. Logan resumed with no optional Push (Stress0). Round4 Action2 previously hit Turnstile [6,5,6] natural17 +2Might+3Brawling-1rib-2secondAttack=19 vs PH03 Defense16. Canon amended: target placed down open 6m shaft without placement contest; Turnstile forgoes primary damage. Matched dice GHOST automatic raw1 vs P1=0HP, +1 Strain Logan4->5. PH03 6m uncontrolled fall raw6-P1=5HP (precedent S01-006), HP9->4, minor wound, Grounded at landing. Logan follows by deliberate 6m leap, actual separately provided dice [5,4,6] natural15 +Agility3+untrainedAthletics0-rib1 =17 vs severe hazard TN16 SUCCESS, landing across wounded PH03 then standing facing upward, NOCTURNE still held, no Logan damage and no bonus attack; finishes free movement allowance. PH01 free move~3m to upper hatch, paid Draw rifle, paid rifle attack actual independent NPC [3,5,1]+7=16 vs Logan Def17 misses, AR29->28, impacts ladder support; no Logan reaction required or available. PH02 upper free approach ~3m, paid Interact tactical comm to PH04 report lower stair route (no exact Nell position), paid Guard3m upper hatch, shotgun6 unchanged. PH03 starts own Round4 turn, rises from Grounded with paid Stand/Interact and uses free ~2m move along landing; paid Guard3m facing Logan with restraint carrier, does not reach Nell. PH04 free advances~6m via ordinary ground loading entrance, paid Interact tactical comm, paid Guard conventional service stairs; no magical arrival at lower landing. Nell independently moves through unlatched ordinary stair door ~3m down difficult maintenance stairs, not outside or caught. Round4 completes, Round5 Logan first, 2 paid actions +6m safe/3m difficult free movement +one reaction ready. Shared attack dice from Round4 not reused on Round5. Case09 pressure0/6, Phenom approach4/4 complete; no police intervention or secret reveal.",
     "signature_vehicle": {
@@ -4260,6 +4262,47 @@
       "transmitted": false,
       "actual_arrival": "not yet",
       "real_world_time_advance": "none, out-of-game inventory addition"
+    },
+    "combat_ruleset": {
+      "id": "combat_fastflow_v3",
+      "effective_now": true,
+      "source": "01_RULES/COMBAT_FASTFLOW_V3.md",
+      "range_bands": [
+        "Engaged",
+        "Close",
+        "Medium",
+        "Far"
+      ],
+      "zone_method": "relative range from actual named positions, open/blocked/vertical links and actual visible firing lanes; no free LOS from bands",
+      "named_zone_links": [
+        {
+          "from": "upper loft/hatch",
+          "to": "lower shared landing",
+          "link": "real old open shaft vertical hazard; do not traverse as ordinary move"
+        },
+        {
+          "from": "lower shared landing",
+          "to": "upper maintenance-stair entrance",
+          "link": "closed door guarded by PH01; no shots through"
+        },
+        {
+          "from": "maintenance stair segments",
+          "to": "lower vehicle access corridor",
+          "link": "difficult stair segments and groundlevel service door already opened in prior round"
+        },
+        {
+          "from": "Logan and Nell lower vehicle-service corridor",
+          "to": "vehicle-service gate/freight hauler",
+          "link": "open corridor only where real sightline verified; about12m ahead, MEDIUM; requires travel; hauler not guaranteed transport"
+        }
+      ],
+      "enemy_los": "PH01/02 behind solid stairwell returns/closed upper door and PH04 separate route lack current LOS to Logan/Nell",
+      "free_movement_this_turn": "spent",
+      "paid_actions_remaining": 2,
+      "reaction": "Dodge ready",
+      "logan_attack_dice_round7": null,
+      "car": "NIGHTSHADE-9 offsite; paired summon not transmitted; paid Interact if chosen",
+      "out_of_game_change_only": true
     }
   },
   "pending_ai_requests": [
@@ -4399,7 +4442,10 @@
     "keeper_npc_roll_exception": "PH01–PH04 present encounter only, explicit player authorization",
     "active_roll_owner": "Player for Logan, Keeper secure RNG for Phenoms in active fight",
     "hot_handoff_file": "09_STATE/CURRENT_CAMPAIGN_STATE.md",
-    "current_round": 7
+    "current_round": 7,
+    "combat_rules_version": "fastflow_v3",
+    "dice_ui_policy": "Show new three unset die selectors only on a NEW player-owned roll; re-use Logan's same-turn paid Attack triplet when provided; none pending Round7",
+    "tactical_readout": "Named zone: lower vehicle-service corridor with Nell; freight gate MEDIUM when seen, Phenoms currently BLOCKED LOS; free step spent, two paid slots, Dodge ready."
   },
   "emergent_threads": {
     "A01": {
@@ -4666,6 +4712,36 @@
       "item_id": "LOGAN-NIGHTSHADE-9-SIGNATURE",
       "creds_delta": 0,
       "locked_canonicity": "current new owned gear, origin of acquisition unknown"
+    },
+    {
+      "id": "PLAYER-AUTHORIZED-FASTFLOW-V3",
+      "type": "binding_combat_procedure_revision",
+      "approved_by": "player",
+      "applied_out_of_game": true,
+      "source": "User authorized complete combat streamlining and proposed Engaged/Close/Medium/Far distance stages",
+      "canonical_document": "01_RULES/COMBAT_FASTFLOW_V3.md",
+      "effective": "Session1 Round7 next player decision; prior resolved turns unchanged",
+      "changed": [
+        "routine distance presented as four relative bands tied to named connected zones, real LOS/doors/hazards",
+        "free movement one short safe or difficult physically legal zone beat with legacy hard caps 6m/3m",
+        "paid Sprint normally two compatible beats total hard cap 10m including free movement",
+        "compact one-pass turn, reaction, attack, GHOST, wound and clue handling",
+        "grounded paid Stand/Interact clarified; no nonexistent paid Move action",
+        "combat companion displays bands and new physical dice only when actually needed",
+        "clocks tick on established in-world time/round/NPC-action triggers only"
+      ],
+      "preserved": [
+        "two paid actions, one reaction and one free movement for every combatant",
+        "Logan player-provided same actual 3d6 for his legal paid Attacks in same turn; -2 on second",
+        "independent GHOST half-base contact and resource spending per eligible successful Attack",
+        "Turnstile Leg Reap player-approved hazard placement",
+        "Split-Frame independent defender TN14 and physical prerequisites",
+        "real cover/line-of-sight/walls/doors/floors/hazards and weapon hard maximum",
+        "wounds, armor/critical and evidence, actor agency, scoped PH01–04 NPC dice"
+      ],
+      "round_advanced": false,
+      "in_world_time_advanced": false,
+      "hp_ammo_stress_strain_credits_delta": 0
     }
   ],
   "persistent_companions": [
