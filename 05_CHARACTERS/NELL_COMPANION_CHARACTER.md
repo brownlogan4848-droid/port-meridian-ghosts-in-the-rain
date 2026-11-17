@@ -1,5 +1,7 @@
 # NELL — MAIN COMPANION CHARACTER SHEET
 
+> **Combat Fastflow v3** (`01_RULES/COMBAT_FASTFLOW_V3.md`): player-approved Engaged/Close/Medium/Far named-zone presentation is active from Round 7, without retroactively changing resolved events or permanent character builds. Existing physical reach, numeric stats, technique tier text, role agency and original dice rules remain binding. 
+
 **Port Meridian: Ghosts in the Rain · Session 1 · persistent companion**  
 **Character ID:** `NELL-S01-MAIN`  
 **Use:** Keeper-controlled recurring main companion; player-safe mechanical and relationship reference.  
