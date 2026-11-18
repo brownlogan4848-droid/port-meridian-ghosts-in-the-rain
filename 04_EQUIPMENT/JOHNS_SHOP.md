@@ -29,6 +29,11 @@ Read `04_EQUIPMENT/JOHNS_BLACKGLASS_ARSENAL_2189.json` for 32 new signature fire
 
 **Total expanded shop coverage: 400 distinct listings** including these Blackglass weapons, first-wave 174 expansion, and all earlier catalog/field/vehicle-mod entries. Weapons of every tier stay bounded by attack/reaction limits, damage/accuracy cap, GHOST restrictions, actual line of sight, ammunition, physical cover and proper reload. Scarce EX gear is never guaranteed to be on Johns' shelf; Johns may quote sources and lead time rather than immediate sale.
 
+
+## Complete interactive offline storefront
+
+The **working 400-item marketplace** is saved as `04_EQUIPMENT/JOHNS_SHOP_BROWSER_2189.html`. It is a self-contained HTML application (no external data requests) built from the exact canonical source lists and unified 400-item index `JOHNS_SHOP_UNIFIED_400.json`. It includes all entries (not a sample), search by name/effect/ID, departments, rarity, frame quality multipliers, price and playstyle filtering, sorting, detailed item rules and compatibility, affordability from the 263-credit snapshot, and a non-binding quote queue that prepares text to copy into chat. **No sale or story progress can happen from the browser.** Save/open the HTML locally from the authenticated private GitHub repository. If later live credits change, regenerate or rebind the snapshot rather than treating the static 263 as live. This is an equipment reference, not a campaign-state save.
+
 ## Shop procedure
 1. **Browse**: provide categories, text search, quality selection for weapon frames, item detail with exact stat and drawbacks, relevant compatible slot family, cost and affordability. Browsing is OOG and **does not advance the in-world scene/time, the current combat action budget, city clocks, credits or stock**. Link/cite canonical data when convenient.
 2. **Stock**: the complete market catalog is what Johns can discuss, quote and attempt to source, not 128 guaranteed physically present items. His current-on-shelf stock, availability, lead times, illegal supply, install fees and local shop location have **not been established**; establish through grounded play. Johns is an independent arms-dealer and Logan's genuine friend, not an endless vending machine.
