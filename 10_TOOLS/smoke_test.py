@@ -27,7 +27,7 @@ def packet_damage(raw,protection): return max(0,raw-protection)
 assert packet_damage(4,1)==3
 assert packet_damage(2,3)==0
 assert packet_damage(9,0)>=9  # Severe from ONE postarmor hit
-assert 6+4>10  # Sprint's 10m TOTAL is not 6m free plus 10m paid
+assert 6 + 10 > 10  # Sprint is a total cap, not an extra 10m after a 6m free move
 print("OK: per-packet armor and physical movement constraints")
 
 cases=json.loads((ROOT/"07_CASES/case_index.json").read_text())
