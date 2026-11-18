@@ -1,11 +1,11 @@
 # COMBAT FASTFLOW v3 — authoritative tactical rules (2189)
 
-**Status:** Player-authorized out-of-game replacement for the *presentation and adjudication* of distance, movement, technique positioning, and combat turn flow. Effective for new decisions from Session 1, Round 7 onward; **do not replay or retcon past rounds**. This document is the first-stop combat authority. Existing sources still govern exact weapon stats, technique tier benefits, injuries, GHOST, permissions, and story, except where this document explicitly replaces an older meter-based procedure. The user's particular later amendments win over generic text.
+**Status:** Reusable tabletop Fastflow v3 rules for human-Keeper games. This document governs named zones and action adjudication, preserving published weapon statistics and character-selected techniques.
 
 ## 1. Design contract — fast but physical
 
 - Every combatant gets **two paid actions**, **one reaction** until their next turn, and **one free normal movement allowance** on their own turn. A second paid Attack on the same turn suffers **−2 to hit**. No trait, elite rank, vehicle, implant, or extra shot creates a third paid action.
-- **The player exclusively supplies Logan's actual 3d6 faces.** All legally committed paid Attacks in *one Logan turn* use the same submitted faces, even with different weapons/techniques/targets; recalculate the full modifier and −2 for the second paid Attack. A new turn needs new dice. Nonattack, resistance, hazard and initiative checks need fresh separately owned dice. Keeper may roll PH01–PH04 only for their **present explicitly authorized** encounter. Other NPCs' dice remain player-owned until new permission.
+- **Dice ownership:** A player rolls their own character. All legal paid Attacks by one PC in the same turn reuse one 3d6 triplet with separately computed modifiers (including −2 second Attack), criticals and GHOST eligibility. NPCs use the group’s agreed open/fair roller. Nonattack, initiative and defender resistance checks require separate rolls. Never invent player results.
 - Combat remains consequential: cover, doors, floors, hazards, sightlines, spent rounds, Strain, serious wounds, witnesses, evidence, NPC objectives and retreat still matter. No automatic cinematic success or compulsory violence.
 - During a live fight, track **where** and **who can see whom**, not a running tape-measure. Use simple named connected zones and the four relative target bands below. Keep exact lengths only when a hazard, listed maximum range, special device or ambiguous long route makes them matter.
 
@@ -41,7 +41,7 @@ Use the weapon's **original frame damage, accuracy, ammo, effective/max range, r
 | Weapon profile | E | C | M | F |
 |---|---|---|---|---|
 | Unarmed / blades / grapple | yes | move to E first | no | no |
-| Pistols incl. Logan's NOCTURNE-15 | yes | effective | effective when physically within frame's effective distance | **−2** if within maximum; otherwise illegal |
+| Pistols incl. the character's NOCTURNE-15 | yes | effective | effective when physically within frame's effective distance | **−2** if within maximum; otherwise illegal |
 | SMGs/PDWs | possible | effective | effective | **−2** within maximum, else illegal |
 | Rifles/longarms | **−2** point blank unless retention mod | effective | effective | effective if within frame effective distance, otherwise **−2** up to max |
 | Shotguns | possible | effective | often **−2** or illegal depending actual frame and scene length | normally beyond max: illegal |
@@ -59,24 +59,24 @@ Use the weapon's **original frame damage, accuracy, ammo, effective/max range, r
 
 ## 6. The only combat turn script (Keeper)
 
-1. **Frame:** One cinematic beat; name tangible objective, active danger, relevant NPC intent; list each actor's named zone, **E/C/M/F** band from Logan, visible cover, blocked doors/hazards and any meaningful clock triggers.
-2. **Actor chooses:** Logan's free move (if ready), up to TWO paid actions and reaction preference. Check prerequisites **before rolling**: actual target, reach, LOS, ammunition, held gear, footing, technique equipped, open route and enough paid slots. If a conditional cinematic stunt cannot legally happen, do **not** burn its unfulfilled action/ammo; state blocker and offer legal alternatives.
+1. **Frame:** One cinematic beat; name tangible objective, danger, NPC intent, each actor's named zone, E/C/M/F relations, cover, blocked routes and actual clock triggers.
+2. **Actor chooses:** The acting player's free movement, at most TWO paid actions and reaction preference. Check actual target, reach, LOS, equipment, ammo, footing, equipped techniques and open path before consuming an action.
 3. **Reaction window before the attack roll:** A defender who can perceive a valid attack may spend **one** eligible Dodge +2 Defense / Brace +2 Protection for that hit / melee Parry +2 Defense, or a previously prepared Guard response. Reaction refreshes **start of defender's own next turn**. Already spent means unavailable. Declared standing reaction preference resolves only when eligible; don't secretly consume it on impossible shots.
 4. **Resolve Attack once:** `shared natural 3d6 + correct Attribute + combat Skill + weapon accuracy + technique + situations −2 if second paid Attack −1 if Sprint then shooting`; compare to `Defense 11 + Agility + Evasion + actual cover + active Dodge/Parry`. Weapon-borne accuracy bonus maximum +2 and combined circumstances cap ±3, wounds separately. Natural18 is critical only on a successful feasible attack; natural3 introduces genuine complication. No double from matching faces except **GHOST on successful eligible paid attacks**.
 5. **Damage packets:** `base raw + legal ammo/burst/technique modifiers + critical +2 (if chosen)` with ordinary noncritical boost cap +2, minus actual Protection (plus Brace). Apply wounds on HP **lost by an individual hit**, not combined packets. A *penetrating* critical wears armor by P−1 **after** current packet. Matching faces on a successful compatible Attack trigger **one additional physically possible GHOST hit** based on half normal base raw (floor, min1), separate armor and ammo and +1 Strain per executed contact; no technique re-trigger or new action. Multiple successful paid Attacks using shared matching dice can each trigger independently. Implant shutdown at Strain6 happens **after** its triggering action; Strain4–5 penalty only on implant-based *checks*.
 6. **Consequences:** State concise mechanical total and resource changes (attacks made, actual bullets, HP, wounds, cover, reactions, Strain, who is Down), then NPCs execute autonomous turns legally and by their dice permission; the Keeper needn't ask the user to micromanage opponents. Advance a scene clock **only when its established round/time/NPC-action trigger actually occurs**, not just because the assistant replied. Do not tick a completed approach clock. Narrate clue receipts/forensic signatures/faction witness consequences as earned.
-7. **Stop at player decision:** Give specific new tactical choice or information gap; no unsolicited Logan dialogue/actions. Compact HUD and interactive controls use actual remaining slots. Present exactly three fresh initially unset D6 selectors **when a new player roll is required**, otherwise don't request a redundant triplet; the existing current-turn Attack triplet remains locked only while applicable.
+7. **Stop at player decisions:** Give relevant consequences, remaining legal action slots and the next playable choice. Use separate fresh dice only for actual new checks; do not prefill any player's intentions or speech.
 
-**Attack roll memory:** Example user faces [6,5,6]: paid Attack1 and paid Attack2 each use natural17; Attack2 −2; each independently checks target Defense, cover, reaction, wound, technique and GHOST match. A GHOST contact uses no new attacker roll but another cartridge if firearm. A defender's Split-Frame TN14 physical resistance needs its **own** dice, not Logan's 17. Never apply another actor's reaction after learning an attacker roll.
+**Attack roll memory:** Example user faces [6,5,6]: paid Attack1 and paid Attack2 each use natural17; Attack2 −2; each independently checks target Defense, cover, reaction, wound, technique and GHOST match. A GHOST contact uses no new attacker roll but another cartridge if firearm. A defender's Split-Frame TN14 physical resistance needs its **own** dice, not the character's 17. Never apply another actor's reaction after learning an attacker roll.
 
 ## 7. Exact techniques remain powerful — zone interpretation only
 
-**Keep Logan's equipped set unchanged:** Close `Duster-Line Wall Glide` + `Turnstile Leg Reap`; Ranged `Two-Silhouette Sweep` + `Split-Frame Shot-to-Throw`. Each Standard technique occupies one Attack if it says Attack. The expansion `GUN_FU_AND_CLOSE_QUARTERS_TECHNIQUES.md` retains all original tier-specific damage/prerequisites and **player-authored amendments**.
+**Keep the character's equipped set unchanged:** Close `Duster-Line Wall Glide` + `Turnstile Leg Reap`; Ranged `Two-Silhouette Sweep` + `Split-Frame Shot-to-Throw`. Each Standard technique occupies one Attack if it says Attack. The expansion `GUN_FU_AND_CLOSE_QUARTERS_TECHNIQUES.md` retains all original tier-specific damage/prerequisites and **player-authored amendments**.
 
 | Existing wording | v3 fast interpretation (no change to success test, damage or action cost) |
 |---|---|
 | **Duster-Line Wall Glide:** 1m shift to adjacent cover after legal hit | A **local** shift into real *immediately adjacent* accessible cover in the same zone, not moving across C/M/F bands. Preserve −1 primary damage and real cover angle. |
-| **Turnstile Leg Reap (ST):** successful hit forfeits damage and places target wherever player chooses **including down shafts or into hazards** | This explicit player-approved hazard/displacement power is **preserved**, not replaced by ordinary shove caps. Attack needs Engaged reach, actual hazard/shaft and practicable physical route. On success the player chooses placement; resolve real fall/impact mechanics and consequences; no free teleport or invented hazard. |
+| **Turnstile Leg Reap (ST):** successful hit forfeits damage and places target wherever player chooses **including down shafts or into hazards** | This explicit table-established hazard/displacement power is **preserved**, not replaced by ordinary shove caps. Attack needs Engaged reach, actual hazard/shaft and practicable physical route. On success the player chooses placement; resolve real fall/impact mechanics and consequences; no free teleport or invented hazard. |
 | **Two-Silhouette Sweep:** two visible targets within 3m of one another, two rounds, one −2 technique roll | Targets must be a **single tight local cluster** sharing the same immediate piece of battlefield, no intervening wall, not simply any two in the broad Medium band. Both must be in weapon range/LOS; 2 rounds; one shared Attack calculation −2 against each Defense, prescribed damage trades. One later paid Attack still has the universal repeated Attack −2. GHOST may add 1 physically legal contact using an extra round but never strike a third distinct target. |
 | **Split-Frame Shot-to-Throw:** firearm 0–2m plus free hand; original hit and TN14 separate defense | Target **Engaged**, free controlling hand and real balanced contact. On pistol hit apply **−1 primary raw damage** and target immediately gets independent TN14 Might+Brawling or Agility+Evasion resistance. Failure: **Grounded** on nearby clear floor, not automatic shaft death; if natural match, independent GHOST rider possible with ammo/Strain. |
 | **Dockside Shoulder Cast** 2m throw; **Lockbreaker** 2m shove; other modest shoves | Nearby clear placement **within local zone**, not a free whole zone edge or a generic hazard kill. Explicit exceptions like Turnstile retain their special text. |
@@ -91,10 +91,10 @@ Use the weapon's **original frame damage, accuracy, ammo, effective/max range, r
 
 ## 8. Player choice, NPC independence, speed
 
-- Keeper fully chooses **Nell's own** speech, attacks, tactics, reactions and willingness. She is a recurring capable combatant with her own sheet, not the player's puppet or a shield with free turns. Player controls **only Logan**; no forced romance, knowledge, consent, contracts or discovered secrets.
+- The Keeper plays every NPC according to that NPC's own resources, personality and knowledge. No NPC automatically becomes a particular PC's companion, romantic partner or subordinate.
 - Players may submit a *whole turn* at once: free move, paid Action1, paid Action2, targets, one shared actual Attack triplet, reaction preference, dialogue. Keeper runs feasible orders in sequence, pauses only at **genuinely consequential undecided** choices (e.g. target Down/ran after first hit, alternate shot target, qualifying Push choice) or a required nonattack/resistance roll. On any unexpected loss of target/LOS, preserve the unspent conditional paid action.
 - A short phrase / warning is free. A remote vehicle summon, door control, reload, detailed wrist-console data request or meaningful social test is paid **Interact** or named paid action. A simple passive Anna alert is free; Anna never adds attacks. Dodge preference can stand until spent on a legal incoming attack, then report that reaction spent.
-- Avoid stale copy-pasted turn scripts, giant opponents' hidden-stat dumps, exact distance arithmetic, and per-message GitHub rewrites. Keep six-second positioning in chat; **only checkpoint real cross-chat continuity, lasting bonds/characters, meaningful evidence and session beats** in the sole `09_STATE/CURRENT_CAMPAIGN_STATE.md` handoff at session end or player request. `world_state.json` is frozen historical reference after migration. Permanent character creation sheet changes only by lasting player decision/session-end.
+- Avoid copying stale fight scripts or granting free turns. Keep the actual table's session log separately using `09_SESSION_TEMPLATES/SESSION_LOG_TEMPLATE.md`.
 
 ## 9. Chases, vehicles and investigation
 
@@ -102,14 +102,13 @@ Use the weapon's **original frame damage, accuracy, ammo, effective/max range, r
 
 After violence: expose **observable** evidence, salvageable casings, witnesses, injury/custody status, material cover destruction, media/heat and enemy retreat routes; never simply deliver sealed truths through GHOST or a dramatic shot. Distinguish Case09 and Phenom pursuit unless evidence explicitly bridges them. Clocks move on actual triggers and can stop when participants surrender, leave or neutralize the objective.
 
-## 10. Current scene translation — no time advance
-
-**Round 7, Logan midturn, Slateglass Annex.** Named zones: upper loft/hatch (PH02) → lower shared landing (PH03 Down) → **CLOSED upper stairwell door** near PH01 → difficult maintenance-stair segments → lower vehicle-service corridor bend (**Logan + Nell**) → vehicle-service corridor/gate (**freight hauler roughly MEDIUM and visible only along genuine open lane**). PH04 travels a separate ground-side route with **no current LOS**. PH01/PH02 cannot shoot Logan through closed door, wall or return; exact geometry governs any new contact. Logan **2 paid actions remaining, free move spent, Dodge ready**, **11/16HP, Def17, P1, rib minor wound −1, Stress0/6, Strain5/6, NOCTURNE5/15+45, credits263**. Nell autonomous HP18/18 Def18 P0. NIGHTSHADE-9 **offsite** and summon **NOT transmitted**. Converting this snapshot is **out of game** and consumes no action, round, clock or resources.
+## 10. Worked geometry example (not a campaign state)
+A tower loft, closed stairwell door, difficult maintenance stairs and vehicle-service corridor are separate connected zones. An attacker cannot shoot through the solid door or stair return even if the defender is considered Medium range. Opening the door costs a paid Interact; changing vertical levels requires real movement. None of these actors or resource values is assumed to exist in a new campaign.
 
 ## 11. Rules QA cases (fast Keeper self-test)
 
 1. *Two shots, [6,5,6]*: both legal paid Attacks share17, second −2; each hit checks GHOST separately, consumes physical cartridge/Strain; cap two actions.
-2. *LOS blocked*: second planned shot against PH01 behind closed stair door **not spent**; can't infer target hit from die value.
+2. *LOS blocked*: second planned shot against a target behind a closed stair door **not spent**; can't infer target hit from die value.
 3. *Sprint then shot*: total movement ≤10m and one paid action already spent, −1 later attack; no 6+10 movement.
 4. *Split-Frame at C*: illegal until Engaged; if closure feasible, use free move first; separate defender TN14 after actual hit.
 5. *Turnstile adjacent shaft*: physical Engaged hit may place target into established shaft; resolve real fall; a distant unconnected shaft isn't conjured.
@@ -121,4 +120,4 @@ After violence: expose **observable** evidence, salvageable casings, witnesses, 
 11. *Wounded actor crossing stairs*: difficult short link and wound penalty to a **required dangerous check**, no invented dice on safe ordinary walking.
 12. *Clock at 4/4 approach*: stays4/4; enemy's actual turn may change live objective/pressure if its trigger occurs, not because the response ends.
 
-**Single-source keeper lookup:** Read this file first, then `01_RULES/COMBAT.md` for original stats/actions and `01_RULES/GUN_FU_AND_CLOSE_QUARTERS_TECHNIQUES.md` for an exact technique when needed. For current live values read `09_STATE/CURRENT_CAMPAIGN_STATE.md` and the current chat's newer resolved actions. `world_state.json` is a frozen migration-era historical snapshot, not competing live HP/clock data. Never load a signed 135KB character ledger just to check a doorway.
+**Keeper lookup:** Combat Quick Card -> this full rules file -> exact technique/equipment dossier when needed. Use your own table's current session notes for actual HP, clocks, ammo and positions, never a prewritten character sheet.
