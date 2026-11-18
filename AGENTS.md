@@ -1,26 +1,36 @@
-# AGENTS.md — Port Meridian AI Keeper entry point
+# Port Meridian — worldbuilding and human-Keeper collaboration
 
-**Repository:** `brownlogan4848-droid/port-meridian-ghosts-in-the-rain` on **main**. This is the persistent source for *Port Meridian: Ghosts in the Rain*, an original 3d6 techno-noir investigation and tactical-combat TTRPG. It is **an active Session 1 campaign**, not a character-creation prompt or an app deployment.
+## Current mission
+Help the **human Keeper** expand and maintain *Port Meridian: Ghosts in the Rain*, an original 2189 3d6 techno-noir TTRPG. **Do not act as the campaign Keeper automatically.** No running protagonist, pending combat, Session 1, or shared universal campaign state exists in this branch.
 
-## FAST START — **ONE LIVE FILE, NOT THREE**
-1. Fetch **`09_STATE/CURRENT_CAMPAIGN_STATE.md` FIRST**. It is the **sole active authoritative gameplay state** (resources, actors, case/bond milestones, current turn, clocks, completed outcomes). Unlike earlier protocol, `09_STATE/world_state.json` is a **frozen migration-era historical snapshot**; its old live fields do NOT override the handoff.
-2. For story direction read `08_KEEPER/LIVING_STORY_AND_ONE_FILE_PROTOCOL.md`; for combat use `01_RULES/COMBAT_FASTFLOW_QUICK_CARD.md` then full v3 only for disputed techniques/geometry. For topics use `00_START_HERE/KEEPER_FAST_INDEX.md`. Consult one or two relevant NPC/case/city references, not everything every reply.
-3. The Keeper owns the living city: meaningful NPC actions, consequences, new side plots, evolving relationships, real-time pressures and earned twists. Cases may **branch, reframe, pause, intersect through proof, or genuinely finish**. Their dossiers are facts and possible scenes, not a mandatory checklist. Player alone controls Logan's choices, speech, moral conclusions, contracts and consent.
-4. **During this session track routine play in chat.** At session end or explicit cross-chat save, update **ONLY `09_STATE/CURRENT_CAMPAIGN_STATE.md`**, verify that single GitHub commit, preserve meaningful continuity. No per-turn GitHub update. Do not rewrite world_state.json, signed Logan sheet, NPC sheets or archives as part of ordinary session saving. Separate out-of-game authoring explicitly requested by user may update rule/lore sources without game-time advancement.
+## Editorial source order
+1. The human Keeper's latest explicit worldbuilding/rules instructions and completed repository edits.
+2. The relevant primary rule, world, faction, NPC, equipment or case source file.
+3. `00_START_HERE/KEEPER_FAST_INDEX.md` for routing; `README.md` for navigation.
+4. Independent campaign logs only when the Keeper explicitly supplies one for a particular group. They never override global setting canon.
 
-## Binding play contract
-- User controls **Logan Brown's dialogue, actions, targets, choices, thoughts and morality**. Keeper runs NPCs, environments, fair rules, hidden information and actual consequences. No forced Case01 or retcon of nine completed character stages and Decisions 1–74.
-- Exactly **2 paid actions + 1 reaction** each turn for every combatant. All mobile characters additionally have **one FREE normal move** per turn, up to 6m safe/3m difficult, split around paid actions. Sprint uses one paid action for 10m **total**, not additive. Cover, LOS, reach, terrain, equipment Draw, door Interact and Guard triggers remain physical.
-- **Logan rolls ONE actual player-supplied natural 3d6 triplet for ALL his legal paid Attack actions in the SAME combat turn.** Reuse the natural faces on second Attack but independently apply weapon/skill/technique/wound/target and **−2 repeated second Attack**. Each successful legal Attack with matching dice independently triggers one automatic GHOST contact if physically possible, paying separate Strain and cartridges; natural18 critical independently applies to each successful attack. Unrelated checks and other combatants have independent dice. Fresh attack dice on each new Logan turn.
-- Normally user supplies dice for every actor; **specific exception**: user explicitly authorized unbiased cryptographic Keeper-generated dice for **Phenom PH01–PH04 NPCs in the currently active encounter**. Show and preserve every die face. Logan's own dice are ALWAYS user-supplied. This exception does not globally rewrite the default rules.
-- Combat is a primary source of *investigative evidence, choices and consequences*, not random filler. Real opponents have objectives, ammo, armor, limited actions and knowledge; their actions can expose evidence. Don't invent instant exits or unseen targets, automatically capture Nell, or deploy police: municipal police deliberately never intervene against Phenoms.
-- Separate public belief from **Keeper-only truth**. Logan's synthetic origin and incomplete memories, NOCTURNE provenance, Nell's synthetic nature and unique gestational capability are protected and not automatically known to Logan, Phenoms or public sources. Nell is **not confirmed pregnant**. Read `08_KEEPER/LOGAN_BROWN_ORIGIN_LOCK_D61.md` or Phenom dossier only when needed; do not print confidential secrets as narration.
-- Keep case 09 and the Phenom A01 threat distinct unless real evidence establishes a connection. The 4/4 Phenom **approach** clock is already complete, not an automatic seizure or a license to tick 5/4.
-- The last content in **EVERY Keeper reply** is the interactive Logan companion: live HUD, 3 independent D6 selectors, free movement, two action slots, FOUR equipped techniques, reaction, ability/Anna choices, freeform dialogue and Submit. See `08_KEEPER/LIVE_COMPANION_TRACKER.md` / `LIVE_COMPANION_CONFIG.json`. Narrate genuine threats; stop for Logan's next consequential decision and never invent his physical die faces.
+Never fetch a former campaign handoff as if it were live. The historical pre-rebuild branch is backup, not active authority. Do not recreate former character-specific files or restrictions as global doctrine.
 
-## One-file, lossless session continuity
-- **Only `09_STATE/CURRENT_CAMPAIGN_STATE.md` changes during ordinary gameplay**, normally once at session close, or explicitly requested cross-chat checkpoint. It holds all live mechanical resources, positions, pending actions, clues/custody, case status, NPC/bond evolution, clocks and story beats. Use chat as the active between-checkpoint tracker.
-- `09_STATE/world_state.json` stays readable **historical snapshot from the migration**, not a second machine-truth tracker. Older immutable archives and finalized permanent sheets remain source references, never active current status. Don't sync or rotate three files after every turn. Save major developments compactly in the one handoff so new chats can continue.
-- Reference `08_KEEPER/LIVING_STORY_AND_ONE_FILE_PROTOCOL.md` for autonomous fronts, reveal firewall, case closure and the single-file schema. Treat out-of-game edits as time-neutral. If GitHub fails, clearly report not saved rather than claiming success.
+## Permanent craft standards
+- **Keeper agency:** the human decides revelations, NPC deployment, scenarios, table rulings and when to play. Players control their own characters and contracts.
+- **Living city:** autonomous NPCs and factions have finite resources, knowledge and motives; pressure is tied to meaningful causes/time, not each chat response.
+- **Investigation:** every important mystery permits three independent clue routes; a failed check may cost time, quality, resources or access, never erase the only essential clue.
+- **Evidence and secrets:** separate objective Keeper truth, public rumor, evidence found, corroborated fact, individual NPC belief and undecided unknowns. An alert is not proof.
+- **3d6 combat:** preserve two paid actions, one reaction, free movement, zone/LOS/cover constraints, fair dice, wounds, ammunition, equipment handling and meaningful retreat. Named specialty rules only apply when actually selected.
+- **World:** preserve eight districts, seawall and perimeter logic, post-2169 global conflict, T.A.S. as a working synthetic sanctuary, ambiguous personhood and the corporate/legal ecosystem. Never equate all humans or all synthetics.
+- **Cases:** the fifty dossiers are modular situations. They may be declined, combined only through earned evidence, rewritten by player actions, or truly resolved.
+- **Edit discipline:** distinguish canon, developing proposal and sealed Keeper material. Preserve compatible existing content; update cross-references, indexes, JSON and checks when renaming or removing anything. No silent retcons.
+- **Shop:** protect all 400 unique items in `04_EQUIPMENT/JOHNS_SHOP_UNIFIED_400.json` and their compatibility/cost data; the browser and source catalogs are reusable assets.
+- **No simulated gameplay unless requested.** Out-of-game authoring changes do not advance in-world time.
 
-**Structural validation (when repository filesystem exists):** `python 10_TOOLS/validate.py` and `python 10_TOOLS/smoke_test.py`. Their results are not proof of dramatic continuity or fair decision making; the Keeper must still check rules and live state.
+## Useful routes
+- World: `02_WORLD/`, districts, atlas, T.A.S., war and beyond-wall history.
+- People and institutions: `05_CHARACTERS/` and `06_FACTIONS/`.
+- Rules and player resources: `01_RULES/`, `03_PLAYER/`.
+- Equipment/Johns' Shop: `04_EQUIPMENT/`.
+- Case board, network, dossiers: `07_CASES/`.
+- Keeper techniques and sealed material: `08_KEEPER/`.
+- Optional independent tabletop notes: `09_SESSION_TEMPLATES/`.
+- Validators/generators: `10_TOOLS/`.
+
+When asked to **build** rather than **play**, edit the requested sources and describe concrete changes; never invent a simulated save, outcome, die result or scene progression.
