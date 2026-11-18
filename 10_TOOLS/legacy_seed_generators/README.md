@@ -1,5 +1,7 @@
-# ARCHIVE ONLY — do not execute
+# Archive only — do not execute
 
-These scripts created and expanded **older preliminary drafts** of the Port Meridian city, equipment and 50 case dossiers. They are retained as an editorial record, not a live build pipeline. **Some can overwrite the present v2 case dossiers or reference pre-v2 location names. Never run them on this repository.** All current canonical text is in the parent `01_RULES` through `09_STATE` directories, and the supported tools are `10_TOOLS/validate.py`, `10_TOOLS/smoke_test.py`, `10_TOOLS/lookup.py`, and `10_TOOLS/roll.py`.
+These generators built **early drafts** of the city, gear and fifty case dossiers. They are retained for editorial history, not a live build pipeline. Some may overwrite current case files or use obsolete addresses. Never run them on the working repository.
 
-For case corrections, edit the individual `07_CASES/keeper` dossier AND any corresponding fields in `case_index.json`, the cross-case network and relevant location backlink. Then run both checks before committing.
+Current canon lives in `01_RULES/` through `08_KEEPER/`, with table-specific blank notes under `09_SESSION_TEMPLATES/`. The supported maintained tools are `10_TOOLS/validate.py`, `10_TOOLS/smoke_test.py`, `10_TOOLS/lookup.py` and `10_TOOLS/roll.py`.
+
+For case changes, edit the individual dossier and corresponding `07_CASES/case_index.json` entry, case network, relevant location and faction backlinks; then run both checks.
