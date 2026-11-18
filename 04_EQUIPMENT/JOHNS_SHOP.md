@@ -12,6 +12,15 @@
 
 **Player-requested reskin, consistent stats:** The user previously chose to turn the **C03 Civic Shock Baton** into **Civic Shock Knuckles / Shock Brass Knuckles** while retaining its exact mechanics and 680-credit Standard price (Brawling, raw damage 3, accuracy +0, reach 1m, powered compliance/nonlethal mode possible but not harmless, same listed compatible attachment families). Display the knuckle variant in Johns' player-facing shop, with `C03` ID. The older JSON/markdown still use the base-frame baton name, so never sell an extra separate baton copy from this reskin or change reach/stats.
 
+
+## Rain Market expansion — 2189 (canonical, active for browsing)
+
+The player explicitly authorized an **out-of-game expansion**. Read `04_EQUIPMENT/JOHNS_SHOP_EXPANSION_2189.json` and `04_EQUIPMENT/JOHNS_SHOP_EXPANSION_2189.md`. They add **174** new non-duplicate listings: 32 Cyberware, 24 Firearms, 16 Melee, 32 Gun mods, 16 Melee mods, 32 Field gear, 12 Armor, 10 Vehicle mods. These new IDs are **new canonical purchasable/sourcable equipment definitions**, not free gifts or already-physically-stocked goods.
+
+Also display the **32 existing** `04_EQUIPMENT/field_gear.json` entries and **10 existing vehicle modification packages** (`VM01`–`VM10`) from `04_EQUIPMENT/VEHICLES_AND_PURSUIT_KITS.md`; the original shop omitted them. **Full unified catalog = 128 original base items + 32 original field items + 10 original vehicle mods + 174 new listings = 344 unique items**, excluding quality variants and whole vehicle sales. Never show C01 Barehanded as a sold item or duplicate C03 Civic Shock Knuckles as separate baton stock.
+
+**When showing Johns' shop, the complete expanded stock search is the default.** Offer categories Cyberware, Firearms, Melee, Gun mods, Melee mods, Field gear, Armor, Vehicle mods, rarity LQ/ST/RA/EX and a search-by-name/playstyle filter. Keep existing quality multipliers on new frames but not fixed-tier other goods, affordability from LIVE balance, and quote availability separately. For safety/fairness, preserve the existing stat caps, armor nonstacking, implant slots, vehicle bay constraints, existing GHOST and NOCTURNE uniqueness, and no free actions. 
+
 ## Shop procedure
 1. **Browse**: provide categories, text search, quality selection for weapon frames, item detail with exact stat and drawbacks, relevant compatible slot family, cost and affordability. Browsing is OOG and **does not advance the in-world scene/time, the current combat action budget, city clocks, credits or stock**. Link/cite canonical data when convenient.
 2. **Stock**: the complete market catalog is what Johns can discuss, quote and attempt to source, not 128 guaranteed physically present items. His current-on-shelf stock, availability, lead times, illegal supply, install fees and local shop location have **not been established**; establish through grounded play. Johns is an independent arms-dealer and Logan's genuine friend, not an endless vending machine.
