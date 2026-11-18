@@ -90,7 +90,6 @@ banned=("Logan Brown","CURRENT_CAMPAIGN_STATE.md","09_STATE/world_state.json",
         "LOGAN_NIGHTSHADE_9_SIGNATURE_VEHICLE.md","LIVE_COMPANION_CONFIG.json")
 for path in ROOT.rglob("*"):
     if not path.is_file() or path.suffix not in (".md",".html",".json"): continue
-    if "legacy_seed_generators" in path.parts: continue
     text=path.read_text(encoding="utf-8")
     for token in banned:
         if token in text:
