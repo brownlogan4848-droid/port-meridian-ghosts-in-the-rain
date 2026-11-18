@@ -1,5 +1,5 @@
 # WORLD BEYOND THE WALL — GLOBAL MACHINE WAR AND POSTWAR SURVIVORS
-**Keeper-only world canon, user-established 2026-11-18.** Out-of-game lore change; no in-world time, action, case clock, roll or player choice advances. Read `09_STATE/CURRENT_CAMPAIGN_STATE.md` for Logan Brown's separate live scene. This file expands, not replaces, `02_WORLD/TAS_AND_2169_MACHINE_WAR_KEEPER.md`.
+**Keeper-only world history, 2026-11-18.** Describes the global 2169 conflict and hidden life beyond the walls; not a live party scene or universally public knowledge.
 
 ## 1. The true extent of the 2169 Machine War (sealed world truth)
 - The conflict **began in Ashborough, Port Meridian, in 2169**, with large, heavy, visibly mechanical first-generation synthetic machines granted independent cognition; it did NOT remain local. It spread across the entire world into a catastrophic **global human–machine war**. The machines nearly won against humanity.
@@ -33,4 +33,4 @@
 - **Not automatically known to any PC:** the outer settlements' existence/locations, the extramural kill campaigns, how the Global War was truly won or ended, who is concealing the truth, and whether any specific Ghost Program actor knows or participates. Two tabletop characters' connections to wartime Ashborough remain player-owned, not forced to include hidden global knowledge.
 - **Leave open:** exact war casualties and end date, who first attacked and why at the global level, whether early-war machines survived in any organized capacity, names of other surviving cities, perimeter builders/sponsors, individual civilian leaders, first meeting/contact between T.A.S. and outside communities, and long-range travel options.
 - **Adventure integrity:** credible evidence routes could include a physical supply invoice, a weathered survivor, a patrol recording, a damaged boundary marker or an authenticated transport log. Those are possibilities, not facts already found or mandated plots. Discoveries must be earned and protected by independent routes. The wall must not become a railroad forcing travel outside, nor automatic proof that every official is knowingly culpable.
-- **Logan continuity:** Do not overwrite current Round 7, synth origin sealed truths, his knowledge or the distinct Nell/Phenom encounter. This revision adds historical/world background, not a revelation to Logan or a new event in his scene.
+- **Campaign independence:** Never assign the beyond-wall truth to any party automatically; reveal it through earned travel, records, witnesses and consequences.

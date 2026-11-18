@@ -13,7 +13,7 @@ The city occupies a fictional North Atlantic estuary at Cape Meridian. Ashboroug
 - **Termini:** **Halo Stack** lower service approach on the east bank and **Saint Coil** civic-island east approach on the west bank, crossing the **Meridian Cut** estuarial waterway. Roadway and ordinary maintenance/utility access, not a flying-car route.
 - **Established condition in the tabletop group's current continuity:** **Destroyed by the players during their last tabletop session.** The main span is severed and cannot be driven or walked end-to-end. The visual atlas marks a mid-crossing structural break as an illustrative depiction, not an adjudication of the precise blast geometry.
 - **Consequences to play through rather than assume:** diversions to alternative ground routes, pressure on ferry and cargo services, disruption of any physical utility conduits actually damaged, emergency response by actors able to reach the scene, contested evidence, salvage and repair contracts, affected commuters and work shifts. The casualties, blast method, timing, culprit knowledge, structural failures beyond the severed route, and precise extent of service disruption are **not** fixed here. Do not invent them retrospectively.
-- **Continuity boundary:** The player's tabletop group's destroyed-bridge event is not an automatic new action, clock tick, or retroactive scene event for Logan Brown's distinct currently checkpointed solo combat. Its application to other campaign timelines must be established when relevant.
+- **Table variations:** A bridge's destruction in one table's history does not force that event into another campaign; establish the playable timeline's status before using a road link.
 
 ## Ashborough Square Machine War Memorial · AS-M01
 

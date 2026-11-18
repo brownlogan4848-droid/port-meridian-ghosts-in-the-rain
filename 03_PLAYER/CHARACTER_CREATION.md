@@ -1,6 +1,6 @@
 # Character creation — private detective, fugitive hunter, reluctant witness
 
-**Status for current campaign: Logan Brown's character creation and Stage 9 case board have been completed and signed after Decisions 1–74. This general nine-stage procedure is for additional/new PCs or explicit player-approved rebuilds only.** Do not reopen Logan's origin, skills, equipment or case board because this template is being read.
+**Use:** Nine-stage creation framework for **any new player character**. Each player chooses their own origins, abilities and equipment. No signed choices are presumed.
 
 The user controls the primary PC: **a man who works as an independent private detective specializing in recovering synthetics designated deviant by their owners**. Other PCs may join with full independent agency. Do not give the protagonist a predetermined name, opinion, home, synthetic identity, personality, speech or choice. Work through the steps in order if starting a campaign; this document provides the completed mechanical options without forcing a selection.
 
