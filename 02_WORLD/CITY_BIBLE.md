@@ -1,6 +1,6 @@
 # PORT MERIDIAN: CITY BIBLE — 2189
 
-**Chronological foundation:** [History index](history/00_CHRONOLOGICAL_HISTORY_INDEX.md), beginning with [Chapter I: The Reach Before the Walls](history/01_THE_REACH_BEFORE_THE_WALLS.md). The chapter establishes pre-2106 origins without altering later sealed truths.
+**Chronological foundation:** [History index](history/00_CHRONOLOGICAL_HISTORY_INDEX.md), [Chapter I: The Reach Before the Walls](history/01_THE_REACH_BEFORE_THE_WALLS.md) and [Chapter II: The Holds and the Charter](history/02_THE_HOLDS_AND_THE_CHARTER.md). Chapter II establishes founding corporate lineages, the 2141 charter and a Keeper-only restricted financing annex without changing the later Machine War's sealed causes.
 
 > **Keeper guidance:** Use `08_KEEPER/CAMPAIGN_OPERATIONS.md` for open cases, NPC motives, the secret/rumor firewall and independent tabletop notes. No campaign is active in this repository.
 

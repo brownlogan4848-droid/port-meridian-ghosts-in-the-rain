@@ -7,7 +7,7 @@
 | Chapter | Period | Working title | Status |
 |---|---|---|---|
 | **I** | Before 2106 | [The Reach Before the Walls](01_THE_REACH_BEFORE_THE_WALLS.md) | **Established** |
-| II | 2106–2141 | The Holds and the Charter | Not yet written |
+| **II** | 2106–2141 | [The Holds and the Charter](02_THE_HOLDS_AND_THE_CHARTER.md) | **Established; includes Keeper-only Annex Zero** |
 | III | 2142–2168 | The Corporate Harbor and the Synthetic Age | Not yet written |
 | IV | 2169–2172 | The Machine War and the Settlement | Not yet written; global truth is partly sealed |
 | V | 2173–2189 | Life Behind the Walls | Not yet written |
@@ -35,4 +35,4 @@ The future chapter titles and date bands are editorial guideposts, not new facts
 
 ## Next chapter outline
 
-**Chapter II: The Holds and the Charter (2106–2141)** should establish who financed the first connected seawalls, what the 'holds' actually were, how parcels and future revenues were pledged, which communities opposed or modified the designs, the engineering and human cost of construction, and the political bargains that produced the 2141 Charter of Reclamation. Leave later 2178 floodgate culpability and the 2169 global war untouched until their periods.
+**Chapter III: The Corporate Harbor and the Synthetic Age (2142–2168)** should develop the early charter city's rapid growth, corporate expansions and mergers, urban layering, automated infrastructure and the 2159 First Synthetic Freight Accord. Preserve the 2169 Machine War's distinct chronology and sealed truth.

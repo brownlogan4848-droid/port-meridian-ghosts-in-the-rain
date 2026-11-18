@@ -1,6 +1,6 @@
 # History is contested, not a single secret timeline
 
-For the city's earliest settlements, geography and pre-2106 protection politics, read [Chapter I: The Reach Before the Walls](history/01_THE_REACH_BEFORE_THE_WALLS.md).
+For the city's earliest settlements and pre-2106 protection politics, read [Chapter I: The Reach Before the Walls](history/01_THE_REACH_BEFORE_THE_WALLS.md). For the financing of the first seawalls, entry of major corporate lineages and Keeper-only founding instrument **Annex Zero**, read [Chapter II: The Holds and the Charter](history/02_THE_HOLDS_AND_THE_CHARTER.md). Annex Zero is not the later Salt Ledger.
 
 ## The seawall as founding wound
 The city teaches that corporate engineering saved Cape Meridian. This is true and incomplete. The initial sea defenses were financed with transfer of local title; the disaster authority then sold future flood protection as a tiered subscription. Insurance premiums turned geography into a class system. The southern floodgate record from the 2178 Breakwater Breach contains deliberate prioritization by property value. The original documents survived in at least three distinct hands: an engineer, an insurer, and a data broker. Each has altered motives and incomplete copies. Cases 07, 21, 37 and 47 allow the player to reconstruct the event through conflict, not exposition.
