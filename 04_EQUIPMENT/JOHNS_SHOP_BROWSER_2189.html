@@ -101,7 +101,7 @@ function compatible(x){
  let s=(x.compatibility||"").trim();
  if(!s)return "No modular weapon mount specified. Check implant slot, vehicle bay or equipment handling rules.";
  if(x.department==="Firearms"||x.department==="Melee")return "Supported mount families: "+s+"; one installed mod per family, with active attachment capacity "+({LQ:1,ST:2,RA:3,EX:4}[activeTier(x)])+". Mods and fitting charged separately.";
- if(x.department==="Gun mods"||x.department==="Melee mods"){let slot=s,kind=x.department==="Gun mods"?"Firearms":"Melee";let weapons=rows.filter(w=>w.department===kind&&(w.compatibility||"").split(",").includes(slot));if(slot==="internal")weapons=weapons.filter(w=>w.modular?["RA","EX"].includes($("quality").value):["RA","EX"].includes(w.tier));
+ if(x.department==="Gun mods"||x.department==="Melee mods"){let slot=s,kind=x.department==="Gun mods"?"Firearms":"Melee";let weapons=slot==="internal"?rows.filter(w=>w.department==="Firearms"&&(w.modular?["RA","EX"].includes($("quality").value):["RA","EX"].includes(w.tier))):rows.filter(w=>w.department===kind&&(w.compatibility||"").split(",").includes(slot));
  return "Requires "+slot+" mount on compatible "+kind.toLowerCase()+" frame. "+weapons.length+" listed frames have this slot under the current modular quality selection. Individual physical, tier and fitting rules still apply.";}
  return s;
 }
