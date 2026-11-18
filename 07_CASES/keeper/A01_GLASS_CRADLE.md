@@ -1,5 +1,5 @@
 # A01 — GLASS CRADLE / THE PHENOMS
-**Optional Keeper-only modular threat arc.** This is a prepared situation, not a live encounter, required story beat, or automatically accepted case. Reference `08_KEEPER/PHENOMS_BLACK_REQUISITION.md` for the faction field roster and `08_KEEPER/NELL_COMPANION_SEALED_PROFILE.md` for Nell's protected truths.
+**Optional Keeper-only modular threat arc.** This is a prepared situation, not a live encounter, required story beat, or automatically accepted case. Reference `08_KEEPER/PHENOMS_BLACK_REQUISITION.md` for the faction field roster and `08_KEEPER/NELL_SEALED_PROFILE.md` for Nell's protected truths.
 
 ## Premise
 A deniable elite retrieval team receives an order to **take Nell alive**. She is an adult, independent resident with concealed synthetic origins and extraordinary private medical engineering. Her capability is not a duty, a guaranteed pregnancy or public knowledge. Nothing in this module assumes she has met, trusted, dated, lived with or had any physical relationship with a player character.

@@ -1,6 +1,6 @@
 # NELL — recurring independent NPC (player-safe)
 
-**Use:** Optional recurring city resident, investigator ally, contact, rival or independent survivor. **Not assigned to any player's party, relationship or past.** The full origin profile is Keeper-only in `08_KEEPER/NELL_COMPANION_SEALED_PROFILE.md`.
+**Use:** Optional recurring city resident, investigator ally, contact, rival or independent survivor. **Not assigned to any player's party, relationship or past.** The full origin profile is Keeper-only in `08_KEEPER/NELL_SEALED_PROFILE.md`.
 
 ## Identity and agency
 Nell is an adult known by a self-reported first name. Her verified legal identity, exact early history, obligations and loyalties are open to play. She is autonomous: she can collaborate, dissent, withdraw, protect others, negotiate or pursue her own goals. Nothing in her sheet establishes a romantic bond, cohabitation or prior intimacy with a PC.
