@@ -4,6 +4,7 @@ No active campaign or designated player character is stored in this setting repo
 
 | Need | Primary source |
 |---|---|
+| Historical chapters and city origins | `02_WORLD/history/00_CHRONOLOGICAL_HISTORY_INDEX.md`; `02_WORLD/history/01_THE_REACH_BEFORE_THE_WALLS.md` |
 | What is Port Meridian? | `02_WORLD/CITY_BIBLE.md`; `02_WORLD/HISTORY_AND_POWER.md` |
 | Eight districts, travel, streets | `02_WORLD/districts/`; `02_WORLD/MUNICIPAL_STREET_ATLAS_2189.md`; `02_WORLD/locations.json` |
 | The Awakened Soul and machine war | `02_WORLD/TAS_AND_2169_MACHINE_WAR_KEEPER.md`; `02_WORLD/GLOBAL_MACHINE_WAR_AND_BEYOND_WALL_KEEPER.md` |

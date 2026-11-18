@@ -1,5 +1,7 @@
 # PORT MERIDIAN: CITY BIBLE — 2189
 
+**Chronological foundation:** [History index](history/00_CHRONOLOGICAL_HISTORY_INDEX.md), beginning with [Chapter I: The Reach Before the Walls](history/01_THE_REACH_BEFORE_THE_WALLS.md). The chapter establishes pre-2106 origins without altering later sealed truths.
+
 > **Keeper guidance:** Use `08_KEEPER/CAMPAIGN_OPERATIONS.md` for open cases, NPC motives, the secret/rumor firewall and independent tabletop notes. No campaign is active in this repository.
 
 ## The sentence the city will never print
