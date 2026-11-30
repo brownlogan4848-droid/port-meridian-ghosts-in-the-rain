@@ -150,6 +150,14 @@ Many of these people were not ideological enemies of corporate investment. They 
 
 Their partial victories matter. Port Meridian is not a place where every public institution was fake and every citizen powerless. It is a place where small wins were repeatedly absorbed into a system with resources to last longer than any single protest.
 
+### KEEPER-ONLY: A civic resistance that would become the Ghost Program
+
+Some residents who watched corporate concessions gradually take hold did more than petition or protest openly. **A group of ordinary local civilians banded together and hid**, fearing that rebuilding under private authority was becoming a quiet takeover of the place they called home. **This clandestine civilian network is the historical origin of what eventually evolved into the Ghost Program.** It was not a corporate project, an early army of synthetic hunters or the already-formed modern Ghost Program.
+
+**The founding year, original members, safehouses, name used at the time and exact transition into the later organization remain deliberately undecided.** The early roots belong to the corporate encroachment/reclamation era, without forcing an exact entry in the public chronology. The movement's long-evolved mission is to preserve all beings with a soul and a will to live, and to help humanity survive by adapting and coexisting with awakened synthetics. These later aims should not be attributed unchanged to members who lived before the synthetic age.
+
+Their survival in hiding is Keeper-only knowledge, not a fact taught to ordinary citizens or automatic proof of links between an archival petitioner and modern Ghost command. **Annex Zero did not create or finance this network**, though the expanding concession system gave its early members reasons to distrust corporate influence. Do not invent ties to any named chapter-era organizer without a future decision. Full later organization: `08_KEEPER/GHOST_PROGRAM_FOUNDING_MISSION_GOVERNANCE.md`.
+
 ## 7. Six firms and one impossible bargaining table | 2137–2140
 
 By 2137 the shoreline works had created an enormous shared enterprise, but no single jurisdiction could reliably guarantee all of its obligations. Bonds matured on different schedules. Northlight wanted predictable tariffs; Quoin wanted enforceable priority for debt servicing; Bastion wanted continuous replacement contracts; Vale wanted citywide diagnostic standards; Seraph wanted protected access during emergencies; Nacre wanted standardized relocation agreements.
@@ -302,7 +310,7 @@ These are independent **possible** routes for a Keeper to place evidence, not st
 
 **Chapter III (2142–2168)** follows the new city's expansion: corporate mergers, development of transit and upper/lower city stratification, the early automation economy, the evolution of Bastion's industrial systems, and the **2159 First Synthetic Freight Accord**. The 2169 outbreak in Ashborough must be addressed only when its proper chapter arrives.
 
-**The global Machine War and landward military walls are later.** The defensive structures in this chapter are coastal flood works. No organized worldwide synthetic war, synthetic-utilization compact, Ghost Program, T.A.S. or Concordance is established in 2141.
+**The global Machine War and landward military walls are later.** The defensive structures in this chapter are coastal flood works. No organized worldwide synthetic war, synthetic-utilization compact, **fully developed Ghost Program**, T.A.S. or Concordance is established in 2141. **The hidden civilian resistance that would eventually develop into the Ghost Program already has its origins in this era**; its formal name, structure, synthetic work and sanctuary arise later, on dates still undecided.
 
 **Material left for later Keeper decisions:** The full formal charter text; whether a surviving 2141 faction explicitly called itself a conspiracy; how many Annex Zero copies remain; direct bloodlines or corporate acquisitions leading from historic executives to 2189 figures; and whether the public can still use an enforceable original covenant to challenge the system.
 
