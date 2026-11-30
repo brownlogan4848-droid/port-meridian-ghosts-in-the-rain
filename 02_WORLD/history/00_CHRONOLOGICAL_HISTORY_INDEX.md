@@ -7,7 +7,7 @@
 | Chapter | Period | Working title | Status |
 |---|---|---|---|
 | **I** | Before 2106 | [The Reach Before the Walls](01_THE_REACH_BEFORE_THE_WALLS.md) | **Established** |
-| **II** | 2106–2141 | [The Holds and the Charter](02_THE_HOLDS_AND_THE_CHARTER.md) | **Established; includes Keeper-only Annex Zero** |
+| **II** | 2106–2141 | [The Holds and the Charter](02_THE_HOLDS_AND_THE_CHARTER.md) | **Established; includes Keeper-only Annex Zero and 2107 founding Ghost circle** |
 | III | 2142–2168 | The Corporate Harbor and the Synthetic Age | Not yet written |
 | IV | 2169–2172 | The Machine War and the Settlement | Not yet written; global truth is partly sealed |
 | V | 2173–2189 | Life Behind the Walls | Not yet written |
@@ -32,6 +32,7 @@ The future chapter titles and date bands are editorial guideposts, not new facts
 - ../GLOBAL_MACHINE_WAR_AND_BEYOND_WALL_KEEPER.md (Keeper-only)
 - ../TAS_AND_2169_MACHINE_WAR_KEEPER.md (Keeper-only)
 - ../../08_KEEPER/GHOST_PROGRAM_FOUNDING_MISSION_GOVERNANCE.md (Keeper-only; civilian roots in the corporate reclamation era, later T.A.S. governance)
+- ../../08_KEEPER/THE_FIRST_GHOSTS_AND_THE_LONG_MEMORY.md (Keeper-only; 2107 original Ghost founders, cybernetic transformation and future-accessible mind archives)
 - ../districts/ (modern district dossiers)
 
 ## Next chapter outline
