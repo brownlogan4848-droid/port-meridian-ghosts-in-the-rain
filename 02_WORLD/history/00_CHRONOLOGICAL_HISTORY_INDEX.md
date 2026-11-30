@@ -31,6 +31,7 @@ The future chapter titles and date bands are editorial guideposts, not new facts
 - ../CULTURE_AND_EVERYDAY_LIFE.md
 - ../GLOBAL_MACHINE_WAR_AND_BEYOND_WALL_KEEPER.md (Keeper-only)
 - ../TAS_AND_2169_MACHINE_WAR_KEEPER.md (Keeper-only)
+- ../../08_KEEPER/GHOST_PROGRAM_FOUNDING_MISSION_GOVERNANCE.md (Keeper-only; civilian roots in the corporate reclamation era, later T.A.S. governance)
 - ../districts/ (modern district dossiers)
 
 ## Next chapter outline
