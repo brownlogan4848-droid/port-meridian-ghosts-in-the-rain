@@ -152,9 +152,9 @@ Their partial victories matter. Port Meridian is not a place where every public 
 
 ### KEEPER-ONLY: A civic resistance that would become the Ghost Program
 
-Some residents who watched corporate concessions gradually take hold did more than petition or protest openly. **A group of ordinary local civilians banded together and hid**, fearing that rebuilding under private authority was becoming a quiet takeover of the place they called home. **This clandestine civilian network is the historical origin of what eventually evolved into the Ghost Program.** It was not a corporate project, an early army of synthetic hunters or the already-formed modern Ghost Program.
+Some residents who watched corporate concessions gradually take hold did more than petition or protest openly. **In 2107 a core group of ordinary local civilians banded together and hid**, fearing that rebuilding under private authority was becoming a quiet takeover of the place they called home. **This clandestine civilian network is the historical origin of what eventually evolved into the Ghost Program.** It was not a corporate project, an early army of synthetic hunters or the already-formed modern Ghost Program.
 
-**The founding year, original members, safehouses, name used at the time and exact transition into the later organization remain deliberately undecided.** The early roots belong to the corporate encroachment/reclamation era, without forcing an exact entry in the public chronology. The movement's long-evolved mission is to preserve all beings with a soul and a will to live, and to help humanity survive by adapting and coexisting with awakened synthetics. These later aims should not be attributed unchanged to members who lived before the synthetic age.
+**The founding year is 2107.** The original members, their number, safehouses, name used at the time and exact transition into the later organization remain deliberately undecided. Over succeeding decades the founders **augmented themselves until more machine than human**, then **uploaded their minds and wisdom onto protected memory servers** to be consulted by future Ghosts. The system's later name is **the Long Memory**; their interactive mind-records are **the First Voices**. This later technology was not present at founding, and the archive is not proof of uninterrupted subjective consciousness. Full canon: `08_KEEPER/THE_FIRST_GHOSTS_AND_THE_LONG_MEMORY.md`. The early roots belong to the corporate encroachment/reclamation era, without forcing an exact entry in the public chronology. The movement's long-evolved mission is to preserve all beings with a soul and a will to live, and to help humanity survive by adapting and coexisting with awakened synthetics. These later aims should not be attributed unchanged to members who lived before the synthetic age.
 
 Their survival in hiding is Keeper-only knowledge, not a fact taught to ordinary citizens or automatic proof of links between an archival petitioner and modern Ghost command. **Annex Zero did not create or finance this network**, though the expanding concession system gave its early members reasons to distrust corporate influence. Do not invent ties to any named chapter-era organizer without a future decision. Full later organization: `08_KEEPER/GHOST_PROGRAM_FOUNDING_MISSION_GOVERNANCE.md`.
 
@@ -293,6 +293,7 @@ These are independent **possible** routes for a Keeper to place evidence, not st
 | Year | Historical event |
 |---|---|
 | **2106** | The Holds begin: pledged revenues, land interests and protected occupancy finance connected defenses |
+| **2107** | Civilian resistance circle forms in secret; this is the founding core from which the Ghost Program will evolve |
 | **2109** | Quoin Mutual Risk enters the flood-defense financing system |
 | **2112** | Northlight Infrastructure Cooperative develops integrated power and water services |
 | **2113–2124** | First Spine and connected coastal works are constructed in stages |
