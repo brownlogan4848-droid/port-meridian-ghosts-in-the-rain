@@ -1,0 +1,23 @@
+{
+  "schema": "port-meridian-battlemap/1",
+  "id": "EX-01",
+  "title": "Ravel Street Seraph Checkpoint",
+  "subtitle": "EX-01 · Lantern Mile · example: built-in street template + overlay",
+  "district": "LM",
+  "time": "night",
+  "weather": "rain",
+  "tint": [1.05, 0.95, 1.1],
+  "seed": 4242,
+  "template": {"name": "street", "args": ["cross"], "kwargs": {}},
+  "features": [
+    {"kind": "barricade", "x": 7.2, "y": 9.6, "w": 2.2, "h": 0.5, "cover": "heavy", "note": "Seraph Security rolling barrier"},
+    {"kind": "barricade", "x": 10.6, "y": 9.6, "w": 2.2, "h": 0.5, "cover": "heavy"},
+    {"kind": "vehicle", "x": 8.6, "y": 6.5, "w": 2.4, "h": 1.2, "angle_deg": 15, "color": [235, 235, 240], "note": "security carrier"},
+    {"kind": "terminal", "x": 9.6, "y": 9.0, "w": 0.8, "h": 0.5, "cover": "light", "note": "ID scanner"},
+    {"kind": "beacon", "x": 7.0, "y": 9.2, "w": 0.3, "h": 0.3, "color": [60, 120, 255]},
+    {"kind": "beacon", "x": 12.8, "y": 9.2, "w": 0.3, "h": 0.3, "color": [255, 40, 50]},
+    {"kind": "drone", "x": 9.5, "y": 11.0, "w": 0.6, "h": 0.6, "color": [60, 120, 255]},
+    {"kind": "hologram", "x": 7.5, "y": 8.0, "w": 5.0, "h": 0.8, "color": [60, 120, 255], "note": "CHECKPOINT projected banner"}
+  ],
+  "dress": false
+}

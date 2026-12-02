@@ -2,11 +2,18 @@
 """Original Port Meridian battle maps, drawn entirely by code (no third-party art).
 
     python3 10_TOOLS/battlemap_gen.py OUT_DIR [--only ID ...] [--zip]
+    python3 10_TOOLS/battlemap_gen.py OUT_DIR --spec layout.json [more.json ...]
 
 Every map is 20 x 30 squares at 50 px per square (1000 x 1500 px), 1 square = 1.5 m,
-so a free 6 m move is 4 squares and a 10 m Sprint is about 7. Output is deterministic:
-the same ID always produces the same image. A JSON + Markdown index is written next to
-the images. Requires Pillow and numpy.
+so a free 6 m move is 4 squares and a 10 m Sprint is about 7.
+
+Rendering is supersampled: everything is drawn at SS x resolution and downsampled
+with a Lanczos filter, so edges are smooth instead of stair-stepped. Each map also
+writes a layout JSON (walls, doors, cover objects, water, stairs, light sources in
+grid squares) that another tool or AI can read, edit and feed back with --spec.
+The full method is documented in 10_TOOLS/BATTLEMAP_SYSTEM.md.
+Output is deterministic: the same ID always produces the same image.
+Requires Pillow and numpy.
 """
 from __future__ import annotations
 import json, math, random, sys, zipfile
@@ -17,6 +24,7 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 ROOT = Path(__file__).resolve().parents[1]
 CELL, COLS, ROWS = 50, 20, 30
 W, H = CELL * COLS, CELL * ROWS
+SS = 2                      # supersampling factor (internal canvas is SS x larger)
 SQUARE_M = 1.5
 FONT_B = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 FONT_R = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
@@ -62,58 +70,225 @@ def rot(pts, cx, cy, ang):
     return [(cx + x * ca - y * sa, cy + x * sa + y * ca) for x, y in pts]
 
 
+def _sc(v, s):
+    if isinstance(v, (int, float)):
+        return v * s
+    return type(v)(_sc(x, s) for x in v) if isinstance(v, tuple) else [_sc(x, s) for x in v]
+
+
+class SD:
+    """ImageDraw proxy: takes logical (1000 x 1500) coordinates, draws on the SS canvas."""
+
+    def __init__(self, img, s, mode=None):
+        self.D, self.s = ImageDraw.Draw(img, mode), s
+
+    def _w(self, k, default=1):
+        k["width"] = max(1, round(k.get("width", default) * self.s))
+        return k
+
+    def line(self, xy, **k):
+        self.D.line(_sc(xy, self.s), **self._w(k))
+
+    def rectangle(self, xy, **k):
+        self.D.rectangle(_sc(xy, self.s), **self._w(k))
+
+    def rounded_rectangle(self, xy, radius=0, **k):
+        self.D.rounded_rectangle(_sc(xy, self.s), radius * self.s, **self._w(k))
+
+    def ellipse(self, xy, **k):
+        self.D.ellipse(_sc(xy, self.s), **self._w(k))
+
+    def arc(self, xy, start, end, **k):
+        self.D.arc(_sc(xy, self.s), start, end, **self._w(k))
+
+    def polygon(self, xy, **k):
+        self.D.polygon(_sc(list(xy), self.s), **self._w(k))
+
+    def point(self, xy, fill=None):
+        x, y = xy
+        self.D.rectangle((x * self.s, y * self.s, x * self.s + self.s - 1, y * self.s + self.s - 1), fill=fill)
+
+    def text(self, xy, text, font=None, fill=None):
+        self.D.text(_sc(xy, self.s), text, font=font.font_variant(size=int(font.size * self.s)), fill=fill)
+
+    def textlength(self, text, font=None):
+        return self.D.textlength(text, font=font.font_variant(size=int(font.size * self.s))) / self.s
+
+
 NEON = {"pink": (255, 50, 170), "cyan": (40, 230, 255), "red": (255, 40, 50), "violet": (170, 80, 255),
-        "amber": (255, 170, 40), "green": (60, 255, 140), "blue": (60, 120, 255), "white": (230, 240, 255)}
-SIGN_WORDS = ["OPEN", "NOODLE", "24H", "BAR", "REPAIR", "HOTEL", "CLINIC", "RAMEN", "VOID", "PAWN", "LIVE", "KARAOKE",
-              "CASH", "IMPLANTS", "SUSHI", "DRINK", "NO VACANCY", "LOUNGE", "ARCADE", "MERIDIAN"]
+        "amber": (255, 170, 40), "green": (60, 255, 140), "blue": (60, 120, 255), "white": (230, 240, 255),
+        "gold": (255, 205, 110), "teal": (30, 255, 200), "orange": (255, 110, 30), "ice": (170, 220, 255)}
+SIGN_WORDS = ["OPEN", "NOODLE", "24H", "BAR", "REPAIR", "HOTEL", "CLINIC", "RAMEN", "PAWN", "LIVE", "KARAOKE",
+              "CASH", "IMPLANTS", "DRINK", "NO VACANCY", "LOUNGE", "ARCADE", "MERIDIAN"]
+
+# District look, taken from each district's "Visual signature" in 02_WORLD/districts/.
+STYLE = {
+    "CR": dict(name="Crownline", neon=["gold", "white", "ice", "cyan"], accent="gold",
+               roofs=[((34, 36, 44), (16, 17, 22)), ((150, 146, 136), (112, 108, 100)), ((40, 46, 58), (20, 24, 32))],
+               words=["NACRE", "VALE", "QUOIN", "SUITES", "PRIVATE", "CONCIERGE", "ATRIUM", "GALLERY"], grime=.35),
+    "SC": dict(name="Saint Coil", neon=["ice", "blue", "white", "cyan"], accent="blue",
+               roofs=[((70, 84, 104), (44, 54, 70)), ((96, 104, 116), (60, 66, 76)), ((56, 64, 80), (34, 40, 52))],
+               words=["TRIAGE", "RECORDS", "PHARMACY", "LEGAL AID", "CLINIC", "WAITING", "PRECINCT", "NOTARY"], grime=.6),
+    "LM": dict(name="Lantern Mile", neon=["pink", "violet", "cyan", "amber", "red"], accent="pink",
+               roofs=[((60, 40, 66), (32, 20, 38)), ((70, 56, 62), (38, 28, 34)), ((44, 46, 62), (24, 24, 36))],
+               words=["LIVE", "KARAOKE", "OPERA", "LOUNGE", "BAR", "VOID", "DANCE", "RAMEN", "TICKETS", "NOODLE", "ARCADE"], grime=.8),
+    "HS": dict(name="Halo Stack", neon=["cyan", "white", "teal", "ice"], accent="cyan",
+               roofs=[((200, 204, 206), (156, 162, 166)), ((52, 56, 62), (24, 26, 30)), ((180, 190, 186), (130, 142, 136))],
+               words=["ASTER VALE", "LIFT 3", "CAMPUS", "LAB", "SERVERS", "TRANSIT", "RESEARCH", "NORTHLIGHT"], grime=.4),
+    "GR": dict(name="The Graft", neon=["amber", "orange", "green", "pink", "cyan"], accent="amber",
+               roofs=[((120, 62, 46), (76, 38, 30)), ((90, 82, 70), (56, 50, 42)), ((70, 74, 66), (42, 46, 40))],
+               words=["REPAIR", "WELDING", "IMPLANTS", "NOODLE", "PAWN", "PARTS", "CASH", "CO-OP", "24H"], grime=1.0),
+    "TI": dict(name="Tidehook", neon=["teal", "green", "amber", "cyan"], accent="teal",
+               roofs=[((70, 78, 84), (40, 46, 52)), ((110, 60, 40), (66, 36, 26)), ((60, 84, 80), (34, 50, 48))],
+               words=["K-LINE", "DISPATCH", "FISH", "CUSTOMS", "CARGO", "NOODLE", "BUNKS", "BASTION"], grime=.9),
+    "AS": dict(name="Ashborough", neon=["amber", "orange", "white", "violet"], accent="amber",
+               roofs=[((112, 110, 106), (78, 76, 72)), ((96, 92, 88), (62, 60, 58)), ((80, 76, 72), (50, 48, 46))],
+               words=["MEMORIAL", "ARCHIVE", "RESALE", "CHAPEL", "RECYCLE", "TERRACE", "REMEMBER"], grime=.8),
+    "BW": dict(name="Breakwater", neon=["red", "white", "amber", "ice"], accent="red",
+               roofs=[((86, 92, 96), (54, 60, 64)), ((70, 76, 72), (42, 48, 44)), ((96, 90, 80), (62, 56, 48))],
+               words=["SHELTER", "NORTHLIGHT", "STORM", "PUMP 4", "SALVAGE", "GATE 12", "EVAC"], grime=.9),
+    "XW": dict(name="Beyond the Wall", neon=["amber", "red", "white"], accent="amber",
+               roofs=[((100, 96, 90), (66, 62, 58))], words=["NO SIGNAL"], grime=1.0),
+}
 
 
 # ----------------------------------------------------------------------------- canvas
 class Map:
-    def __init__(self, seed, time="night", weather="rain", tint=(1, 1, 1)):
+    def __init__(self, seed, time="night", weather="rain", tint=(1, 1, 1), district="CR"):
         self.seed, self.rng = seed, random.Random(seed)
         self.time, self.weather, self.tint = time, weather, tint
-        self.img = Image.new("RGB", (W, H), (22, 22, 26))
-        self.d = ImageDraw.Draw(self.img)
-        self.glow = Image.new("RGB", (W, H), (0, 0, 0))
-        self.g = ImageDraw.Draw(self.glow)
-        self.light = Image.new("RGB", (W, H), (0, 0, 0))
-        self.ld = ImageDraw.Draw(self.light)
-        self.wet = Image.new("L", (W, H), 0)
-        self.wd = ImageDraw.Draw(self.wet)
+        self.district, self.style = district, STYLE.get(district, STYLE["CR"])
+        S = SS
+        self.img = Image.new("RGB", (W * S, H * S), (22, 22, 26))
+        self.d = SD(self.img, S)
+        self.glow = Image.new("RGB", (W * S, H * S), (0, 0, 0))
+        self.g = SD(self.glow, S)
+        self.light = Image.new("RGB", (W * S, H * S), (0, 0, 0))
+        self.ld = SD(self.light, S)
+        self.wet = Image.new("L", (W * S, H * S), 0)
+        self.wd = SD(self.wet, S)
         self.k = 0
+        self.features = []
 
     def s(self):
         self.k += 1
         return self.seed * 1000 + self.k
 
-    # areas -------------------------------------------------------------
-    def area(self, box, c1, c2, layers=None, grain=10):
-        x0, y0, x1, y1 = [int(v) for v in box]
-        if x1 <= x0 or y1 <= y0:
-            return
-        self.img.paste(tex(x1 - x0, y1 - y0, c1, c2, self.s(), grain, layers), (x0, y0))
+    # ---- layout record (grid squares) ------------------------------------
+    def feat(self, kind, box=None, points=None, **kw):
+        f = {"kind": kind}
+        if box is not None:
+            x0, y0, x1, y1 = box
+            f.update(x=round(min(x0, x1) / CELL, 2), y=round(min(y0, y1) / CELL, 2),
+                     w=round(abs(x1 - x0) / CELL, 2), h=round(abs(y1 - y0) / CELL, 2))
+        if points is not None:
+            f["points"] = [[round(x / CELL, 2), round(y / CELL, 2)] for x, y in points]
+        f.update({k: v for k, v in kw.items() if v is not None})
+        self.features.append(f)
 
-    def poly_area(self, pts, c1, c2, layers=None, grain=10):
-        xs, ys = [p[0] for p in pts], [p[1] for p in pts]
-        x0, y0, x1, y1 = int(max(0, min(xs))), int(max(0, min(ys))), int(min(W, max(xs)) + 1), int(min(H, max(ys)) + 1)
+    # ---- surfaces ---------------------------------------------------------
+    def _paste_tex(self, box, c1, c2, layers, grain, mask_pts=None):
+        S = SS
+        x0, y0, x1, y1 = [int(round(v * S)) for v in box]
+        x0, y0, x1, y1 = max(0, x0), max(0, y0), min(W * S, x1), min(H * S, y1)
         if x1 <= x0 or y1 <= y0:
-            return
+            return None
         t = tex(x1 - x0, y1 - y0, c1, c2, self.s(), grain, layers)
-        m = Image.new("L", (x1 - x0, y1 - y0), 0)
-        ImageDraw.Draw(m).polygon([(x - x0, y - y0) for x, y in pts], fill=255)
-        self.img.paste(t, (x0, y0), m)
+        if mask_pts:
+            m = Image.new("L", t.size, 0)
+            ImageDraw.Draw(m).polygon([(x * S - x0, y * S - y0) for x, y in mask_pts], fill=255)
+            self.img.paste(t, (x0, y0), m)
+        else:
+            self.img.paste(t, (x0, y0))
+        return (x0, y0, x1, y1)
+
+    def area(self, box, c1, c2, layers=None, grain=10, grit=True):
+        if self._paste_tex(box, c1, c2, layers, grain) and grit:
+            self.grit(box, grit if isinstance(grit, float) else 1.0)
+
+    def poly_area(self, pts, c1, c2, layers=None, grain=10, grit=True):
+        xs, ys = [p[0] for p in pts], [p[1] for p in pts]
+        box = (min(xs), min(ys), max(xs) + 1, max(ys) + 1)
+        if self._paste_tex(box, c1, c2, layers, grain, pts) and grit:
+            self.grit(box, .6, pts)
+
+    def blend(self, box, c1, c2, layers, lo, gain=3.0, alpha=200, layers_tex=None):
+        """Noise-masked second material over a region (moss, rust, snow drifts, foam, grime)."""
+        S = SS
+        x0, y0, x1, y1 = [int(round(v * S)) for v in box]
+        w, h = x1 - x0, y1 - y0
+        if w <= 0 or h <= 0:
+            return
+        n = noise(w, h, self.s(), layers)
+        a = np.clip((n - lo) * gain, 0, 1)
+        top = tex(w, h, c1, c2, self.s(), 8, layers_tex) if isinstance(c1, tuple) and c2 is not None else Image.new("RGB", (w, h), c1)
+        crop = self.img.crop((x0, y0, x1, y1))
+        self.img.paste(Image.composite(top, crop, Image.fromarray((a * alpha).astype(np.uint8))), (x0, y0))
+
+    def grit(self, box, k=1.0, clip_pts=None):
+        """Wear: hairline cracks, stains, patch repairs, specks and litter. Drawn on an RGBA patch."""
+        S = SS
+        k *= self.style["grime"]
+        x0, y0, x1, y1 = box
+        x0, y0, x1, y1 = max(0, x0), max(0, y0), min(W, x1), min(H, y1)
+        w, h = x1 - x0, y1 - y0
+        if w < 20 or h < 20:
+            return
+        r = self.rng
+        ov = Image.new("RGBA", (int(w * S) + 1, int(h * S) + 1), (0, 0, 0, 0))
+        od = ImageDraw.Draw(ov, "RGBA")
+        cells = w * h / (CELL * CELL)
+        for _ in range(int(cells * 1.1 * k) + 1):          # stains
+            cx, cy, rx = r.uniform(0, w) * S, r.uniform(0, h) * S, r.uniform(8, 40) * S
+            od.ellipse((cx - rx, cy - rx * .6, cx + rx, cy + rx * .6), fill=(10, 8, 6, r.randint(18, 45)))
+        ov = ov.filter(ImageFilter.GaussianBlur(5 * S))
+        od = ImageDraw.Draw(ov, "RGBA")
+        for _ in range(int(cells * .5 * k) + 1):           # cracks
+            px, py = r.uniform(0, w), r.uniform(0, h)
+            pts, a = [(px * S, py * S)], r.uniform(0, 6.28)
+            for _ in range(r.randint(4, 10)):
+                a += r.uniform(-.7, .7)
+                px, py = px + 9 * math.cos(a), py + 9 * math.sin(a)
+                pts.append((px * S, py * S))
+            od.line(pts, fill=(8, 8, 8, r.randint(70, 130)), width=max(1, S // 2 + r.randint(0, 1)))
+            if r.random() < .4:
+                bx, by = pts[len(pts) // 2]
+                b2 = [(bx, by)]
+                for _ in range(3):
+                    a += r.uniform(-1.2, 1.2)
+                    bx, by = bx + 7 * S * math.cos(a), by + 7 * S * math.sin(a)
+                    b2.append((bx, by))
+                od.line(b2, fill=(8, 8, 8, 70), width=1)
+        for _ in range(int(cells * .12 * k)):              # patch repairs
+            px, py, pw, ph = r.uniform(0, w) * S, r.uniform(0, h) * S, r.uniform(15, 50) * S, r.uniform(10, 35) * S
+            od.rectangle((px, py, px + pw, py + ph), fill=(0, 0, 0, 28), outline=(0, 0, 0, 60), width=S)
+        for _ in range(int(cells * 9 * k)):                # specks
+            px, py = r.uniform(0, w) * S, r.uniform(0, h) * S
+            c = r.choice([(0, 0, 0, 90), (255, 255, 255, 22), (60, 50, 40, 90)])
+            od.ellipse((px, py, px + S * r.uniform(.6, 1.6), py + S * r.uniform(.6, 1.6)), fill=c)
+        for _ in range(int(cells * .12 * k)):              # litter
+            px, py = r.uniform(0, w), r.uniform(0, h)
+            q = rot([(-2.5, -1.8), (2.5, -1.8), (2.5, 1.8), (-2.5, 1.8)], px, py, r.uniform(0, 6.28))
+            od.polygon([(a * S, b * S) for a, b in q], fill=r.choice([(190, 186, 170, 90), (150, 60, 60, 80), (90, 140, 170, 80), (200, 200, 200, 70)]))
+        if clip_pts:
+            m = Image.new("L", ov.size, 0)
+            ImageDraw.Draw(m).polygon([((x - x0) * S, (y - y0) * S) for x, y in clip_pts], fill=255)
+            ov.putalpha(Image.fromarray(np.minimum(np.asarray(ov.getchannel("A")), np.asarray(m))))
+        base = self.img.crop((int(x0 * S), int(y0 * S), int(x0 * S) + ov.size[0], int(y0 * S) + ov.size[1])).convert("RGBA")
+        base.alpha_composite(ov.crop((0, 0) + base.size))
+        self.img.paste(base.convert("RGB"), (int(x0 * S), int(y0 * S)))
 
     def shadow(self, pts, off=(10, 14), blur=8, strength=0.55):
+        S = SS
         xs, ys = [p[0] + off[0] for p in pts], [p[1] + off[1] for p in pts]
         pad = blur * 3
-        x0, y0 = int(max(0, min(xs) - pad)), int(max(0, min(ys) - pad))
-        x1, y1 = int(min(W, max(xs) + pad)), int(min(H, max(ys) + pad))
+        x0, y0 = int(max(0, min(xs) - pad) * S), int(max(0, min(ys) - pad) * S)
+        x1, y1 = int(min(W, max(xs) + pad) * S), int(min(H, max(ys) + pad) * S)
         if x1 <= x0 or y1 <= y0:
             return
         m = Image.new("L", (x1 - x0, y1 - y0), 0)
-        ImageDraw.Draw(m).polygon([(p[0] + off[0] - x0, p[1] + off[1] - y0) for p in pts], fill=int(255 * strength))
-        m = m.filter(ImageFilter.GaussianBlur(blur))
+        ImageDraw.Draw(m).polygon([((p[0] + off[0]) * S - x0, (p[1] + off[1]) * S - y0) for p in pts], fill=int(255 * strength))
+        m = m.filter(ImageFilter.GaussianBlur(blur * S))
         crop = self.img.crop((x0, y0, x1, y1))
         self.img.paste(Image.composite(Image.new("RGB", crop.size, (0, 0, 0)), crop, m), (x0, y0))
 
@@ -121,9 +296,18 @@ class Map:
         x0, y0, x1, y1 = box
         self.shadow([(x0, y0), (x1, y0), (x1, y1), (x0, y1)], (int(8 * h), int(12 * h)), int(5 + 4 * h))
 
-    # lights -------------------------------------------------------------
+    def edge_ao(self, box, depth=10, k=.5):
+        """Darken the inside edge of a box (contact shadow along walls)."""
+        x0, y0, x1, y1 = box
+        self.shadow([(x0, y0), (x1, y0), (x1, y0 + 2), (x0, y0 + 2)], (0, 2), depth / 2, k)
+        self.shadow([(x0, y0), (x0 + 2, y0), (x0 + 2, y1), (x0, y1)], (2, 0), depth / 2, k)
+
+    # ---- lights -----------------------------------------------------------
+    def _c(self, color):
+        return NEON.get(color, color) if isinstance(color, str) else color
+
     def neon_line(self, pts, color, w=4):
-        c = NEON.get(color, color) if isinstance(color, str) else color
+        c = self._c(color)
         self.g.line(pts, fill=c, width=w + 4, joint="curve")
         self.d.line(pts, fill=mix(c, (255, 255, 255), .55), width=max(1, w - 1), joint="curve")
 
@@ -132,23 +316,23 @@ class Map:
         self.neon_line([(x0, y0), (x1, y0), (x1, y1), (x0, y1), (x0, y0)], color, w)
 
     def pool(self, x, y, r, color, k=0.55):
-        c = NEON.get(color, color) if isinstance(color, str) else color
-        self.ld.ellipse([x - r, y - r, x + r, y + r], fill=shade(c, k))
+        self.ld.ellipse([x - r, y - r, x + r, y + r], fill=shade(self._c(color), k))
 
     def lamp(self, x, y, color=(255, 210, 150), r=110):
         self.pool(x, y, r, color, .45)
-        self.d.ellipse([x - 7, y - 7, x + 7, y + 7], fill=(40, 40, 46))
+        self.d.ellipse([x - 7, y - 7, x + 7, y + 7], fill=(40, 40, 46), outline=(16, 16, 18), width=1)
         self.g.ellipse([x - 9, y - 9, x + 9, y + 9], fill=color)
         self.d.ellipse([x - 4, y - 4, x + 4, y + 4], fill=(255, 250, 235))
+        self.feat("light", (x - 7, y - 7, x + 7, y + 7), radius_sq=round(r / CELL, 1), note="street or work lamp")
 
     def beacon(self, x, y, color="red"):
-        c = NEON[color] if isinstance(color, str) else color
+        c = self._c(color)
         self.d.ellipse([x - 6, y - 6, x + 6, y + 6], fill=shade(c, .9))
         self.g.ellipse([x - 12, y - 12, x + 12, y + 12], fill=c)
         self.pool(x, y, 45, c, .5)
 
     def sign(self, x, y, text, color, horiz=True, size=18):
-        c = NEON[color] if isinstance(color, str) else color
+        c = self._c(color)
         f = font(size)
         tw = int(self.d.textlength(text, font=f))
         if horiz:
@@ -165,6 +349,7 @@ class Map:
                 self.g.text((x + 6, y + 5 + i * (size + 2)), ch, font=f, fill=c)
                 self.d.text((x + 6, y + 5 + i * (size + 2)), ch, font=f, fill=mix(c, (255, 255, 255), .6))
         self.pool((box[0] + box[2]) / 2, (box[1] + box[3]) / 2, max(box[2] - box[0], box[3] - box[1]), c, .28)
+        self.feat("neon_sign", box, text=text, note="light source, no cover")
 
     def puddle(self, x, y, rx, ry):
         pts = []
@@ -174,64 +359,173 @@ class Map:
             pts.append((x + rx * rr * math.cos(a), y + ry * rr * math.sin(a)))
         self.wd.polygon(pts, fill=255)
 
-    # props --------------------------------------------------------------
+    # ---- detail props ------------------------------------------------------
+    def cables(self, n=4, y_range=(0, H), color=(14, 14, 16)):
+        """Overhead cable runs that sag across the map (drawn above everything)."""
+        r = self.rng
+        for _ in range(n):
+            ya, yb = r.uniform(*y_range), r.uniform(*y_range)
+            sag = r.uniform(20, 60)
+            pts = [(x, ya + (yb - ya) * x / W + sag * math.sin(math.pi * x / W)) for x in range(0, W + 1, 25)]
+            self.d.line(pts, fill=color, width=r.choice([2, 2, 3]))
+            if r.random() < .35:
+                c = r.choice(self.style["neon"])
+                for x, y in pts[2::4]:
+                    self.g.ellipse((x - 3, y - 3, x + 3, y + 3), fill=self._c(c))
+                    self.d.ellipse((x - 1.5, y - 1.5, x + 1.5, y + 1.5), fill=(255, 255, 240))
+
+    def trash(self, x, y, n=None):
+        r = self.rng
+        for _ in range(n or r.randint(2, 5)):
+            px, py, s = x + r.uniform(-18, 18), y + r.uniform(-14, 14), r.uniform(9, 15)
+            col = r.choice([(28, 28, 32), (40, 44, 40), (60, 50, 40)])
+            self.shadow([(px - s, py - s), (px + s, py - s), (px + s, py + s), (px - s, py + s)], (3, 4), 3, .5)
+            self.d.ellipse((px - s, py - s * .85, px + s, py + s * .85), fill=col, outline=shade(col, .5), width=1)
+            self.d.line((px - s * .3, py - s * .4, px + s * .2, py - s * .1), fill=shade(col, 1.8), width=1)
+        self.feat("debris", (x - 25, y - 20, x + 25, y + 20), cover="none", move="difficult")
+
+    def bollard(self, x, y):
+        self.d.ellipse((x - 6, y - 6, x + 6, y + 6), fill=(70, 72, 78), outline=(20, 20, 22), width=2)
+        self.g.ellipse((x - 2, y - 2, x + 2, y + 2), fill=self._c(self.style["accent"]))
+
+    def manhole(self, x, y, r=16):
+        self.d.ellipse((x - r, y - r, x + r, y + r), fill=(44, 44, 48), outline=(20, 20, 22), width=2)
+        for k in range(-r + 5, r - 3, 5):
+            self.d.line((x - math.sqrt(max(0, r * r - k * k)) + 4, y + k, x + math.sqrt(max(0, r * r - k * k)) - 4, y + k), fill=(62, 62, 66), width=1)
+        if self.rng.random() < .5:
+            self.steam(x, y)
+
+    def steam(self, x, y, r=40):
+        """A plume of vent steam: pale, catches the light."""
+        rr = self.rng
+        for _ in range(6):
+            px, py, s = x + rr.uniform(-r * .4, r * .6), y + rr.uniform(-r * .6, r * .2), rr.uniform(r * .3, r * .6)
+            self.ld.ellipse((px - s, py - s, px + s, py + s), fill=(46, 48, 52))
+        self.feat("steam_vent", (x - r / 2, y - r / 2, x + r / 2, y + r / 2), cover="concealment", note="obscures sight while venting")
+
+    def graffiti(self, x0, y0, x1, y1):
+        """Tag scrawl along a wall edge (seen from above as colored scribble)."""
+        r = self.rng
+        col = self._c(r.choice(["pink", "cyan", "amber", "green", "violet", "white"]))
+        px, py = r.uniform(x0, x1), r.uniform(y0, y1)
+        pts = [(px, py)]
+        for _ in range(r.randint(8, 16)):
+            px, py = px + r.uniform(-8, 12), py + r.uniform(-6, 6)
+            pts.append((min(max(px, x0), x1), min(max(py, y0), y1)))
+        self.d.line(pts, fill=shade(col, .8), width=2, joint="curve")
+
+    def drone(self, x, y, color=None):
+        c = self._c(color or self.style["accent"])
+        self.shadow([(x - 14, y - 14), (x + 14, y - 14), (x + 14, y + 14), (x - 14, y + 14)], (30, 40), 6, .45)
+        for dx, dy in ((-11, -11), (11, -11), (-11, 11), (11, 11)):
+            self.d.line((x, y, x + dx, y + dy), fill=(30, 32, 36), width=3)
+            self.d.ellipse((x + dx - 6, y + dy - 6, x + dx + 6, y + dy + 6), outline=(120, 125, 130), width=1)
+        self.d.ellipse((x - 6, y - 6, x + 6, y + 6), fill=(40, 42, 48), outline=(10, 10, 12), width=1)
+        self.g.ellipse((x - 3, y - 3, x + 3, y + 3), fill=c)
+        self.ld.polygon([(x, y), (x - 50, y + 140), (x + 50, y + 140)], fill=shade(c, .25))
+        self.feat("drone", (x - 14, y - 14, x + 14, y + 14), move="airborne", note="spotlight cone below")
+
+    def holo_ad(self, x, y, w, h, color=None):
+        """Projected hologram panel: translucent, scan-lined."""
+        c = self._c(color or self.rng.choice(self.style["neon"]))
+        for yy in range(int(y), int(y + h), 4):
+            self.g.line((x, yy, x + w, yy), fill=shade(c, .35), width=1)
+        self.g.rectangle((x, y, x + w, y + h), outline=c, width=2)
+        self.feat("hologram", (x, y, x + w, y + h), cover="none", note="light; no physical cover")
+
+    def vent_grille(self, x, y, w=40, h=26):
+        self.d.rectangle((x, y, x + w, y + h), fill=(30, 32, 36), outline=(90, 94, 100), width=2)
+        for xx in range(int(x) + 5, int(x + w) - 2, 5):
+            self.d.line((xx, y + 3, xx, y + h - 3), fill=(70, 74, 80), width=1)
+
+    # ---- structures ---------------------------------------------------------
     def building(self, box, c1=(60, 62, 70), c2=(36, 38, 44), h=2.0, details=True, rust=False, snow=False, edge=None):
         x0, y0, x1, y1 = box
         self.rshadow(box, h)
         if snow:
             c1, c2 = (215, 228, 235), (170, 190, 200)
-        self.area(box, c1, c2)
+        self.area(box, c1, c2, grit=.5)
         if rust:
             self._rust(box)
         e = edge or shade(c2, .55)
-        self.d.rectangle(box, outline=e, width=5)
-        self.d.rectangle((x0 + 7, y0 + 7, x1 - 7, y1 - 7), outline=shade(c1, 1.15), width=2)
+        # parapet: dark outer lip, lit inner edge, then contact shadow inside
+        self.d.rectangle(box, outline=e, width=6)
+        self.d.rectangle((x0 + 6, y0 + 6, x1 - 6, y1 - 6), outline=shade(c1, 1.2), width=2)
+        self.edge_ao((x0 + 8, y0 + 8, x1 - 8, y1 - 8), 12, .45)
+        # roof seams
+        step = self.rng.choice([25, 50])
+        if (x1 - x0) > (y1 - y0):
+            for xx in range(int(x0) + step, int(x1) - 8, step):
+                self.d.line((xx, y0 + 8, xx, y1 - 8), fill=shade(c2, .85), width=1)
+        else:
+            for yy in range(int(y0) + step, int(y1) - 8, step):
+                self.d.line((x0 + 8, yy, x1 - 8, yy), fill=shade(c2, .85), width=1)
+        self.feat("structure", box, cover="heavy", move="impassable", blocks_los=True, height_m=round(h * 4, 1))
         if details:
             r = self.rng
-            for _ in range(int((x1 - x0) * (y1 - y0) / 9000) + 1):
+            for _ in range(int((x1 - x0) * (y1 - y0) / 7000) + 1):
                 w, hh = r.randint(20, 46), r.randint(20, 40)
                 if x1 - x0 < w + 30 or y1 - y0 < hh + 30:
                     break
                 px, py = r.randint(int(x0) + 14, int(x1 - w - 14)), r.randint(int(y0) + 14, int(y1 - hh - 14))
                 kind = r.random()
-                if kind < .45:
-                    self.hvac(px, py, w, hh, snow)
-                elif kind < .7:
+                if kind < .35:
+                    self.hvac(px, py, w, hh, snow, log=False)
+                elif kind < .55:
                     self.rshadow((px, py, px + w, py + hh), .4)
                     self.d.rectangle((px, py, px + w, py + hh), fill=shade(c2, .8), outline=shade(c2, .5), width=2)
-                else:
+                    self.d.line((px + 3, py + 3, px + w - 3, py + 3), fill=shade(c1, 1.25), width=1)
+                elif kind < .7:
+                    self.vent_grille(px, py, w, min(hh, 24))
+                elif kind < .82:
                     cx, cy = px + w / 2, py + hh / 2
                     self.d.ellipse((cx - 10, cy - 10, cx + 10, cy + 10), fill=shade(c2, .7), outline=shade(c1, 1.2), width=2)
+                    self.d.ellipse((cx - 4, cy - 4, cx + 4, cy + 4), fill=(20, 20, 22))
+                else:  # antenna / dish with blinking tip
+                    cx, cy = px + w / 2, py + hh / 2
+                    self.d.line((cx, cy, cx + 14, cy - 14), fill=(150, 150, 155), width=2)
+                    self.d.ellipse((cx - 9, cy - 9, cx + 9, cy + 9), outline=(170, 170, 175), width=2)
+                    self.g.ellipse((cx + 12, cy - 16, cx + 16, cy - 12), fill=NEON["red"])
+            if r.random() < .6:                         # pipe run along the roof
+                yy = r.uniform(y0 + 16, y1 - 16)
+                self.d.line((x0 + 10, yy, x1 - 10, yy), fill=(18, 18, 20), width=7)
+                self.d.line((x0 + 10, yy, x1 - 10, yy), fill=(100, 104, 110), width=4)
+                self.d.line((x0 + 10, yy - 1, x1 - 10, yy - 1), fill=(160, 164, 170), width=1)
 
     def _rust(self, box):
-        x0, y0, x1, y1 = [int(v) for v in box]
-        n = noise(x1 - x0, y1 - y0, self.s(), ((10, .6), (40, .4)))
-        a = np.clip((n - .62) * 4, 0, 1)
-        rust = tex(x1 - x0, y1 - y0, (150, 75, 30), (95, 45, 20), self.s())
-        m = Image.fromarray((a * 220).astype(np.uint8))
-        crop = self.img.crop((x0, y0, x1, y1))
-        self.img.paste(Image.composite(rust, crop, m), (x0, y0))
+        x0, y0, x1, y1 = box
+        self.blend((x0, y0, x1, y1), (150, 75, 30), (95, 45, 20), ((10, .6), (40, .4)), .62, 4, 220)
 
-    def hvac(self, x, y, w, h, snow=False):
+    def hvac(self, x, y, w, h, snow=False, log=True):
         base = (200, 210, 215) if snow else (88, 92, 100)
         self.rshadow((x, y, x + w, y + h), .5)
         self.d.rectangle((x, y, x + w, y + h), fill=base, outline=(30, 32, 36), width=2)
+        self.d.line((x + 2, y + 2, x + w - 2, y + 2), fill=shade(base, 1.3), width=1)
         r = min(w, h) / 2 - 5
         cx, cy = x + w / 2, y + h / 2
         self.d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=(35, 37, 42), outline=(120, 125, 130), width=2)
-        self.d.line((cx - r, cy, cx + r, cy), fill=(120, 125, 130), width=2)
-        self.d.line((cx, cy - r, cx, cy + r), fill=(120, 125, 130), width=2)
+        for a in range(0, 360, 60):
+            self.d.line((cx, cy, cx + r * math.cos(math.radians(a)), cy + r * math.sin(math.radians(a))), fill=(110, 115, 120), width=2)
+        self.d.ellipse((cx - 3, cy - 3, cx + 3, cy + 3), fill=(150, 150, 155))
+        if log:
+            self.feat("machinery", (x, y, x + w, y + h), cover="heavy", move="impassable", note="rooftop unit")
 
     def crate(self, x, y, s=40, color=(150, 110, 60)):
         self.rshadow((x, y, x + s, y + s), .5)
         self.d.rectangle((x, y, x + s, y + s), fill=color, outline=shade(color, .5), width=3)
+        for k in (s * .33, s * .66):
+            self.d.line((x + 3, y + k, x + s - 3, y + k), fill=shade(color, .82), width=1)
         self.d.line((x + 4, y + 4, x + s - 4, y + s - 4), fill=shade(color, .7), width=3)
         self.d.line((x + s - 4, y + 4, x + 4, y + s - 4), fill=shade(color, .7), width=3)
+        self.d.line((x + 3, y + 3, x + s - 3, y + 3), fill=shade(color, 1.3), width=1)
+        self.feat("crate", (x, y, x + s, y + s), cover="light", move="climb")
 
     def barrel(self, x, y, r=16, color=(60, 90, 140)):
         self.shadow([(x - r, y - r), (x + r, y - r), (x + r, y + r), (x - r, y + r)], (6, 8), 5)
         self.d.ellipse((x - r, y - r, x + r, y + r), fill=color, outline=shade(color, .5), width=3)
-        self.d.ellipse((x - r * .5, y - r * .5, x + r * .5, y + r * .5), outline=shade(color, 1.3), width=2)
+        self.d.ellipse((x - r * .62, y - r * .62, x + r * .62, y + r * .62), outline=shade(color, 1.3), width=1)
+        self.d.ellipse((x - r * .2 - r * .3, y - r * .2 - r * .3, x - r * .2 + r * .05, y - r * .2 + r * .05), fill=shade(color, 1.45))
+        self.feat("barrel", (x - r, y - r, x + r, y + r), cover="light", note="may hold fuel or chemicals")
 
     def container(self, box, color, vertical=None):
         x0, y0, x1, y1 = box
@@ -239,26 +533,44 @@ class Map:
         self.rshadow(box, 1.2)
         self.d.rectangle(box, fill=color, outline=shade(color, .45), width=3)
         if v:
-            for yy in range(int(y0) + 8, int(y1) - 4, 9):
+            for yy in range(int(y0) + 6, int(y1) - 4, 6):
                 self.d.line((x0 + 4, yy, x1 - 4, yy), fill=shade(color, .78), width=2)
+                self.d.line((x0 + 4, yy + 2, x1 - 4, yy + 2), fill=shade(color, 1.12), width=1)
         else:
-            for xx in range(int(x0) + 8, int(x1) - 4, 9):
+            for xx in range(int(x0) + 6, int(x1) - 4, 6):
                 self.d.line((xx, y0 + 4, xx, y1 - 4), fill=shade(color, .78), width=2)
+                self.d.line((xx + 2, y0 + 4, xx + 2, y1 - 4), fill=shade(color, 1.12), width=1)
         self.d.rectangle(box, outline=shade(color, .4), width=3)
+        for cx, cy in ((x0 + 4, y0 + 4), (x1 - 4, y0 + 4), (x0 + 4, y1 - 4), (x1 - 4, y1 - 4)):
+            self.d.rectangle((cx - 3, cy - 3, cx + 3, cy + 3), fill=(30, 30, 30))
+        self._rust(box) if self.rng.random() < .35 else None
+        self.feat("container", box, cover="heavy", move="climb", blocks_los=True, height_m=2.6)
 
     def car(self, cx, cy, ang, color=None, lights=True, wreck=False, length=92, width=44):
         r = self.rng
-        color = color or r.choice([(40, 44, 54), (120, 20, 30), (210, 210, 215), (30, 60, 110), (25, 25, 28), (90, 90, 96)])
+        color = color or r.choice([(40, 44, 54), (120, 20, 30), (210, 210, 215), (30, 60, 110), (25, 25, 28), (90, 90, 96), (20, 70, 70)])
         L, Wd = length / 2, width / 2
         body = rot([(-L + 8, -Wd), (L - 10, -Wd), (L, -Wd + 8), (L, Wd - 8), (L - 10, Wd), (-L + 8, Wd), (-L, Wd - 6), (-L, -Wd + 6)], cx, cy, ang)
         self.shadow(body, (8, 11), 6, .6)
-        self.d.polygon(body, fill=shade(color, .7 if wreck else 1), outline=(10, 10, 12))
+        self.d.polygon(body, fill=shade(color, .7 if wreck else 1), outline=(10, 10, 12), width=2)
+        # body highlight + roof
+        self.d.polygon(rot([(-L * .55, -Wd + 5), (L * .55, -Wd + 5), (L * .55, Wd - 5), (-L * .55, Wd - 5)], cx, cy, ang), fill=shade(color, 1.15))
+        self.d.polygon(rot([(-L * .35, -Wd + 7), (L * .1, -Wd + 7), (L * .1, Wd - 7), (-L * .35, Wd - 7)], cx, cy, ang), fill=shade(color, .85))
         self.d.polygon(rot([(L * .1, -Wd + 6), (L * .55, -Wd + 8), (L * .55, Wd - 8), (L * .1, Wd - 6)], cx, cy, ang), fill=(25, 35, 48))
         self.d.polygon(rot([(-L * .75, -Wd + 7), (-L * .45, -Wd + 7), (-L * .45, Wd - 7), (-L * .75, Wd - 7)], cx, cy, ang), fill=(25, 35, 48))
+        self.d.line(rot([(L * .15, -Wd + 9), (L * .45, -Wd + 10)], cx, cy, ang), fill=(120, 150, 180), width=2)
+        for sx in (-L * .6, L * .6):
+            for sy in (-Wd - 1, Wd + 1):
+                p = rot([(sx - 9, sy - 2), (sx + 9, sy - 2), (sx + 9, sy + 2), (sx - 9, sy + 2)], cx, cy, ang)
+                self.d.polygon(p, fill=(12, 12, 14))
+        xs, ys = [p[0] for p in body], [p[1] for p in body]
+        self.feat("vehicle", (min(xs), min(ys), max(xs), max(ys)), cover="heavy", move="climb", wrecked=wreck or None,
+                  angle_deg=round(math.degrees(ang)))
         if wreck:
             for _ in range(5):
                 px, py = rot([(r.uniform(-L, L), r.uniform(-Wd, Wd))], cx, cy, ang)[0]
                 self.d.ellipse((px - 6, py - 6, px + 6, py + 6), fill=(20, 18, 16))
+            self.blend((min(xs), min(ys), max(xs), max(ys)), (110, 60, 30), (60, 30, 18), ((20, .6), (60, .4)), .55, 3, 160)
             return
         if lights:
             for sgn in (-1, 1):
@@ -272,146 +584,184 @@ class Map:
     def tree_round(self, x, y, r, palette):
         self.shadow([(x - r, y - r), (x + r, y - r), (x + r, y + r), (x - r, y + r)], (int(r * .4), int(r * .5)), int(r * .4), .5)
         rr = self.rng
-        for i in range(9):
+        for i in range(14):
+            a, d = rr.uniform(0, 6.28), rr.uniform(0, r * .6)
+            px, py, pr = x + d * math.cos(a), y + d * math.sin(a), r * rr.uniform(.35, .62)
+            self.d.ellipse((px - pr, py - pr, px + pr, py + pr), fill=shade(rr.choice(palette), rr.uniform(.6, .9)))
+        for i in range(12):
             a, d = rr.uniform(0, 6.28), rr.uniform(0, r * .55)
-            px, py, pr = x + d * math.cos(a), y + d * math.sin(a), r * rr.uniform(.45, .7)
-            self.d.ellipse((px - pr, py - pr, px + pr, py + pr), fill=shade(rr.choice(palette), rr.uniform(.75, 1.0)))
-        for i in range(6):
-            a, d = rr.uniform(0, 6.28), rr.uniform(0, r * .5)
-            px, py, pr = x - r * .2 + d * math.cos(a), y - r * .2 + d * math.sin(a), r * .25
-            self.d.ellipse((px - pr, py - pr, px + pr, py + pr), fill=shade(rr.choice(palette), 1.2))
+            px, py, pr = x - r * .15 + d * math.cos(a), y - r * .15 + d * math.sin(a), r * rr.uniform(.15, .28)
+            self.d.ellipse((px - pr, py - pr, px + pr, py + pr), fill=shade(rr.choice(palette), rr.uniform(1.05, 1.3)))
+        for i in range(18):
+            a, d = rr.uniform(0, 6.28), rr.uniform(0, r * .8)
+            px, py = x + d * math.cos(a), y + d * math.sin(a)
+            self.d.ellipse((px - 2, py - 2, px + 2, py + 2), fill=shade(rr.choice(palette), 1.4))
+        self.feat("tree", (x - r, y - r, x + r, y + r), cover="light", note="canopy; trunk is heavy cover")
 
     def pine(self, x, y, r, snow=False):
         self.shadow([(x - r, y - r), (x + r, y - r), (x + r, y + r), (x - r, y + r)], (int(r * .5), int(r * .6)), int(r * .4), .5)
-        for layer, k in ((1.0, .55), (.72, .75), (.45, .95)):
+        for layer, k in ((1.0, .5), (.8, .65), (.6, .8), (.4, .95)):
             pts = []
-            n = 9
+            n = 11
             for i in range(n * 2):
                 a = math.pi * i / n + self.rng.uniform(-.1, .1)
                 rr = r * layer * (1 if i % 2 == 0 else .55)
                 pts.append((x + rr * math.cos(a), y + rr * math.sin(a)))
-            col = shade((40, 75, 60), k)
-            self.d.polygon(pts, fill=col)
+            self.d.polygon(pts, fill=shade((40, 75, 60), k), outline=shade((40, 75, 60), k * .7), width=1)
             if snow:
-                self.d.polygon([(x + (px - x) * .8 - 2, y + (py - y) * .8 - 2) for px, py in pts[::2]], outline=(225, 238, 245))
+                for px, py in pts[::2]:
+                    sx, sy = x + (px - x) * .8, y + (py - y) * .8
+                    self.d.ellipse((sx - 3, sy - 3, sx + 3, sy + 3), fill=(230, 240, 246))
         if snow:
             self.d.ellipse((x - r * .18, y - r * .18, x + r * .18, y + r * .18), fill=(230, 240, 245))
+        self.feat("tree", (x - r, y - r, x + r, y + r), cover="light")
 
     def stairs(self, box, vertical=True, color=(70, 72, 78)):
         x0, y0, x1, y1 = box
         self.d.rectangle(box, fill=color)
         if vertical:
-            for yy in range(int(y0), int(y1), 10):
-                self.d.line((x0, yy, x1, yy), fill=shade(color, .6), width=3)
+            for i, yy in enumerate(range(int(y0), int(y1), 10)):
+                self.d.line((x0, yy, x1, yy), fill=shade(color, .55), width=3)
+                self.d.line((x0, yy + 3, x1, yy + 3), fill=shade(color, 1.25), width=1)
         else:
             for xx in range(int(x0), int(x1), 10):
-                self.d.line((xx, y0, xx, y1), fill=shade(color, .6), width=3)
+                self.d.line((xx, y0, xx, y1), fill=shade(color, .55), width=3)
+                self.d.line((xx + 3, y0, xx + 3, y1), fill=shade(color, 1.25), width=1)
         self.d.rectangle(box, outline=shade(color, .45), width=3)
+        self.feat("stairs", box, cover="none", move="elevation_change")
 
     def grate(self, box, color=(55, 60, 66)):
         x0, y0, x1, y1 = box
-        self.d.rectangle(box, fill=shade(color, .6))
-        for xx in range(int(x0), int(x1), 8):
+        self.d.rectangle(box, fill=shade(color, .45))
+        for xx in range(int(x0), int(x1), 6):
             self.d.line((xx, y0, xx, y1), fill=color, width=2)
-        for yy in range(int(y0), int(y1), 8):
-            self.d.line((x0, yy, x1, yy), fill=color, width=2)
+        for yy in range(int(y0), int(y1), 12):
+            self.d.line((x0, yy, x1, yy), fill=shade(color, 1.2), width=1)
         self.d.rectangle(box, outline=shade(color, .4), width=3)
+        self.feat("catwalk", box, cover="none", move="normal", note="metal grating; sound carries")
 
     def railing(self, pts, color=(170, 175, 180)):
         self.d.line(pts, fill=(20, 20, 22), width=6)
         self.d.line(pts, fill=color, width=3)
+        for i in range(len(pts) - 1):
+            (ax, ay), (bx, by) = pts[i], pts[i + 1]
+            n = int(math.hypot(bx - ax, by - ay) // 25)
+            for k in range(n + 1):
+                t = k / max(1, n)
+                px, py = ax + (bx - ax) * t, ay + (by - ay) * t
+                self.d.ellipse((px - 3, py - 3, px + 3, py + 3), fill=shade(color, .7))
+        self.feat("railing", points=pts, cover="light", move="climb", note="waist-high; drop beyond if elevated")
 
     def water(self, box=None, c1=(10, 40, 55), c2=(20, 70, 85), pts=None, foam=False):
         if pts:
-            self.poly_area(pts, c1, c2, ((3, .4), (12, .4), (40, .2)), 4)
+            self.poly_area(pts, c1, c2, ((3, .4), (12, .4), (40, .2)), 4, grit=False)
             xs, ys = [p[0] for p in pts], [p[1] for p in pts]
             box2 = (min(xs), min(ys), max(xs), max(ys))
         else:
-            self.area(box, c1, c2, ((3, .4), (12, .4), (40, .2)), 4)
+            self.area(box, c1, c2, ((3, .4), (12, .4), (40, .2)), 4, grit=False)
             box2 = box
         x0, y0, x1, y1 = [int(v) for v in box2]
-        for _ in range(int((x1 - x0) * (y1 - y0) / 2500)):
+        for _ in range(int((x1 - x0) * (y1 - y0) / 900)):
             px, py = self.rng.randint(x0, max(x0, x1 - 1)), self.rng.randint(y0, max(y0, y1 - 1))
             if pts and not _inside((px, py), pts):
                 continue
-            l = self.rng.randint(8, 26)
-            self.d.line((px, py, px + l, py), fill=shade(c2, 1.35), width=1)
+            l = self.rng.randint(6, 26)
+            self.d.line((px, py, px + l, py + self.rng.uniform(-1, 1)), fill=shade(c2, self.rng.uniform(1.2, 1.6)), width=1)
         self.wd.rectangle((x0, y0, x1, y1), fill=140) if not pts else self.wd.polygon(pts, fill=140)
+        if pts:
+            self.feat("water", points=pts, cover="none", move="swim")
+        else:
+            self.feat("water", box2, cover="none", move="swim")
 
     def surf(self, pts, width=26):
-        # white foam along an edge polyline
         for i in range(3):
             self.d.line([(x + self.rng.uniform(-3, 3), y + i * 7) for x, y in pts], fill=(200, 230, 235), width=max(2, width // (i + 3)))
 
-    def label(self, title, sub):
-        f1, f2 = font(22), font(14, False)
-        tw = max(self.d.textlength(title, font=f1), self.d.textlength(sub, font=f2))
-        x0, y0 = 16, H - 74
-        box = (x0, y0, x0 + tw + 28, H - 14)
-        ov = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-        od = ImageDraw.Draw(ov)
-        od.rounded_rectangle(box, 6, fill=(8, 10, 14, 210), outline=(80, 220, 240, 230), width=2)
-        od.text((x0 + 14, y0 + 8), title, font=f1, fill=(235, 245, 250, 255))
-        od.text((x0 + 14, y0 + 36), sub, font=f2, fill=(150, 220, 235, 255))
-        self.img = Image.alpha_composite(self.img.convert("RGBA"), ov).convert("RGB")
-
-    # finish -------------------------------------------------------------
+    # ---- finish -------------------------------------------------------------
     def finish(self, title, sub, grid=True):
+        S = SS
         amb = {"night": .42, "dusk": .7, "day": 1.0, "dark": .3}[self.time]
-        base = np.asarray(self.img, np.float32) * amb * np.array(self.tint, np.float32)
-        light = np.asarray(self.light.filter(ImageFilter.GaussianBlur(40)), np.float32)
-        glow = self.glow
-        g1 = np.asarray(glow.filter(ImageFilter.GaussianBlur(7)), np.float32)
-        g2 = np.asarray(glow.filter(ImageFilter.GaussianBlur(26)), np.float32)
+        src = np.asarray(self.img, np.float32)
+        base = src * amb * np.array(self.tint, np.float32)
+        light = np.asarray(self.light.filter(ImageFilter.GaussianBlur(40 * S)), np.float32)
+        g1 = np.asarray(self.glow.filter(ImageFilter.GaussianBlur(6 * S)), np.float32)
+        g2 = np.asarray(self.glow.filter(ImageFilter.GaussianBlur(24 * S)), np.float32)
+        g0 = np.asarray(self.glow.filter(ImageFilter.GaussianBlur(1.5 * S)), np.float32)
         lk = {"night": 1.0, "dark": 1.1, "dusk": .6, "day": .15}[self.time]
-        out = base + light * lk * (np.asarray(self.img, np.float32) / 255 * 1.2 + .25) + g1 * .9 + g2 * .6
-        wet = np.asarray(self.wet.filter(ImageFilter.GaussianBlur(3)), np.float32)[..., None] / 255
+        out = base + light * lk * (src / 255 * 1.2 + .25) + g0 * .5 + g1 * .8 + g2 * .55
+        del src, base
+        wet = np.asarray(self.wet.filter(ImageFilter.GaussianBlur(3 * S)), np.float32)[..., None] / 255
         if self.weather in ("rain", "storm") or wet.max() > 0:
-            refl = np.asarray(glow.filter(ImageFilter.GaussianBlur(14)), np.float32) + light * .5
+            refl = np.asarray(self.glow.filter(ImageFilter.GaussianBlur(14 * S)), np.float32) + light * .5
             k = .75 if self.weather in ("rain", "storm") else .3
             out = out * (1 - wet * .35) + refl * wet * k
-        img = Image.fromarray(np.clip(out, 0, 255).astype(np.uint8))
+        # vignette for mood
+        yy, xx = np.mgrid[0:H * S, 0:W * S].astype(np.float32)
+        v = 1 - .28 * (((xx / (W * S) - .5) * 2) ** 2 + ((yy / (H * S) - .5) * 2) ** 2) / 2
+        out *= v[..., None]
+        big = Image.fromarray(np.clip(out, 0, 255).astype(np.uint8))
+        del out, light, g1, g2, g0, wet, yy, xx
+        img = big.resize((W, H), Image.LANCZOS)
         img = self._weather(img)
         if grid:
             ov = Image.new("RGBA", (W, H), (0, 0, 0, 0))
             od = ImageDraw.Draw(ov)
             for x in range(0, W + 1, CELL):
-                od.line((x, 0, x, H), fill=(255, 255, 255, 34), width=1)
+                od.line((x, 0, x, H), fill=(255, 255, 255, 30), width=1)
             for y in range(0, H + 1, CELL):
-                od.line((0, y, W, y), fill=(255, 255, 255, 34), width=1)
+                od.line((0, y, W, y), fill=(255, 255, 255, 30), width=1)
             img = Image.alpha_composite(img.convert("RGBA"), ov).convert("RGB")
         self.img = img
-        self.d = ImageDraw.Draw(self.img)
         self.label(title, sub)
         return self.img
+
+    def label(self, title, sub):
+        d = ImageDraw.Draw(self.img)
+        f1, f2 = font(22), font(14, False)
+        tw = max(d.textlength(title, font=f1), d.textlength(sub, font=f2))
+        x0, y0 = 16, H - 74
+        box = (x0, y0, x0 + tw + 28, H - 14)
+        ov = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        od = ImageDraw.Draw(ov)
+        ac = self._c(self.style["accent"])
+        od.rounded_rectangle(box, 6, fill=(8, 10, 14, 215), outline=ac + (230,), width=2)
+        od.text((x0 + 14, y0 + 8), title, font=f1, fill=(235, 245, 250, 255))
+        od.text((x0 + 14, y0 + 36), sub, font=f2, fill=mix(ac, (255, 255, 255), .45) + (255,))
+        self.img = Image.alpha_composite(self.img.convert("RGBA"), ov).convert("RGB")
 
     def _weather(self, img):
         r = random.Random(self.seed + 99)
         if self.weather in ("rain", "storm"):
             ov = Image.new("RGBA", (W, H), (0, 0, 0, 0))
             od = ImageDraw.Draw(ov)
-            n = 1400 if self.weather == "rain" else 2600
+            n = 1100 if self.weather == "rain" else 2200
             for _ in range(n):
-                x, y, l = r.uniform(-100, W), r.uniform(-50, H), r.uniform(18, 46)
-                od.line((x, y, x + l * .35, y + l), fill=(200, 220, 255, r.randint(35, 95)), width=1)
-            for _ in range(260):
+                x, y, l = r.uniform(-100, W), r.uniform(-50, H), r.uniform(14, 40)
+                od.line((x, y, x + l * .3, y + l), fill=(200, 220, 255, r.randint(25, 80)), width=1)
+            for _ in range(320):
                 x, y, s = r.uniform(0, W), r.uniform(0, H), r.uniform(2, 6)
-                od.ellipse((x - s, y - s * .5, x + s, y + s * .5), outline=(210, 230, 255, 70))
+                od.ellipse((x - s, y - s * .5, x + s, y + s * .5), outline=(210, 230, 255, 60))
             return Image.alpha_composite(img.convert("RGBA"), ov).convert("RGB")
-        if self.weather == "snow":
+        if self.weather in ("snow", "icemist"):
             ov = Image.new("RGBA", (W, H), (0, 0, 0, 0))
             od = ImageDraw.Draw(ov)
-            for _ in range(900):
-                x, y, s = r.uniform(0, W), r.uniform(0, H), r.choice([1.5, 2, 2.5, 3, 4, 5])
+            for _ in range(900 if self.weather == "snow" else 250):
+                x, y, s = r.uniform(0, W), r.uniform(0, H), r.choice([1, 1.5, 2, 2.5, 3, 4])
                 od.ellipse((x - s, y - s, x + s, y + s), fill=(245, 250, 255, r.randint(120, 230)))
-            soft = ov.filter(ImageFilter.GaussianBlur(1))
-            return Image.alpha_composite(img.convert("RGBA"), soft).convert("RGB")
+            img = Image.alpha_composite(img.convert("RGBA"), ov.filter(ImageFilter.GaussianBlur(.8))).convert("RGB")
+            if self.weather == "icemist":
+                f = Image.fromarray((noise(W, H, self.seed + 5, ((3, .6), (10, .4))) * 90).astype(np.uint8))
+                img = Image.composite(Image.new("RGB", (W, H), (170, 200, 225)), img, f)
+            return img
         if self.weather == "fog":
-            f = Image.fromarray((noise(W, H, self.seed + 5, ((3, .6), (10, .4))) * 120).astype(np.uint8))
+            f = Image.fromarray((noise(W, H, self.seed + 5, ((3, .6), (10, .4))) * 110).astype(np.uint8))
             return Image.composite(Image.new("RGB", (W, H), (150, 160, 170)), img, f)
         if self.weather == "smoke":
-            f = Image.fromarray((np.clip(noise(W, H, self.seed + 5, ((4, .6), (14, .4))) - .45, 0, 1) * 300).astype(np.uint8))
-            return Image.composite(Image.new("RGB", (W, H), (70, 66, 62)), img, f)
+            f = Image.fromarray((np.clip(noise(W, H, self.seed + 5, ((4, .6), (14, .4))) - .45, 0, 1) * 280).astype(np.uint8))
+            return Image.composite(Image.new("RGB", (W, H), (70, 64, 58)), img, f)
+        if self.weather == "glare":
+            a = np.asarray(img, np.float32) * np.array((.95, 1.0, 1.12)) + np.array((0, 6, 18))
+            return Image.fromarray(np.clip(a, 0, 255).astype(np.uint8))
         return img
 
 
@@ -431,10 +781,11 @@ CONCRETE = ((92, 94, 98), (64, 66, 72))
 ROOFS = [((70, 72, 80), (42, 44, 52)), ((86, 78, 70), (52, 46, 42)), ((60, 66, 74), (36, 40, 48)), ((92, 92, 96), (58, 58, 64))]
 
 
-def city_blocks(m, rects, neon_sides=True, palette=("pink", "cyan", "violet", "red", "amber")):
+def city_blocks(m, rects, neon_sides=True, palette=None):
     r = m.rng
+    palette = palette or m.style["neon"]
     for b in rects:
-        c1, c2 = r.choice(ROOFS)
+        c1, c2 = r.choice(m.style["roofs"] + ROOFS[:1])
         m.building(b, c1, c2, h=r.uniform(2, 3.5), rust=r.random() < .3)
         if neon_sides:
             x0, y0, x1, y1 = b
@@ -452,7 +803,7 @@ def city_blocks(m, rects, neon_sides=True, palette=("pink", "cyan", "violet", "r
 
 def street(m, variant="cross", words=None, stalls=False):
     r = m.rng
-    words = words or SIGN_WORDS
+    words = words or m.style["words"]
     m.area((0, 0, W, H), *SIDEWALK)
     vx0, vx1 = 7 * CELL, 13 * CELL           # vertical road
     hy0, hy1 = 12 * CELL, 18 * CELL          # horizontal road
@@ -508,9 +859,9 @@ def street(m, variant="cross", words=None, stalls=False):
         if r.random() < .8:
             w = r.choice(words)
             if x1 <= vx0:
-                m.sign(x1 - 34, y0 + 20, w[:7], r.choice(list(NEON)), horiz=False, size=16)
+                m.sign(x1 - 34, y0 + 20, w[:7], r.choice(m.style["neon"]), horiz=False, size=16)
             elif x0 >= vx1:
-                m.sign(x0 + 4, y0 + 20, w[:7], r.choice(list(NEON)), horiz=False, size=16)
+                m.sign(x0 + 4, y0 + 20, w[:7], r.choice(m.style["neon"]), horiz=False, size=16)
     # street furniture
     for y in range(80, H, 260):
         m.lamp(vx0 - 30, y, (255, 200, 140))
@@ -599,10 +950,10 @@ def alley(m, pipes=False, words=None):
     for y in range(100, H, 300):
         m.stairs((a0 - 6, y, a0 + 60, y + 140), True, (60, 62, 66))
         m.stairs((a1 - 60, y + 150, a1 + 6, y + 290), True, (60, 62, 66))
-    words = words or SIGN_WORDS
+    words = words or m.style["words"]
     for y in range(60, H, 240):
-        m.sign(a0 - 36, y, r.choice(words)[:6], r.choice(list(NEON)), False, 15)
-        m.sign(a1 + 4, y + 110, r.choice(words)[:6], r.choice(list(NEON)), False, 15)
+        m.sign(a0 - 36, y, r.choice(words)[:6], r.choice(m.style["neon"]), False, 15)
+        m.sign(a1 + 4, y + 110, r.choice(words)[:6], r.choice(m.style["neon"]), False, 15)
     if pipes:
         for xx in (a0 + 18, a1 - 18):
             m.d.line((xx, 0, xx, H), fill=(20, 20, 22), width=22)
@@ -708,6 +1059,89 @@ FLOORS = {
 }
 
 
+def floor_pattern(m, box, floor):
+    """Floor finish detail: plank joints, carpet weave, concrete control joints, tread plate."""
+    x0, y0, x1, y1 = box
+    r = m.rng
+    lo, hi = FLOORS[floor]
+    if floor == "wood":
+        for y in range(int(y0), int(y1), 12):
+            m.d.line((x0, y, x1, y), fill=shade(hi, .75), width=1)
+            off = r.randint(0, 90)
+            for x in range(int(x0) + off, int(x1), r.randint(80, 140)):
+                m.d.line((x, y, x, y + 12), fill=shade(hi, .7), width=1)
+    elif floor == "carpet":
+        for x in range(int(x0), int(x1), 16):
+            for y in range(int(y0) + (x // 16 % 2) * 8, int(y1), 16):
+                m.d.point((x, y), fill=shade(lo, 1.25))
+        for y in range(int(y0) + 60, int(y1), 300):
+            m.d.rectangle((x0 + 30, y, x1 - 30, y + 6), fill=shade(lo, 1.3))
+    elif floor in ("concrete", "grime", "dark"):
+        for x in range(int(x0), int(x1), 2 * CELL):
+            m.d.line((x, y0, x, y1), fill=shade(hi, .7), width=1)
+        for y in range(int(y0), int(y1), 2 * CELL):
+            m.d.line((x0, y, x1, y), fill=shade(hi, .7), width=1)
+        if floor != "dark":
+            for _ in range(6):
+                px, py = r.uniform(x0, x1 - 120), r.uniform(y0, y1 - 20)
+                m.d.line((px, py, px + 120, py), fill=(200, 170, 40), width=3)
+    elif floor == "metal":
+        for x in range(int(x0), int(x1), 14):
+            for y in range(int(y0) + (x // 14 % 2) * 7, int(y1), 14):
+                m.d.line((x, y, x + 5, y + 3), fill=shade(lo, 1.25), width=1)
+    elif floor == "marble":
+        for _ in range(30):
+            px, py = r.uniform(x0, x1), r.uniform(y0, y1)
+            pts = [(px, py)]
+            for _ in range(6):
+                px, py = px + r.uniform(-20, 20), py + r.uniform(-10, 20)
+                pts.append((px, py))
+            m.d.line(pts, fill=shade(hi, .85), width=1)
+
+
+def dress(m, outdoor=True, urban=True):
+    """Final detail pass placed only on open ground (never inside structures or water)."""
+    r = m.rng
+    solid = [f for f in m.features if f.get("move") in ("impassable", "swim") and "x" in f]
+
+    def free(x, y, pad=20):
+        for f in solid:
+            fx, fy, fw, fh = f["x"] * CELL, f["y"] * CELL, f["w"] * CELL, f["h"] * CELL
+            if fx - pad < x < fx + fw + pad and fy - pad < y < fy + fh + pad:
+                return False
+        return 30 < x < W - 30 and 30 < y < H - 90
+
+    def spots(n):
+        out = []
+        for _ in range(n * 20):
+            x, y = r.uniform(0, W), r.uniform(0, H)
+            if free(x, y):
+                out.append((x, y))
+                if len(out) >= n:
+                    break
+        return out
+
+    for x, y in spots(r.randint(3, 6)):
+        m.trash(x, y)
+    if outdoor and urban:
+        for x, y in spots(r.randint(1, 3)):
+            m.manhole(x, y)
+        for x, y in spots(r.randint(2, 4)):
+            m.graffiti(x - 40, y - 4, x + 40, y + 4)
+        for x, y in spots(2):
+            m.holo_ad(x - 40, y - 20, 80, 40)
+        for x, y in spots(r.randint(1, 2)):
+            m.drone(x, y)
+        m.cables(r.randint(3, 6))
+    elif outdoor:
+        for x, y in spots(1):
+            if r.random() < .5:
+                m.drone(x, y, "red")
+    else:
+        for x, y in spots(r.randint(2, 4)):
+            m.graffiti(x - 30, y - 3, x + 30, y + 3) if r.random() < .3 else m.trash(x, y, 2)
+
+
 def bsp(box, rng, min_w=4 * CELL, min_h=4 * CELL, depth=0, splits=None, rooms=None):
     x0, y0, x1, y1 = box
     w, h = x1 - x0, y1 - y0
@@ -735,10 +1169,11 @@ def interior(m, kind):
              "chapel": "wood", "archive": "wood", "kitchen": "tile", "garage": "concrete", "theater": "carpet", "arcade": "dark",
              "court": "marble", "shelter": "concrete", "morgue": "tile", "school": "wood", "suites": "carpet",
              "substation": "metal", "tanks": "concrete"}[kind]
-    m.area((0, 0, W, H), (8, 8, 10), (2, 2, 4))
+    m.area((0, 0, W, H), (8, 8, 10), (2, 2, 4), grit=False)
     margin = CELL
     hall = (margin, margin, W - margin, H - margin)
     m.area(hall, *FLOORS[floor])
+    floor_pattern(m, hall, floor)
     if floor in ("tile", "marble", "metal"):
         step = CELL if floor != "metal" else CELL * 2
         for x in range(margin, W - margin, step):
@@ -770,6 +1205,10 @@ def interior(m, kind):
             m.d.line((a, s, b, s), fill=wall, width=14)
             m.d.line((a, s - 6, b, s - 6), fill=(70, 72, 78), width=2)
     m.d.rectangle(hall, outline=wall, width=22)
+    for t, s, a, b in splits:
+        m.feat("wall", points=[(s, a), (s, b)] if t == "v" else [(a, s), (b, s)], cover="heavy", move="impassable", blocks_los=True)
+    hx0, hy0, hx1, hy1 = hall
+    m.feat("wall", points=[(hx0, hy0), (hx1, hy0), (hx1, hy1), (hx0, hy1), (hx0, hy0)], cover="heavy", move="impassable", blocks_los=True, note="exterior wall")
     # doors in every split
     for t, s, a, b in splits:
         n = 2 if (b - a) > 10 * CELL else 1
@@ -778,13 +1217,16 @@ def interior(m, kind):
             fc = FLOORS[floor][0]
             if t == "v":
                 m.d.rectangle((s - 9, p + 6, s + 9, p + CELL + 24), fill=shade(fc, .8))
+                m.feat("door", (s - 9, p + 6, s + 9, p + CELL + 24), move="normal", note="interior door")
                 m.d.line((s, p + 6, s + 30, p + 26), fill=(150, 120, 80), width=4)
             else:
                 m.d.rectangle((p + 6, s - 9, p + CELL + 24, s + 9), fill=shade(fc, .8))
+                m.feat("door", (p + 6, s - 9, p + CELL + 24, s + 9), move="normal", note="interior door")
                 m.d.line((p + 6, s, p + 26, s + 30), fill=(150, 120, 80), width=4)
     # entrance + stairwell
     ex = r.randint(4, COLS - 6) * CELL
     m.d.rectangle((ex, H - margin - 12, ex + 2 * CELL, H - margin + 12), fill=FLOORS[floor][0])
+    m.feat("door", (ex, H - margin - 12, ex + 2 * CELL, H - margin + 12), move="normal", note="main entrance")
     m.stairs((ex, H - margin + 6, ex + 2 * CELL, H - 6), True, (55, 56, 60))
     emerg = "red" if kind in ("warehouse", "factory", "server", "lab", "substation", "tanks", "garage") else None
     for room in rooms:
@@ -819,6 +1261,7 @@ def furnish(m, room, kind, r):
             for xx in range(int(x0) + 10, int(x1) - 90, 120):
                 m.rshadow((xx, yy, xx + 80, yy + 40), .3)
                 m.d.rectangle((xx, yy, xx + 80, yy + 40), fill=(110, 90, 70) if role != "precinct" else (90, 95, 100), outline=(30, 25, 20), width=2)
+                m.feat("desk", (xx, yy, xx + 80, yy + 40), cover="light", note="desk or workstation")
                 m.g.rectangle((xx + 25, yy + 6, xx + 55, yy + 14), fill=(80, 200, 255))
                 m.d.ellipse((xx + 28, yy + 46, xx + 52, yy + 70), fill=(40, 40, 46))
         if role == "precinct" and r.random() < .5:
@@ -829,12 +1272,14 @@ def furnish(m, room, kind, r):
             for xx in range(int(x0) + 10, int(x1) - 60, 100):
                 m.rshadow((xx, yy, xx + 50, yy + 90), .3)
                 m.d.rectangle((xx, yy, xx + 50, yy + 90), fill=(225, 230, 232) if role == "clinic" else (150, 160, 168), outline=(60, 70, 80), width=2)
+                m.feat("bed", (xx, yy, xx + 50, yy + 90), cover="light", note="gurney or slab")
                 m.d.rectangle((xx + 8, yy + 6, xx + 42, yy + 22), fill=(190, 200, 210))
                 m.d.line((xx + 60, yy - 6, xx + 60, yy + 96), fill=(120, 170, 180), width=3)
                 m.g.ellipse((xx + 55, yy + 2, xx + 65, yy + 12), fill=(60, 255, 140))
     elif role in ("lab",):
         m.rshadow((x0, y0 + 20, x1, y0 + 70), .3)
         m.d.rectangle((x0, y0 + 20, x1, y0 + 70), fill=(200, 205, 210), outline=(80, 85, 90), width=2)
+        m.feat("counter", (x0, y0 + 20, x1, y0 + 70), cover="light", note="lab bench")
         for xx in range(int(x0) + 30, int(x1) - 30, 70):
             m.g.ellipse((xx - 8, y0 + 37, xx + 8, y0 + 53), fill=r.choice([(60, 255, 200), (255, 80, 200), (80, 160, 255)]))
         if h > 200:
@@ -846,6 +1291,7 @@ def furnish(m, room, kind, r):
         for xx in range(int(x0) + 10, int(x1) - 30, 70):
             m.rshadow((xx, y0 + 10, xx + 30, y1 - 10), .8)
             m.d.rectangle((xx, y0 + 10, xx + 30, y1 - 10), fill=(30, 32, 38) if role == "server" else (90, 64, 40), outline=(10, 10, 12), width=2)
+            m.feat("shelving", (xx, y0 + 10, xx + 30, y1 - 10), cover="heavy", note="rack or shelf row; blocks sight")
             if role == "server":
                 for yy in range(int(y0) + 20, int(y1) - 20, 14):
                     m.g.point((xx + 8, yy), fill=r.choice([(60, 255, 140), (60, 200, 255), (255, 60, 60)]))
@@ -856,6 +1302,7 @@ def furnish(m, room, kind, r):
     elif role in ("apartment", "suites", "shelter"):
         m.rshadow((x0 + 10, y0 + 10, x0 + 90, y0 + 130), .4)
         m.d.rectangle((x0 + 10, y0 + 10, x0 + 90, y0 + 130), fill=(150, 150, 170) if role != "suites" else (140, 40, 70), outline=(40, 40, 50), width=2)
+        m.feat("bed", (x0 + 10, y0 + 10, x0 + 90, y0 + 130), cover="light")
         m.d.rectangle((x0 + 18, y0 + 16, x0 + 82, y0 + 40), fill=(220, 220, 225))
         if w > 180:
             m.rshadow((x1 - 130, y1 - 60, x1 - 10, y1 - 10), .4)
@@ -869,6 +1316,7 @@ def furnish(m, room, kind, r):
         for yy in range(int(y0) + 20, int(y1) - 60, 90):
             m.rshadow((x0 + 20, yy, x1 - 20, yy + 40), .3)
             m.d.rectangle((x0 + 20, yy, x1 - 20, yy + 40), fill=(130, 95, 60), outline=(50, 35, 20), width=2)
+            m.feat("table", (x0 + 20, yy, x1 - 20, yy + 40), cover="light", note="long table")
             for xx in range(int(x0) + 30, int(x1) - 30, 34):
                 m.d.ellipse((xx, yy - 18, xx + 16, yy - 4), fill=(60, 60, 66))
                 m.d.ellipse((xx, yy + 44, xx + 16, yy + 58), fill=(60, 60, 66))
@@ -890,6 +1338,7 @@ def furnish_hall(m, box, kind, r):
         for xx in range(int(x0) + 20, int(x1) - 60, 150):
             m.rshadow((xx, y0 + 40, xx + 50, y1 - 120), 1.3)
             m.d.rectangle((xx, y0 + 40, xx + 50, y1 - 120), fill=(50, 60, 90), outline=(15, 18, 28), width=3)
+            m.feat("shelving", (xx, y0 + 40, xx + 50, y1 - 120), cover="heavy", note="pallet rack; blocks sight")
             for yy in range(int(y0) + 50, int(y1) - 130, 50):
                 m.crate(xx + 6, yy, 38, r.choice([(150, 110, 60), (120, 100, 70), (90, 110, 120)]))
         m.d.rectangle((x0, y1 - 80, x1, y1), fill=(200, 170, 30))
@@ -902,6 +1351,7 @@ def furnish_hall(m, box, kind, r):
                 for xx in range(int(x0) + 90, int(x1) - 80, 220):
                     m.shadow([(xx - 80, yy - 80), (xx + 80, yy - 80), (xx + 80, yy + 80), (xx - 80, yy + 80)], (12, 16), 12)
                     m.d.ellipse((xx - 80, yy - 80, xx + 80, yy + 80), fill=(120, 130, 135), outline=(40, 45, 50), width=5)
+                    m.feat("tank", (xx - 80, yy - 80, xx + 80, yy + 80), cover="heavy", note="tank; climbable rim")
                     m.d.ellipse((xx - 55, yy - 55, xx + 55, yy + 55), fill=(30, 90, 110), outline=(160, 170, 175), width=3)
                     m.g.ellipse((xx - 45, yy - 45, xx + 45, yy + 45), fill=(0, 60, 80))
             return
@@ -910,6 +1360,7 @@ def furnish_hall(m, box, kind, r):
                 for xx in range(int(x0) + 20, int(x1) - 120, 180):
                     m.rshadow((xx, yy, xx + 120, yy + 120), 1.2)
                     m.d.rectangle((xx, yy, xx + 120, yy + 120), fill=(70, 80, 70), outline=(20, 25, 20), width=4)
+                    m.feat("machinery", (xx, yy, xx + 120, yy + 120), cover="heavy", note="transformer; electrical hazard")
                     for k in range(5):
                         m.d.line((xx + 10, yy + 20 + k * 20, xx + 110, yy + 20 + k * 20), fill=(110, 125, 110), width=6)
                     m.beacon(xx + 110, yy + 10, "amber")
@@ -919,6 +1370,7 @@ def furnish_hall(m, box, kind, r):
         for yy in (y0 + 80, y1 - 160):
             m.rshadow((x0 + 20, yy, x1 - 20, yy + 60), .6)
             m.d.rectangle((x0 + 20, yy, x1 - 20, yy + 60), fill=(50, 52, 56), outline=(20, 20, 22), width=3)
+            m.feat("conveyor", (x0 + 20, yy, x1 - 20, yy + 60), cover="light", note="moving belt")
             for xx in range(int(x0) + 26, int(x1) - 26, 14):
                 m.d.line((xx, yy + 4, xx, yy + 56), fill=(90, 92, 96), width=3)
             for xx in range(int(x0) + 60, int(x1) - 60, 120):
@@ -926,6 +1378,7 @@ def furnish_hall(m, box, kind, r):
         cx, cy = (x0 + x1) / 2, (y0 + y1) / 2
         m.shadow([(cx - 120, cy - 90), (cx + 120, cy - 90), (cx + 120, cy + 90), (cx - 120, cy + 90)], (14, 18), 14)
         m.d.rounded_rectangle((cx - 120, cy - 90, cx + 120, cy + 90), 20, fill=(70, 50, 40), outline=(25, 15, 10), width=6)
+        m.feat("machinery", (cx - 120, cy - 90, cx + 120, cy + 90), cover="heavy", note="furnace; heat and fire hazard")
         m.d.ellipse((cx - 60, cy - 60, cx + 60, cy + 60), fill=(255, 120, 30))
         m.g.ellipse((cx - 70, cy - 70, cx + 70, cy + 70), fill=(255, 110, 20))
         m.pool(cx, cy, 300, (255, 100, 20), .7)
@@ -942,19 +1395,23 @@ def furnish_hall(m, box, kind, r):
                     m.g.rectangle((bx + 6, by + 6, bx + 32, by + 32), fill=shade(NEON[col], .7))
             m.rshadow((x0, y0, x1, y0 + 60), .5)
             m.d.rectangle((x0 + 60, y0, x1 - 60, y0 + 60), fill=(30, 20, 40), outline=(10, 5, 15), width=3)
+            m.feat("counter", (x0 + 60, y0, x1 - 60, y0 + 60), cover="light", note="bar")
             m.neon_line([(x0 + 60, y0 + 62), (x1 - 60, y0 + 62)], "violet", 4)
             for yy in range(int(y0) + 120, int(y1) - 90, 140):
                 for xx in (x0 + 10, x1 - 110):
                     m.d.rounded_rectangle((xx, yy, xx + 100, yy + 90), 30, fill=(110, 20, 50), outline=(40, 5, 20), width=4)
+                    m.feat("booth", (xx, yy, xx + 100, yy + 90), cover="light", note="booth")
                     m.d.ellipse((xx + 30, yy + 25, xx + 70, yy + 65), fill=(40, 40, 50))
             m.d.rectangle((cx - 140, y1 - 90, cx + 140, y1), fill=(20, 20, 26), outline=(255, 50, 170), width=3)
+            m.feat("counter", (cx - 140, y1 - 90, cx + 140, y1), cover="light", note="DJ or bar counter")
             m.neon_line([(cx - 140, y1 - 92), (cx + 140, y1 - 92)], "pink", 4)
         else:
             for yy in range(int(y0) + 30, int(y1) - 60, 110):
                 for xx in range(int(x0) + 20, int(x1) - 50, 70):
                     m.rshadow((xx, yy, xx + 46, yy + 56), .6)
                     m.d.rectangle((xx, yy, xx + 46, yy + 56), fill=(25, 25, 32), outline=(5, 5, 8), width=2)
-                    m.g.rectangle((xx + 6, yy + 6, xx + 40, yy + 26), fill=NEON[r.choice(list(NEON))])
+                    m.feat("machinery", (xx, yy, xx + 46, yy + 56), cover="light", note="arcade cabinet")
+                    m.g.rectangle((xx + 6, yy + 6, xx + 40, yy + 26), fill=NEON[r.choice(m.style["neon"])])
     elif kind in ("theater", "chapel", "court"):
         stage_h = 160
         m.rshadow((x0, y0, x1, y0 + stage_h), .8)
@@ -974,6 +1431,7 @@ def furnish_hall(m, box, kind, r):
         for yy in range(int(y0) + stage_h + 50, int(y1) - 40, 60):
             for a, b in ((x0 + 20, aisle - 50), (aisle + 50, x1 - 20)):
                 m.d.rectangle((a, yy, b, yy + 22), fill=(90, 60, 40) if kind != "theater" else (120, 25, 35), outline=(30, 20, 12), width=2)
+                m.feat("pew", (a, yy, b, yy + 22), cover="light", note="bench/pew row")
         if kind == "court":
             m.d.line((x0, y0 + stage_h + 30, x1, y0 + stage_h + 30), fill=(150, 120, 80), width=6)
     elif kind == "garage":
@@ -1173,8 +1631,8 @@ def plaza(m):
     for _ in range(8):
         x, y = r.randint(60, W - 60), r.randint(6 * CELL, H - 80)
         m.d.rectangle((x - 12, y - 12, x + 12, y + 12), fill=(30, 30, 36))
-        m.g.rectangle((x - 8, y - 8, x + 8, y + 8), fill=NEON[r.choice(list(NEON))])
-        m.pool(x, y, 80, NEON[r.choice(list(NEON))], .3)
+        m.g.rectangle((x - 8, y - 8, x + 8, y + 8), fill=NEON[r.choice(m.style["neon"])])
+        m.pool(x, y, 80, NEON[r.choice(m.style["neon"])], .3)
     for x in range(60, W, 220):
         m.lamp(x, H - 60)
     for _ in range(20):
@@ -1184,7 +1642,7 @@ def plaza(m):
 def park(m, kind="park"):
     r = m.rng
     grass = ((60, 90, 55), (36, 60, 34)) if kind != "cemetery" else ((52, 70, 50), (30, 44, 32))
-    m.area((0, 0, W, H), *grass)
+    m.area((0, 0, W, H), *grass, grit=.25)
     path = ((140, 130, 115), (100, 92, 80))
     m.area((9 * CELL, 0, 11 * CELL, H), *path)
     m.area((0, 14 * CELL, W, 16 * CELL), *path)
@@ -1305,11 +1763,11 @@ def highway(m, overgrown=False, roadblock=False, overpass=True):
     x0, x1 = 3 * CELL, 17 * CELL
     m.area((x0, 0, x1, H), *ASPHALT)
     if overgrown:
-        n = noise(x1 - x0, H, m.s(), ((8, .6), (30, .4)))
-        a = np.clip((n - .55) * 3, 0, 1)
-        grass = tex(x1 - x0, H, (70, 100, 50), (40, 70, 30), m.s())
-        crop = m.img.crop((x0, 0, x1, H))
-        m.img.paste(Image.composite(grass, crop, Image.fromarray((a * 230).astype(np.uint8))), (x0, 0))
+        m.blend((x0, 0, x1, H), (70, 100, 50), (40, 70, 30), ((8, .6), (30, .4)), .55, 3, 230)
+        for _ in range(60):
+            gx, gy = m.rng.uniform(x0, x1), m.rng.uniform(0, H)
+            for k in range(5):
+                m.d.line((gx, gy, gx + m.rng.uniform(-6, 6), gy - m.rng.uniform(4, 10)), fill=(90, 130, 60), width=1)
     mid = (x0 + x1) / 2
     m.d.rectangle((mid - 14, 0, mid + 14, H), fill=(120, 122, 126), outline=(50, 50, 54), width=3)
     for lane in (x0 + 2.33 * CELL, x0 + 4.66 * CELL, mid + 2.33 * CELL, mid + 4.66 * CELL):
@@ -1407,10 +1865,7 @@ def seawall(m, kind="gate"):
     sea_y = 17 * CELL
     m.area((0, 0, W, sea_y - 3 * CELL), *CONCRETE)
     m.water((0, sea_y, W, H), (8, 34, 48), (16, 60, 74))
-    n = noise(W, H - sea_y, m.s(), ((6, .5), (24, .5)))
-    foam = np.clip((n - .62) * 4, 0, 1)
-    crop = m.img.crop((0, sea_y, W, H))
-    m.img.paste(Image.composite(Image.new("RGB", crop.size, (200, 225, 230)), crop, Image.fromarray((foam * 200).astype(np.uint8))), (0, sea_y))
+    m.blend((0, sea_y, W, H), (200, 225, 230), None, ((6, .5), (24, .5)), .62, 4, 200)
     m.area((0, sea_y - 3 * CELL, W, sea_y), (110, 112, 116), (80, 82, 86))
     for x in range(0, W, CELL):
         m.d.line((x, sea_y - 3 * CELL, x, sea_y), fill=(70, 72, 76), width=2)
@@ -1478,7 +1933,7 @@ def seawall(m, kind="gate"):
 
 def snow_outpost(m):
     r = m.rng
-    m.area((0, 0, W, H), (205, 222, 230), (150, 175, 188), ((4, .5), (16, .3), (60, .2)), 6)
+    m.area((0, 0, W, H), (205, 222, 230), (150, 175, 188), ((4, .5), (16, .3), (60, .2)), 6, grit=.2)
     for _ in range(8):
         x0 = r.randint(0, W)
         pts = [(x0 + 120 * math.sin(y / 230 + r.random()), y) for y in range(0, H + 1, 40)]
@@ -1488,23 +1943,13 @@ def snow_outpost(m):
         m.d.line((xx, 0, xx, H), fill=(80, 90, 96), width=4)
     for yy in range(0, H, 22):
         m.d.line((cx - 44, yy, cx + 44, yy), fill=(110, 100, 90), width=6)
-    n = noise(W, H, m.s(), ((6, .6), (24, .4)))
-    dirt = np.clip((n - .64) * 3, 0, 1)
-    dt = tex(W, H, (150, 110, 60), (110, 80, 45), m.s())
-    m.img = Image.composite(dt, m.img, Image.fromarray((dirt * 160).astype(np.uint8)))
-    m.d = ImageDraw.Draw(m.img)
+    m.blend((0, 0, W, H), (150, 110, 60), (110, 80, 45), ((6, .6), (24, .4)), .64, 3, 160)
     bl = [(CELL, 6 * CELL, 7 * CELL, 10 * CELL), (12 * CELL, 9 * CELL, 17 * CELL, 13 * CELL), (3 * CELL, 14 * CELL, 8 * CELL, 22 * CELL),
           (12 * CELL, 16 * CELL, 16 * CELL, 25 * CELL), (6 * CELL, 2 * CELL, 13 * CELL, 5 * CELL), (CELL, 24 * CELL, 4 * CELL, 28 * CELL)]
     for b in bl:
         if r.random() < .9:
             m.building(b, h=2.2, rust=True, snow=True)
-            x0, y0, x1, y1 = b
-            n2 = noise(int(x1 - x0), int(y1 - y0), m.s(), ((8, .6), (30, .4)))
-            a = np.clip((n2 - .5) * 3, 0, 1)
-            crop = m.img.crop((int(x0), int(y0), int(x1), int(y1)))
-            dark = tex(crop.size[0], crop.size[1], (70, 84, 92), (44, 54, 60), m.s())
-            m.img.paste(Image.composite(dark, crop, Image.fromarray((a * 170).astype(np.uint8))), (int(x0), int(y0)))
-            m.d = ImageDraw.Draw(m.img)
+            m.blend(b, (70, 84, 92), (44, 54, 60), ((8, .6), (30, .4)), .5, 3, 170)
     for _ in range(r.randint(4, 7)):
         m.car(r.randint(80, W - 80), r.randint(80, H - 80), r.uniform(0, 6.28), (60, 66, 70), False, r.random() < .5)
     for _ in range(14):
@@ -1520,7 +1965,7 @@ def snow_outpost(m):
 
 def autumn_village(m):
     r = m.rng
-    m.area((0, 0, W, H), (110, 100, 60), (70, 70, 40), ((5, .5), (20, .3), (70, .2)), 9)
+    m.area((0, 0, W, H), (110, 100, 60), (70, 70, 40), ((5, .5), (20, .3), (70, .2)), 9, grit=.3)
     road = [(W / 2 + 80 * math.sin(y / 300) + r.randint(-10, 10), y) for y in range(0, H + 1, 50)]
     m.d.line(road, fill=(150, 120, 85), width=110)
     m.d.line(road, fill=(170, 140, 100), width=70)
@@ -1629,63 +2074,194 @@ SITES = {
 }
 
 # Map-wide moods: (time, weather, tint)
-MOOD = {"CR": ("night", "rain", (1, 1, 1.05)), "SC": ("night", "rain", (.95, 1, 1.08)), "LM": ("night", "rain", (1.05, .95, 1.1)),
-        "HS": ("night", "rain", (.95, 1, 1.1)), "GR": ("night", "smoke", (1.08, 1, .92)), "TI": ("night", "rain", (.95, 1.02, 1.05)),
-        "AS": ("dusk", "fog", (1.05, 1, .95)), "BW": ("night", "storm", (.92, 1, 1.08))}
+# Outdoor moods per district. The city bible says rain is common but not constant: brackish fog,
+# ice mist, blue summer glare and sharp clear nights also happen. Sites rotate through their list.
+MOODS = {
+    "CR": [("night", "rain", (1, 1, 1.05)), ("night", "none", (.95, .98, 1.08)), ("dusk", "fog", (1, 1, 1.05))],
+    "SC": [("night", "rain", (.95, 1, 1.08)), ("night", "icemist", (.92, 1, 1.12)), ("night", "none", (.95, 1, 1.1))],
+    "LM": [("night", "rain", (1.05, .95, 1.1)), ("night", "none", (1.08, .95, 1.08)), ("night", "storm", (1.05, .95, 1.1))],
+    "HS": [("night", "none", (.95, 1, 1.1)), ("dusk", "glare", (.95, 1, 1.1)), ("night", "rain", (.95, 1, 1.1))],
+    "GR": [("night", "smoke", (1.08, 1, .92)), ("night", "rain", (1.06, 1, .94)), ("dusk", "smoke", (1.1, 1, .9))],
+    "TI": [("night", "rain", (.95, 1.02, 1.05)), ("dusk", "fog", (.95, 1.02, 1.02)), ("night", "none", (.95, 1.03, 1.04))],
+    "AS": [("dusk", "fog", (1.05, 1, .95)), ("night", "none", (1.04, 1, .96)), ("night", "rain", (1, 1, 1))],
+    "BW": [("night", "storm", (.92, 1, 1.08)), ("night", "rain", (.92, 1, 1.08)), ("dusk", "fog", (.95, 1, 1.05))],
+}
 INDOOR = {interior, station}
+OPEN_COUNTRY = {snow_outpost, autumn_village, park}
 
-EXTRAS = [
-    ("MR-25-A", "Meridian Reach Bridge (intact)", "Bridge · Saint Coil ↔ Halo Stack", T(bridge), ("night", "rain", (.95, 1, 1.1))),
-    ("MR-25-B", "Meridian Reach Bridge (destroyed)", "Bridge · use only at tables where it fell", T(bridge, broken=True), ("night", "storm", (1, .95, 1))),
-    ("MR-26", "Old Meridian Bridge (ruined stub)", "Bridge · Ashborough ↔ The Graft", T(bridge, broken=True), ("dusk", "fog", (1, 1, 1))),
-    ("MR-34", "Gantry Mouth Bascule (leaves raised)", "Lift bridge · Ashborough ↔ Tidehook", T(bridge, raised=True), ("night", "rain", (1, 1, 1.05))),
-    ("MR-08", "Foundry Freeway", "Highway · The Graft east edge", T(highway), ("night", "rain", (1.05, 1, .95))),
-    ("MR-04", "Crown Concourse", "Highway · Crownline / Lantern Mile", T(highway, roadblock=True), ("night", "rain", (1, .95, 1.1))),
-    ("T-3", "Canal Mouth Interchange", "Street crossing · Saint Coil / Ashborough", T(street, "cross"), ("night", "rain", (1, 1, 1.05))),
-    ("T-1", "Coilgate Interchange", "Street junction · Saint Coil / Crownline", T(street, "tee"), ("night", "rain", (.95, 1, 1.1))),
-    ("ST-LM-12", "Neon Row Skybridge", "Street · Lantern Mile", T(street, "skybridge"), ("night", "rain", (1.05, .95, 1.1))),
-    ("ST-LM-04", "Ravel Street Crossing", "Street · Lantern Mile", T(street, "cross"), ("night", "storm", (1.05, .95, 1.1))),
-    ("AL-LM-01", "Velvet Gutter", "Alley · Lantern Mile", T(alley), ("night", "rain", (1.05, .95, 1.1))),
-    ("AL-TI-01", "Rope Walk", "Alley · Tidehook", T(alley), ("night", "rain", (.95, 1.02, 1.05))),
-    ("AL-GR-01", "Solder Alley", "Alley · The Graft", T(alley), ("night", "smoke", (1.08, 1, .92))),
-    ("LMK-01", "Citadel Tower Helipad", "Rooftop · Crownline", T(rooftop), ("night", "rain", (1, 1, 1.08))),
-    ("HS-PAD", "Halo Stack Corporate Landing Deck", "Rooftop · Halo Stack", T(rooftop), ("night", "none", (.95, 1, 1.1))),
-    ("WW-04", "Graft Reach Spillway", "Canal · The Graft / Tidehook", T(canal), ("dark", "none", (1, 1.05, .95))),
-    ("BWX-1", "Frozen Relay Outpost", "Beyond the wall · winter", T(snow_outpost), ("day", "snow", (.92, 1, 1.08))),
-    ("BWX-2", "Snowbound Rail Depot", "Beyond the wall · winter", T(snow_outpost), ("dusk", "snow", (.9, .98, 1.1))),
-    ("BWX-3", "Whiteout Checkpoint", "Beyond the wall · winter", T(snow_outpost), ("night", "snow", (.9, 1, 1.15))),
-    ("BWX-4", "Ochre Hollow", "Beyond the wall · autumn", T(autumn_village), ("day", "none", (1.05, 1, .9))),
-    ("BWX-5", "Rustleaf Crossing", "Beyond the wall · autumn", T(autumn_village), ("dusk", "none", (1.1, .95, .85))),
-    ("BWX-6", "Ember Lane Settlement", "Beyond the wall · autumn", T(autumn_village), ("dusk", "fog", (1.08, .98, .9))),
+EXTRAS = [  # id, title, subtitle, spec, mood, district style
+    ("MR-25-A", "Meridian Reach Bridge (intact)", "Bridge · Saint Coil ↔ Halo Stack", T(bridge), ("night", "rain", (.95, 1, 1.1)), "SC"),
+    ("MR-25-B", "Meridian Reach Bridge (destroyed)", "Bridge · use only at tables where it fell", T(bridge, broken=True), ("night", "storm", (1, .95, 1)), "SC"),
+    ("MR-26", "Old Meridian Bridge (ruined stub)", "Bridge · Ashborough ↔ The Graft", T(bridge, broken=True), ("dusk", "fog", (1, 1, 1)), "AS"),
+    ("MR-34", "Gantry Mouth Bascule (leaves raised)", "Lift bridge · Ashborough ↔ Tidehook", T(bridge, raised=True), ("night", "rain", (1, 1, 1.05)), "TI"),
+    ("MR-08", "Foundry Freeway", "Highway · The Graft east edge", T(highway), ("night", "rain", (1.05, 1, .95)), "GR"),
+    ("MR-04", "Crown Concourse", "Highway · Crownline / Lantern Mile", T(highway, roadblock=True), ("night", "rain", (1, .95, 1.1)), "CR"),
+    ("T-3", "Canal Mouth Interchange", "Street crossing · Saint Coil / Ashborough", T(street, "cross"), ("night", "rain", (1, 1, 1.05)), "SC"),
+    ("T-1", "Coilgate Interchange", "Street junction · Saint Coil / Crownline", T(street, "tee"), ("night", "none", (.95, 1, 1.1)), "CR"),
+    ("ST-LM-12", "Neon Row Skybridge", "Street · Lantern Mile", T(street, "skybridge"), ("night", "rain", (1.05, .95, 1.1)), "LM"),
+    ("ST-LM-04", "Ravel Street Crossing", "Street · Lantern Mile", T(street, "cross"), ("night", "storm", (1.05, .95, 1.1)), "LM"),
+    ("AL-LM-01", "Velvet Gutter", "Alley · Lantern Mile", T(alley), ("night", "rain", (1.05, .95, 1.1)), "LM"),
+    ("AL-TI-01", "Rope Walk", "Alley · Tidehook", T(alley), ("night", "fog", (.95, 1.02, 1.05)), "TI"),
+    ("AL-GR-01", "Solder Alley", "Alley · The Graft", T(alley, pipes=True), ("night", "smoke", (1.08, 1, .92)), "GR"),
+    ("LMK-01", "Citadel Tower Helipad", "Rooftop · Crownline", T(rooftop), ("night", "rain", (1, 1, 1.08)), "CR"),
+    ("HS-PAD", "Halo Stack Corporate Landing Deck", "Rooftop · Halo Stack", T(rooftop), ("night", "none", (.95, 1, 1.1)), "HS"),
+    ("WW-04", "Graft Reach Spillway", "Canal · The Graft / Tidehook", T(canal), ("dark", "none", (1, 1.05, .95)), "GR"),
+    ("BWX-1", "Frozen Relay Outpost", "Beyond the wall · winter", T(snow_outpost), ("day", "snow", (.92, 1, 1.08)), "XW"),
+    ("BWX-2", "Snowbound Rail Depot", "Beyond the wall · winter", T(snow_outpost), ("dusk", "snow", (.9, .98, 1.1)), "XW"),
+    ("BWX-3", "Whiteout Checkpoint", "Beyond the wall · winter", T(snow_outpost), ("night", "snow", (.9, 1, 1.15)), "XW"),
+    ("BWX-4", "Ochre Hollow", "Beyond the wall · autumn", T(autumn_village), ("day", "none", (1.05, 1, .9)), "XW"),
+    ("BWX-5", "Rustleaf Crossing", "Beyond the wall · autumn", T(autumn_village), ("dusk", "none", (1.1, .95, .85)), "XW"),
+    ("BWX-6", "Ember Lane Settlement", "Beyond the wall · autumn", T(autumn_village), ("dusk", "fog", (1.08, .98, .9)), "XW"),
 ]
+TEMPLATES = {f.__name__: f for f in (street, alley, rooftop, interior, docks, yard, market, plaza, park, bridge, highway,
+                                     station, seawall, snow_outpost, autumn_village, canal)}
+DN = {k: v["name"] for k, v in STYLE.items()}
 
 
 def catalog():
     locs = {l["id"]: l for l in json.loads((ROOT / "02_WORLD/locations.json").read_text(encoding="utf-8"))}
-    dn = {"CR": "Crownline", "SC": "Saint Coil", "LM": "Lantern Mile", "HS": "Halo Stack", "GR": "The Graft", "TI": "Tidehook", "AS": "Ashborough", "BW": "Breakwater"}
     out = []
     for i, (lid, spec) in enumerate(SITES.items()):
-        l = locs[lid]
-        time, weather, tint = MOOD[lid[:2]]
+        l, dc = locs[lid], lid[:2]
+        moods = MOODS[dc]
+        time, weather, tint = moods[i % len(moods)]
         if spec[0] in INDOOR:
             weather = "none"
             time = "dark" if spec[0] is station and spec[1] == ("abandoned",) else "night"
-        if lid[:2] == "BW" and spec[0] in (seawall, docks):
+        if dc == "BW" and spec[0] in (seawall, docks):
             weather = "storm"
-        out.append({"id": lid, "title": l["name"], "sub": f"{lid} · {dn[lid[:2]]} · {l['public_role']}", "spec": spec,
-                    "mood": (time, weather, tint), "district": dn[lid[:2]], "terrain": l["combat_terrain"], "seed": 1000 + i})
-    for j, (mid, title, sub, spec, mood) in enumerate(EXTRAS):
-        out.append({"id": mid, "title": title, "sub": f"{mid} · {sub}", "spec": spec, "mood": mood, "district": sub.split("·")[-1].strip(),
-                    "terrain": "", "seed": 5000 + j})
+        out.append({"id": lid, "title": l["name"], "sub": f"{lid} · {DN[dc]} · {l['public_role']}", "spec": spec,
+                    "mood": (time, weather, tint), "district": DN[dc], "dcode": dc, "terrain": l["combat_terrain"], "seed": 1000 + i})
+    for j, (mid, title, sub, spec, mood, dc) in enumerate(EXTRAS):
+        out.append({"id": mid, "title": title, "sub": f"{mid} · {sub}", "spec": spec, "mood": mood, "district": DN[dc],
+                    "dcode": dc, "terrain": "", "seed": 5000 + j})
     return out
 
 
 def render(entry):
     fn, a, k = entry["spec"]
     time, weather, tint = entry["mood"]
-    m = Map(entry["seed"], time, weather, tint)
+    m = Map(entry["seed"], time, weather, tint, entry["dcode"])
     fn(m, *a, **k)
-    return m.finish(entry["title"], entry["sub"] + f" · 1 sq = {SQUARE_M} m")
+    dress(m, outdoor=fn not in INDOOR, urban=fn not in OPEN_COUNTRY)
+    img = m.finish(entry["title"], entry["sub"] + f" · 1 sq = {SQUARE_M} m")
+    return img, layout_doc(m, entry)
+
+
+def layout_doc(m, entry):
+    fn, a, k = entry["spec"]
+    return {"schema": "port-meridian-battlemap/1", "id": entry["id"], "title": entry["title"], "subtitle": entry["sub"],
+            "district": entry["dcode"], "grid": {"cols": COLS, "rows": ROWS, "px_per_square": CELL, "square_m": SQUARE_M,
+                                                 "origin": "top-left, x east, y south, units = squares"},
+            "time": m.time, "weather": m.weather, "tint": list(m.tint), "seed": entry["seed"],
+            "template": {"name": fn.__name__, "args": list(a), "kwargs": k},
+            "features": m.features}
+
+
+# ---------------------------------------------------------------- spec renderer (hybrid input)
+MATERIALS = {
+    "asphalt": ASPHALT, "sidewalk": SIDEWALK, "concrete": CONCRETE, "roof": ROOFS[0], "metal": FLOORS["metal"], "tile": FLOORS["tile"],
+    "wood": FLOORS["wood"], "carpet": FLOORS["carpet"], "marble": FLOORS["marble"], "grime": FLOORS["grime"], "dark": FLOORS["dark"],
+    "grass": ((60, 90, 55), (36, 60, 34)), "snow": ((205, 222, 230), (150, 175, 188)), "dirt": ((120, 96, 66), (80, 62, 42)),
+    "mud": ((70, 58, 44), (42, 34, 26)), "sand": ((170, 156, 120), (130, 118, 90)), "brick": ((120, 62, 46), (76, 38, 30)),
+    "glass": ((40, 60, 76), (20, 30, 40)), "limestone": ((150, 146, 136), (112, 108, 100)), "void": ((8, 8, 10), (2, 2, 4)),
+}
+FURN_COLORS = {"desk": (110, 90, 70), "table": (130, 95, 60), "counter": (90, 92, 98), "bed": (200, 204, 210), "booth": (110, 20, 50),
+               "pew": (90, 60, 40), "shelving": (50, 60, 90), "tank": (120, 130, 135), "conveyor": (50, 52, 56), "machinery": (80, 84, 90),
+               "barricade": (200, 200, 200), "sandbags": (130, 115, 80), "terminal": (30, 32, 38), "statue": (150, 150, 145)}
+
+
+def render_spec(spec):
+    """Draw a layout document (see BATTLEMAP_SYSTEM.md). If it names a template, that is drawn first
+    with the given seed, then ground and features from the spec are drawn on top."""
+    g = lambda v: v * CELL
+    dc = spec.get("district", "CR")
+    m = Map(int(spec.get("seed", 7)), spec.get("time", "night"), spec.get("weather", "rain"), tuple(spec.get("tint", (1, 1, 1))), dc)
+    t = spec.get("template")
+    if t:
+        TEMPLATES[t["name"]](m, *t.get("args", []), **t.get("kwargs", {}))
+        m.features = []
+    elif not spec.get("ground"):
+        m.area((0, 0, W, H), *CONCRETE)
+    for gr in spec.get("ground", []):
+        c1, c2 = MATERIALS.get(gr.get("material", "concrete"), CONCRETE)
+        if "points" in gr:
+            pts = [(g(x), g(y)) for x, y in gr["points"]]
+            m.water(pts=pts) if gr.get("material") == "water" else m.poly_area(pts, c1, c2)
+        else:
+            box = (g(gr["x"]), g(gr["y"]), g(gr["x"] + gr["w"]), g(gr["y"] + gr["h"]))
+            m.water(box) if gr.get("material") == "water" else m.area(box, c1, c2)
+    r = m.rng
+    for f in spec.get("features", []):
+        kd = f["kind"]
+        if "x" in f:
+            x0, y0, x1, y1 = g(f["x"]), g(f["y"]), g(f["x"] + f.get("w", 1)), g(f["y"] + f.get("h", 1))
+            cx, cy = (x0 + x1) / 2, (y0 + y1) / 2
+        pts = [(g(x), g(y)) for x, y in f.get("points", [])]
+        col = tuple(f["color"]) if "color" in f else None
+        if kd == "structure":
+            c1, c2 = (col, shade(col, .6)) if col else r.choice(m.style["roofs"])
+            m.building((x0, y0, x1, y1), c1, c2, f.get("height_m", 8) / 4)
+        elif kd == "container":
+            m.container((x0, y0, x1, y1), col or r.choice([(160, 60, 40), (40, 90, 140), (60, 120, 70), (190, 150, 40)]))
+        elif kd == "crate":
+            m.crate(x0, y0, min(x1 - x0, y1 - y0), col or (150, 110, 60))
+        elif kd == "barrel":
+            m.barrel(cx, cy, min(x1 - x0, y1 - y0) / 2, col or (60, 90, 140))
+        elif kd == "vehicle":
+            ang = math.radians(f.get("angle_deg", 0))
+            L = max(x1 - x0, y1 - y0) if "angle_deg" not in f else max(80, max(x1 - x0, y1 - y0) * .9)
+            m.car(cx, cy, ang if "angle_deg" in f else (0 if x1 - x0 >= y1 - y0 else math.pi / 2), col, not f.get("wrecked"), bool(f.get("wrecked")), L, L * .48)
+        elif kd == "tree":
+            m.tree_round(cx, cy, (x1 - x0) / 2, [(40, 80, 45), (55, 100, 50), (30, 65, 40)])
+        elif kd == "stairs":
+            m.stairs((x0, y0, x1, y1), (y1 - y0) >= (x1 - x0))
+        elif kd == "catwalk":
+            m.grate((x0, y0, x1, y1))
+        elif kd == "water":
+            m.water(pts=pts) if pts else m.water((x0, y0, x1, y1))
+        elif kd == "railing":
+            m.railing(pts)
+        elif kd == "wall":
+            m.d.line(pts, fill=(20, 21, 25), width=14)
+            m.d.line([(x - 6, y - 6) for x, y in pts], fill=(70, 72, 78), width=2)
+            m.feat("wall", points=pts, cover="heavy", move="impassable", blocks_los=True)
+        elif kd == "door":
+            m.d.rectangle((x0, y0, x1, y1), fill=(120, 96, 60), outline=(40, 30, 20), width=2)
+            m.feat("door", (x0, y0, x1, y1), move="normal")
+        elif kd == "light":
+            m.lamp(cx, cy, col or (255, 210, 150), g(f.get("radius_sq", 2.2)))
+        elif kd == "neon_sign":
+            m.sign(x0, y0, f.get("text", "OPEN"), col or r.choice(m.style["neon"]), (x1 - x0) >= (y1 - y0), 16)
+        elif kd == "neon_strip":
+            m.neon_line(pts, col or r.choice(m.style["neon"]), 3)
+        elif kd == "hologram":
+            m.holo_ad(x0, y0, x1 - x0, y1 - y0, col)
+        elif kd == "drone":
+            m.drone(cx, cy, col)
+        elif kd == "debris":
+            m.trash(cx, cy)
+        elif kd == "steam_vent":
+            m.steam(cx, cy)
+        elif kd == "puddle":
+            m.puddle(cx, cy, (x1 - x0) / 2, (y1 - y0) / 2)
+        elif kd == "beacon":
+            m.beacon(cx, cy, col or "red")
+        else:   # generic furniture or machine block
+            c = col or FURN_COLORS.get(kd, (90, 92, 98))
+            m.rshadow((x0, y0, x1, y1), .5 if f.get("cover") != "heavy" else 1.0)
+            m.d.rectangle((x0, y0, x1, y1), fill=c, outline=shade(c, .45), width=2)
+            m.d.line((x0 + 2, y0 + 2, x1 - 2, y0 + 2), fill=shade(c, 1.3), width=1)
+            m.feat(kd, (x0, y0, x1, y1), cover=f.get("cover", "light"), move=f.get("move"), note=f.get("note"))
+    if spec.get("dress", True):
+        dress(m, outdoor=spec.get("outdoor", True), urban=spec.get("urban", True))
+    title = spec.get("title", spec.get("id", "Custom map"))
+    sub = spec.get("subtitle", f"{spec.get('id', 'custom')} · {STYLE.get(dc, STYLE['CR'])['name']}")
+    return m.finish(title, sub + f" · 1 sq = {SQUARE_M} m"), m
+
+
+def _fname(n, e):
+    return f"{n:03d}_{e['id']}_{''.join(c if c.isalnum() else '_' for c in e['title'])[:40].strip('_')}"
 
 
 def main(argv):
@@ -1694,21 +2270,40 @@ def main(argv):
         raise SystemExit(2)
     out = Path(argv[1])
     out.mkdir(parents=True, exist_ok=True)
+    if "--spec" in argv:
+        for p in argv[argv.index("--spec") + 1:]:
+            if p.startswith("--"):
+                break
+            spec = json.loads(Path(p).read_text(encoding="utf-8"))
+            img, m = render_spec(spec)
+            stem = Path(p).stem
+            img.save(out / f"{stem}.jpg", quality=90, optimize=True)
+            print("rendered", out / f"{stem}.jpg")
+        return
     only = set(argv[argv.index("--only") + 1:]) if "--only" in argv else None
     entries = [e for e in catalog() if not only or e["id"] in only]
+    (out / "layouts").mkdir(exist_ok=True)
     index = []
     for n, e in enumerate(entries, 1):
-        fname = f"{n:03d}_{e['id']}_{''.join(c if c.isalnum() else '_' for c in e['title'])[:40].strip('_')}.jpg"
-        render(e).save(out / fname, quality=84, optimize=True)
-        index.append({"file": fname, "id": e["id"], "title": e["title"], "district": e["district"], "description": e["sub"],
-                      "combat_terrain": e["terrain"], "grid": f"{COLS} x {ROWS} squares, {CELL} px per square, 1 square = {SQUARE_M} m",
-                      "time": e["mood"][0], "weather": e["mood"][1]})
-        print(f"[{n}/{len(entries)}] {fname}", flush=True)
+        stem = _fname(n, e)
+        img, lay = render(e)
+        img.save(out / f"{stem}.jpg", quality=90, optimize=True, subsampling=0)
+        (out / "layouts" / f"{stem}.json").write_text(json.dumps(lay, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
+        counts = {}
+        for f in lay["features"]:
+            counts[f["kind"]] = counts.get(f["kind"], 0) + 1
+        index.append({"file": f"{stem}.jpg", "layout": f"layouts/{stem}.json", "id": e["id"], "title": e["title"],
+                      "district": e["district"], "description": e["sub"], "combat_terrain": e["terrain"],
+                      "template": lay["template"]["name"], "grid": f"{COLS} x {ROWS} squares, {CELL} px per square, 1 square = {SQUARE_M} m",
+                      "time": e["mood"][0], "weather": e["mood"][1], "feature_counts": counts})
+        print(f"[{n}/{len(entries)}] {stem}.jpg", flush=True)
     (out / "INDEX.json").write_text(json.dumps(index, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     lines = ["# Port Meridian Battle Maps", "",
-             f"{len(index)} original battle maps generated by `10_TOOLS/battlemap_gen.py` for the Port Meridian setting. "
+             f"{len(index)} original battle maps generated by `battlemap_gen.py` for the Port Meridian setting. "
              "No third-party art is used. Every map is 20 × 30 squares (1000 × 1500 px, 50 px per square), "
              f"and **1 square = {SQUARE_M} m**, so a free 6 m move is 4 squares and a 10 m Sprint is about 7.", "",
+             "Each image has a matching file in `layouts/` that lists its walls, doors, cover objects, water, stairs and light "
+             "sources in grid squares. Read `BATTLEMAP_SYSTEM.md` for how the maps are made and how to build new ones.", "",
              "Site IDs match `02_WORLD/locations.json` and the road network in `02_WORLD/map/`. "
              "A map shows one plausible layout of a site, not sealed canon about it.", "",
              "| # | File | Site | District | Time / weather | Terrain notes |", "|---|---|---|---|---|---|"]
@@ -1717,9 +2312,18 @@ def main(argv):
     (out / "INDEX.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
     if "--zip" in argv:
         z = out.with_suffix(".zip")
-        with zipfile.ZipFile(z, "w", zipfile.ZIP_STORED) as zf:
-            for p in sorted(out.iterdir()):
-                zf.write(p, f"{out.name}/{p.name}")
+        extra = [Path(__file__), Path(__file__).with_name("BATTLEMAP_SYSTEM.md")]
+        with zipfile.ZipFile(z, "w", zipfile.ZIP_DEFLATED) as zf:
+            for p in sorted(out.rglob("*")):
+                if p.is_file():
+                    zf.write(p, f"{out.name}/{p.relative_to(out)}")
+            for p in extra:
+                if p.exists():
+                    zf.write(p, f"{out.name}/system/{p.name}")
+            ex = Path(__file__).with_name("battlemap_examples")
+            if ex.exists():
+                for p in sorted(ex.iterdir()):
+                    zf.write(p, f"{out.name}/system/examples/{p.name}")
         print("zip:", z)
 
 

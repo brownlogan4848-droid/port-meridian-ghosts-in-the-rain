@@ -8,6 +8,7 @@ No active campaign or designated player character is stored in this setting repo
 | What is Port Meridian? | `02_WORLD/CITY_BIBLE.md`; `02_WORLD/HISTORY_AND_POWER.md` |
 | Eight districts, travel, streets | `02_WORLD/districts/`; `02_WORLD/MUNICIPAL_STREET_ATLAS_2189.md`; `02_WORLD/locations.json` |
 | Map: highways, bridges, streets, alleys | `02_WORLD/map/ROADS_BRIDGES_AND_STREETS_2189.md` (generated); source data `02_WORLD/map/PORT_MERIDIAN_MAP_NETWORK_2189.json`; viewer `PORT_MERIDIAN_INTERACTIVE_MAP.html`; upload guide for other AI tools `AI_INTEGRATION_GUIDE.md`; edit via `10_TOOLS/map_tools.py` |
+| Battle maps (generated, original art) | `10_TOOLS/BATTLEMAP_SYSTEM.md` (method, layout JSON format, hybrid guide); generator `10_TOOLS/battlemap_gen.py`; example specs `10_TOOLS/battlemap_examples/` |
 | The Awakened Soul and machine war | `02_WORLD/TAS_AND_2169_MACHINE_WAR_KEEPER.md`; `02_WORLD/GLOBAL_MACHINE_WAR_AND_BEYOND_WALL_KEEPER.md` |
 | Rising, synthetic personhood, class | `02_WORLD/EMERGENT_PERSONHOOD.md`; `02_WORLD/CULTURE_AND_EVERYDAY_LIFE.md` |
 | 3d6 core, investigations and social play | `01_RULES/CORE_3D6.md`; `01_RULES/INVESTIGATION.md`; `01_RULES/SOCIAL_AND_CHASES.md` |
