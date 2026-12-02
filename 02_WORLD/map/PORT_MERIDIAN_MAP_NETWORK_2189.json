@@ -1,0 +1,8402 @@
+{
+ "meta": {
+  "title": "Port Meridian Map Network 2189",
+  "version": "1.0",
+  "status": "Public atlas canon for names and routes. Pixel geometry is schematic, not survey evidence.",
+  "base_image": "02_WORLD/map/PORT_MERIDIAN_CITY_ATLAS_V1.jpg",
+  "image_size": [
+   2048,
+   1918
+  ],
+  "coordinates": "Pixel [x, y] on base_image, origin top-left, x to the east, y to the south. North is up.",
+  "scale_m_per_px": 7.69,
+  "id_scheme": {
+   "MR-01..MR-19": "Highways, expressways, parkways (Meridian Port Authority corridor IDs)",
+   "MR-20..MR-39": "Bridges (MR-25 is the pre-existing Meridian Reach Bridge)",
+   "T-#": "Transit interchanges (the T icons on the base atlas)",
+   "ST-<district>-##": "Named streets; ones that carry an indexed address list it in `addresses`",
+   "AL-<district>-##": "Named alleys",
+   "WW-##": "Waterways",
+   "FL-##": "Ferry lanes",
+   "TL-##": "Rail and tram lines",
+   "MZ-*": "Margin zones outside the eight districts",
+   "LMK-##": "Landmarks labelled on the base atlas"
+  },
+  "line_styles": {
+   "yellow": "highway as drawn in yellow on the base atlas",
+   "pale": "secondary road drawn pale on the base atlas",
+   "pink": "Lantern Mile neon route drawn pink on the base atlas"
+  },
+  "source_files": [
+   "02_WORLD/MUNICIPAL_STREET_ATLAS_2189.md",
+   "02_WORLD/locations.json",
+   "02_WORLD/map/ROADS_BRIDGES_AND_STREETS_2189.md"
+  ],
+  "keeper_open": [
+   "Whether North Ridge Settlements, Westfield Terraces, Eastgate Islands and East Bank lie inside or beyond the landward perimeter wall.",
+   "Status of MR-25 Meridian Reach Bridge at each table (intact on the base atlas; destroyed in one tabletop continuity).",
+   "When and how the Old Meridian Bridge was ruined.",
+   "Citadel Tower's owner and occupants.",
+   "Whether Harrow Trauma Center (SC-03) is part of Meridian General Hospital."
+  ],
+  "scale_note": "Derived so the eight district outlines total 142.8 km². Use for rough travel times only; the atlas is schematic."
+ },
+ "districts": [
+  {
+   "id": "CR",
+   "name": "Crownline",
+   "tagline": "Elite · Finance · Towers",
+   "label_point": [
+    1185,
+    305
+   ],
+   "polygon": [
+    [
+     843,
+     302
+    ],
+    [
+     862,
+     215
+    ],
+    [
+     900,
+     165
+    ],
+    [
+     1000,
+     140
+    ],
+    [
+     1060,
+     90
+    ],
+    [
+     1110,
+     20
+    ],
+    [
+     1300,
+     8
+    ],
+    [
+     1440,
+     8
+    ],
+    [
+     1500,
+     120
+    ],
+    [
+     1545,
+     200
+    ],
+    [
+     1545,
+     296
+    ],
+    [
+     1500,
+     335
+    ],
+    [
+     1395,
+     418
+    ],
+    [
+     1250,
+     405
+    ],
+    [
+     1000,
+     388
+    ],
+    [
+     872,
+     385
+    ]
+   ]
+  },
+  {
+   "id": "SC",
+   "name": "Saint Coil",
+   "tagline": "Civic · Medical · Admin",
+   "label_point": [
+    590,
+    430
+   ],
+   "polygon": [
+    [
+     210,
+     545
+    ],
+    [
+     255,
+     440
+    ],
+    [
+     330,
+     365
+    ],
+    [
+     440,
+     320
+    ],
+    [
+     560,
+     300
+    ],
+    [
+     843,
+     302
+    ],
+    [
+     862,
+     340
+    ],
+    [
+     860,
+     430
+    ],
+    [
+     832,
+     520
+    ],
+    [
+     826,
+     640
+    ],
+    [
+     790,
+     720
+    ],
+    [
+     697,
+     762
+    ],
+    [
+     560,
+     735
+    ],
+    [
+     420,
+     705
+    ],
+    [
+     330,
+     665
+    ],
+    [
+     280,
+     620
+    ]
+   ]
+  },
+  {
+   "id": "LM",
+   "name": "Lantern Mile",
+   "tagline": "Nightlife · Entertainment · Culture",
+   "label_point": [
+    1120,
+    530
+   ],
+   "polygon": [
+    [
+     872,
+     385
+    ],
+    [
+     1000,
+     388
+    ],
+    [
+     1250,
+     405
+    ],
+    [
+     1395,
+     418
+    ],
+    [
+     1428,
+     490
+    ],
+    [
+     1428,
+     620
+    ],
+    [
+     1441,
+     723
+    ],
+    [
+     1400,
+     770
+    ],
+    [
+     1300,
+     800
+    ],
+    [
+     1160,
+     815
+    ],
+    [
+     1100,
+     835
+    ],
+    [
+     1040,
+     800
+    ],
+    [
+     1000,
+     770
+    ],
+    [
+     900,
+     705
+    ],
+    [
+     845,
+     640
+    ],
+    [
+     838,
+     520
+    ],
+    [
+     860,
+     430
+    ]
+   ]
+  },
+  {
+   "id": "HS",
+   "name": "Halo Stack",
+   "tagline": "Research · Transit · Tech",
+   "label_point": [
+    1665,
+    545
+   ],
+   "polygon": [
+    [
+     1545,
+     296
+    ],
+    [
+     1650,
+     282
+    ],
+    [
+     1790,
+     300
+    ],
+    [
+     1900,
+     365
+    ],
+    [
+     1950,
+     470
+    ],
+    [
+     1960,
+     610
+    ],
+    [
+     1925,
+     760
+    ],
+    [
+     1860,
+     860
+    ],
+    [
+     1780,
+     900
+    ],
+    [
+     1699,
+     900
+    ],
+    [
+     1580,
+     880
+    ],
+    [
+     1480,
+     820
+    ],
+    [
+     1441,
+     723
+    ],
+    [
+     1428,
+     620
+    ],
+    [
+     1428,
+     490
+    ],
+    [
+     1395,
+     418
+    ],
+    [
+     1500,
+     335
+    ]
+   ]
+  },
+  {
+   "id": "GR",
+   "name": "The Graft",
+   "tagline": "Workshops · Factories · Housing",
+   "label_point": [
+    1490,
+    970
+   ],
+   "polygon": [
+    [
+     1060,
+     840
+    ],
+    [
+     1160,
+     815
+    ],
+    [
+     1300,
+     800
+    ],
+    [
+     1400,
+     770
+    ],
+    [
+     1441,
+     723
+    ],
+    [
+     1480,
+     820
+    ],
+    [
+     1580,
+     880
+    ],
+    [
+     1699,
+     900
+    ],
+    [
+     1780,
+     900
+    ],
+    [
+     1835,
+     950
+    ],
+    [
+     1845,
+     1060
+    ],
+    [
+     1880,
+     1180
+    ],
+    [
+     1885,
+     1290
+    ],
+    [
+     1700,
+     1310
+    ],
+    [
+     1520,
+     1298
+    ],
+    [
+     1380,
+     1272
+    ],
+    [
+     1250,
+     1235
+    ],
+    [
+     1150,
+     1190
+    ],
+    [
+     1090,
+     1130
+    ],
+    [
+     1075,
+     1020
+    ],
+    [
+     1060,
+     930
+    ]
+   ]
+  },
+  {
+   "id": "TI",
+   "name": "Tidehook",
+   "tagline": "Port · Cargo · Industry",
+   "label_point": [
+    1140,
+    1385
+   ],
+   "polygon": [
+    [
+     790,
+     1090
+    ],
+    [
+     960,
+     1090
+    ],
+    [
+     1050,
+     1160
+    ],
+    [
+     1150,
+     1250
+    ],
+    [
+     1380,
+     1300
+    ],
+    [
+     1520,
+     1335
+    ],
+    [
+     1700,
+     1345
+    ],
+    [
+     1885,
+     1330
+    ],
+    [
+     1890,
+     1400
+    ],
+    [
+     1860,
+     1520
+    ],
+    [
+     1800,
+     1580
+    ],
+    [
+     1700,
+     1610
+    ],
+    [
+     1500,
+     1650
+    ],
+    [
+     1250,
+     1660
+    ],
+    [
+     1000,
+     1660
+    ],
+    [
+     780,
+     1650
+    ],
+    [
+     690,
+     1590
+    ],
+    [
+     680,
+     1480
+    ],
+    [
+     760,
+     1440
+    ],
+    [
+     800,
+     1330
+    ],
+    [
+     790,
+     1250
+    ],
+    [
+     760,
+     1160
+    ]
+   ]
+  },
+  {
+   "id": "AS",
+   "name": "Ashborough",
+   "tagline": "Terraces · Memorials · Reclaimed",
+   "label_point": [
+    400,
+    1035
+   ],
+   "polygon": [
+    [
+     301,
+     706
+    ],
+    [
+     420,
+     713
+    ],
+    [
+     560,
+     741
+    ],
+    [
+     697,
+     762
+    ],
+    [
+     727,
+     881
+    ],
+    [
+     740,
+     960
+    ],
+    [
+     720,
+     1060
+    ],
+    [
+     680,
+     1110
+    ],
+    [
+     610,
+     1170
+    ],
+    [
+     540,
+     1240
+    ],
+    [
+     497,
+     1290
+    ],
+    [
+     440,
+     1345
+    ],
+    [
+     360,
+     1375
+    ],
+    [
+     280,
+     1350
+    ],
+    [
+     200,
+     1290
+    ],
+    [
+     100,
+     1250
+    ],
+    [
+     55,
+     1170
+    ],
+    [
+     42,
+     1040
+    ],
+    [
+     60,
+     930
+    ],
+    [
+     120,
+     850
+    ],
+    [
+     200,
+     780
+    ]
+   ]
+  },
+  {
+   "id": "BW",
+   "name": "Breakwater",
+   "tagline": "Coastal Defense · Utilities · Shelters",
+   "label_point": [
+    1060,
+    1745
+   ],
+   "polygon": [
+    [
+     60,
+     1260
+    ],
+    [
+     100,
+     1250
+    ],
+    [
+     200,
+     1300
+    ],
+    [
+     300,
+     1380
+    ],
+    [
+     400,
+     1520
+    ],
+    [
+     480,
+     1600
+    ],
+    [
+     600,
+     1650
+    ],
+    [
+     780,
+     1650
+    ],
+    [
+     1000,
+     1660
+    ],
+    [
+     1250,
+     1660
+    ],
+    [
+     1500,
+     1650
+    ],
+    [
+     1700,
+     1610
+    ],
+    [
+     1800,
+     1580
+    ],
+    [
+     1860,
+     1520
+    ],
+    [
+     1890,
+     1430
+    ],
+    [
+     1935,
+     1500
+    ],
+    [
+     1930,
+     1620
+    ],
+    [
+     1860,
+     1720
+    ],
+    [
+     1700,
+     1790
+    ],
+    [
+     1500,
+     1845
+    ],
+    [
+     1250,
+     1880
+    ],
+    [
+     1000,
+     1880
+    ],
+    [
+     760,
+     1860
+    ],
+    [
+     600,
+     1820
+    ],
+    [
+     460,
+     1740
+    ],
+    [
+     400,
+     1640
+    ],
+    [
+     330,
+     1560
+    ],
+    [
+     200,
+     1480
+    ],
+    [
+     90,
+     1400
+    ],
+    [
+     45,
+     1320
+    ]
+   ]
+  }
+ ],
+ "margin_zones": [
+  {
+   "id": "MZ-NR",
+   "name": "North Ridge Settlements",
+   "kind": "outer_settlements",
+   "label_point": [
+    690,
+    70
+   ],
+   "polygon": [
+    [
+     240,
+     330
+    ],
+    [
+     300,
+     250
+    ],
+    [
+     450,
+     190
+    ],
+    [
+     700,
+     120
+    ],
+    [
+     900,
+     80
+    ],
+    [
+     1060,
+     10
+    ],
+    [
+     1110,
+     0
+    ],
+    [
+     600,
+     0
+    ],
+    [
+     300,
+     0
+    ],
+    [
+     180,
+     150
+    ],
+    [
+     200,
+     300
+    ]
+   ],
+   "note": "Shown on the base atlas outside the eight districts. Whether these settlements sit inside or beyond the landward perimeter wall is NOT fixed by this atlas — Keeper decision."
+  },
+  {
+   "id": "MZ-WF",
+   "name": "Westfield Terraces",
+   "kind": "agricultural_margin",
+   "label_point": [
+    70,
+    560
+   ],
+   "polygon": [
+    [
+     0,
+     380
+    ],
+    [
+     160,
+     360
+    ],
+    [
+     210,
+     545
+    ],
+    [
+     160,
+     640
+    ],
+    [
+     90,
+     720
+    ],
+    [
+     0,
+     720
+    ]
+   ],
+   "note": "Farm plots west of Saint Coil, reached by Fieldgate Bridge. Name is new atlas canon; perimeter status is a Keeper decision."
+  },
+  {
+   "id": "MZ-EI",
+   "name": "Eastgate Islands",
+   "kind": "offshore_islands",
+   "label_point": [
+    1860,
+    130
+   ],
+   "polygon": [
+    [
+     1730,
+     60
+    ],
+    [
+     1990,
+     40
+    ],
+    [
+     2040,
+     260
+    ],
+    [
+     1900,
+     300
+    ],
+    [
+     1760,
+     270
+    ]
+   ],
+   "note": "Offshore islets northeast of Halo Stack. No fixed bridge is drawn; reached by the Eastgate Ferry Lane. Ownership and population undecided."
+  },
+  {
+   "id": "MZ-EB",
+   "name": "East Bank",
+   "kind": "riverbank_margin",
+   "label_point": [
+    1960,
+    1000
+   ],
+   "polygon": [
+    [
+     1930,
+     700
+    ],
+    [
+     2048,
+     680
+    ],
+    [
+     2048,
+     1420
+    ],
+    [
+     1920,
+     1440
+    ],
+    [
+     1895,
+     1260
+    ],
+    [
+     1880,
+     1120
+    ],
+    [
+     1900,
+     900
+    ]
+   ],
+   "note": "Wooded bank east of The Graft, reached by Eastbank Bridge. Perimeter status is a Keeper decision."
+  }
+ ],
+ "waterways": [
+  {
+   "id": "WW-01",
+   "name": "Meridian Harbor",
+   "kind": "harbor",
+   "label_point": [
+    690,
+    1300
+   ],
+   "polygon": [
+    [
+     700,
+     800
+    ],
+    [
+     760,
+     790
+    ],
+    [
+     1000,
+     780
+    ],
+    [
+     1060,
+     860
+    ],
+    [
+     1070,
+     1000
+    ],
+    [
+     1000,
+     1080
+    ],
+    [
+     800,
+     1080
+    ],
+    [
+     760,
+     1160
+    ],
+    [
+     790,
+     1260
+    ],
+    [
+     760,
+     1420
+    ],
+    [
+     650,
+     1395
+    ],
+    [
+     560,
+     1350
+    ],
+    [
+     500,
+     1290
+    ],
+    [
+     600,
+     1170
+    ],
+    [
+     700,
+     1060
+    ],
+    [
+     740,
+     960
+    ],
+    [
+     727,
+     880
+    ]
+   ],
+   "note": "The inner harbor between Ashborough, The Graft and Tidehook; open to the Atlantic through the Gantry Mouth."
+  },
+  {
+   "id": "WW-02",
+   "name": "Saint Coil Canal",
+   "kind": "canal",
+   "label_point": [
+    560,
+    680
+   ],
+   "centerline": [
+    [
+     220,
+     600
+    ],
+    [
+     300,
+     640
+    ],
+    [
+     420,
+     660
+    ],
+    [
+     560,
+     690
+    ],
+    [
+     680,
+     700
+    ],
+    [
+     740,
+     740
+    ]
+   ],
+   "note": "Separates Saint Coil from Ashborough; crossed by Lychgate Bridge and The Blue Stair."
+  },
+  {
+   "id": "WW-03",
+   "name": "Meridian Cut",
+   "kind": "estuarial_channel",
+   "label_point": [
+    1250,
+    830
+   ],
+   "centerline": [
+    [
+     760,
+     770
+    ],
+    [
+     1000,
+     785
+    ],
+    [
+     1080,
+     830
+    ],
+    [
+     1200,
+     835
+    ],
+    [
+     1330,
+     825
+    ],
+    [
+     1430,
+     800
+    ]
+   ],
+   "note": "Existing canon waterway crossed by MR-25 Meridian Reach Bridge; this atlas places it along the inner harbor's north arm, below Lantern Mile."
+  },
+  {
+   "id": "WW-04",
+   "name": "Graft Reach",
+   "kind": "channel",
+   "label_point": [
+    1450,
+    1290
+   ],
+   "centerline": [
+    [
+     1070,
+     1190
+    ],
+    [
+     1150,
+     1250
+    ],
+    [
+     1300,
+     1290
+    ],
+    [
+     1500,
+     1322
+    ],
+    [
+     1700,
+     1335
+    ],
+    [
+     1860,
+     1320
+    ]
+   ],
+   "note": "Working channel between The Graft and Tidehook; four bridges cross it."
+  },
+  {
+   "id": "WW-05",
+   "name": "Ridgewater",
+   "kind": "river",
+   "label_point": [
+    640,
+    255
+   ],
+   "centerline": [
+    [
+     200,
+     420
+    ],
+    [
+     260,
+     350
+    ],
+    [
+     340,
+     300
+    ],
+    [
+     460,
+     255
+    ],
+    [
+     600,
+     240
+    ],
+    [
+     750,
+     200
+    ],
+    [
+     860,
+     150
+    ],
+    [
+     960,
+     120
+    ],
+    [
+     1060,
+     80
+    ],
+    [
+     1100,
+     40
+    ]
+   ],
+   "note": "River between the North Ridge Settlements and Saint Coil/Crownline."
+  },
+  {
+   "id": "WW-06",
+   "name": "Westwater",
+   "kind": "river",
+   "label_point": [
+    150,
+    480
+   ],
+   "centerline": [
+    [
+     200,
+     420
+    ],
+    [
+     220,
+     480
+    ],
+    [
+     200,
+     560
+    ],
+    [
+     210,
+     620
+    ],
+    [
+     150,
+     700
+    ],
+    [
+     80,
+     760
+    ]
+   ],
+   "note": "Channel dividing Saint Coil from Westfield Terraces and Ashborough's northwest edge."
+  },
+  {
+   "id": "WW-07",
+   "name": "East Sound",
+   "kind": "sound",
+   "label_point": [
+    1960,
+    840
+   ],
+   "centerline": [
+    [
+     1985,
+     430
+    ],
+    [
+     1995,
+     600
+    ],
+    [
+     1950,
+     760
+    ],
+    [
+     1905,
+     880
+    ],
+    [
+     1905,
+     1100
+    ],
+    [
+     1915,
+     1300
+    ]
+   ],
+   "note": "Named after the existing East Sound Desal (BW-10). Water east of Halo Stack and The Graft."
+  },
+  {
+   "id": "WW-08",
+   "name": "Gantry Mouth",
+   "kind": "harbor_entrance",
+   "label_point": [
+    600,
+    1400
+   ],
+   "centerline": [
+    [
+     600,
+     1340
+    ],
+    [
+     610,
+     1420
+    ],
+    [
+     640,
+     1500
+    ]
+   ],
+   "note": "The harbor entrance spanned by the Gantry Mouth Bascule."
+  }
+ ],
+ "transit_stations": [
+  {
+   "id": "T-1",
+   "name": "Coilgate Interchange",
+   "point": [
+    843,
+    302
+   ],
+   "districts": [
+    "SC",
+    "CR",
+    "LM"
+   ],
+   "routes": [
+    "MR-01",
+    "MR-02",
+    "MR-03"
+   ]
+  },
+  {
+   "id": "T-2",
+   "name": "Citadel Junction",
+   "point": [
+    1395,
+    418
+   ],
+   "districts": [
+    "CR",
+    "LM",
+    "HS"
+   ],
+   "routes": [
+    "MR-04",
+    "ST-CR-05",
+    "ST-CR-13"
+   ]
+  },
+  {
+   "id": "T-3",
+   "name": "Canal Mouth Interchange",
+   "point": [
+    697,
+    762
+   ],
+   "districts": [
+    "SC",
+    "AS"
+   ],
+   "routes": [
+    "MR-03",
+    "MR-06",
+    "MR-07",
+    "MR-25"
+   ]
+  },
+  {
+   "id": "T-4",
+   "name": "Spindle West Gate",
+   "point": [
+    1441,
+    723
+   ],
+   "districts": [
+    "LM",
+    "HS",
+    "GR"
+   ],
+   "routes": [
+    "MR-05",
+    "ST-LM-11"
+   ]
+  },
+  {
+   "id": "T-5",
+   "name": "Spindle South Gate",
+   "point": [
+    1699,
+    873
+   ],
+   "districts": [
+    "HS",
+    "GR"
+   ],
+   "routes": [
+    "MR-05",
+    "MR-08"
+   ]
+  },
+  {
+   "id": "T-6",
+   "name": "Saltstep Junction",
+   "point": [
+    1843,
+    1416
+   ],
+   "districts": [
+    "TI",
+    "GR",
+    "BW"
+   ],
+   "routes": [
+    "MR-08",
+    "MR-09"
+   ]
+  }
+ ],
+ "highways": [
+  {
+   "id": "MR-01",
+   "name": "Coilgate Expressway",
+   "short": "Coilgate",
+   "class": "expressway",
+   "map_line": "yellow",
+   "polyline": [
+    [
+     505,
+     310
+    ],
+    [
+     580,
+     300
+    ],
+    [
+     700,
+     297
+    ],
+    [
+     843,
+     302
+    ]
+   ],
+   "description": "Saint Coil's northern belt along the Ridgewater bank. Court vans, ambulance convoys and registry buses use it to reach Coilgate Interchange.",
+   "from": "Registry Bridge, Saint Coil",
+   "to": "Coilgate Interchange (T-1)",
+   "length_m_est": 2610,
+   "connects_to": [
+    "MR-02",
+    "MR-03",
+    "MR-21",
+    "ST-SC-05",
+    "ST-SC-12",
+    "T-1"
+   ],
+   "districts": [
+    "SC",
+    "CR"
+   ]
+  },
+  {
+   "id": "MR-02",
+   "name": "Crown Ridge Expressway",
+   "short": "Crown Ridge",
+   "class": "expressway",
+   "map_line": "yellow",
+   "polyline": [
+    [
+     843,
+     302
+    ],
+    [
+     856,
+     250
+    ],
+    [
+     868,
+     195
+    ],
+    [
+     895,
+     168
+    ],
+    [
+     950,
+     158
+    ],
+    [
+     1010,
+     145
+    ],
+    [
+     1060,
+     132
+    ],
+    [
+     1110,
+     118
+    ]
+   ],
+   "description": "Climbs from Coilgate Interchange onto Crownline's stabilized terraces and runs its north shore. Toll gantries read residency credentials; magnetic guideway lane for hover sedans.",
+   "from": "Coilgate Interchange (T-1)",
+   "to": "Ivory Ridge Road, upper Crownline",
+   "length_m_est": 2840,
+   "connects_to": [
+    "MR-01",
+    "MR-03",
+    "MR-23",
+    "MR-24",
+    "ST-CR-10",
+    "ST-CR-12",
+    "ST-CR-14",
+    "T-1"
+   ],
+   "districts": [
+    "CR",
+    "SC"
+   ]
+  },
+  {
+   "id": "MR-03",
+   "name": "Westway",
+   "short": "Westway",
+   "class": "expressway",
+   "map_line": "yellow",
+   "polyline": [
+    [
+     843,
+     302
+    ],
+    [
+     862,
+     340
+    ],
+    [
+     868,
+     400
+    ],
+    [
+     856,
+     455
+    ],
+    [
+     840,
+     510
+    ],
+    [
+     832,
+     570
+    ],
+    [
+     830,
+     640
+    ],
+    [
+     818,
+     690
+    ],
+    [
+     780,
+     725
+    ],
+    [
+     735,
+     750
+    ],
+    [
+     697,
+     762
+    ]
+   ],
+   "description": "North–south trunk on the seam between Saint Coil and Lantern Mile, linking Coilgate Interchange to Canal Mouth Interchange. The busiest commuter route on the west side.",
+   "from": "Coilgate Interchange (T-1)",
+   "to": "Canal Mouth Interchange (T-3)",
+   "length_m_est": 4160,
+   "connects_to": [
+    "MR-01",
+    "MR-02",
+    "MR-04",
+    "MR-06",
+    "MR-07",
+    "MR-25",
+    "ST-SC-06",
+    "ST-SC-09",
+    "T-1",
+    "T-3"
+   ],
+   "districts": [
+    "CR",
+    "SC",
+    "LM",
+    "AS"
+   ]
+  },
+  {
+   "id": "MR-04",
+   "name": "Crown Concourse",
+   "short": "Concourse",
+   "class": "expressway",
+   "map_line": "yellow",
+   "polyline": [
+    [
+     868,
+     385
+    ],
+    [
+     1000,
+     388
+    ],
+    [
+     1120,
+     396
+    ],
+    [
+     1250,
+     406
+    ],
+    [
+     1340,
+     414
+    ],
+    [
+     1395,
+     418
+    ],
+    [
+     1450,
+     378
+    ],
+    [
+     1500,
+     336
+    ],
+    [
+     1545,
+     298
+    ],
+    [
+     1600,
+     288
+    ]
+   ],
+   "description": "Elevated boundary road between Crownline and Lantern Mile. Crownline residents call the neon below it 'the view'; Lantern Mile workers call the Concourse 'the ceiling'.",
+   "from": "Westway at Crownline/Lantern Mile seam",
+   "to": "Halo Stack north shore via Citadel Junction (T-2)",
+   "length_m_est": 5970,
+   "connects_to": [
+    "MR-03",
+    "ST-CR-05",
+    "ST-CR-09",
+    "ST-CR-13",
+    "ST-CR-15",
+    "ST-HS-13",
+    "T-2"
+   ],
+   "districts": [
+    "CR",
+    "SC",
+    "LM",
+    "HS"
+   ]
+  },
+  {
+   "id": "MR-05",
+   "name": "Halo Beltway",
+   "short": "Beltway",
+   "class": "ring_expressway",
+   "map_line": "yellow",
+   "polyline": [
+    [
+     1665,
+     375
+    ],
+    [
+     1707,
+     379
+    ],
+    [
+     1747,
+     390
+    ],
+    [
+     1785,
+     408
+    ],
+    [
+     1819,
+     433
+    ],
+    [
+     1849,
+     464
+    ],
+    [
+     1873,
+     500
+    ],
+    [
+     1891,
+     539
+    ],
+    [
+     1901,
+     582
+    ],
+    [
+     1905,
+     625
+    ],
+    [
+     1901,
+     668
+    ],
+    [
+     1891,
+     711
+    ],
+    [
+     1873,
+     750
+    ],
+    [
+     1849,
+     786
+    ],
+    [
+     1819,
+     817
+    ],
+    [
+     1785,
+     842
+    ],
+    [
+     1747,
+     860
+    ],
+    [
+     1707,
+     871
+    ],
+    [
+     1665,
+     875
+    ],
+    [
+     1623,
+     871
+    ],
+    [
+     1583,
+     860
+    ],
+    [
+     1545,
+     842
+    ],
+    [
+     1511,
+     817
+    ],
+    [
+     1481,
+     786
+    ],
+    [
+     1457,
+     750
+    ],
+    [
+     1439,
+     711
+    ],
+    [
+     1429,
+     668
+    ],
+    [
+     1425,
+     625
+    ],
+    [
+     1429,
+     582
+    ],
+    [
+     1439,
+     539
+    ],
+    [
+     1457,
+     500
+    ],
+    [
+     1481,
+     464
+    ],
+    [
+     1511,
+     433
+    ],
+    [
+     1545,
+     408
+    ],
+    [
+     1583,
+     390
+    ],
+    [
+     1623,
+     379
+    ],
+    [
+     1665,
+     375
+    ]
+   ],
+   "closed": true,
+   "description": "Ring expressway around Halo Stack. Upper decks carry corporate traffic; a lower service deck feeds the Undersink. Spindle West Gate and Spindle South Gate interchange with it.",
+   "from": "Loop around Halo Stack",
+   "to": "Spindle West Gate (T-4) and Spindle South Gate (T-5)",
+   "length_m_est": 11830,
+   "connects_to": [
+    "MR-08",
+    "ST-CR-13",
+    "ST-HS-02",
+    "ST-HS-03",
+    "ST-HS-06",
+    "ST-HS-08",
+    "ST-HS-09",
+    "ST-HS-10",
+    "ST-HS-11",
+    "ST-HS-12",
+    "ST-HS-14",
+    "ST-LM-04",
+    "ST-LM-11",
+    "T-4",
+    "T-5"
+   ],
+   "districts": [
+    "HS",
+    "GR",
+    "LM"
+   ]
+  },
+  {
+   "id": "MR-06",
+   "name": "Canal Expressway",
+   "short": "Canal",
+   "class": "expressway",
+   "map_line": "yellow",
+   "polyline": [
+    [
+     697,
+     762
+    ],
+    [
+     630,
+     752
+    ],
+    [
+     560,
+     741
+    ],
+    [
+     490,
+     725
+    ],
+    [
+     420,
+     713
+    ],
+    [
+     350,
+     707
+    ],
+    [
+     301,
+     706
+    ]
+   ],
+   "description": "Runs west from Canal Mouth Interchange along Ashborough's northern edge and the Saint Coil Canal, joining the Memorial Ring.",
+   "from": "Canal Mouth Interchange (T-3)",
+   "to": "Memorial Ring, northwest Ashborough",
+   "length_m_est": 3080,
+   "connects_to": [
+    "MR-03",
+    "MR-07",
+    "MR-25",
+    "MR-28",
+    "MR-29",
+    "ST-SC-03",
+    "ST-SC-13",
+    "T-3"
+   ],
+   "districts": [
+    "SC",
+    "AS"
+   ]
+  },
+  {
+   "id": "MR-07",
+   "name": "Memorial Ring",
+   "short": "Memorial",
+   "class": "ring_expressway",
+   "map_line": "yellow",
+   "polyline": [
+    [
+     301,
+     706
+    ],
+    [
+     296,
+     735
+    ],
+    [
+     252,
+     762
+    ],
+    [
+     189,
+     792
+    ],
+    [
+     140,
+     832
+    ],
+    [
+     105,
+     874
+    ],
+    [
+     72,
+     916
+    ],
+    [
+     56,
+     965
+    ],
+    [
+     49,
+     1035
+    ],
+    [
+     56,
+     1105
+    ],
+    [
+     70,
+     1175
+    ],
+    [
+     100,
+     1222
+    ],
+    [
+     160,
+     1240
+    ],
+    [
+     231,
+     1255
+    ],
+    [
+     245,
+     1306
+    ],
+    [
+     280,
+     1348
+    ],
+    [
+     336,
+     1369
+    ],
+    [
+     392,
+     1369
+    ],
+    [
+     434,
+     1348
+    ],
+    [
+     476,
+     1313
+    ],
+    [
+     500,
+     1275
+    ],
+    [
+     530,
+     1235
+    ],
+    [
+     575,
+     1195
+    ],
+    [
+     620,
+     1160
+    ],
+    [
+     670,
+     1112
+    ],
+    [
+     705,
+     1058
+    ],
+    [
+     722,
+     1000
+    ],
+    [
+     734,
+     944
+    ],
+    [
+     727,
+     881
+    ],
+    [
+     713,
+     811
+    ],
+    [
+     697,
+     762
+    ]
+   ],
+   "description": "Ashborough's loop highway, circling the terraces and passing the Meridian Memorial Grounds. Funeral processions have right of way on the inner lane by long custom, not by law.",
+   "from": "Loop around Ashborough",
+   "to": "Canal Mouth Interchange (T-3)",
+   "length_m_est": 13470,
+   "connects_to": [
+    "MR-03",
+    "MR-06",
+    "MR-25",
+    "MR-26",
+    "MR-28",
+    "MR-35",
+    "ST-AS-02",
+    "ST-AS-05",
+    "ST-AS-07",
+    "ST-AS-09",
+    "ST-AS-12",
+    "ST-AS-13",
+    "ST-SC-13",
+    "T-3"
+   ],
+   "districts": [
+    "AS",
+    "BW",
+    "SC"
+   ]
+  },
+  {
+   "id": "MR-08",
+   "name": "Foundry Freeway",
+   "short": "Foundry",
+   "class": "freeway",
+   "map_line": "yellow",
+   "polyline": [
+    [
+     1699,
+     873
+    ],
+    [
+     1783,
+     887
+    ],
+    [
+     1825,
+     922
+    ],
+    [
+     1839,
+     964
+    ],
+    [
+     1839,
+     1041
+    ],
+    [
+     1852,
+     1097
+    ],
+    [
+     1880,
+     1180
+    ],
+    [
+     1887,
+     1243
+    ],
+    [
+     1872,
+     1310
+    ],
+    [
+     1853,
+     1369
+    ],
+    [
+     1843,
+     1416
+    ]
+   ],
+   "description": "Heavy-freight route down The Graft's eastern edge from Spindle South Gate to Saltstep Junction. Fabrication trucks, ore haulers and night shift buses.",
+   "from": "Spindle South Gate (T-5)",
+   "to": "Saltstep Junction (T-6)",
+   "length_m_est": 4990,
+   "connects_to": [
+    "MR-05",
+    "MR-09",
+    "MR-36",
+    "ST-GR-07",
+    "ST-GR-12",
+    "T-5",
+    "T-6"
+   ],
+   "districts": [
+    "HS",
+    "GR",
+    "TI"
+   ]
+  },
+  {
+   "id": "MR-09",
+   "name": "Tidehook Freight Expressway",
+   "short": "Freight",
+   "class": "expressway",
+   "map_line": "yellow",
+   "polyline": [
+    [
+     1843,
+     1416
+    ],
+    [
+     1806,
+     1437
+    ],
+    [
+     1700,
+     1438
+    ],
+    [
+     1580,
+     1438
+    ],
+    [
+     1538,
+     1425
+    ],
+    [
+     1524,
+     1407
+    ],
+    [
+     1450,
+     1406
+    ],
+    [
+     1350,
+     1407
+    ],
+    [
+     1200,
+     1410
+    ],
+    [
+     1050,
+     1412
+    ],
+    [
+     940,
+     1414
+    ],
+    [
+     860,
+     1430
+    ],
+    [
+     790,
+     1450
+    ],
+    [
+     741,
+     1460
+    ]
+   ],
+   "description": "Container trunk through Tidehook from Saltstep Junction to the western quays and the Gantry Mouth Bascule. Customs scanners sit at both ends.",
+   "from": "Saltstep Junction (T-6)",
+   "to": "Gantry Mouth Bascule, west Tidehook",
+   "length_m_est": 8640,
+   "connects_to": [
+    "AL-TI-01",
+    "AL-TI-03",
+    "FL-02",
+    "MR-08",
+    "MR-10",
+    "MR-34",
+    "ST-TI-05",
+    "ST-TI-15",
+    "ST-TI-16",
+    "T-6"
+   ],
+   "districts": [
+    "TI"
+   ]
+  },
+  {
+   "id": "MR-10",
+   "name": "Furnace Cut",
+   "short": "Furnace Cut",
+   "class": "expressway",
+   "map_line": "yellow",
+   "polyline": [
+    [
+     1400,
+     960
+    ],
+    [
+     1430,
+     1060
+    ],
+    [
+     1468,
+     1104
+    ],
+    [
+     1510,
+     1150
+    ],
+    [
+     1528,
+     1200
+    ],
+    [
+     1528,
+     1300
+    ],
+    [
+     1528,
+     1407
+    ]
+   ],
+   "description": "Sunken expressway cut through The Graft's factory blocks down to the Tidehook Freight Expressway. Railmouth Underpass sits beneath its northern ramps.",
+   "from": "Smelter Street, central Graft",
+   "to": "Tidehook Freight Expressway",
+   "length_m_est": 3730,
+   "connects_to": [
+    "MR-09",
+    "MR-33",
+    "ST-GR-08",
+    "ST-GR-12",
+    "ST-TI-14"
+   ],
+   "districts": [
+    "GR",
+    "TI"
+   ]
+  },
+  {
+   "id": "MR-11",
+   "name": "Ridgeline Parkway",
+   "short": "Ridgeline",
+   "class": "parkway",
+   "map_line": "pale",
+   "polyline": [
+    [
+     252,
+     322
+    ],
+    [
+     301,
+     294
+    ],
+    [
+     364,
+     266
+    ],
+    [
+     406,
+     238
+    ],
+    [
+     476,
+     217
+    ],
+    [
+     560,
+     203
+    ],
+    [
+     630,
+     189
+    ],
+    [
+     700,
+     165
+    ],
+    [
+     775,
+     130
+    ],
+    [
+     850,
+     108
+    ],
+    [
+     950,
+     95
+    ],
+    [
+     1010,
+     75
+    ],
+    [
+     1080,
+     30
+    ],
+    [
+     1110,
+     8
+    ]
+   ],
+   "description": "Two-lane parkway along the North Ridge Settlements bank of the Ridgewater. Not a yellow expressway on the base atlas; included because every north bridge lands on it.",
+   "from": "Westwater Bridge",
+   "to": "North Ridge Settlements, east end",
+   "length_m_est": 7110,
+   "connects_to": [
+    "MR-20",
+    "MR-21",
+    "MR-22",
+    "MR-24"
+   ],
+   "districts": [
+    "CR"
+   ]
+  },
+  {
+   "id": "MR-12",
+   "name": "Lantern Causeway",
+   "short": "Causeway",
+   "class": "neon_boulevard",
+   "map_line": "pink",
+   "polyline": [
+    [
+     1000,
+     770
+    ],
+    [
+     1060,
+     800
+    ],
+    [
+     1098,
+     818
+    ],
+    [
+     1140,
+     874
+    ],
+    [
+     1110,
+     950
+    ],
+    [
+     1085,
+     1050
+    ],
+    [
+     1100,
+     1140
+    ],
+    [
+     1160,
+     1190
+    ],
+    [
+     1260,
+     1215
+    ],
+    [
+     1360,
+     1240
+    ],
+    [
+     1440,
+     1268
+    ],
+    [
+     1560,
+     1290
+    ],
+    [
+     1700,
+     1310
+    ],
+    [
+     1800,
+     1300
+    ],
+    [
+     1860,
+     1290
+    ]
+   ],
+   "description": "Pink-lit boulevard on the base atlas. Leaves Lantern Mile's south tip, crosses Velvet Crossing and runs the western and southern edge of The Graft beside the Graft Reach to the Foundry Freeway.",
+   "from": "Meridian Reach Bridge Lantern Mile ramp",
+   "to": "Foundry Freeway, east Graft",
+   "length_m_est": 9610,
+   "connects_to": [
+    "MR-25",
+    "MR-30",
+    "MR-31",
+    "MR-32",
+    "ST-GR-01",
+    "ST-GR-03",
+    "ST-GR-07",
+    "ST-GR-12",
+    "ST-GR-13",
+    "ST-LM-06",
+    "ST-LM-10",
+    "ST-LM-13"
+   ],
+   "districts": [
+    "LM",
+    "GR"
+   ]
+  }
+ ],
+ "bridges": [
+  {
+   "id": "MR-20",
+   "name": "Westwater Bridge",
+   "type": "road",
+   "status": "open",
+   "polyline": [
+    [
+     252,
+     329
+    ],
+    [
+     284,
+     355
+    ],
+    [
+     315,
+     378
+    ]
+   ],
+   "connects": [
+    "MZ-NR",
+    "SC"
+   ],
+   "crosses": "WW-06",
+   "description": "Low girder bridge from the Ridgeline Parkway into Saint Coil's west quarter.",
+   "length_m_est": 610,
+   "connects_to": [
+    "MR-11",
+    "ST-SC-14"
+   ],
+   "districts": [
+    "SC"
+   ]
+  },
+  {
+   "id": "MR-21",
+   "name": "Registry Bridge",
+   "type": "road",
+   "status": "open",
+   "polyline": [
+    [
+     553,
+     203
+    ],
+    [
+     567,
+     248
+    ],
+    [
+     581,
+     294
+    ]
+   ],
+   "connects": [
+    "MZ-NR",
+    "SC"
+   ],
+   "crosses": "WW-05",
+   "description": "Settlement families cross it to queue at the Registry of Licensed Persons; the queue often starts on the bridge itself.",
+   "length_m_est": 730,
+   "connects_to": [
+    "MR-01",
+    "MR-11"
+   ],
+   "districts": [
+    "SC"
+   ]
+  },
+  {
+   "id": "MR-22",
+   "name": "Coilgate Bridge",
+   "type": "road",
+   "status": "open",
+   "polyline": [
+    [
+     796,
+     124
+    ],
+    [
+     813,
+     162
+    ],
+    [
+     830,
+     200
+    ]
+   ],
+   "connects": [
+    "MZ-NR",
+    "SC"
+   ],
+   "crosses": "WW-05",
+   "description": "Short span from the Ridgeline Parkway to the Coilgate Interchange approaches.",
+   "length_m_est": 640,
+   "connects_to": [
+    "MR-11",
+    "ST-CR-14"
+   ],
+   "districts": []
+  },
+  {
+   "id": "MR-23",
+   "name": "Crownwater Bridge",
+   "type": "road",
+   "status": "open",
+   "polyline": [
+    [
+     935,
+     50
+    ],
+    [
+     955,
+     105
+    ],
+    [
+     975,
+     160
+    ]
+   ],
+   "connects": [
+    "MZ-NR",
+    "CR"
+   ],
+   "crosses": "WW-05",
+   "description": "Gated Crownline span. Residency scanners on the south end; ridge workers need a day pass.",
+   "length_m_est": 900,
+   "connects_to": [
+    "MR-02",
+    "ST-CR-07"
+   ],
+   "districts": [
+    "CR"
+   ]
+  },
+  {
+   "id": "MR-24",
+   "name": "Heron Bridge",
+   "type": "road",
+   "status": "open",
+   "polyline": [
+    [
+     1005,
+     75
+    ],
+    [
+     1022,
+     105
+    ],
+    [
+     1040,
+     135
+    ]
+   ],
+   "connects": [
+    "MZ-NR",
+    "CR"
+   ],
+   "crosses": "WW-05",
+   "description": "Narrow service bridge used by gardeners, cleaners and delivery crews entering Crownline.",
+   "length_m_est": 530,
+   "connects_to": [
+    "MR-02",
+    "MR-11"
+   ],
+   "districts": [
+    "CR"
+   ]
+  },
+  {
+   "id": "MR-25",
+   "name": "Meridian Reach Bridge",
+   "type": "road_and_utility",
+   "status": "continuity_dependent",
+   "polyline": [
+    [
+     705,
+     766
+    ],
+    [
+     800,
+     768
+    ],
+    [
+     900,
+     768
+    ],
+    [
+     1000,
+     775
+    ],
+    [
+     1080,
+     805
+    ],
+    [
+     1200,
+     815
+    ],
+    [
+     1320,
+     812
+    ],
+    [
+     1430,
+     795
+    ]
+   ],
+   "connects": [
+    "SC",
+    "HS"
+   ],
+   "crosses": "WW-03",
+   "existing_canon": "02_WORLD/MUNICIPAL_STREET_ATLAS_2189.md",
+   "length_m_canon": 4020,
+   "break_point_illustrative": [
+    1080,
+    805
+   ],
+   "description": "Existing canon: 2.5-mile road and utility bridge from Saint Coil's east approach to Halo Stack's lower service approach over the Meridian Cut. This atlas adds a ramp down to the Lantern Mile shore near the Lantern Causeway. Destroyed in one tabletop group's continuity; intact on the base atlas. Set its status per table. The drawn line runs longer than 4.02 km at the derived map scale; the canon length governs.",
+   "lantern_mile_ramp": [
+    1000,
+    775
+   ],
+   "length_m_est": 5630,
+   "connects_to": [
+    "MR-03",
+    "MR-06",
+    "MR-07",
+    "MR-12",
+    "MR-30",
+    "ST-LM-06",
+    "ST-LM-10",
+    "ST-LM-13",
+    "T-3"
+   ],
+   "districts": [
+    "SC",
+    "AS",
+    "LM",
+    "GR"
+   ]
+  },
+  {
+   "id": "MR-26",
+   "name": "Old Meridian Bridge",
+   "type": "road",
+   "status": "ruined",
+   "polyline": [
+    [
+     720,
+     972
+    ],
+    [
+     800,
+     958
+    ],
+    [
+     881,
+     944
+    ],
+    [
+     965,
+     958
+    ],
+    [
+     1084,
+     986
+    ]
+   ],
+   "gap": [
+    [
+     881,
+     944
+    ],
+    [
+     965,
+     958
+    ]
+   ],
+   "connects": [
+    "AS",
+    "GR"
+   ],
+   "crosses": "WW-01",
+   "description": "Labelled ruined on the base atlas. The middle spans are gone; both stubs still stand and are walkable to their broken ends. When and how it fell is not fixed by this atlas.",
+   "length_m_est": 2850,
+   "connects_to": [
+    "MR-07",
+    "ST-AS-07"
+   ],
+   "districts": [
+    "AS",
+    "GR"
+   ]
+  },
+  {
+   "id": "MR-27",
+   "name": "Fieldgate Bridge",
+   "type": "road",
+   "status": "open",
+   "polyline": [
+    [
+     160,
+     555
+    ],
+    [
+     225,
+     557
+    ],
+    [
+     290,
+     560
+    ]
+   ],
+   "connects": [
+    "MZ-WF",
+    "SC"
+   ],
+   "crosses": "WW-06",
+   "description": "Farm traffic and produce trucks into Saint Coil's west quarter.",
+   "length_m_est": 1000,
+   "connects_to": [
+    "ST-SC-14"
+   ],
+   "districts": [
+    "SC"
+   ]
+  },
+  {
+   "id": "MR-28",
+   "name": "Lychgate Bridge",
+   "type": "road",
+   "status": "open",
+   "polyline": [
+    [
+     283,
+     595
+    ],
+    [
+     285,
+     645
+    ],
+    [
+     290,
+     700
+    ]
+   ],
+   "connects": [
+    "SC",
+    "AS"
+   ],
+   "crosses": "WW-02",
+   "description": "Carries hearses and families from Saint Coil's mortuaries toward Ashborough's cemeteries.",
+   "length_m_est": 810,
+   "connects_to": [
+    "MR-06",
+    "MR-07",
+    "ST-SC-13"
+   ],
+   "districts": [
+    "SC",
+    "AS"
+   ]
+  },
+  {
+   "id": "MR-29",
+   "name": "The Blue Stair",
+   "type": "footbridge",
+   "status": "open",
+   "polyline": [
+    [
+     440,
+     605
+    ],
+    [
+     400,
+     645
+    ],
+    [
+     360,
+     694
+    ]
+   ],
+   "connects": [
+    "SC",
+    "AS"
+   ],
+   "crosses": "WW-02",
+   "location_id": "SC-10",
+   "description": "Existing location SC-10: lit public footbridge over a deep channel linking court, hospital and transit.",
+   "length_m_est": 920,
+   "connects_to": [
+    "AL-SC-02",
+    "MR-06",
+    "ST-SC-03",
+    "ST-SC-10",
+    "ST-SC-13"
+   ],
+   "districts": [
+    "SC"
+   ]
+  },
+  {
+   "id": "MR-30",
+   "name": "Velvet Crossing",
+   "type": "road",
+   "status": "open",
+   "polyline": [
+    [
+     1098,
+     818
+    ],
+    [
+     1119,
+     846
+    ],
+    [
+     1140,
+     874
+    ]
+   ],
+   "connects": [
+    "LM",
+    "GR"
+   ],
+   "crosses": "WW-03",
+   "description": "Carries the Lantern Causeway from Lantern Mile's south tip into The Graft. Pink-lit; busy at shift change and closing time.",
+   "length_m_est": 540,
+   "connects_to": [
+    "MR-12",
+    "MR-25",
+    "ST-GR-12",
+    "ST-LM-06"
+   ],
+   "districts": [
+    "LM",
+    "GR"
+   ]
+  },
+  {
+   "id": "MR-31",
+   "name": "Patchwork Bridge",
+   "type": "road",
+   "status": "open",
+   "polyline": [
+    [
+     1098,
+     1140
+    ],
+    [
+     1105,
+     1175
+    ],
+    [
+     1112,
+     1210
+    ]
+   ],
+   "connects": [
+    "GR",
+    "TI"
+   ],
+   "crosses": "WW-04",
+   "description": "Patched so often its deck plates do not match. Graft residents walk it to dock shifts.",
+   "length_m_est": 550,
+   "connects_to": [
+    "MR-12",
+    "ST-TI-12"
+   ],
+   "districts": [
+    "GR",
+    "TI"
+   ]
+  },
+  {
+   "id": "MR-32",
+   "name": "Shiftchange Bridge",
+   "type": "road",
+   "status": "open",
+   "polyline": [
+    [
+     1231,
+     1203
+    ],
+    [
+     1224,
+     1224
+    ],
+    [
+     1217,
+     1245
+    ]
+   ],
+   "connects": [
+    "GR",
+    "TI"
+   ],
+   "crosses": "WW-04",
+   "description": "Pedestrian-heavy span packed twice a day when Tidehook shifts turn over.",
+   "length_m_est": 340,
+   "connects_to": [
+    "MR-12",
+    "ST-TI-13"
+   ],
+   "districts": [
+    "GR"
+   ]
+  },
+  {
+   "id": "MR-33",
+   "name": "Furnace Cut Bridge",
+   "type": "expressway",
+   "status": "open",
+   "polyline": [
+    [
+     1528,
+     1302
+    ],
+    [
+     1528,
+     1326
+    ],
+    [
+     1528,
+     1350
+    ]
+   ],
+   "connects": [
+    "GR",
+    "TI"
+   ],
+   "crosses": "WW-04",
+   "carries": "MR-10",
+   "description": "Carries the Furnace Cut expressway over the Graft Reach.",
+   "length_m_est": 370,
+   "connects_to": [
+    "MR-10",
+    "ST-TI-14"
+   ],
+   "districts": [
+    "GR",
+    "TI"
+   ]
+  },
+  {
+   "id": "MR-34",
+   "name": "Gantry Mouth Bascule",
+   "type": "bascule",
+   "status": "movable",
+   "polyline": [
+    [
+     462,
+     1306
+    ],
+    [
+     520,
+     1338
+    ],
+    [
+     574,
+     1369
+    ],
+    [
+     630,
+     1395
+    ],
+    [
+     741,
+     1460
+    ]
+   ],
+   "gap": [
+    [
+     574,
+     1369
+    ],
+    [
+     630,
+     1395
+    ]
+   ],
+   "connects": [
+    "AS",
+    "TI"
+   ],
+   "crosses": "WW-08",
+   "description": "Twin-leaf lift bridge across the harbor entrance, drawn on the base atlas with its leaves raised. Closed to road traffic whenever ships pass; the lift schedule is a usable pressure in chases.",
+   "length_m_est": 2450,
+   "connects_to": [
+    "FL-02",
+    "MR-09"
+   ],
+   "districts": [
+    "AS",
+    "TI"
+   ]
+  },
+  {
+   "id": "MR-35",
+   "name": "Breakstone Bridge",
+   "type": "road",
+   "status": "open",
+   "polyline": [
+    [
+     378,
+     1376
+    ],
+    [
+     368,
+     1440
+    ],
+    [
+     357,
+     1502
+    ]
+   ],
+   "connects": [
+    "AS",
+    "BW"
+   ],
+   "crosses": "WW-01",
+   "description": "Links Ashborough's southern terraces to the western seawall and South Barrier Road.",
+   "length_m_est": 980,
+   "connects_to": [
+    "MR-07"
+   ],
+   "districts": [
+    "AS",
+    "BW"
+   ]
+  },
+  {
+   "id": "MR-36",
+   "name": "Eastbank Bridge",
+   "type": "road",
+   "status": "open",
+   "polyline": [
+    [
+     1880,
+     1150
+    ],
+    [
+     1912,
+     1152
+    ],
+    [
+     1945,
+     1155
+    ]
+   ],
+   "connects": [
+    "GR",
+    "MZ-EB"
+   ],
+   "crosses": "WW-07",
+   "description": "Single-lane bridge from the Foundry Freeway to the East Bank.",
+   "length_m_est": 500,
+   "connects_to": [
+    "MR-08"
+   ],
+   "districts": [
+    "GR"
+   ]
+  }
+ ],
+ "ferry_lanes": [
+  {
+   "id": "FL-01",
+   "name": "Eastgate Ferry Lane",
+   "polyline": [
+    [
+     1800,
+     330
+    ],
+    [
+     1830,
+     280
+    ],
+    [
+     1860,
+     230
+    ]
+   ],
+   "connects": [
+    "HS",
+    "MZ-EI"
+   ],
+   "description": "Ferry and launch lane to the Eastgate Islands; no fixed bridge appears on the base atlas.",
+   "length_m_est": 900,
+   "connects_to": [
+    "ST-HS-13"
+   ]
+  },
+  {
+   "id": "FL-02",
+   "name": "Blue Mercy Ferry Lane",
+   "polyline": [
+    [
+     760,
+     1530
+    ],
+    [
+     700,
+     1400
+    ],
+    [
+     640,
+     1250
+    ],
+    [
+     700,
+     1100
+    ],
+    [
+     780,
+     1000
+    ]
+   ],
+   "connects": [
+    "TI",
+    "AS"
+   ],
+   "location_id": "TI-06",
+   "description": "Route of the existing Blue Mercy Ferry (TI-06) across Meridian Harbor.",
+   "length_m_est": 4570,
+   "connects_to": [
+    "MR-09",
+    "MR-34",
+    "ST-TI-06"
+   ]
+  }
+ ],
+ "transit_lines": [
+  {
+   "id": "TL-01",
+   "name": "The Saffron Line",
+   "kind": "elevated_tram",
+   "location_id": "LM-07",
+   "polyline": [
+    [
+     880,
+     470
+    ],
+    [
+     1000,
+     455
+    ],
+    [
+     1120,
+     450
+    ],
+    [
+     1250,
+     470
+    ],
+    [
+     1350,
+     520
+    ],
+    [
+     1395,
+     600
+    ],
+    [
+     1370,
+     690
+    ],
+    [
+     1280,
+     750
+    ],
+    [
+     1160,
+     770
+    ],
+    [
+     1020,
+     750
+    ],
+    [
+     920,
+     680
+    ],
+    [
+     880,
+     580
+    ],
+    [
+     880,
+     470
+    ]
+   ],
+   "description": "Existing LM-07 entertainment tram, drawn as a loop through Lantern Mile. Platform 7 is the named site.",
+   "length_m_est": 10620,
+   "connects_to": [
+    "AL-LM-03",
+    "ST-LM-05",
+    "ST-LM-07",
+    "ST-LM-12"
+   ],
+   "districts": [
+    "LM"
+   ]
+  },
+  {
+   "id": "TL-02",
+   "name": "Spindle Transit Ring",
+   "kind": "maglev_ring",
+   "location_id": "HS-08",
+   "polyline": [
+    [
+     1665,
+     585
+    ],
+    [
+     1692,
+     588
+    ],
+    [
+     1717,
+     595
+    ],
+    [
+     1740,
+     608
+    ],
+    [
+     1759,
+     625
+    ],
+    [
+     1773,
+     644
+    ],
+    [
+     1782,
+     667
+    ],
+    [
+     1785,
+     690
+    ],
+    [
+     1782,
+     713
+    ],
+    [
+     1773,
+     736
+    ],
+    [
+     1759,
+     755
+    ],
+    [
+     1740,
+     772
+    ],
+    [
+     1717,
+     785
+    ],
+    [
+     1692,
+     792
+    ],
+    [
+     1665,
+     795
+    ],
+    [
+     1638,
+     792
+    ],
+    [
+     1613,
+     785
+    ],
+    [
+     1590,
+     772
+    ],
+    [
+     1571,
+     755
+    ],
+    [
+     1557,
+     736
+    ],
+    [
+     1548,
+     713
+    ],
+    [
+     1545,
+     690
+    ],
+    [
+     1548,
+     667
+    ],
+    [
+     1557,
+     644
+    ],
+    [
+     1571,
+     625
+    ],
+    [
+     1590,
+     608
+    ],
+    [
+     1613,
+     595
+    ],
+    [
+     1638,
+     588
+    ],
+    [
+     1665,
+     585
+    ]
+   ],
+   "description": "Existing HS-08 corporate magnetic rail interchange, drawn as the inner ring around Halo Stack Campus (street address: 8 Spindle Loop).",
+   "length_m_est": 5430,
+   "connects_to": [
+    "ST-HS-01",
+    "ST-HS-03",
+    "ST-HS-08",
+    "ST-HS-14"
+   ],
+   "districts": [
+    "HS"
+   ]
+  }
+ ],
+ "streets": [
+  {
+   "id": "ST-AS-01",
+   "name": "Hush Garden Walk",
+   "district": "AS",
+   "kind": "walk",
+   "polyline": [
+    [
+     387,
+     855
+    ],
+    [
+     473,
+     905
+    ]
+   ],
+   "addresses": [
+    "AS-01"
+   ],
+   "length_m_est": 770,
+   "connects_to": [
+    "ST-AS-11",
+    "ST-AS-12"
+   ]
+  },
+  {
+   "id": "ST-AS-02",
+   "name": "Cinderworks Road",
+   "district": "AS",
+   "kind": "road",
+   "polyline": [
+    [
+     558,
+     1165
+    ],
+    [
+     642,
+     1095
+    ],
+    [
+     664,
+     1118
+    ]
+   ],
+   "addresses": [
+    "AS-02"
+   ],
+   "stitched": true,
+   "length_m_est": 1090,
+   "connects_to": [
+    "MR-07"
+   ]
+  },
+  {
+   "id": "ST-AS-03",
+   "name": "Vigil Lantern Way",
+   "district": "AS",
+   "kind": "way",
+   "polyline": [
+    [
+     342,
+     971
+    ],
+    [
+     320,
+     1000
+    ],
+    [
+     440,
+     1000
+    ]
+   ],
+   "addresses": [
+    "AS-03"
+   ],
+   "stitched": true,
+   "length_m_est": 1200,
+   "connects_to": [
+    "AL-AS-01",
+    "ST-AS-13"
+   ]
+  },
+  {
+   "id": "ST-AS-04",
+   "name": "Choir Loft Alley",
+   "district": "AS",
+   "kind": "alley",
+   "polyline": [
+    [
+     258,
+     873
+    ],
+    [
+     200,
+     910
+    ],
+    [
+     200,
+     990
+    ]
+   ],
+   "addresses": [
+    "AS-05"
+   ],
+   "stitched": true,
+   "length_m_est": 1140,
+   "connects_to": [
+    "AL-AS-02",
+    "ST-AS-08",
+    "ST-AS-13"
+   ]
+  },
+  {
+   "id": "ST-AS-05",
+   "name": "Cinder Market Road",
+   "district": "AS",
+   "kind": "road",
+   "polyline": [
+    [
+     56,
+     1105
+    ],
+    [
+     200,
+     1150
+    ],
+    [
+     330,
+     1190
+    ],
+    [
+     450,
+     1220
+    ],
+    [
+     575,
+     1195
+    ]
+   ],
+   "addresses": [
+    "AS-06"
+   ],
+   "arterial": true,
+   "length_m_est": 4140,
+   "connects_to": [
+    "MR-07",
+    "ST-AS-06",
+    "ST-AS-13"
+   ]
+  },
+  {
+   "id": "ST-AS-06",
+   "name": "Rook's Rest Crescent",
+   "district": "AS",
+   "kind": "crescent",
+   "polyline": [
+    [
+     130,
+     995
+    ],
+    [
+     130,
+     1105
+    ],
+    [
+     123,
+     1126
+    ]
+   ],
+   "addresses": [
+    "AS-07"
+   ],
+   "stitched": true,
+   "length_m_est": 1020,
+   "connects_to": [
+    "ST-AS-05"
+   ]
+  },
+  {
+   "id": "ST-AS-07",
+   "name": "Ashline Viaduct",
+   "district": "AS",
+   "kind": "viaduct",
+   "polyline": [
+    [
+     670,
+     962
+    ],
+    [
+     730,
+     962
+    ]
+   ],
+   "addresses": [
+    "AS-08"
+   ],
+   "length_m_est": 460,
+   "connects_to": [
+    "MR-07",
+    "MR-26"
+   ]
+  },
+  {
+   "id": "ST-AS-08",
+   "name": "Blackbell Grave Road",
+   "district": "AS",
+   "kind": "road",
+   "polyline": [
+    [
+     212,
+     818
+    ],
+    [
+     198,
+     830
+    ],
+    [
+     302,
+     890
+    ]
+   ],
+   "addresses": [
+    "AS-09"
+   ],
+   "stitched": true,
+   "length_m_est": 1070,
+   "connects_to": [
+    "AL-AS-02",
+    "ST-AS-04",
+    "ST-AS-13"
+   ]
+  },
+  {
+   "id": "ST-AS-09",
+   "name": "Briar Terrace",
+   "district": "AS",
+   "kind": "terrace",
+   "polyline": [
+    [
+     243,
+     1299
+    ],
+    [
+     275,
+     1290
+    ],
+    [
+     385,
+     1290
+    ]
+   ],
+   "addresses": [
+    "AS-10"
+   ],
+   "stitched": true,
+   "length_m_est": 1100,
+   "connects_to": [
+    "MR-07"
+   ]
+  },
+  {
+   "id": "ST-AS-10",
+   "name": "Archive Courtyard",
+   "district": "AS",
+   "kind": "yard",
+   "polyline": [
+    [
+     515,
+     1020
+    ],
+    [
+     605,
+     1020
+    ],
+    [
+     596,
+     1038
+    ]
+   ],
+   "addresses": [
+    "AS-11"
+   ],
+   "stitched": true,
+   "length_m_est": 850,
+   "connects_to": [
+    "ST-AS-12"
+   ]
+  },
+  {
+   "id": "ST-AS-11",
+   "name": "Ashborough Square",
+   "district": "AS",
+   "kind": "plaza",
+   "polyline": [
+    [
+     458,
+     898
+    ],
+    [
+     450,
+     915
+    ],
+    [
+     540,
+     915
+    ]
+   ],
+   "addresses": [
+    "AS-M01"
+   ],
+   "stitched": true,
+   "length_m_est": 840,
+   "connects_to": [
+    "ST-AS-01",
+    "ST-AS-12"
+   ]
+  },
+  {
+   "id": "ST-AS-12",
+   "name": "Terrace Climb",
+   "district": "AS",
+   "kind": "street",
+   "polyline": [
+    [
+     296,
+     735
+    ],
+    [
+     350,
+     820
+    ],
+    [
+     420,
+     880
+    ],
+    [
+     495,
+     915
+    ],
+    [
+     560,
+     1020
+    ],
+    [
+     640,
+     1060
+    ],
+    [
+     705,
+     1058
+    ]
+   ],
+   "addresses": [],
+   "new_name": true,
+   "arterial": true,
+   "description": "Main street through the upper terraces past the Memorial Grounds.",
+   "length_m_est": 4260,
+   "connects_to": [
+    "AL-AS-02",
+    "MR-07",
+    "ST-AS-01",
+    "ST-AS-10",
+    "ST-AS-11"
+   ]
+  },
+  {
+   "id": "ST-AS-13",
+   "name": "Lantern-Hill Road",
+   "district": "AS",
+   "kind": "road",
+   "polyline": [
+    [
+     189,
+     792
+    ],
+    [
+     250,
+     860
+    ],
+    [
+     300,
+     940
+    ],
+    [
+     380,
+     1000
+    ],
+    [
+     450,
+     1100
+    ],
+    [
+     450,
+     1220
+    ]
+   ],
+   "addresses": [],
+   "new_name": true,
+   "arterial": true,
+   "description": "Old north–south road through Ashborough's residential slopes.",
+   "length_m_est": 4060,
+   "connects_to": [
+    "AL-AS-01",
+    "AL-AS-02",
+    "MR-07",
+    "ST-AS-03",
+    "ST-AS-04",
+    "ST-AS-05",
+    "ST-AS-08"
+   ]
+  },
+  {
+   "id": "ST-BW-01",
+   "name": "South Barrier Road",
+   "district": "BW",
+   "kind": "road",
+   "polyline": [
+    [
+     60,
+     1300
+    ],
+    [
+     140,
+     1380
+    ],
+    [
+     260,
+     1470
+    ],
+    [
+     360,
+     1520
+    ],
+    [
+     470,
+     1610
+    ],
+    [
+     600,
+     1680
+    ],
+    [
+     780,
+     1690
+    ],
+    [
+     1000,
+     1700
+    ],
+    [
+     1250,
+     1700
+    ],
+    [
+     1500,
+     1690
+    ],
+    [
+     1700,
+     1640
+    ],
+    [
+     1820,
+     1580
+    ],
+    [
+     1890,
+     1480
+    ]
+   ],
+   "addresses": [
+    "BW-01"
+   ],
+   "arterial": true,
+   "length_m_est": 15600,
+   "connects_to": [
+    "AL-BW-01",
+    "AL-BW-02",
+    "ST-BW-02",
+    "ST-BW-03",
+    "ST-BW-04",
+    "ST-BW-05",
+    "ST-BW-07",
+    "ST-BW-08",
+    "ST-BW-09",
+    "ST-BW-10",
+    "ST-BW-11",
+    "ST-BW-12",
+    "ST-BW-13",
+    "ST-TI-04"
+   ]
+  },
+  {
+   "id": "ST-BW-02",
+   "name": "Beacon Reach",
+   "district": "BW",
+   "kind": "street",
+   "polyline": [
+    [
+     1678,
+     1646
+    ],
+    [
+     1703,
+     1747
+    ],
+    [
+     1797,
+     1713
+    ]
+   ],
+   "addresses": [
+    "BW-02"
+   ],
+   "stitched": true,
+   "length_m_est": 1570,
+   "connects_to": [
+    "ST-BW-01"
+   ]
+  },
+  {
+   "id": "ST-BW-03",
+   "name": "Salt House Lane",
+   "district": "BW",
+   "kind": "lane",
+   "polyline": [
+    [
+     650,
+     1725
+    ],
+    [
+     750,
+     1725
+    ],
+    [
+     752,
+     1688
+    ]
+   ],
+   "addresses": [
+    "BW-03"
+   ],
+   "stitched": true,
+   "length_m_est": 1050,
+   "connects_to": [
+    "AL-BW-01",
+    "ST-BW-01"
+   ]
+  },
+  {
+   "id": "ST-BW-04",
+   "name": "Outer Teeth Breakline",
+   "district": "BW",
+   "kind": "street",
+   "polyline": [
+    [
+     270,
+     1510
+    ],
+    [
+     330,
+     1510
+    ]
+   ],
+   "addresses": [
+    "BW-04"
+   ],
+   "length_m_est": 460,
+   "connects_to": [
+    "ST-BW-01"
+   ]
+  },
+  {
+   "id": "ST-BW-05",
+   "name": "Mender Quay",
+   "district": "BW",
+   "kind": "quay",
+   "polyline": [
+    [
+     517,
+     1635
+    ],
+    [
+     603,
+     1685
+    ]
+   ],
+   "addresses": [
+    "BW-05"
+   ],
+   "length_m_est": 770,
+   "connects_to": [
+    "ST-BW-01",
+    "ST-BW-11"
+   ]
+  },
+  {
+   "id": "ST-BW-06",
+   "name": "Tidal Turbine Way",
+   "district": "BW",
+   "kind": "way",
+   "polyline": [
+    [
+     1580,
+     1790
+    ],
+    [
+     1547,
+     1824
+    ],
+    [
+     1653,
+     1796
+    ]
+   ],
+   "addresses": [
+    "BW-06"
+   ],
+   "stitched": true,
+   "length_m_est": 1210,
+   "connects_to": [
+    "ST-BW-13"
+   ]
+  },
+  {
+   "id": "ST-BW-07",
+   "name": "Weatherhold Crescent",
+   "district": "BW",
+   "kind": "crescent",
+   "polyline": [
+    [
+     1190,
+     1700
+    ],
+    [
+     1190,
+     1760
+    ],
+    [
+     1310,
+     1760
+    ]
+   ],
+   "addresses": [
+    "BW-07"
+   ],
+   "stitched": true,
+   "length_m_est": 1380,
+   "connects_to": [
+    "AL-BW-02",
+    "ST-BW-01"
+   ]
+  },
+  {
+   "id": "ST-BW-08",
+   "name": "Drift Chapel Walk",
+   "district": "BW",
+   "kind": "walk",
+   "polyline": [
+    [
+     96,
+     1361
+    ],
+    [
+     164,
+     1419
+    ],
+    [
+     174,
+     1406
+    ]
+   ],
+   "addresses": [
+    "BW-08"
+   ],
+   "stitched": true,
+   "length_m_est": 810,
+   "connects_to": [
+    "ST-BW-01"
+   ]
+  },
+  {
+   "id": "ST-BW-09",
+   "name": "Fallow Control Road",
+   "district": "BW",
+   "kind": "road",
+   "polyline": [
+    [
+     1887,
+     1484
+    ],
+    [
+     1875,
+     1475
+    ],
+    [
+     1935,
+     1475
+    ]
+   ],
+   "addresses": [
+    "BW-09"
+   ],
+   "stitched": true,
+   "length_m_est": 580,
+   "connects_to": [
+    "ST-BW-01"
+   ]
+  },
+  {
+   "id": "ST-BW-10",
+   "name": "East Sound Utility Lane",
+   "district": "BW",
+   "kind": "lane",
+   "polyline": [
+    [
+     1871,
+     1508
+    ],
+    [
+     1897,
+     1526
+    ],
+    [
+     1913,
+     1614
+    ]
+   ],
+   "addresses": [
+    "BW-10"
+   ],
+   "stitched": true,
+   "length_m_est": 930,
+   "connects_to": [
+    "ST-BW-01"
+   ]
+  },
+  {
+   "id": "ST-BW-11",
+   "name": "Seaward Steps",
+   "district": "BW",
+   "kind": "stairs",
+   "polyline": [
+    [
+     480,
+     1755
+    ],
+    [
+     540,
+     1755
+    ],
+    [
+     585,
+     1672
+    ]
+   ],
+   "addresses": [
+    "BW-11"
+   ],
+   "stitched": true,
+   "length_m_est": 1190,
+   "connects_to": [
+    "ST-BW-01",
+    "ST-BW-05"
+   ]
+  },
+  {
+   "id": "ST-BW-12",
+   "name": "Gatekeeper Road",
+   "district": "BW",
+   "kind": "road",
+   "polyline": [
+    [
+     1000,
+     1700
+    ],
+    [
+     1000,
+     1800
+    ],
+    [
+     1000,
+     1860
+    ]
+   ],
+   "addresses": [],
+   "new_name": true,
+   "description": "Access from South Barrier Road out to South Gate Twelve.",
+   "length_m_est": 1230,
+   "connects_to": [
+    "ST-BW-01"
+   ]
+  },
+  {
+   "id": "ST-BW-13",
+   "name": "Turbine Spur",
+   "district": "BW",
+   "kind": "road",
+   "polyline": [
+    [
+     1500,
+     1690
+    ],
+    [
+     1560,
+     1770
+    ],
+    [
+     1600,
+     1810
+    ]
+   ],
+   "addresses": [],
+   "new_name": true,
+   "description": "Service spur to the tidal turbine bays.",
+   "length_m_est": 1200,
+   "connects_to": [
+    "ST-BW-01",
+    "ST-BW-06"
+   ]
+  },
+  {
+   "id": "ST-CR-01",
+   "name": "Caldwell Esplanade",
+   "district": "CR",
+   "kind": "boulevard",
+   "polyline": [
+    [
+     880,
+     222
+    ],
+    [
+     1000,
+     222
+    ],
+    [
+     1150,
+     224
+    ],
+    [
+     1300,
+     228
+    ],
+    [
+     1430,
+     232
+    ],
+    [
+     1520,
+     236
+    ]
+   ],
+   "addresses": [
+    "CR-01"
+   ],
+   "arterial": true,
+   "length_m_est": 4920,
+   "connects_to": [
+    "AL-CR-01",
+    "AL-CR-02",
+    "ST-CR-11",
+    "ST-CR-15"
+   ]
+  },
+  {
+   "id": "ST-CR-02",
+   "name": "Pearl Row",
+   "district": "CR",
+   "kind": "row",
+   "polyline": [
+    [
+     1126,
+     110
+    ],
+    [
+     1234,
+     130
+    ]
+   ],
+   "addresses": [
+    "CR-02"
+   ],
+   "length_m_est": 840,
+   "connects_to": [
+    "ST-CR-06",
+    "ST-CR-12"
+   ]
+  },
+  {
+   "id": "ST-CR-03",
+   "name": "Canopy Rise",
+   "district": "CR",
+   "kind": "way",
+   "polyline": [
+    [
+     1162,
+     183
+    ],
+    [
+     1258,
+     157
+    ]
+   ],
+   "addresses": [
+    "CR-03"
+   ],
+   "length_m_est": 770,
+   "connects_to": [
+    "ST-CR-12"
+   ]
+  },
+  {
+   "id": "ST-CR-04",
+   "name": "Ivory Terrace",
+   "district": "CR",
+   "kind": "terrace",
+   "polyline": [
+    [
+     1424,
+     168
+    ],
+    [
+     1420,
+     196
+    ],
+    [
+     1440,
+     304
+    ]
+   ],
+   "addresses": [
+    "CR-04"
+   ],
+   "stitched": true,
+   "length_m_est": 1060,
+   "connects_to": [
+    "ST-CR-12"
+   ]
+  },
+  {
+   "id": "ST-CR-05",
+   "name": "Rosen Ascent",
+   "district": "CR",
+   "kind": "way",
+   "polyline": [
+    [
+     1395,
+     418
+    ],
+    [
+     1360,
+     395
+    ],
+    [
+     1330,
+     350
+    ],
+    [
+     1310,
+     300
+    ]
+   ],
+   "addresses": [
+    "CR-05"
+   ],
+   "arterial": true,
+   "length_m_est": 1150,
+   "connects_to": [
+    "MR-04",
+    "ST-CR-08",
+    "ST-CR-13",
+    "T-2"
+   ]
+  },
+  {
+   "id": "ST-CR-06",
+   "name": "Peregrine Way",
+   "district": "CR",
+   "kind": "way",
+   "polyline": [
+    [
+     1245,
+     145
+    ],
+    [
+     1250,
+     85
+    ],
+    [
+     1370,
+     85
+    ]
+   ],
+   "addresses": [
+    "CR-06"
+   ],
+   "stitched": true,
+   "length_m_est": 1390,
+   "connects_to": [
+    "ST-CR-02",
+    "ST-CR-12"
+   ]
+  },
+  {
+   "id": "ST-CR-07",
+   "name": "Glasswater Promenade",
+   "district": "CR",
+   "kind": "promenade",
+   "polyline": [
+    [
+     960,
+     175
+    ],
+    [
+     1050,
+     160
+    ],
+    [
+     1140,
+     150
+    ]
+   ],
+   "addresses": [
+    "CR-07"
+   ],
+   "arterial": true,
+   "length_m_est": 1400,
+   "connects_to": [
+    "MR-23"
+   ]
+  },
+  {
+   "id": "ST-CR-08",
+   "name": "Writ Plaza",
+   "district": "CR",
+   "kind": "plaza",
+   "polyline": [
+    [
+     1330,
+     315
+    ],
+    [
+     1420,
+     315
+    ]
+   ],
+   "addresses": [
+    "CR-08"
+   ],
+   "length_m_est": 690,
+   "connects_to": [
+    "ST-CR-05"
+   ]
+  },
+  {
+   "id": "ST-CR-09",
+   "name": "Tenth Bell Crescent",
+   "district": "CR",
+   "kind": "crescent",
+   "polyline": [
+    [
+     944,
+     387
+    ],
+    [
+     945,
+     345
+    ],
+    [
+     1055,
+     345
+    ]
+   ],
+   "addresses": [
+    "CR-09"
+   ],
+   "stitched": true,
+   "length_m_est": 1170,
+   "connects_to": [
+    "MR-04"
+   ]
+  },
+  {
+   "id": "ST-CR-10",
+   "name": "Null Ridge Drive",
+   "district": "CR",
+   "kind": "road",
+   "polyline": [
+    [
+     887,
+     176
+    ],
+    [
+     898,
+     187
+    ],
+    [
+     952,
+     283
+    ]
+   ],
+   "addresses": [
+    "CR-10"
+   ],
+   "stitched": true,
+   "length_m_est": 970,
+   "connects_to": [
+    "MR-02"
+   ]
+  },
+  {
+   "id": "ST-CR-11",
+   "name": "Pale Service Road",
+   "district": "CR",
+   "kind": "road",
+   "polyline": [
+    [
+     1490,
+     125
+    ],
+    [
+     1490,
+     235
+    ]
+   ],
+   "addresses": [
+    "CR-11"
+   ],
+   "length_m_est": 850,
+   "connects_to": [
+    "ST-CR-01"
+   ]
+  },
+  {
+   "id": "ST-CR-12",
+   "name": "Ivory Ridge Road",
+   "district": "CR",
+   "kind": "road",
+   "polyline": [
+    [
+     1110,
+     118
+    ],
+    [
+     1180,
+     140
+    ],
+    [
+     1300,
+     150
+    ],
+    [
+     1440,
+     170
+    ],
+    [
+     1545,
+     200
+    ]
+   ],
+   "addresses": [],
+   "new_name": true,
+   "arterial": true,
+   "description": "Upper Crownline crest road from the end of the Crown Ridge Expressway to the Citadel side.",
+   "length_m_est": 3420,
+   "connects_to": [
+    "AL-CR-02",
+    "MR-02",
+    "ST-CR-02",
+    "ST-CR-03",
+    "ST-CR-04",
+    "ST-CR-06"
+   ]
+  },
+  {
+   "id": "ST-CR-13",
+   "name": "Citadel Link",
+   "district": "CR",
+   "kind": "road",
+   "polyline": [
+    [
+     1395,
+     418
+    ],
+    [
+     1428,
+     455
+    ],
+    [
+     1463,
+     490
+    ]
+   ],
+   "addresses": [],
+   "new_name": true,
+   "description": "Ramp road joining Citadel Junction to the Halo Beltway.",
+   "length_m_est": 760,
+   "connects_to": [
+    "MR-04",
+    "MR-05",
+    "ST-CR-05",
+    "ST-HS-06",
+    "T-2"
+   ]
+  },
+  {
+   "id": "ST-CR-14",
+   "name": "Coilgate Approach",
+   "district": "CR",
+   "kind": "road",
+   "polyline": [
+    [
+     830,
+     200
+    ],
+    [
+     845,
+     225
+    ],
+    [
+     858,
+     245
+    ]
+   ],
+   "addresses": [],
+   "new_name": true,
+   "description": "Short approach from Coilgate Bridge onto the Crown Ridge Expressway.",
+   "length_m_est": 410,
+   "connects_to": [
+    "MR-02",
+    "MR-22"
+   ]
+  },
+  {
+   "id": "ST-CR-15",
+   "name": "Vantage Steps",
+   "district": "CR",
+   "kind": "stairs",
+   "polyline": [
+    [
+     1000,
+     222
+    ],
+    [
+     1000,
+     300
+    ],
+    [
+     1000,
+     388
+    ]
+   ],
+   "addresses": [],
+   "new_name": true,
+   "description": "Public stair-street descending from Caldwell Esplanade to the Crown Concourse; the only free pedestrian route down.",
+   "length_m_est": 1280,
+   "connects_to": [
+    "MR-04",
+    "ST-CR-01"
+   ]
+  },
+  {
+   "id": "ST-GR-01",
+   "name": "Patchwork Lane",
+   "district": "GR",
+   "kind": "lane",
+   "polyline": [
+    [
+     1114,
+     940
+    ],
+    [
+     1140,
+     950
+    ],
+    [
+     1260,
+     950
+    ]
+   ],
+   "addresses": [
+    "GR-01"
+   ],
+   "stitched": true,
+   "length_m_est": 1140,
+   "connects_to": [
+    "AL-GR-01",
+    "MR-12"
+   ]
+  },
+  {
+   "id": "ST-GR-02",
+   "name": "Ada Service Row",
+   "district": "GR",
+   "kind": "row",
+   "polyline": [
+    [
+     1300,
+     1045
+    ],
+    [
+     1300,
+     1155
+    ]
+   ],
+   "addresses": [
+    "GR-02"
+   ],
+   "length_m_est": 850,
+   "connects_to": [
+    "ST-GR-13"
+   ]
+  },
+  {
+   "id": "ST-GR-03",
+   "name": "Hearth Commons",
+   "district": "GR",
+   "kind": "plaza",
+   "polyline": [
+    [
+     1086,
+     1046
+    ],
+    [
+     1100,
+     1050
+    ],
+    [
+     1200,
+     1050
+    ]
+   ],
+   "addresses": [
+    "GR-03"
+   ],
+   "stitched": true,
+   "length_m_est": 880,
+   "connects_to": [
+    "AL-GR-03",
+    "MR-12"
+   ]
+  },
+  {
+   "id": "ST-GR-04",
+   "name": "Red Lift Yard",
+   "district": "GR",
+   "kind": "yard",
+   "polyline": [
+    [
+     1320,
+     928
+    ],
+    [
+     1335,
+     890
+    ],
+    [
+     1425,
+     890
+    ]
+   ],
+   "addresses": [
+    "GR-04"
+   ],
+   "stitched": true,
+   "length_m_est": 1010,
+   "connects_to": [
+    "ST-GR-12"
+   ]
+  },
+  {
+   "id": "ST-GR-05",
+   "name": "Brass Orchard Roofway",
+   "district": "GR",
+   "kind": "skywalk",
+   "polyline": [
+    [
+     1643,
+     1124
+    ],
+    [
+     1645,
+     1190
+    ],
+    [
+     1755,
+     1190
+    ]
+   ],
+   "addresses": [
+    "GR-05"
+   ],
+   "stitched": true,
+   "length_m_est": 1350,
+   "connects_to": [
+    "ST-GR-07"
+   ]
+  },
+  {
+   "id": "ST-GR-06",
+   "name": "Hinge Lane",
+   "district": "GR",
+   "kind": "lane",
+   "polyline": [
+    [
+     1203,
+     1153
+    ],
+    [
+     1297,
+     1187
+    ]
+   ],
+   "addresses": [
+    "GR-06"
+   ],
+   "length_m_est": 770,
+   "connects_to": [
+    "AL-GR-03",
+    "ST-GR-13"
+   ]
+  },
+  {
+   "id": "ST-GR-07",
+   "name": "Marlow Furnace Road",
+   "district": "GR",
+   "kind": "road",
+   "polyline": [
+    [
+     1090,
+     1125
+    ],
+    [
+     1300,
+     1125
+    ],
+    [
+     1468,
+     1125
+    ],
+    [
+     1600,
+     1125
+    ],
+    [
+     1750,
+     1120
+    ],
+    [
+     1852,
+     1110
+    ]
+   ],
+   "addresses": [
+    "GR-07"
+   ],
+   "arterial": true,
+   "length_m_est": 5870,
+   "connects_to": [
+    "AL-GR-02",
+    "MR-08",
+    "MR-12",
+    "ST-GR-05",
+    "ST-GR-08",
+    "ST-GR-11"
+   ]
+  },
+  {
+   "id": "ST-GR-08",
+   "name": "Railmouth Cut",
+   "district": "GR",
+   "kind": "underpass",
+   "polyline": [
+    [
+     1432,
+     1098
+    ],
+    [
+     1492,
+     1098
+    ],
+    [
+     1476,
+     1113
+    ]
+   ],
+   "addresses": [
+    "GR-08"
+   ],
+   "stitched": true,
+   "length_m_est": 630,
+   "connects_to": [
+    "MR-10",
+    "ST-GR-07"
+   ]
+  },
+  {
+   "id": "ST-GR-09",
+   "name": "Remembrance Walk",
+   "district": "GR",
+   "kind": "walk",
+   "polyline": [
+    [
+     1750,
+     900
+    ],
+    [
+     1750,
+     1010
+    ]
+   ],
+   "addresses": [
+    "GR-09"
+   ],
+   "length_m_est": 850,
+   "connects_to": [
+    "ST-GR-12"
+   ]
+  },
+  {
+   "id": "ST-GR-10",
+   "name": "Northpaw Street",
+   "district": "GR",
+   "kind": "street",
+   "polyline": [
+    [
+     1560,
+     981
+    ],
+    [
+     1565,
+     945
+    ],
+    [
+     1675,
+     945
+    ]
+   ],
+   "addresses": [
+    "GR-10"
+   ],
+   "stitched": true,
+   "length_m_est": 1130,
+   "connects_to": [
+    "AL-GR-02",
+    "ST-GR-12"
+   ]
+  },
+  {
+   "id": "ST-GR-11",
+   "name": "Screwturn Court",
+   "district": "GR",
+   "kind": "court",
+   "polyline": [
+    [
+     1790,
+     1015
+    ],
+    [
+     1790,
+     1105
+    ]
+   ],
+   "addresses": [
+    "GR-11"
+   ],
+   "length_m_est": 690,
+   "connects_to": [
+    "ST-GR-07"
+   ]
+  },
+  {
+   "id": "ST-GR-12",
+   "name": "Smelter Street",
+   "district": "GR",
+   "kind": "street",
+   "polyline": [
+    [
+     1140,
+     874
+    ],
+    [
+     1250,
+     900
+    ],
+    [
+     1400,
+     960
+    ],
+    [
+     1550,
+     980
+    ],
+    [
+     1700,
+     1000
+    ],
+    [
+     1839,
+     1000
+    ]
+   ],
+   "addresses": [],
+   "new_name": true,
+   "arterial": true,
+   "description": "Cross-Graft street linking the Lantern Causeway, Furnace Cut and Foundry Freeway.",
+   "length_m_est": 5510,
+   "connects_to": [
+    "AL-GR-02",
+    "MR-08",
+    "MR-10",
+    "MR-12",
+    "MR-30",
+    "ST-GR-04",
+    "ST-GR-09",
+    "ST-GR-10"
+   ]
+  },
+  {
+   "id": "ST-GR-13",
+   "name": "Sootfall Street",
+   "district": "GR",
+   "kind": "street",
+   "polyline": [
+    [
+     1300,
+     1000
+    ],
+    [
+     1300,
+     1125
+    ],
+    [
+     1300,
+     1230
+    ]
+   ],
+   "addresses": [],
+   "new_name": true,
+   "arterial": true,
+   "description": "North–south workshop street from Smelter Street to the Lantern Causeway.",
+   "length_m_est": 1770,
+   "connects_to": [
+    "AL-GR-01",
+    "MR-12",
+    "ST-GR-02",
+    "ST-GR-06"
+   ]
+  },
+  {
+   "id": "ST-HS-01",
+   "name": "Aster Campus Way",
+   "district": "HS",
+   "kind": "way",
+   "polyline": [
+    [
+     1605,
+     690
+    ],
+    [
+     1725,
+     690
+    ],
+    [
+     1785,
+     690
+    ]
+   ],
+   "addresses": [
+    "HS-01"
+   ],
+   "stitched": true,
+   "length_m_est": 1380,
+   "connects_to": [
+    "ST-HS-14",
+    "TL-02"
+   ]
+  },
+  {
+   "id": "ST-HS-02",
+   "name": "Trellis Spire",
+   "district": "HS",
+   "kind": "way",
+   "polyline": [
+    [
+     1525,
+     420
+    ],
+    [
+     1595,
+     490
+    ]
+   ],
+   "addresses": [
+    "HS-02"
+   ],
+   "length_m_est": 760,
+   "connects_to": [
+    "MR-05"
+   ]
+  },
+  {
+   "id": "ST-HS-03",
+   "name": "Northlight Matrix Avenue",
+   "district": "HS",
+   "kind": "avenue",
+   "polyline": [
+    [
+     1665,
+     378
+    ],
+    [
+     1665,
+     450
+    ],
+    [
+     1665,
+     585
+    ]
+   ],
+   "addresses": [
+    "HS-03"
+   ],
+   "arterial": true,
+   "length_m_est": 1590,
+   "connects_to": [
+    "MR-05",
+    "TL-02"
+   ]
+  },
+  {
+   "id": "ST-HS-04",
+   "name": "Condenser Row",
+   "district": "HS",
+   "kind": "row",
+   "polyline": [
+    [
+     1497,
+     782
+    ],
+    [
+     1593,
+     838
+    ]
+   ],
+   "addresses": [
+    "HS-04"
+   ],
+   "length_m_est": 850,
+   "connects_to": [
+    "AL-HS-01",
+    "ST-HS-10",
+    "ST-HS-11",
+    "ST-HS-12"
+   ]
+  },
+  {
+   "id": "ST-HS-05",
+   "name": "Parallax Optics Drive",
+   "district": "HS",
+   "kind": "road",
+   "polyline": [
+    [
+     1810,
+     565
+    ],
+    [
+     1810,
+     675
+    ],
+    [
+     1810,
+     690
+    ]
+   ],
+   "addresses": [
+    "HS-05"
+   ],
+   "stitched": true,
+   "length_m_est": 960,
+   "connects_to": [
+    "ST-HS-14"
+   ]
+  },
+  {
+   "id": "ST-HS-06",
+   "name": "Skybridge Promenade",
+   "district": "HS",
+   "kind": "promenade",
+   "polyline": [
+    [
+     1459,
+     496
+    ],
+    [
+     1480,
+     510
+    ],
+    [
+     1480,
+     610
+    ]
+   ],
+   "addresses": [
+    "HS-06"
+   ],
+   "stitched": true,
+   "length_m_est": 960,
+   "connects_to": [
+    "AL-HS-02",
+    "MR-05",
+    "ST-CR-13"
+   ]
+  },
+  {
+   "id": "ST-HS-07",
+   "name": "Orison Data Terrace",
+   "district": "HS",
+   "kind": "terrace",
+   "polyline": [
+    [
+     1814,
+     337
+    ],
+    [
+     1822,
+     322
+    ],
+    [
+     1918,
+     378
+    ]
+   ],
+   "addresses": [
+    "HS-07"
+   ],
+   "stitched": true,
+   "length_m_est": 990,
+   "connects_to": [
+    "ST-HS-13"
+   ]
+  },
+  {
+   "id": "ST-HS-08",
+   "name": "Spindle Loop",
+   "district": "HS",
+   "kind": "loop",
+   "polyline": [
+    [
+     1615,
+     869
+    ],
+    [
+     1635,
+     795
+    ],
+    [
+     1695,
+     795
+    ]
+   ],
+   "addresses": [
+    "HS-08"
+   ],
+   "stitched": true,
+   "length_m_est": 1050,
+   "connects_to": [
+    "AL-HS-01",
+    "MR-05",
+    "TL-02"
+   ]
+  },
+  {
+   "id": "ST-HS-09",
+   "name": "Glasswell Crescent",
+   "district": "HS",
+   "kind": "crescent",
+   "polyline": [
+    [
+     1743,
+     815
+    ],
+    [
+     1827,
+     745
+    ],
+    [
+     1861,
+     768
+    ]
+   ],
+   "addresses": [
+    "HS-09"
+   ],
+   "stitched": true,
+   "length_m_est": 1160,
+   "connects_to": [
+    "MR-05"
+   ]
+  },
+  {
+   "id": "ST-HS-10",
+   "name": "Morrow Assembly Road",
+   "district": "HS",
+   "kind": "road",
+   "polyline": [
+    [
+     1556,
+     835
+    ],
+    [
+     1664,
+     855
+    ]
+   ],
+   "addresses": [
+    "HS-10"
+   ],
+   "length_m_est": 840,
+   "connects_to": [
+    "AL-HS-01",
+    "MR-05",
+    "ST-HS-04"
+   ]
+  },
+  {
+   "id": "ST-HS-11",
+   "name": "Helix Assessment Court",
+   "district": "HS",
+   "kind": "court",
+   "polyline": [
+    [
+     1525,
+     635
+    ],
+    [
+     1525,
+     725
+    ],
+    [
+     1485,
+     779
+    ]
+   ],
+   "addresses": [
+    "HS-11"
+   ],
+   "stitched": true,
+   "length_m_est": 1210,
+   "connects_to": [
+    "AL-HS-02",
+    "MR-05",
+    "ST-HS-04",
+    "ST-HS-12"
+   ]
+  },
+  {
+   "id": "ST-HS-12",
+   "name": "Undersink Ramp",
+   "district": "HS",
+   "kind": "road",
+   "polyline": [
+    [
+     1462,
+     762
+    ],
+    [
+     1500,
+     790
+    ],
+    [
+     1545,
+     810
+    ]
+   ],
+   "addresses": [],
+   "new_name": true,
+   "description": "Service ramp off the Halo Beltway's lower deck into the Undersink.",
+   "length_m_est": 740,
+   "connects_to": [
+    "AL-HS-01",
+    "MR-05",
+    "ST-HS-04",
+    "ST-HS-11"
+   ]
+  },
+  {
+   "id": "ST-HS-13",
+   "name": "Northshore Drive",
+   "district": "HS",
+   "kind": "road",
+   "polyline": [
+    [
+     1600,
+     288
+    ],
+    [
+     1700,
+     310
+    ],
+    [
+     1800,
+     330
+    ],
+    [
+     1880,
+     370
+    ],
+    [
+     1920,
+     420
+    ]
+   ],
+   "addresses": [],
+   "new_name": true,
+   "arterial": true,
+   "description": "Coast road along Halo Stack's north edge toward the Eastgate Ferry Lane.",
+   "length_m_est": 2750,
+   "connects_to": [
+    "FL-01",
+    "MR-04",
+    "ST-HS-07"
+   ]
+  },
+  {
+   "id": "ST-HS-14",
+   "name": "Campus Radial East",
+   "district": "HS",
+   "kind": "road",
+   "polyline": [
+    [
+     1785,
+     690
+    ],
+    [
+     1905,
+     690
+    ]
+   ],
+   "addresses": [],
+   "new_name": true,
+   "description": "Radial road from the Spindle Transit Ring to the Beltway's east side.",
+   "length_m_est": 920,
+   "connects_to": [
+    "MR-05",
+    "ST-HS-01",
+    "ST-HS-05",
+    "TL-02"
+   ]
+  },
+  {
+   "id": "ST-LM-01",
+   "name": "Lowlight Parade",
+   "district": "LM",
+   "kind": "promenade",
+   "polyline": [
+    [
+     1180,
+     690
+    ],
+    [
+     1290,
+     690
+    ],
+    [
+     1300,
+     700
+    ]
+   ],
+   "addresses": [
+    "LM-01"
+   ],
+   "stitched": true,
+   "length_m_est": 950,
+   "connects_to": [
+    "AL-LM-02",
+    "ST-LM-11"
+   ]
+  },
+  {
+   "id": "ST-LM-02",
+   "name": "Honeycomb Passage",
+   "district": "LM",
+   "kind": "passage",
+   "polyline": [
+    [
+     1000,
+     470
+    ],
+    [
+     1000,
+     570
+    ]
+   ],
+   "addresses": [
+    "LM-02"
+   ],
+   "length_m_est": 770,
+   "connects_to": [
+    "ST-LM-12"
+   ]
+  },
+  {
+   "id": "ST-LM-03",
+   "name": "Mirror Row",
+   "district": "LM",
+   "kind": "row",
+   "polyline": [
+    [
+     1330,
+     470
+    ],
+    [
+     1330,
+     570
+    ]
+   ],
+   "addresses": [
+    "LM-03"
+   ],
+   "length_m_est": 770,
+   "connects_to": [
+    "ST-LM-12"
+   ]
+  },
+  {
+   "id": "ST-LM-04",
+   "name": "Ravel Street",
+   "district": "LM",
+   "kind": "street",
+   "polyline": [
+    [
+     870,
+     650
+    ],
+    [
+     1000,
+     645
+    ],
+    [
+     1100,
+     640
+    ],
+    [
+     1200,
+     632
+    ],
+    [
+     1330,
+     628
+    ],
+    [
+     1428,
+     625
+    ]
+   ],
+   "addresses": [
+    "LM-04"
+   ],
+   "arterial": true,
+   "length_m_est": 4300,
+   "connects_to": [
+    "AL-LM-01",
+    "MR-05",
+    "ST-LM-05",
+    "ST-LM-08",
+    "ST-LM-09",
+    "ST-LM-13"
+   ]
+  },
+  {
+   "id": "ST-LM-05",
+   "name": "Eidolon Terrace",
+   "district": "LM",
+   "kind": "terrace",
+   "polyline": [
+    [
+     920,
+     550
+    ],
+    [
+     920,
+     650
+    ]
+   ],
+   "addresses": [
+    "LM-05"
+   ],
+   "length_m_est": 770,
+   "connects_to": [
+    "AL-LM-03",
+    "ST-LM-04",
+    "TL-01"
+   ]
+  },
+  {
+   "id": "ST-LM-06",
+   "name": "Candlebox Lane",
+   "district": "LM",
+   "kind": "lane",
+   "polyline": [
+    [
+     1095,
+     806
+    ],
+    [
+     1100,
+     745
+    ],
+    [
+     1200,
+     745
+    ]
+   ],
+   "addresses": [
+    "LM-06"
+   ],
+   "stitched": true,
+   "length_m_est": 1240,
+   "connects_to": [
+    "AL-LM-01",
+    "MR-12",
+    "MR-25",
+    "MR-30"
+   ]
+  },
+  {
+   "id": "ST-LM-07",
+   "name": "Signal Row",
+   "district": "LM",
+   "kind": "row",
+   "polyline": [
+    [
+     917,
+     690
+    ],
+    [
+     1003,
+     740
+    ]
+   ],
+   "addresses": [
+    "LM-08"
+   ],
+   "length_m_est": 770,
+   "connects_to": [
+    "AL-LM-03",
+    "ST-LM-13",
+    "TL-01"
+   ]
+  },
+  {
+   "id": "ST-LM-08",
+   "name": "Orchid Walk",
+   "district": "LM",
+   "kind": "walk",
+   "polyline": [
+    [
+     1050,
+     565
+    ],
+    [
+     1150,
+     565
+    ],
+    [
+     1156,
+     636
+    ]
+   ],
+   "addresses": [
+    "LM-09"
+   ],
+   "stitched": true,
+   "length_m_est": 1320,
+   "connects_to": [
+    "AL-LM-01",
+    "ST-LM-04",
+    "ST-LM-09"
+   ]
+  },
+  {
+   "id": "ST-LM-09",
+   "name": "Sleepless Square",
+   "district": "LM",
+   "kind": "plaza",
+   "polyline": [
+    [
+     1155,
+     605
+    ],
+    [
+     1215,
+     605
+    ],
+    [
+     1216,
+     632
+    ]
+   ],
+   "addresses": [
+    "LM-10"
+   ],
+   "stitched": true,
+   "length_m_est": 670,
+   "connects_to": [
+    "ST-LM-04",
+    "ST-LM-08"
+   ]
+  },
+  {
+   "id": "ST-LM-10",
+   "name": "Marionette Close",
+   "district": "LM",
+   "kind": "close",
+   "polyline": [
+    [
+     1005,
+     760
+    ],
+    [
+     1075,
+     800
+    ]
+   ],
+   "addresses": [
+    "LM-11"
+   ],
+   "length_m_est": 620,
+   "connects_to": [
+    "MR-12",
+    "MR-25",
+    "ST-LM-13"
+   ]
+  },
+  {
+   "id": "ST-LM-11",
+   "name": "Gate Street",
+   "district": "LM",
+   "kind": "street",
+   "polyline": [
+    [
+     1300,
+     700
+    ],
+    [
+     1380,
+     715
+    ],
+    [
+     1441,
+     723
+    ]
+   ],
+   "addresses": [],
+   "new_name": true,
+   "description": "Lantern Mile's east exit to Spindle West Gate.",
+   "length_m_est": 1100,
+   "connects_to": [
+    "AL-LM-02",
+    "MR-05",
+    "ST-LM-01",
+    "T-4"
+   ]
+  },
+  {
+   "id": "ST-LM-12",
+   "name": "Neon Row",
+   "district": "LM",
+   "kind": "street",
+   "polyline": [
+    [
+     900,
+     470
+    ],
+    [
+     1050,
+     460
+    ],
+    [
+     1200,
+     465
+    ],
+    [
+     1395,
+     470
+    ]
+   ],
+   "addresses": [],
+   "new_name": true,
+   "arterial": true,
+   "description": "Upper Lantern Mile club strip under the Crown Concourse.",
+   "length_m_est": 3810,
+   "connects_to": [
+    "ST-LM-02",
+    "ST-LM-03",
+    "TL-01"
+   ]
+  },
+  {
+   "id": "ST-LM-13",
+   "name": "Afterglow Way",
+   "district": "LM",
+   "kind": "way",
+   "polyline": [
+    [
+     1000,
+     645
+    ],
+    [
+     1010,
+     720
+    ],
+    [
+     1000,
+     770
+    ]
+   ],
+   "addresses": [],
+   "new_name": true,
+   "description": "Late-night spur from Ravel Street down to the Meridian Reach Bridge landing.",
+   "length_m_est": 970,
+   "connects_to": [
+    "MR-12",
+    "MR-25",
+    "ST-LM-04",
+    "ST-LM-07",
+    "ST-LM-10"
+   ]
+  },
+  {
+   "id": "ST-SC-01",
+   "name": "Judicature Square",
+   "district": "SC",
+   "kind": "plaza",
+   "polyline": [
+    [
+     642,
+     575
+    ],
+    [
+     642,
+     528
+    ],
+    [
+     722,
+     528
+    ]
+   ],
+   "addresses": [
+    "SC-01"
+   ],
+   "stitched": true,
+   "length_m_est": 980,
+   "connects_to": [
+    "AL-SC-01",
+    "ST-SC-06"
+   ]
+  },
+  {
+   "id": "ST-SC-02",
+   "name": "Archive Close",
+   "district": "SC",
+   "kind": "close",
+   "polyline": [
+    [
+     533,
+     465
+    ],
+    [
+     510,
+     470
+    ],
+    [
+     610,
+     470
+    ]
+   ],
+   "addresses": [
+    "SC-02"
+   ],
+   "stitched": true,
+   "length_m_est": 950,
+   "connects_to": [
+    "AL-SC-01",
+    "ST-SC-12"
+   ]
+  },
+  {
+   "id": "ST-SC-03",
+   "name": "Mercy Avenue",
+   "district": "SC",
+   "kind": "avenue",
+   "polyline": [
+    [
+     430,
+     330
+    ],
+    [
+     436,
+     450
+    ],
+    [
+     440,
+     560
+    ],
+    [
+     440,
+     640
+    ],
+    [
+     438,
+     712
+    ]
+   ],
+   "addresses": [
+    "SC-03"
+   ],
+   "arterial": true,
+   "length_m_est": 2940,
+   "connects_to": [
+    "AL-SC-02",
+    "MR-06",
+    "MR-29",
+    "ST-SC-07"
+   ]
+  },
+  {
+   "id": "ST-SC-04",
+   "name": "Persons Registry Walk",
+   "district": "SC",
+   "kind": "walk",
+   "polyline": [
+    [
+     512,
+     351
+    ],
+    [
+     545,
+     345
+    ],
+    [
+     655,
+     345
+    ]
+   ],
+   "addresses": [
+    "SC-04"
+   ],
+   "stitched": true,
+   "length_m_est": 1100,
+   "connects_to": [
+    "ST-SC-12"
+   ]
+  },
+  {
+   "id": "ST-SC-05",
+   "name": "Constabulary Steps",
+   "district": "SC",
+   "kind": "stairs",
+   "polyline": [
+    [
+     772,
+     300
+    ],
+    [
+     770,
+     370
+    ],
+    [
+     770,
+     470
+    ]
+   ],
+   "addresses": [
+    "SC-05"
+   ],
+   "stitched": true,
+   "length_m_est": 1310,
+   "connects_to": [
+    "MR-01"
+   ]
+  },
+  {
+   "id": "ST-SC-06",
+   "name": "Quoin Ledger Boulevard",
+   "district": "SC",
+   "kind": "boulevard",
+   "polyline": [
+    [
+     300,
+     575
+    ],
+    [
+     440,
+     575
+    ],
+    [
+     600,
+     575
+    ],
+    [
+     740,
+     575
+    ],
+    [
+     832,
+     575
+    ]
+   ],
+   "addresses": [
+    "SC-06"
+   ],
+   "arterial": true,
+   "length_m_est": 4090,
+   "connects_to": [
+    "AL-SC-01",
+    "MR-03",
+    "ST-SC-01",
+    "ST-SC-12"
+   ]
+  },
+  {
+   "id": "ST-SC-07",
+   "name": "Petition Arcade",
+   "district": "SC",
+   "kind": "passage",
+   "polyline": [
+    [
+     440,
+     630
+    ],
+    [
+     470,
+     630
+    ],
+    [
+     570,
+     630
+    ]
+   ],
+   "addresses": [
+    "SC-07"
+   ],
+   "stitched": true,
+   "length_m_est": 1000,
+   "connects_to": [
+    "ST-SC-03"
+   ]
+  },
+  {
+   "id": "ST-SC-08",
+   "name": "Bell of Mercy Lane",
+   "district": "SC",
+   "kind": "lane",
+   "polyline": [
+    [
+     305,
+     427
+    ],
+    [
+     355,
+     513
+    ]
+   ],
+   "addresses": [
+    "SC-08"
+   ],
+   "length_m_est": 770,
+   "connects_to": [
+    "ST-SC-14"
+   ]
+  },
+  {
+   "id": "ST-SC-09",
+   "name": "Examiner's Row",
+   "district": "SC",
+   "kind": "row",
+   "polyline": [
+    [
+     790,
+     605
+    ],
+    [
+     790,
+     695
+    ],
+    [
+     800,
+     706
+    ]
+   ],
+   "addresses": [
+    "SC-09"
+   ],
+   "stitched": true,
+   "length_m_est": 810,
+   "connects_to": [
+    "MR-03"
+   ]
+  },
+  {
+   "id": "ST-SC-10",
+   "name": "Channel Crossing",
+   "district": "SC",
+   "kind": "street",
+   "polyline": [
+    [
+     386,
+     659
+    ],
+    [
+     414,
+     631
+    ]
+   ],
+   "addresses": [
+    "SC-10"
+   ],
+   "length_m_est": 300,
+   "connects_to": [
+    "MR-29"
+   ]
+  },
+  {
+   "id": "ST-SC-11",
+   "name": "Public Accounts Plaza",
+   "district": "SC",
+   "kind": "plaza",
+   "polyline": [
+    [
+     526,
+     428
+    ],
+    [
+     615,
+     410
+    ],
+    [
+     705,
+     410
+    ]
+   ],
+   "addresses": [
+    "SC-11"
+   ],
+   "stitched": true,
+   "length_m_est": 1390,
+   "connects_to": [
+    "ST-SC-12"
+   ]
+  },
+  {
+   "id": "ST-SC-12",
+   "name": "Charter Street",
+   "district": "SC",
+   "kind": "street",
+   "polyline": [
+    [
+     505,
+     310
+    ],
+    [
+     520,
+     400
+    ],
+    [
+     540,
+     500
+    ],
+    [
+     560,
+     575
+    ]
+   ],
+   "addresses": [],
+   "new_name": true,
+   "arterial": true,
+   "description": "Old civic spine running south from the Coilgate Expressway into the court quarter.",
+   "length_m_est": 2080,
+   "connects_to": [
+    "MR-01",
+    "ST-SC-02",
+    "ST-SC-04",
+    "ST-SC-06",
+    "ST-SC-11"
+   ]
+  },
+  {
+   "id": "ST-SC-13",
+   "name": "Canalside",
+   "district": "SC",
+   "kind": "road",
+   "polyline": [
+    [
+     290,
+     700
+    ],
+    [
+     420,
+     690
+    ],
+    [
+     560,
+     705
+    ],
+    [
+     697,
+     740
+    ]
+   ],
+   "addresses": [],
+   "new_name": true,
+   "arterial": true,
+   "description": "Service road along the north bank of the Saint Coil Canal.",
+   "length_m_est": 3170,
+   "connects_to": [
+    "MR-06",
+    "MR-07",
+    "MR-28",
+    "MR-29"
+   ]
+  },
+  {
+   "id": "ST-SC-14",
+   "name": "Westwater Road",
+   "district": "SC",
+   "kind": "road",
+   "polyline": [
+    [
+     315,
+     378
+    ],
+    [
+     290,
+     450
+    ],
+    [
+     270,
+     520
+    ],
+    [
+     290,
+     560
+    ]
+   ],
+   "addresses": [],
+   "new_name": true,
+   "arterial": true,
+   "description": "West-quarter road from Westwater Bridge down to Fieldgate Bridge.",
+   "length_m_est": 1490,
+   "connects_to": [
+    "MR-20",
+    "MR-27",
+    "ST-SC-08"
+   ]
+  },
+  {
+   "id": "ST-TI-01",
+   "name": "Bulkhead Quay",
+   "district": "TI",
+   "kind": "quay",
+   "polyline": [
+    [
+     780,
+     1500
+    ],
+    [
+     1000,
+     1500
+    ],
+    [
+     1150,
+     1500
+    ],
+    [
+     1350,
+     1500
+    ],
+    [
+     1500,
+     1495
+    ]
+   ],
+   "addresses": [
+    "TI-01"
+   ],
+   "arterial": true,
+   "length_m_est": 5540,
+   "connects_to": [
+    "AL-TI-02",
+    "AL-TI-03",
+    "ST-TI-02",
+    "ST-TI-05",
+    "ST-TI-06",
+    "ST-TI-07",
+    "ST-TI-15"
+   ]
+  },
+  {
+   "id": "ST-TI-02",
+   "name": "Gantry Row",
+   "district": "TI",
+   "kind": "row",
+   "polyline": [
+    [
+     1352,
+     1512
+    ],
+    [
+     1448,
+     1568
+    ]
+   ],
+   "addresses": [
+    "TI-02"
+   ],
+   "length_m_est": 850,
+   "connects_to": [
+    "ST-TI-01"
+   ]
+  },
+  {
+   "id": "ST-TI-03",
+   "name": "Hookmarket Quay",
+   "district": "TI",
+   "kind": "quay",
+   "polyline": [
+    [
+     880,
+     1300
+    ],
+    [
+     960,
+     1360
+    ],
+    [
+     1000,
+     1380
+    ],
+    [
+     1080,
+     1385
+    ]
+   ],
+   "addresses": [
+    "TI-03"
+   ],
+   "arterial": true,
+   "length_m_est": 1730,
+   "connects_to": [
+    "AL-TI-02"
+   ]
+  },
+  {
+   "id": "ST-TI-04",
+   "name": "Mercy Float",
+   "district": "TI",
+   "kind": "pier",
+   "polyline": [
+    [
+     846,
+     1693
+    ],
+    [
+     850,
+     1600
+    ],
+    [
+     910,
+     1600
+    ]
+   ],
+   "addresses": [
+    "TI-04"
+   ],
+   "stitched": true,
+   "length_m_est": 1180,
+   "connects_to": [
+    "ST-BW-01"
+   ]
+  },
+  {
+   "id": "ST-TI-05",
+   "name": "Shift Ledger Lane",
+   "district": "TI",
+   "kind": "lane",
+   "polyline": [
+    [
+     1250,
+     1410
+    ],
+    [
+     1250,
+     1490
+    ]
+   ],
+   "addresses": [
+    "TI-05"
+   ],
+   "length_m_est": 620,
+   "connects_to": [
+    "MR-09",
+    "ST-TI-01"
+   ]
+  },
+  {
+   "id": "ST-TI-06",
+   "name": "Bluewater Steps",
+   "district": "TI",
+   "kind": "stairs",
+   "polyline": [
+    [
+     730,
+     1530
+    ],
+    [
+     790,
+     1530
+    ],
+    [
+     790,
+     1500
+    ]
+   ],
+   "addresses": [
+    "TI-06"
+   ],
+   "stitched": true,
+   "length_m_est": 690,
+   "connects_to": [
+    "FL-02",
+    "ST-TI-01"
+   ]
+  },
+  {
+   "id": "ST-TI-07",
+   "name": "Copper Basin Road",
+   "district": "TI",
+   "kind": "road",
+   "polyline": [
+    [
+     1500,
+     1495
+    ],
+    [
+     1508,
+     1520
+    ],
+    [
+     1622,
+     1600
+    ]
+   ],
+   "addresses": [
+    "TI-07"
+   ],
+   "stitched": true,
+   "length_m_est": 1270,
+   "connects_to": [
+    "ST-TI-01"
+   ]
+  },
+  {
+   "id": "ST-TI-08",
+   "name": "Cask Inspection Drive",
+   "district": "TI",
+   "kind": "road",
+   "polyline": [
+    [
+     1290,
+     1365
+    ],
+    [
+     1410,
+     1365
+    ]
+   ],
+   "addresses": [
+    "TI-08"
+   ],
+   "length_m_est": 920,
+   "connects_to": [
+    "ST-TI-14"
+   ]
+  },
+  {
+   "id": "ST-TI-09",
+   "name": "Longshore Commons",
+   "district": "TI",
+   "kind": "plaza",
+   "polyline": [
+    [
+     1045,
+     1330
+    ],
+    [
+     1155,
+     1330
+    ]
+   ],
+   "addresses": [
+    "TI-09"
+   ],
+   "length_m_est": 850,
+   "connects_to": [
+    "ST-TI-12",
+    "ST-TI-14"
+   ]
+  },
+  {
+   "id": "ST-TI-10",
+   "name": "Saltstep Utility Road",
+   "district": "TI",
+   "kind": "road",
+   "polyline": [
+    [
+     1645,
+     1495
+    ],
+    [
+     1775,
+     1495
+    ],
+    [
+     1734,
+     1526
+    ]
+   ],
+   "addresses": [
+    "TI-10"
+   ],
+   "stitched": true,
+   "length_m_est": 1400,
+   "connects_to": [
+    "ST-TI-16"
+   ]
+  },
+  {
+   "id": "ST-TI-11",
+   "name": "Bell Buoy Lane",
+   "district": "TI",
+   "kind": "lane",
+   "polyline": [
+    [
+     900,
+     1110
+    ],
+    [
+     900,
+     1250
+    ],
+    [
+     896,
+     1269
+    ]
+   ],
+   "addresses": [
+    "TI-11"
+   ],
+   "stitched": true,
+   "length_m_est": 1230,
+   "connects_to": [
+    "AL-TI-01",
+    "ST-TI-14"
+   ]
+  },
+  {
+   "id": "ST-TI-12",
+   "name": "Patchwork Landing",
+   "district": "TI",
+   "kind": "road",
+   "polyline": [
+    [
+     1112,
+     1210
+    ],
+    [
+     1100,
+     1260
+    ],
+    [
+     1100,
+     1330
+    ]
+   ],
+   "addresses": [],
+   "new_name": true,
+   "description": "Tidehook landing road from Patchwork Bridge down to Longshore Commons.",
+   "length_m_est": 930,
+   "connects_to": [
+    "MR-31",
+    "ST-TI-09",
+    "ST-TI-14"
+   ]
+  },
+  {
+   "id": "ST-TI-13",
+   "name": "Turnover Lane",
+   "district": "TI",
+   "kind": "lane",
+   "polyline": [
+    [
+     1217,
+     1245
+    ],
+    [
+     1215,
+     1300
+    ],
+    [
+     1205,
+     1345
+    ]
+   ],
+   "addresses": [],
+   "new_name": true,
+   "description": "Lane from Shiftchange Bridge to First Spine Road; packed at shift change.",
+   "length_m_est": 780,
+   "connects_to": [
+    "MR-32",
+    "ST-TI-14"
+   ]
+  },
+  {
+   "id": "ST-TI-14",
+   "name": "First Spine Road",
+   "district": "TI",
+   "kind": "road",
+   "polyline": [
+    [
+     790,
+     1250
+    ],
+    [
+     900,
+     1270
+    ],
+    [
+     1000,
+     1300
+    ],
+    [
+     1100,
+     1320
+    ],
+    [
+     1200,
+     1345
+    ],
+    [
+     1350,
+     1360
+    ],
+    [
+     1528,
+     1360
+    ]
+   ],
+   "addresses": [],
+   "new_name": true,
+   "arterial": true,
+   "description": "Named for the 2113–2124 First Spine harbor works. This atlas does not fix the original First Spine alignment.",
+   "length_m_est": 5770,
+   "connects_to": [
+    "AL-TI-01",
+    "MR-10",
+    "MR-33",
+    "ST-TI-08",
+    "ST-TI-09",
+    "ST-TI-11",
+    "ST-TI-12",
+    "ST-TI-13"
+   ]
+  },
+  {
+   "id": "ST-TI-15",
+   "name": "Craneway",
+   "district": "TI",
+   "kind": "road",
+   "polyline": [
+    [
+     1050,
+     1412
+    ],
+    [
+     1050,
+     1500
+    ]
+   ],
+   "addresses": [],
+   "new_name": true,
+   "description": "Short connector from the Freight Expressway down to Bulkhead Quay.",
+   "length_m_est": 680,
+   "connects_to": [
+    "AL-TI-02",
+    "MR-09",
+    "ST-TI-01"
+   ]
+  },
+  {
+   "id": "ST-TI-16",
+   "name": "Saltstep Road",
+   "district": "TI",
+   "kind": "road",
+   "polyline": [
+    [
+     1700,
+     1438
+    ],
+    [
+     1710,
+     1495
+    ],
+    [
+     1760,
+     1560
+    ]
+   ],
+   "addresses": [],
+   "new_name": true,
+   "description": "Utility road from the Freight Expressway past Saltstep Substation.",
+   "length_m_est": 1080,
+   "connects_to": [
+    "MR-09",
+    "ST-TI-10"
+   ]
+  }
+ ],
+ "alleys": [
+  {
+   "id": "AL-CR-01",
+   "name": "Valet's Cut",
+   "district": "CR",
+   "kind": "alley",
+   "polyline": [
+    [
+     1150,
+     224
+    ],
+    [
+     1160,
+     270
+    ],
+    [
+     1180,
+     300
+    ]
+   ],
+   "new_name": true,
+   "description": "Service alley behind the esplanade towers; car-return bays and staff smoking doors.",
+   "length_m_est": 640,
+   "connects_to": [
+    "ST-CR-01"
+   ]
+  },
+  {
+   "id": "AL-CR-02",
+   "name": "Gilt Mews",
+   "district": "CR",
+   "kind": "alley",
+   "polyline": [
+    [
+     1300,
+     150
+    ],
+    [
+     1290,
+     190
+    ],
+    [
+     1300,
+     228
+    ]
+   ],
+   "new_name": true,
+   "description": "Gated mews; delivery drones land on the roof hatches.",
+   "length_m_est": 620,
+   "connects_to": [
+    "ST-CR-01",
+    "ST-CR-12"
+   ]
+  },
+  {
+   "id": "AL-SC-01",
+   "name": "Clerk's Ginnel",
+   "district": "SC",
+   "kind": "alley",
+   "polyline": [
+    [
+     600,
+     470
+    ],
+    [
+     620,
+     520
+    ],
+    [
+     640,
+     575
+    ]
+   ],
+   "new_name": true,
+   "description": "Narrow paper-runner shortcut between Archive Close and Quoin Ledger Boulevard.",
+   "length_m_est": 860,
+   "connects_to": [
+    "ST-SC-01",
+    "ST-SC-02",
+    "ST-SC-06"
+   ]
+  },
+  {
+   "id": "AL-SC-02",
+   "name": "Stretcher Alley",
+   "district": "SC",
+   "kind": "alley",
+   "polyline": [
+    [
+     440,
+     600
+    ],
+    [
+     400,
+     590
+    ],
+    [
+     392,
+     560
+    ]
+   ],
+   "new_name": true,
+   "description": "Ambulance-width alley between Harrow Trauma Center and Meridian General.",
+   "length_m_est": 560,
+   "connects_to": [
+    "MR-29",
+    "ST-SC-03"
+   ]
+  },
+  {
+   "id": "AL-LM-01",
+   "name": "Velvet Gutter",
+   "district": "LM",
+   "kind": "alley",
+   "polyline": [
+    [
+     1150,
+     640
+    ],
+    [
+     1160,
+     690
+    ],
+    [
+     1150,
+     745
+    ]
+   ],
+   "new_name": true,
+   "description": "Wet back alley behind the Ravel Street kitchens.",
+   "length_m_est": 820,
+   "connects_to": [
+    "ST-LM-04",
+    "ST-LM-06",
+    "ST-LM-08"
+   ]
+  },
+  {
+   "id": "AL-LM-02",
+   "name": "Hushmoney Alley",
+   "district": "LM",
+   "kind": "alley",
+   "polyline": [
+    [
+     1235,
+     690
+    ],
+    [
+     1290,
+     700
+    ],
+    [
+     1330,
+     690
+    ]
+   ],
+   "new_name": true,
+   "description": "Unlit alley behind the Lowlight Opera stage door.",
+   "length_m_est": 750,
+   "connects_to": [
+    "ST-LM-01",
+    "ST-LM-11"
+   ]
+  },
+  {
+   "id": "AL-LM-03",
+   "name": "Afterhours Passage",
+   "district": "LM",
+   "kind": "alley",
+   "polyline": [
+    [
+     960,
+     715
+    ],
+    [
+     920,
+     680
+    ],
+    [
+     920,
+     600
+    ]
+   ],
+   "new_name": true,
+   "description": "Covered passage between Signal Row and Eidolon Terrace.",
+   "length_m_est": 1020,
+   "connects_to": [
+    "ST-LM-05",
+    "ST-LM-07",
+    "TL-01"
+   ]
+  },
+  {
+   "id": "AL-HS-01",
+   "name": "Coolant Drip Alley",
+   "district": "HS",
+   "kind": "alley",
+   "polyline": [
+    [
+     1545,
+     810
+    ],
+    [
+     1580,
+     850
+    ],
+    [
+     1610,
+     845
+    ]
+   ],
+   "new_name": true,
+   "description": "Undersink alley under the Beltway's lower deck; condensate rains all day.",
+   "length_m_est": 640,
+   "connects_to": [
+    "ST-HS-04",
+    "ST-HS-08",
+    "ST-HS-10",
+    "ST-HS-12"
+   ]
+  },
+  {
+   "id": "AL-HS-02",
+   "name": "Badge-Out Walk",
+   "district": "HS",
+   "kind": "alley",
+   "polyline": [
+    [
+     1480,
+     560
+    ],
+    [
+     1520,
+     600
+    ],
+    [
+     1525,
+     680
+    ]
+   ],
+   "new_name": true,
+   "description": "Glass-roofed staff walkway; every door logs a badge.",
+   "length_m_est": 1050,
+   "connects_to": [
+    "ST-HS-06",
+    "ST-HS-11"
+   ]
+  },
+  {
+   "id": "AL-GR-01",
+   "name": "Solder Alley",
+   "district": "GR",
+   "kind": "alley",
+   "polyline": [
+    [
+     1200,
+     950
+    ],
+    [
+     1250,
+     990
+    ],
+    [
+     1300,
+     1000
+    ]
+   ],
+   "new_name": true,
+   "description": "Workshop alley of repair benches and stripped actuators.",
+   "length_m_est": 880,
+   "connects_to": [
+    "ST-GR-01",
+    "ST-GR-13"
+   ]
+  },
+  {
+   "id": "AL-GR-02",
+   "name": "Sparkfall Ginnel",
+   "district": "GR",
+   "kind": "alley",
+   "polyline": [
+    [
+     1550,
+     980
+    ],
+    [
+     1560,
+     1050
+    ],
+    [
+     1600,
+     1125
+    ]
+   ],
+   "new_name": true,
+   "description": "Narrow lane under foundry conveyors; hot slag sparks drop from overhead.",
+   "length_m_est": 1200,
+   "connects_to": [
+    "ST-GR-07",
+    "ST-GR-10",
+    "ST-GR-12"
+   ]
+  },
+  {
+   "id": "AL-GR-03",
+   "name": "Kettle Row",
+   "district": "GR",
+   "kind": "alley",
+   "polyline": [
+    [
+     1150,
+     1050
+    ],
+    [
+     1200,
+     1090
+    ],
+    [
+     1250,
+     1170
+    ]
+   ],
+   "new_name": true,
+   "description": "Back alley of the Twenty-Two Kitchens supply doors.",
+   "length_m_est": 1220,
+   "connects_to": [
+    "ST-GR-03",
+    "ST-GR-06"
+   ]
+  },
+  {
+   "id": "AL-TI-01",
+   "name": "Rope Walk",
+   "district": "TI",
+   "kind": "alley",
+   "polyline": [
+    [
+     900,
+     1270
+    ],
+    [
+     920,
+     1340
+    ],
+    [
+     940,
+     1414
+    ]
+   ],
+   "new_name": true,
+   "description": "Long covered alley once used to lay rope, now stacked with net lockers.",
+   "length_m_est": 1150,
+   "connects_to": [
+    "MR-09",
+    "ST-TI-11",
+    "ST-TI-14"
+   ]
+  },
+  {
+   "id": "AL-TI-02",
+   "name": "Gutting Alley",
+   "district": "TI",
+   "kind": "alley",
+   "polyline": [
+    [
+     1000,
+     1380
+    ],
+    [
+     1020,
+     1440
+    ],
+    [
+     1050,
+     1500
+    ]
+   ],
+   "new_name": true,
+   "description": "Fish-cleaning alley behind Hookmarket; slick at all hours.",
+   "length_m_est": 1000,
+   "connects_to": [
+    "ST-TI-01",
+    "ST-TI-03",
+    "ST-TI-15"
+   ]
+  },
+  {
+   "id": "AL-TI-03",
+   "name": "Bilge Lane",
+   "district": "TI",
+   "kind": "alley",
+   "polyline": [
+    [
+     1350,
+     1407
+    ],
+    [
+     1380,
+     1450
+    ],
+    [
+     1400,
+     1500
+    ]
+   ],
+   "new_name": true,
+   "description": "Container-lined lane between the Freight Expressway and the berths.",
+   "length_m_est": 820,
+   "connects_to": [
+    "MR-09",
+    "ST-TI-01"
+   ]
+  },
+  {
+   "id": "AL-AS-01",
+   "name": "Ashfall Alley",
+   "district": "AS",
+   "kind": "alley",
+   "polyline": [
+    [
+     380,
+     1000
+    ],
+    [
+     420,
+     1060
+    ],
+    [
+     450,
+     1100
+    ]
+   ],
+   "new_name": true,
+   "description": "Stepped alley of reclaimed brick and soot-stained murals.",
+   "length_m_est": 940,
+   "connects_to": [
+    "ST-AS-03",
+    "ST-AS-13"
+   ]
+  },
+  {
+   "id": "AL-AS-02",
+   "name": "Candle Ginnel",
+   "district": "AS",
+   "kind": "alley",
+   "polyline": [
+    [
+     250,
+     860
+    ],
+    [
+     300,
+     880
+    ],
+    [
+     350,
+     820
+    ]
+   ],
+   "new_name": true,
+   "description": "Passage where mourners buy candles on the way to Blackbell Cemetery.",
+   "length_m_est": 1020,
+   "connects_to": [
+    "ST-AS-04",
+    "ST-AS-08",
+    "ST-AS-12",
+    "ST-AS-13"
+   ]
+  },
+  {
+   "id": "AL-BW-01",
+   "name": "Spray Alley",
+   "district": "BW",
+   "kind": "alley",
+   "polyline": [
+    [
+     700,
+     1725
+    ],
+    [
+     760,
+     1760
+    ],
+    [
+     800,
+     1700
+    ]
+   ],
+   "new_name": true,
+   "description": "Alley inside the seawall works; wave spray comes over the parapet.",
+   "length_m_est": 1090,
+   "connects_to": [
+    "ST-BW-01",
+    "ST-BW-03"
+   ]
+  },
+  {
+   "id": "AL-BW-02",
+   "name": "Sandbag Row",
+   "district": "BW",
+   "kind": "alley",
+   "polyline": [
+    [
+     1250,
+     1760
+    ],
+    [
+     1300,
+     1700
+    ]
+   ],
+   "new_name": true,
+   "description": "Short lane of stacked flood barriers between the Weatherhold and South Barrier Road.",
+   "length_m_est": 600,
+   "connects_to": [
+    "ST-BW-01",
+    "ST-BW-07"
+   ]
+  }
+ ],
+ "landmarks": [
+  {
+   "id": "LMK-01",
+   "name": "Citadel Tower",
+   "point": [
+    1283,
+    192
+   ],
+   "district": "CR",
+   "note": "Tallest tower on the base atlas. Owner, occupants and purpose are not fixed by this atlas."
+  },
+  {
+   "id": "LMK-02",
+   "name": "Meridian General Hospital",
+   "point": [
+    392,
+    545
+   ],
+   "district": "SC",
+   "note": "Labelled on the base atlas. Its relationship to SC-03 Harrow Trauma Center (next door) is a Keeper decision."
+  },
+  {
+   "id": "LMK-03",
+   "name": "Meridian Memorial Grounds",
+   "point": [
+    495,
+    905
+   ],
+   "district": "AS",
+   "note": "Memorial park. This atlas places AS-M01 Ashborough Square Machine War Memorial inside it."
+  },
+  {
+   "id": "LMK-04",
+   "name": "Halo Stack Campus",
+   "point": [
+    1665,
+    690
+   ],
+   "district": "HS",
+   "note": "Central research precinct inside the Spindle Transit Ring. HS-01 is placed here; other tenants undecided."
+  },
+  {
+   "id": "LMK-05",
+   "name": "Old Meridian Bridge (ruined)",
+   "point": [
+    923,
+    951
+   ],
+   "district": null,
+   "ref": "MR-26"
+  }
+ ],
+ "locations": [
+  {
+   "id": "CR-01",
+   "name": "Caldwell Hall",
+   "district": "CR",
+   "address": "101 Caldwell Esplanade, Crownline, Port Meridian",
+   "point": [
+    1080,
+    222
+   ],
+   "street_id": "ST-CR-01",
+   "public_role": "Private arbitration chambers",
+   "number_or_unit": "101"
+  },
+  {
+   "id": "CR-02",
+   "name": "Mother-of-Pearl House",
+   "district": "CR",
+   "address": "18 Pearl Row, Crownline, Port Meridian",
+   "point": [
+    1180,
+    120
+   ],
+   "street_id": "ST-CR-02",
+   "public_role": "Nacre demonstration residence",
+   "number_or_unit": "18"
+  },
+  {
+   "id": "CR-03",
+   "name": "Crownline Botanical Roofs",
+   "district": "CR",
+   "address": "81 Canopy Rise, Crownline, Port Meridian",
+   "point": [
+    1210,
+    170
+   ],
+   "street_id": "ST-CR-03",
+   "public_role": "Elevated garden conservatory",
+   "number_or_unit": "81"
+  },
+  {
+   "id": "CR-04",
+   "name": "White Meridian Clinic",
+   "district": "CR",
+   "address": "6 Ivory Terrace, Crownline, Port Meridian",
+   "point": [
+    1430,
+    250
+   ],
+   "street_id": "ST-CR-04",
+   "public_role": "Members-only advanced medicine",
+   "number_or_unit": "6"
+  },
+  {
+   "id": "CR-05",
+   "name": "Rosen Lift",
+   "district": "CR",
+   "address": "200 Rosen Ascent, Crownline, Port Meridian",
+   "point": [
+    1340,
+    372
+   ],
+   "street_id": "ST-CR-05",
+   "public_role": "Exclusive district elevator and transit hub",
+   "number_or_unit": "200"
+  },
+  {
+   "id": "CR-06",
+   "name": "Peregrine Club",
+   "district": "CR",
+   "address": "9 Peregrine Way, Crownline, Port Meridian",
+   "point": [
+    1310,
+    85
+   ],
+   "street_id": "ST-CR-06",
+   "public_role": "Executive dining and political salon",
+   "number_or_unit": "9"
+  },
+  {
+   "id": "CR-07",
+   "name": "Glasswater Apartments",
+   "district": "CR",
+   "address": "700 Glasswater Promenade, Crownline, Port Meridian",
+   "point": [
+    1050,
+    160
+   ],
+   "street_id": "ST-CR-07",
+   "public_role": "Tiered luxury housing towers",
+   "number_or_unit": "700"
+  },
+  {
+   "id": "CR-08",
+   "name": "Writ House",
+   "district": "CR",
+   "address": "14 Writ Plaza, Crownline, Port Meridian",
+   "point": [
+    1375,
+    315
+   ],
+   "street_id": "ST-CR-08",
+   "public_role": "Licensed recovery-contract clearinghouse",
+   "number_or_unit": "14"
+  },
+  {
+   "id": "CR-09",
+   "name": "Tenth Bell School",
+   "district": "CR",
+   "address": "10 Tenth Bell Crescent, Crownline, Port Meridian",
+   "point": [
+    1000,
+    345
+   ],
+   "street_id": "ST-CR-09",
+   "public_role": "Prestigious private academy",
+   "number_or_unit": "10"
+  },
+  {
+   "id": "CR-10",
+   "name": "Ridge Null Park",
+   "district": "CR",
+   "address": "250 Null Ridge Drive, Crownline, Port Meridian",
+   "point": [
+    925,
+    235
+   ],
+   "street_id": "ST-CR-10",
+   "public_role": "Public park with private rules",
+   "number_or_unit": "250"
+  },
+  {
+   "id": "CR-11",
+   "name": "The Pale Garage",
+   "district": "CR",
+   "address": "11 Pale Service Road, Crownline, Port Meridian",
+   "point": [
+    1490,
+    180
+   ],
+   "street_id": "ST-CR-11",
+   "public_role": "Fleet depot for executive vehicles",
+   "number_or_unit": "11"
+  },
+  {
+   "id": "SC-01",
+   "name": "Coil Courthouse",
+   "district": "SC",
+   "address": "1 Judicature Square, Saint Coil, Port Meridian",
+   "point": [
+    682,
+    528
+   ],
+   "street_id": "ST-SC-01",
+   "public_role": "Civic criminal and property court",
+   "number_or_unit": "1"
+  },
+  {
+   "id": "SC-02",
+   "name": "Evidence Basilica",
+   "district": "SC",
+   "address": "20 Archive Close, Saint Coil, Port Meridian",
+   "point": [
+    560,
+    470
+   ],
+   "street_id": "ST-SC-02",
+   "public_role": "Central evidence archive",
+   "number_or_unit": "20"
+  },
+  {
+   "id": "SC-03",
+   "name": "Harrow Trauma Center",
+   "district": "SC",
+   "address": "88 Mercy Avenue, Saint Coil, Port Meridian",
+   "point": [
+    440,
+    600
+   ],
+   "street_id": "ST-SC-03",
+   "public_role": "Public emergency hospital",
+   "number_or_unit": "88"
+  },
+  {
+   "id": "SC-04",
+   "name": "Registry of Licensed Persons",
+   "district": "SC",
+   "address": "4 Persons Registry Walk, Saint Coil, Port Meridian",
+   "point": [
+    600,
+    345
+   ],
+   "street_id": "ST-SC-04",
+   "public_role": "Identity and marriage office",
+   "number_or_unit": "4"
+  },
+  {
+   "id": "SC-05",
+   "name": "Thirteen-Step Station",
+   "district": "SC",
+   "address": "13 Constabulary Steps, Saint Coil, Port Meridian",
+   "point": [
+    770,
+    420
+   ],
+   "street_id": "ST-SC-05",
+   "public_role": "Civic police headquarters",
+   "number_or_unit": "13"
+  },
+  {
+   "id": "SC-06",
+   "name": "Quoin Tower",
+   "district": "SC",
+   "address": "160 Quoin Ledger Boulevard, Saint Coil, Port Meridian",
+   "point": [
+    740,
+    575
+   ],
+   "street_id": "ST-SC-06",
+   "public_role": "Insurance underwriting center",
+   "number_or_unit": "160"
+  },
+  {
+   "id": "SC-07",
+   "name": "Legal Aid Atrium",
+   "district": "SC",
+   "address": "32 Petition Arcade, Saint Coil, Port Meridian",
+   "point": [
+    520,
+    630
+   ],
+   "street_id": "ST-SC-07",
+   "public_role": "Mutual-aid public defenders",
+   "number_or_unit": "32"
+  },
+  {
+   "id": "SC-08",
+   "name": "Saint Coil Chapel",
+   "district": "SC",
+   "address": "8 Bell of Mercy Lane, Saint Coil, Port Meridian",
+   "point": [
+    330,
+    470
+   ],
+   "street_id": "ST-SC-08",
+   "public_role": "Open memorial and civic meeting place",
+   "number_or_unit": "8"
+  },
+  {
+   "id": "SC-09",
+   "name": "Civic Mortuary East",
+   "district": "SC",
+   "address": "19 Examiner's Row, Saint Coil, Port Meridian",
+   "point": [
+    790,
+    650
+   ],
+   "street_id": "ST-SC-09",
+   "public_role": "Forensic examination facility",
+   "number_or_unit": "19"
+  },
+  {
+   "id": "SC-10",
+   "name": "The Blue Stair",
+   "district": "SC",
+   "address": "10 Channel Crossing, Saint Coil, Port Meridian",
+   "point": [
+    400,
+    645
+   ],
+   "street_id": "ST-SC-10",
+   "public_role": "Public access footbridge",
+   "number_or_unit": "10"
+  },
+  {
+   "id": "SC-11",
+   "name": "Audit Hall",
+   "district": "SC",
+   "address": "22 Public Accounts Plaza, Saint Coil, Port Meridian",
+   "point": [
+    660,
+    410
+   ],
+   "street_id": "ST-SC-11",
+   "public_role": "Municipal expenditure oversight",
+   "number_or_unit": "22"
+  },
+  {
+   "id": "LM-01",
+   "name": "Lowlight Opera",
+   "district": "LM",
+   "address": "1 Lowlight Parade, Lantern Mile, Port Meridian",
+   "point": [
+    1235,
+    690
+   ],
+   "street_id": "ST-LM-01",
+   "public_role": "Hybrid theater and nightclub",
+   "number_or_unit": "1"
+  },
+  {
+   "id": "LM-02",
+   "name": "Honeycomb Arcade",
+   "district": "LM",
+   "address": "62 Honeycomb Passage, Lantern Mile, Port Meridian",
+   "point": [
+    1000,
+    520
+   ],
+   "street_id": "ST-LM-02",
+   "public_role": "Immersive game alley",
+   "number_or_unit": "62"
+  },
+  {
+   "id": "LM-03",
+   "name": "Third Mirror Studios",
+   "district": "LM",
+   "address": "3 Mirror Row, Lantern Mile, Port Meridian",
+   "point": [
+    1330,
+    520
+   ],
+   "street_id": "ST-LM-03",
+   "public_role": "Identity styling house",
+   "number_or_unit": "3"
+  },
+  {
+   "id": "LM-04",
+   "name": "Ravel Street",
+   "district": "LM",
+   "address": "Ravel Street, Blocks 100–180, Lantern Mile, Port Meridian",
+   "point": [
+    1100,
+    640
+   ],
+   "street_id": "ST-LM-04",
+   "public_role": "Neon restaurant corridor",
+   "number_or_unit": "Blocks 100–180"
+  },
+  {
+   "id": "LM-05",
+   "name": "Eidolon Rooms",
+   "district": "LM",
+   "address": "27 Eidolon Terrace, Lantern Mile, Port Meridian",
+   "point": [
+    920,
+    600
+   ],
+   "street_id": "ST-LM-05",
+   "public_role": "Licensed intimacy residence",
+   "number_or_unit": "27"
+  },
+  {
+   "id": "LM-06",
+   "name": "Candlebox Cinema",
+   "district": "LM",
+   "address": "6 Candlebox Lane, Lantern Mile, Port Meridian",
+   "point": [
+    1150,
+    745
+   ],
+   "street_id": "ST-LM-06",
+   "public_role": "Historical film house",
+   "number_or_unit": "6"
+  },
+  {
+   "id": "LM-07",
+   "name": "The Saffron Line",
+   "district": "LM",
+   "address": "Saffron Line, Platform 7, Lantern Mile, Port Meridian",
+   "point": [
+    1395,
+    600
+   ],
+   "street_id": null,
+   "public_role": "Elevated entertainment tram",
+   "number_or_unit": "Saffron Line, Platform 7"
+  },
+  {
+   "id": "LM-08",
+   "name": "Velvet Wire Station",
+   "district": "LM",
+   "address": "19 Signal Row, Lantern Mile, Port Meridian",
+   "point": [
+    960,
+    715
+   ],
+   "street_id": "ST-LM-07",
+   "public_role": "Independent pirate broadcast",
+   "number_or_unit": "19"
+  },
+  {
+   "id": "LM-09",
+   "name": "Blue Orchid Pharmacy",
+   "district": "LM",
+   "address": "44 Orchid Walk, Lantern Mile, Port Meridian",
+   "point": [
+    1100,
+    565
+   ],
+   "street_id": "ST-LM-08",
+   "public_role": "Boutique drug and stabilizer shop",
+   "number_or_unit": "44"
+  },
+  {
+   "id": "LM-10",
+   "name": "Sleepless Square",
+   "district": "LM",
+   "address": "Sleepless Square, Central Plaza, Lantern Mile, Port Meridian",
+   "point": [
+    1185,
+    605
+   ],
+   "street_id": "ST-LM-09",
+   "public_role": "Festival plaza and protest ground",
+   "number_or_unit": "Central Plaza"
+  },
+  {
+   "id": "LM-11",
+   "name": "The Marionette Vault",
+   "district": "LM",
+   "address": "11 Marionette Close, Lantern Mile, Port Meridian",
+   "point": [
+    1040,
+    780
+   ],
+   "street_id": "ST-LM-10",
+   "public_role": "Private archive of staged personas",
+   "number_or_unit": "11"
+  },
+  {
+   "id": "HS-01",
+   "name": "Aster Vale Cognition Campus",
+   "district": "HS",
+   "address": "1 Aster Campus Way, Halo Stack, Port Meridian",
+   "point": [
+    1665,
+    690
+   ],
+   "street_id": "ST-HS-01",
+   "public_role": "Cognitive architecture headquarters",
+   "number_or_unit": "1"
+  },
+  {
+   "id": "HS-02",
+   "name": "Trellis Tower",
+   "district": "HS",
+   "address": "200 Trellis Spire, Halo Stack, Port Meridian",
+   "point": [
+    1560,
+    455
+   ],
+   "street_id": "ST-HS-02",
+   "public_role": "Executive research residences",
+   "number_or_unit": "200"
+  },
+  {
+   "id": "HS-03",
+   "name": "Northlight Control Atrium",
+   "district": "HS",
+   "address": "30 Northlight Matrix Avenue, Halo Stack, Port Meridian",
+   "point": [
+    1665,
+    450
+   ],
+   "street_id": "ST-HS-03",
+   "public_role": "Regional energy management",
+   "number_or_unit": "30"
+  },
+  {
+   "id": "HS-04",
+   "name": "The Undersink",
+   "district": "HS",
+   "address": "Lower Deck 4, Condenser Row, Halo Stack, Port Meridian",
+   "point": [
+    1545,
+    810
+   ],
+   "street_id": "ST-HS-04",
+   "public_role": "Lower-level worker district",
+   "number_or_unit": "Lower Deck 4"
+  },
+  {
+   "id": "HS-05",
+   "name": "Parallax Labs",
+   "district": "HS",
+   "address": "5 Parallax Optics Drive, Halo Stack, Port Meridian",
+   "point": [
+    1810,
+    620
+   ],
+   "street_id": "ST-HS-05",
+   "public_role": "Advanced optic and implant research",
+   "number_or_unit": "5"
+  },
+  {
+   "id": "HS-06",
+   "name": "Skybridge 44",
+   "district": "HS",
+   "address": "44 Skybridge Promenade, Halo Stack, Port Meridian",
+   "point": [
+    1480,
+    560
+   ],
+   "street_id": "ST-HS-06",
+   "public_role": "Private high-rise connection",
+   "number_or_unit": "44"
+  },
+  {
+   "id": "HS-07",
+   "name": "Orison Server Farm",
+   "district": "HS",
+   "address": "70 Orison Data Terrace, Halo Stack, Port Meridian",
+   "point": [
+    1870,
+    350
+   ],
+   "street_id": "ST-HS-07",
+   "public_role": "Memory service and archive center",
+   "number_or_unit": "70"
+  },
+  {
+   "id": "HS-08",
+   "name": "Spindle Transit Ring",
+   "district": "HS",
+   "address": "8 Spindle Loop, Halo Stack, Port Meridian",
+   "point": [
+    1665,
+    795
+   ],
+   "street_id": "ST-HS-08",
+   "public_role": "Corporate rail interchange",
+   "number_or_unit": "8"
+  },
+  {
+   "id": "HS-09",
+   "name": "Glasswell Residency",
+   "district": "HS",
+   "address": "19 Glasswell Crescent, Halo Stack, Port Meridian",
+   "point": [
+    1785,
+    780
+   ],
+   "street_id": "ST-HS-09",
+   "public_role": "Dorms for experimental personnel",
+   "number_or_unit": "19"
+  },
+  {
+   "id": "HS-10",
+   "name": "Morrow Fabrication Vault",
+   "district": "HS",
+   "address": "10 Morrow Assembly Road, Halo Stack, Port Meridian",
+   "point": [
+    1610,
+    845
+   ],
+   "street_id": "ST-HS-10",
+   "public_role": "Synthetic precision-body plant",
+   "number_or_unit": "10"
+  },
+  {
+   "id": "HS-11",
+   "name": "Helix Arbitration Lab",
+   "district": "HS",
+   "address": "11 Helix Assessment Court, Halo Stack, Port Meridian",
+   "point": [
+    1525,
+    680
+   ],
+   "street_id": "ST-HS-11",
+   "public_role": "Private compliance evaluation center",
+   "number_or_unit": "11"
+  },
+  {
+   "id": "GR-01",
+   "name": "Patchwork Exchange",
+   "district": "GR",
+   "address": "10 Patchwork Lane, The Graft, Port Meridian",
+   "point": [
+    1200,
+    950
+   ],
+   "street_id": "ST-GR-01",
+   "public_role": "Co-op repair market",
+   "number_or_unit": "10"
+  },
+  {
+   "id": "GR-02",
+   "name": "Saint Ada Clinic",
+   "district": "GR",
+   "address": "77 Ada Service Row, The Graft, Port Meridian",
+   "point": [
+    1300,
+    1100
+   ],
+   "street_id": "ST-GR-02",
+   "public_role": "Underground trauma and cyberware surgery",
+   "number_or_unit": "77"
+  },
+  {
+   "id": "GR-03",
+   "name": "Twenty-Two Kitchens",
+   "district": "GR",
+   "address": "22 Hearth Commons, The Graft, Port Meridian",
+   "point": [
+    1150,
+    1050
+   ],
+   "street_id": "ST-GR-03",
+   "public_role": "Mutual-aid canteen network",
+   "number_or_unit": "22"
+  },
+  {
+   "id": "GR-04",
+   "name": "The Red Lift",
+   "district": "GR",
+   "address": "4 Red Lift Yard, The Graft, Port Meridian",
+   "point": [
+    1380,
+    890
+   ],
+   "street_id": "ST-GR-04",
+   "public_role": "Old freight elevator tenement",
+   "number_or_unit": "4"
+  },
+  {
+   "id": "GR-05",
+   "name": "Brass Orchard",
+   "district": "GR",
+   "address": "15 Brass Orchard Roofway, The Graft, Port Meridian",
+   "point": [
+    1700,
+    1190
+   ],
+   "street_id": "ST-GR-05",
+   "public_role": "Rooftop hydroponic cooperative",
+   "number_or_unit": "15"
+  },
+  {
+   "id": "GR-06",
+   "name": "Hinge Nine",
+   "district": "GR",
+   "address": "9 Hinge Lane, The Graft, Port Meridian",
+   "point": [
+    1250,
+    1170
+   ],
+   "street_id": "ST-GR-06",
+   "public_role": "Black-market cybernetic garage",
+   "number_or_unit": "9"
+  },
+  {
+   "id": "GR-07",
+   "name": "Marlow Foundry",
+   "district": "GR",
+   "address": "71 Marlow Furnace Road, The Graft, Port Meridian",
+   "point": [
+    1600,
+    1125
+   ],
+   "street_id": "ST-GR-07",
+   "public_role": "Retired industrial forging site",
+   "number_or_unit": "71"
+  },
+  {
+   "id": "GR-08",
+   "name": "Railmouth Underpass",
+   "district": "GR",
+   "address": "Railmouth Cut, Arch 8, The Graft, Port Meridian",
+   "point": [
+    1462,
+    1098
+   ],
+   "street_id": "ST-GR-08",
+   "public_role": "Informal night market and transit cut",
+   "number_or_unit": "Arch 8"
+  },
+  {
+   "id": "GR-09",
+   "name": "The Whisper Bench",
+   "district": "GR",
+   "address": "90 Remembrance Walk, The Graft, Port Meridian",
+   "point": [
+    1750,
+    955
+   ],
+   "street_id": "ST-GR-09",
+   "public_role": "Public listening post",
+   "number_or_unit": "90"
+  },
+  {
+   "id": "GR-10",
+   "name": "Northpaw Shelter",
+   "district": "GR",
+   "address": "12 Northpaw Street, The Graft, Port Meridian",
+   "point": [
+    1620,
+    945
+   ],
+   "street_id": "ST-GR-10",
+   "public_role": "Human and synthetic emergency refuge",
+   "number_or_unit": "12"
+  },
+  {
+   "id": "GR-11",
+   "name": "Sixth Screw Guild",
+   "district": "GR",
+   "address": "6 Screwturn Court, The Graft, Port Meridian",
+   "point": [
+    1790,
+    1060
+   ],
+   "street_id": "ST-GR-11",
+   "public_role": "Independent mechanics union hall",
+   "number_or_unit": "6"
+  },
+  {
+   "id": "TI-01",
+   "name": "Harbor Nine",
+   "district": "TI",
+   "address": "9 Bulkhead Quay, Tidehook, Port Meridian",
+   "point": [
+    1150,
+    1500
+   ],
+   "street_id": "ST-TI-01",
+   "public_role": "Container port berth",
+   "number_or_unit": "9"
+  },
+  {
+   "id": "TI-02",
+   "name": "The Green Crane",
+   "district": "TI",
+   "address": "6 Gantry Row, Tidehook, Port Meridian",
+   "point": [
+    1400,
+    1540
+   ],
+   "street_id": "ST-TI-02",
+   "public_role": "Cargo-loading gantry",
+   "number_or_unit": "6"
+  },
+  {
+   "id": "TI-03",
+   "name": "Hookmarket",
+   "district": "TI",
+   "address": "31 Hookmarket Quay, Tidehook, Port Meridian",
+   "point": [
+    1000,
+    1380
+   ],
+   "street_id": "ST-TI-03",
+   "public_role": "Dawn seafood and parts bazaar",
+   "number_or_unit": "31"
+  },
+  {
+   "id": "TI-04",
+   "name": "Barge Saint Elmo",
+   "district": "TI",
+   "address": "Berth 4, Mercy Float, Tidehook, Port Meridian",
+   "point": [
+    880,
+    1600
+   ],
+   "street_id": "ST-TI-04",
+   "public_role": "Stationary floating clinic",
+   "number_or_unit": "Berth 4"
+  },
+  {
+   "id": "TI-05",
+   "name": "K-Line Dispatch",
+   "district": "TI",
+   "address": "55 Shift Ledger Lane, Tidehook, Port Meridian",
+   "point": [
+    1250,
+    1450
+   ],
+   "street_id": "ST-TI-05",
+   "public_role": "Labor allocation center",
+   "number_or_unit": "55"
+  },
+  {
+   "id": "TI-06",
+   "name": "Blue Mercy Ferry",
+   "district": "TI",
+   "address": "Pier 6, Bluewater Steps, Tidehook, Port Meridian",
+   "point": [
+    760,
+    1530
+   ],
+   "street_id": "ST-TI-06",
+   "public_role": "Ferry and unofficial safe passage",
+   "number_or_unit": "Pier 6"
+  },
+  {
+   "id": "TI-07",
+   "name": "Rig Three Drydock",
+   "district": "TI",
+   "address": "3 Copper Basin Road, Tidehook, Port Meridian",
+   "point": [
+    1565,
+    1560
+   ],
+   "street_id": "ST-TI-07",
+   "public_role": "Ship repair basin",
+   "number_or_unit": "3"
+  },
+  {
+   "id": "TI-08",
+   "name": "Cask Customs",
+   "district": "TI",
+   "address": "80 Cask Inspection Drive, Tidehook, Port Meridian",
+   "point": [
+    1350,
+    1365
+   ],
+   "street_id": "ST-TI-08",
+   "public_role": "Customs inspection compound",
+   "number_or_unit": "80"
+  },
+  {
+   "id": "TI-09",
+   "name": "Longshore Kitchen",
+   "district": "TI",
+   "address": "12 Longshore Commons, Tidehook, Port Meridian",
+   "point": [
+    1100,
+    1330
+   ],
+   "street_id": "ST-TI-09",
+   "public_role": "Union canteen",
+   "number_or_unit": "12"
+  },
+  {
+   "id": "TI-10",
+   "name": "Saltstep Substation",
+   "district": "TI",
+   "address": "27 Saltstep Utility Road, Tidehook, Port Meridian",
+   "point": [
+    1710,
+    1495
+   ],
+   "street_id": "ST-TI-10",
+   "public_role": "Harbor power relay",
+   "number_or_unit": "27"
+  },
+  {
+   "id": "TI-11",
+   "name": "Hollow Sound Buoyyard",
+   "district": "TI",
+   "address": "44 Bell Buoy Lane, Tidehook, Port Meridian",
+   "point": [
+    900,
+    1180
+   ],
+   "street_id": "ST-TI-11",
+   "public_role": "Repair yard for navigation beacons",
+   "number_or_unit": "44"
+  },
+  {
+   "id": "AS-01",
+   "name": "Hush Garden",
+   "district": "AS",
+   "address": "1 Hush Garden Walk, Ashborough, Port Meridian",
+   "point": [
+    430,
+    880
+   ],
+   "street_id": "ST-AS-01",
+   "public_role": "Open memorial field",
+   "number_or_unit": "1"
+  },
+  {
+   "id": "AS-02",
+   "name": "The Emberworks",
+   "district": "AS",
+   "address": "22 Cinderworks Road, Ashborough, Port Meridian",
+   "point": [
+    600,
+    1130
+   ],
+   "street_id": "ST-AS-02",
+   "public_role": "Municipal recycling furnaces",
+   "number_or_unit": "22"
+  },
+  {
+   "id": "AS-03",
+   "name": "Vigil House",
+   "district": "AS",
+   "address": "3 Vigil Lantern Way, Ashborough, Port Meridian",
+   "point": [
+    380,
+    1000
+   ],
+   "street_id": "ST-AS-03",
+   "public_role": "Multi-faith memorial hall",
+   "number_or_unit": "3"
+  },
+  {
+   "id": "AS-04",
+   "name": "Old Beryl Station",
+   "district": "AS",
+   "address": "Old Beryl Station, Gate 4, Ashborough, Port Meridian",
+   "point": [
+    250,
+    1200
+   ],
+   "street_id": null,
+   "public_role": "Abandoned subway interchange",
+   "number_or_unit": "Old Beryl Station, Gate 4"
+  },
+  {
+   "id": "AS-05",
+   "name": "Second-Hand Choir Loft",
+   "district": "AS",
+   "address": "5 Choir Loft Alley, Ashborough, Port Meridian",
+   "point": [
+    200,
+    950
+   ],
+   "street_id": "ST-AS-04",
+   "public_role": "Community audio archive",
+   "number_or_unit": "5"
+  },
+  {
+   "id": "AS-06",
+   "name": "The Cinder Market",
+   "district": "AS",
+   "address": "66 Cinder Market Road, Ashborough, Port Meridian",
+   "point": [
+    450,
+    1220
+   ],
+   "street_id": "ST-AS-05",
+   "public_role": "Resale and remembrance bazaar",
+   "number_or_unit": "66"
+  },
+  {
+   "id": "AS-07",
+   "name": "Rook's Rest",
+   "district": "AS",
+   "address": "7 Rook's Rest Crescent, Ashborough, Port Meridian",
+   "point": [
+    130,
+    1050
+   ],
+   "street_id": "ST-AS-06",
+   "public_role": "Veterans hospice",
+   "number_or_unit": "7"
+  },
+  {
+   "id": "AS-08",
+   "name": "Ashline Viaduct",
+   "district": "AS",
+   "address": "Ashline Viaduct, Ramp 8, Ashborough, Port Meridian",
+   "point": [
+    700,
+    962
+   ],
+   "street_id": "ST-AS-07",
+   "public_role": "Elevated reclaimed road",
+   "number_or_unit": "Ramp 8"
+  },
+  {
+   "id": "AS-09",
+   "name": "Blackbell Cemetery",
+   "district": "AS",
+   "address": "9 Blackbell Grave Road, Ashborough, Port Meridian",
+   "point": [
+    250,
+    860
+   ],
+   "street_id": "ST-AS-08",
+   "public_role": "Civic burial and sealed scrap grounds",
+   "number_or_unit": "9"
+  },
+  {
+   "id": "AS-10",
+   "name": "Briar Tenements",
+   "district": "AS",
+   "address": "10 Briar Terrace, Ashborough, Port Meridian",
+   "point": [
+    330,
+    1290
+   ],
+   "street_id": "ST-AS-09",
+   "public_role": "Displaced-family housing",
+   "number_or_unit": "10"
+  },
+  {
+   "id": "AS-11",
+   "name": "Archive Nine",
+   "district": "AS",
+   "address": "9 Archive Courtyard, Ashborough, Port Meridian",
+   "point": [
+    560,
+    1020
+   ],
+   "street_id": "ST-AS-10",
+   "public_role": "Local oral-history library",
+   "number_or_unit": "9"
+  },
+  {
+   "id": "BW-01",
+   "name": "South Gate Twelve",
+   "district": "BW",
+   "address": "12 South Barrier Road, Breakwater, Port Meridian",
+   "point": [
+    1000,
+    1800
+   ],
+   "street_id": "ST-BW-01",
+   "public_role": "Main tidal barrier sluice",
+   "number_or_unit": "12"
+  },
+  {
+   "id": "BW-02",
+   "name": "Beacon Array",
+   "district": "BW",
+   "address": "2 Beacon Reach, Breakwater, Port Meridian",
+   "point": [
+    1750,
+    1730
+   ],
+   "street_id": "ST-BW-02",
+   "public_role": "Offshore storm-warning tower",
+   "number_or_unit": "2"
+  },
+  {
+   "id": "BW-03",
+   "name": "Salt House Co-op",
+   "district": "BW",
+   "address": "3 Salt House Lane, Breakwater, Port Meridian",
+   "point": [
+    700,
+    1725
+   ],
+   "street_id": "ST-BW-03",
+   "public_role": "Neighborhood storm shelter and food hall",
+   "number_or_unit": "3"
+  },
+  {
+   "id": "BW-04",
+   "name": "The Outer Teeth",
+   "district": "BW",
+   "address": "Outer Teeth, Marker 4, Breakwater, Port Meridian",
+   "point": [
+    300,
+    1510
+   ],
+   "street_id": "ST-BW-04",
+   "public_role": "Sea-defense breakstone line",
+   "number_or_unit": "Marker 4"
+  },
+  {
+   "id": "BW-05",
+   "name": "Mender Dock",
+   "district": "BW",
+   "address": "5 Mender Quay, Breakwater, Port Meridian",
+   "point": [
+    560,
+    1660
+   ],
+   "street_id": "ST-BW-05",
+   "public_role": "Volunteer salvage jetty",
+   "number_or_unit": "5"
+  },
+  {
+   "id": "BW-06",
+   "name": "Northlight Turbine Nine",
+   "district": "BW",
+   "address": "9 Tidal Turbine Way, Breakwater, Port Meridian",
+   "point": [
+    1600,
+    1810
+   ],
+   "street_id": "ST-BW-06",
+   "public_role": "Tidal power installation",
+   "number_or_unit": "9"
+  },
+  {
+   "id": "BW-07",
+   "name": "The Weatherhold",
+   "district": "BW",
+   "address": "77 Weatherhold Crescent, Breakwater, Port Meridian",
+   "point": [
+    1250,
+    1760
+   ],
+   "street_id": "ST-BW-07",
+   "public_role": "Working-class tower shelter",
+   "number_or_unit": "77"
+  },
+  {
+   "id": "BW-08",
+   "name": "Drift Chapel",
+   "district": "BW",
+   "address": "8 Drift Chapel Walk, Breakwater, Port Meridian",
+   "point": [
+    130,
+    1390
+   ],
+   "street_id": "ST-BW-08",
+   "public_role": "Fisher memorial and life-raft store",
+   "number_or_unit": "8"
+  },
+  {
+   "id": "BW-09",
+   "name": "Fallow Control Road",
+   "district": "BW",
+   "address": "Fallow Control Road, Gate 9, Breakwater, Port Meridian",
+   "point": [
+    1905,
+    1475
+   ],
+   "street_id": "ST-BW-09",
+   "public_role": "Old emergency access route",
+   "number_or_unit": "Gate 9"
+  },
+  {
+   "id": "BW-10",
+   "name": "East Sound Desal",
+   "district": "BW",
+   "address": "10 East Sound Utility Lane, Breakwater, Port Meridian",
+   "point": [
+    1905,
+    1570
+   ],
+   "street_id": "ST-BW-10",
+   "public_role": "Saltwater purification works",
+   "number_or_unit": "10"
+  },
+  {
+   "id": "BW-11",
+   "name": "Seaward Funeral Fleet",
+   "district": "BW",
+   "address": "Pier 11, Seaward Steps, Breakwater, Port Meridian",
+   "point": [
+    510,
+    1755
+   ],
+   "street_id": "ST-BW-11",
+   "public_role": "Small vessels for ash dispersal",
+   "number_or_unit": "Pier 11"
+  },
+  {
+   "id": "AS-M01",
+   "name": "Ashborough Square Machine War Memorial",
+   "district": "AS",
+   "address": "1 Ashborough Square, Ashborough, Port Meridian",
+   "point": [
+    495,
+    915
+   ],
+   "street_id": "ST-AS-11",
+   "number_or_unit": "1"
+  }
+ ]
+}

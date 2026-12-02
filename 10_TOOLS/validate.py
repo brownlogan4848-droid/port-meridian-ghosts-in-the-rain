@@ -33,6 +33,10 @@ required=[
     "08_KEEPER/STARTING_SITUATIONS.md",
     "09_SESSION_TEMPLATES/SESSION_LOG_TEMPLATE.md",
 ]
+required+=[
+    "02_WORLD/map/PORT_MERIDIAN_CITY_ATLAS_V1.jpg","02_WORLD/map/PORT_MERIDIAN_MAP_NETWORK_2189.json",
+    "02_WORLD/map/ROADS_BRIDGES_AND_STREETS_2189.md","02_WORLD/map/PORT_MERIDIAN_INTERACTIVE_MAP.html",
+]
 for f in required: check((ROOT/f).is_file(),f"Missing required source: {f}")
 
 district_files=list((ROOT/"02_WORLD/districts").glob("*.md"))
@@ -70,6 +74,16 @@ if isinstance(catalog,dict):
     check(sum(catalog.get("counts",{}).values())==400,"Shop department counts do not total 400")
     check(dict(counts)==catalog.get("counts",{}),"Shop department counts mismatch item rows")
 else: check(False,"Unified shop catalog must be a JSON object")
+
+# Map network: names, geometry, references to the 88 locations, and generated files in sync.
+import importlib.util
+_spec=importlib.util.spec_from_file_location("map_tools",ROOT/"10_TOOLS/map_tools.py")
+map_tools=importlib.util.module_from_spec(_spec); _spec.loader.exec_module(map_tools)
+if (ROOT/"02_WORLD/map/PORT_MERIDIAN_MAP_NETWORK_2189.json").is_file():
+    try:
+        _net=map_tools.load()
+        errors.extend(map_tools.check(_net)+map_tools.drift(_net))
+    except (OSError,ValueError,KeyError) as e: errors.append(f"map network: {e}")
 
 for f in ("weapons","attachments","cyberware","field_gear","melee_weapons","melee_attachments"):
     data=read_json(f"04_EQUIPMENT/{f}.json")

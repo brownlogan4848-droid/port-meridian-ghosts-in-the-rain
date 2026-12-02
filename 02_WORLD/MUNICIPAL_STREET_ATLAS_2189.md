@@ -6,6 +6,8 @@
 
 The city occupies a fictional North Atlantic estuary at Cape Meridian. Ashborough stands on old high ground; Crownline on stabilized high terraces; Lantern Mile is an elevated entertainment corridor; The Graft and Tidehook occupy recycled factory blocks and wet harbor margins; Saint Coil is the old civic island; Halo Stack rises from worker decks into corporate towers; Breakwater faces the storm barriers and open Atlantic. Canals, service cuts, elevated transit, private passages and flood barriers separate and connect districts. A visual atlas may use **schematic, non-geodetic placement**; the street addresses below are canonical address labels, but a screen coordinate is not survey evidence.
 
+**Road network:** the named highways, bridges, interchanges, connector streets and alleys traced on the base city atlas — and map points for every address below — live in `02_WORLD/map/PORT_MERIDIAN_MAP_NETWORK_2189.json`, summarized in `02_WORLD/map/ROADS_BRIDGES_AND_STREETS_2189.md`. That map draws the Meridian Cut as the inner harbor's north arm below Lantern Mile, and keeps MR-25's status table-dependent as described here.
+
 ## Meridian Reach Bridge · MR-25
 
 - **Name:** Meridian Reach Bridge (municipal infrastructure ID `MR-25`).

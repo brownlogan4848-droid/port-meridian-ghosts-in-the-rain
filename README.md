@@ -7,6 +7,7 @@
 1. [Keeper quick start](00_START_HERE/KEEPER_BOOTSTRAP.md): how to build and run your own game.
 2. [Source index](00_START_HERE/KEEPER_FAST_INDEX.md): where each kind of canon lives.
 3. [City bible](02_WORLD/CITY_BIBLE.md), [world beyond the walls](02_WORLD/GLOBAL_MACHINE_WAR_AND_BEYOND_WALL_KEEPER.md), and [T.A.S.](02_WORLD/TAS_AND_2169_MACHINE_WAR_KEEPER.md): the setting.
+   - [Roads, bridges and streets](02_WORLD/map/ROADS_BRIDGES_AND_STREETS_2189.md), [map network JSON](02_WORLD/map/PORT_MERIDIAN_MAP_NETWORK_2189.json) and [interactive map](02_WORLD/map/PORT_MERIDIAN_INTERACTIVE_MAP.html): named highways, bridges, streets and alleys traced onto the city atlas.
 4. [Core 3d6](01_RULES/CORE_3D6.md) and [combat quick card](01_RULES/COMBAT_FASTFLOW_QUICK_CARD.md): the tabletop rules.
 5. [50 case dossiers](07_CASES/keeper/) and [case index](07_CASES/case_index.json): scenario ingredients, **not mandatory plots**.
 6. [Johns' Shop](04_EQUIPMENT/JOHNS_SHOP.md) and [400-item master catalog](04_EQUIPMENT/JOHNS_SHOP_UNIFIED_400.json): gear and marketplace.
