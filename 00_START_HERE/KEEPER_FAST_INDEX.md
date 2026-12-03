@@ -7,6 +7,8 @@ No active campaign or designated player character is stored in this setting repo
 | Historical chapters and city origins | `02_WORLD/history/00_CHRONOLOGICAL_HISTORY_INDEX.md`; `02_WORLD/history/01_THE_REACH_BEFORE_THE_WALLS.md`; `02_WORLD/history/02_THE_HOLDS_AND_THE_CHARTER.md` |
 | What is Port Meridian? | `02_WORLD/CITY_BIBLE.md`; `02_WORLD/HISTORY_AND_POWER.md` |
 | Eight districts, travel, streets | `02_WORLD/districts/`; `02_WORLD/MUNICIPAL_STREET_ATLAS_2189.md`; `02_WORLD/locations.json` |
+| **Eight global port cities, their specializations and trade** | `02_WORLD/EIGHT_PORT_CITIES_WORLD_ATLAS_2189.md`; `02_WORLD/EIGHT_PORT_SYSTEM_KEEPER_SECRETS.md` (restricted); `03_PLAYER/THE_EIGHT_PORTS_PUBLIC_PRIMER.md` (public) |
+| **Five-chapter world history** | `02_WORLD/history/00_CHRONOLOGICAL_HISTORY_INDEX.md`; `02_WORLD/history/03_THE_CORPORATE_HARBOR_AND_SYNTHETIC_AGE.md`; `02_WORLD/history/04_THE_GLOBAL_MACHINE_WAR_AND_THE_PORT_COMPACT.md`; `02_WORLD/history/05_LIFE_BEHIND_THE_WALLS_AND_THE_RISING.md` |
 | The Awakened Soul and machine war | `02_WORLD/TAS_AND_2169_MACHINE_WAR_KEEPER.md`; `02_WORLD/GLOBAL_MACHINE_WAR_AND_BEYOND_WALL_KEEPER.md` |
 | Rising, synthetic personhood, class | `02_WORLD/EMERGENT_PERSONHOOD.md`; `02_WORLD/CULTURE_AND_EVERYDAY_LIFE.md` |
 | 3d6 core, investigations and social play | `01_RULES/CORE_3D6.md`; `01_RULES/INVESTIGATION.md`; `01_RULES/SOCIAL_AND_CHASES.md` |
