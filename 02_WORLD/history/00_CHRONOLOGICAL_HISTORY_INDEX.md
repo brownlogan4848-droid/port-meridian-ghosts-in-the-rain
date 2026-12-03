@@ -26,6 +26,9 @@ All five are now **established world history**. Each chapter identifies what is 
 - **[The First Ghosts and Long Memory](../../08_KEEPER/THE_FIRST_GHOSTS_AND_THE_LONG_MEMORY.md)**: augmentation, mind servers, First Voices and continuity limits (Keeper-only).
 - `../HISTORY_AND_POWER.md`; `../CULTURE_AND_EVERYDAY_LIFE.md`; `../districts/` and the 88-location atlas.
 
+### Seven individual port-city dossiers
+For actual tabletop exploration, see the full local sources: [Veyra](../other_ports/P02_PORT_VEYRA_THE_FORGE.md), [Thessa](../other_ports/P03_PORT_THESSA_THE_BREAD_COAST.md), [Aqualis](../other_ports/P04_PORT_AQUALIS_THE_WELLS.md), [Halberd](../other_ports/P05_PORT_HALBERD_THE_SHIELD.md), [Serein](../other_ports/P06_PORT_SEREIN_THE_MERCY_COAST.md), [Cindervale](../other_ports/P07_PORT_CINDERVALE_THE_HEARTFIRE.md), and [Lattice](../other_ports/P08_PORT_LATTICE_THE_LAST_SIGNAL.md). Each covers neighborhoods, ordinary life, key institutions, NPCs, logistics, dangers and multiple independent investigation routes.
+
 ## Compact chronology of world turning points
 | Year / period | Milestone |
 |---|---|
