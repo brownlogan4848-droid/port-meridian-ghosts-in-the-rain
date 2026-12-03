@@ -12,6 +12,11 @@
 6. [Johns' Shop](04_EQUIPMENT/JOHNS_SHOP.md) and [400-item master catalog](04_EQUIPMENT/JOHNS_SHOP_UNIFIED_400.json): gear and marketplace.
 7. [Campaign operations](08_KEEPER/CAMPAIGN_OPERATIONS.md) and [blank session log](09_SESSION_TEMPLATES/SESSION_LOG_TEMPLATE.md): human Keeper resources.
 
+## New full-world master reference
+**[PORT MERIDIAN — WORLD LORE MASTER INDEX 2189](02_WORLD/WORLD_LORE_MASTER_INDEX_2189.md)** is the main route into the complete eight-port setting: history, seven local city dossiers, 35 sites, public and Keeper lore tiers, labor and legal systems, maritime economics, technology, NPCs, Ghost/T.A.S. secrets and playable scenario seeds. **No maps were created for the seven other ports.**
+
+**Player-safe:** [The Eight Last Harbors — Public Gazetteer](03_PLAYER/THE_EIGHT_PORTS_PUBLIC_GAZETTEER_2189.md). Never distribute the Keeper-only source files as unrestricted player handouts.
+
 ## Complete world and history sources
 - **[Five-chapter chronological history](02_WORLD/history/00_CHRONOLOGICAL_HISTORY_INDEX.md)**: before 2106 through the 2189 Rising.
 - **[Eight Port Cities World Atlas](02_WORLD/EIGHT_PORT_CITIES_WORLD_ATLAS_2189.md)**: all eight port specializations, urban cultures, shipping and politics.
