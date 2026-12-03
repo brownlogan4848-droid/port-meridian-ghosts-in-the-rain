@@ -71,3 +71,12 @@ A missing synthetic apprentice can be traced through (1) a real factory thermal 
 - An accident survivor wants to testify but fears loss of medical coverage. **Trigger:** the official hearing date or a credible employer threat.
 
 **Not yet canon:** city population figure, actual head of municipal government, exact individual companies that built specific Machine War units, name of any Ghost contact, and physical coordinates.
+
+## Cross-linked world resources
+- **[Five keyed places in this port](SEVEN_PORTS_35_PLAYABLE_SITES_AND_LOCAL_SCENES.md)**: actual civic/industrial sites with contacts, access and evidence paths. Full street maps are not required.
+- **[Eightfold politics and local law](../global/EIGHTFOLD_GOVERNMENT_DIPLOMACY_AND_INTERPORT_LAW.md)** and **[synthetic rights](../global/HUMAN_SYNTHETIC_RIGHTS_CITIZENSHIP_AND_BORDER_LAW.md)**.
+- **[Interport freight, supply and voyage constraints](../global/EIGHT_PORT_LIFELINE_TRADE_SHIPS_SUPPLIES_AND_TIME.md)**.
+- **[Public gazetteer](../../03_PLAYER/THE_EIGHT_PORTS_PUBLIC_GAZETTEER_2189.md)** (safe for player distribution); **[master lore index](../WORLD_LORE_MASTER_INDEX_2189.md)** (Keeper navigation).
+- **[Keeper cast web](../../08_KEEPER/EIGHT_PORT_RECURRING_CAST_AND_RELATIONSHIP_WEB.md)**, **[optional investigative cases](../../08_KEEPER/EIGHT_PORT_WORLD_PLAYBOOK_CASE_SEEDS_NPCS_AND_CONSEQUENCES.md)** and **[outside-wall communities](../../08_KEEPER/BEYOND_THE_EIGHT_WALLS_SURVIVOR_ENCLAVES_AND_SECURITY_WAR.md)** (sealed).
+
+No local encounter, NPC action, war remnant, Ghost agent or mystery is made active by this reference section. The named quarters remain physically contiguous city areas; exact mapped streets/coordinates are deliberately not authored.
