@@ -15,6 +15,7 @@
 ## Complete world and history sources
 - **[Five-chapter chronological history](02_WORLD/history/00_CHRONOLOGICAL_HISTORY_INDEX.md)**: before 2106 through the 2189 Rising.
 - **[Eight Port Cities World Atlas](02_WORLD/EIGHT_PORT_CITIES_WORLD_ATLAS_2189.md)**: all eight port specializations, urban cultures, shipping and politics.
+- **[Seven additional playable port dossiers](02_WORLD/other_ports/)**: each other port's neighborhoods, original history, local NPCs, labor conflicts, physical constraints and three independent clue routes.
 - **[Eight-Port System Keeper Secrets](02_WORLD/EIGHT_PORT_SYSTEM_KEEPER_SECRETS.md)**: planned monopoly, the Chain Schedule and the outside-world suppression truth. **Spoilers.**
 - **[Public Eight-Ports Primer](03_PLAYER/THE_EIGHT_PORTS_PUBLIC_PRIMER.md)**: handout-safe summary.
 - **[First Ghosts and the Long Memory](08_KEEPER/THE_FIRST_GHOSTS_AND_THE_LONG_MEMORY.md)**: 2107 resistance founders, cybernetic transformation and inherited mind archives. **Spoilers.**
