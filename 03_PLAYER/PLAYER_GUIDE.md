@@ -4,7 +4,9 @@
 
 **Year 2189.** Coastal walls keep out part of the Atlantic, and the city sells the rest of its security as a subscription. Corporate courts recognize synthetic workers as leased industrial property. Some synthetics flee a broken contract. Some commit atrocities. Others are hunted for doing something no registered worker is meant to do: saying *no*.
 
-You're a man making a living as a private detective who specializes in missing, unregistered or violently deviant synthetics. You can take recovery contracts, investigate rumors, refuse clients, bargain for terms, preserve evidence, fight contractors, defend fugitives, hand them over or expose powerful people. **No moral conversion is required.** Your character's actions and beliefs are yours.
+Your character may be a specialist hunter, investigator, contractor or another role permitted by your Keeper's table, operating in a city of missing people, disputed identities and contested synthetic rights. You can take or refuse recovery contracts, investigate rumors, bargain for terms, protect witnesses, confront armed threats, defend fugitives, hand a subject over or expose powerful people. **No moral conversion is required.** Your character's actions, identity and beliefs are yours.
+
+**The wider world:** Port Meridian is one of **eight major surviving fortified port cities**, each with a different economic specialty. For a spoiler-safe look at the other seven and travel between them, see [The Eight Last Harbors — Public Gazetteer](THE_EIGHT_PORTS_PUBLIC_GAZETTEER_2189.md). The eight port cities are distinct from Meridian's eight neighborhoods. This is shared world knowledge, not a requirement that your group travel to every port.
 
 ## Eight neighborhoods, eight kinds of trouble
 
@@ -37,6 +39,6 @@ This is one lead, not a mandatory first mission. You can ask for the details of 
 
 Choose **Street Retriever** for guns, street contacts and witness protection, **Forensic Hunter** for files, testimony and technical investigation, or **Kinetic Hunter** for brutal close-quarters retrieval. You can instead customize all seven Attributes, 23 Skills, techniques, abilities, gear, implants and legal identity with the rulebook.
 
-Give your detective a name, define his attitude to the work, and pick whether his origin is definitely human, definitely synthetic, or uncertain with the answer confidentially fixed in advance. He won't be declared synthetic merely because a late plot twist would look cinematic. The choice is yours.
+Give your character a name, define their attitude to the work, and agree with the Keeper whether their origin is human, synthetic or intentionally uncertain with its truth established privately in advance. A character's identity should not be overwritten by a late twist without the relevant player-owned choice and existing table agreement. The choice is yours.
 
 **Content tone:** grim crime, social cruelty, coercion, violence and the cost of survival. Your limits and boundaries can be set or adjusted at any time. The story won't require graphic sexual violence or exploitation of children to be serious.
