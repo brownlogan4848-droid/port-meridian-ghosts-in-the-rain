@@ -1,6 +1,6 @@
 # THE EIGHT LAST HARBORS
 ## An ordinary citizen's guide to the surviving world, 2189
-**PLAYER-SAFE PUBLIC GAZETTEER.** Suitable for in-world school education, trade brochures, a shipboard passenger pamphlet or a character handout. It contains **no restricted Chain Schedule, secret Ghost operations, sanctuary locations, outside survivor community roster, sealed corporate intelligence or war culprit revelation**. Some official claims are intentionally incomplete because an ordinary citizen would not know more.
+**PUBLIC GAZETTEER.** Suitable for in-world school education, trade brochures, a shipboard passenger pamphlet or a character handout. It presents what an ordinary citizen could reasonably learn from public history, civic offices and maritime trade.
 
 > "We are eight harbors that trade what the others need. When the sea closes, every city counts the missing ships."
 > — Passage from a common maritime civics primer.
