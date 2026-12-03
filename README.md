@@ -12,8 +12,15 @@
 6. [Johns' Shop](04_EQUIPMENT/JOHNS_SHOP.md) and [400-item master catalog](04_EQUIPMENT/JOHNS_SHOP_UNIFIED_400.json): gear and marketplace.
 7. [Campaign operations](08_KEEPER/CAMPAIGN_OPERATIONS.md) and [blank session log](09_SESSION_TEMPLATES/SESSION_LOG_TEMPLATE.md): human Keeper resources.
 
+## Complete world and history sources
+- **[Five-chapter chronological history](02_WORLD/history/00_CHRONOLOGICAL_HISTORY_INDEX.md)**: before 2106 through the 2189 Rising.
+- **[Eight Port Cities World Atlas](02_WORLD/EIGHT_PORT_CITIES_WORLD_ATLAS_2189.md)**: all eight port specializations, urban cultures, shipping and politics.
+- **[Eight-Port System Keeper Secrets](02_WORLD/EIGHT_PORT_SYSTEM_KEEPER_SECRETS.md)**: planned monopoly, the Chain Schedule and the outside-world suppression truth. **Spoilers.**
+- **[Public Eight-Ports Primer](03_PLAYER/THE_EIGHT_PORTS_PUBLIC_PRIMER.md)**: handout-safe summary.
+- **[First Ghosts and the Long Memory](08_KEEPER/THE_FIRST_GHOSTS_AND_THE_LONG_MEMORY.md)**: 2107 resistance founders, cybernetic transformation and inherited mind archives. **Spoilers.**
+
 ## What Port Meridian is
-An unequal North Atlantic fortified port city, where flood infrastructure, corporate contracts, debt, synthetic labor, memory and personhood collide. Eight distinct districts form its public geography. Beyond its inland perimeter lies a much larger hidden postwar world, scarred by a near-global machine war beginning in 2169. The Awakened Soul (T.A.S.) is a clandestine synthetic refuge and functioning community, not simply a prison or military base. These facts should remain textured, contested and discoverable in play; player characters do not start omniscient.
+Port Meridian is one of **eight surviving major fortified port cities**, bound into a deliberately specialized and corporate-dependent postwar network. **Port Meridian** manages freight/insurance, **Veyra** synthesizes machines, **Thessa** produces food, **Aqualis** supplies water technology, **Halberd** trains defenders, **Serein** manufactures medical care, **Cindervale** supplies energy and **Lattice** authenticates the world's records. Meridian itself is an unequal North Atlantic city with **eight internal districts**, distinct from the eight ports. Beyond the inland walls lies a hidden postwar world scarred by the Global Machine War that began in Ashborough in 2169. The Awakened Soul (T.A.S.) is a clandestine synthetic refuge and functioning community, not simply a prison or military base. These facts should remain textured, contested and discoverable in play; player characters do not start omniscient.
 
 ## What to preserve
 - Original 3d6 tactical/investigative system, fair physical positioning, equipment quality and character choices.
