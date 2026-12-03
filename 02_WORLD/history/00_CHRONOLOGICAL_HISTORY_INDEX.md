@@ -1,6 +1,8 @@
 # PORT MERIDIAN: CHRONOLOGICAL WORLD HISTORY
 **Purpose:** Authoritative navigation for the five established chronological chapters and the eight-port world atlas. The setting is **2189**. No active tabletop campaign state is stored here.
 
+**Start with [the World Lore Master Index](../WORLD_LORE_MASTER_INDEX_2189.md)** for the complete eight-port setting, its laws, trade, cultures, technology, NPCs, global companies and playable sites. This file remains the authoritative chronological route.
+
 ## The five established historical chapters
 | Chapter | Period | Canonical source | Principal event |
 |---|---|---|---|
