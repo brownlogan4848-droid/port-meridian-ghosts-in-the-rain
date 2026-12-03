@@ -66,6 +66,22 @@ Every faction is an evolving institution with ordinary members, leaders, materia
 
 **Practical strengths and limits:** Covert civilian roots, capable investigators, secure extraction, a sheltered community, protective training and exceptional classified knowledge; constrained by supplies, logistics, secrecy, differing judgments, physical access, personal beliefs and trust. No established alliance with the exterior settlements; no fixed sponsor/control link to Phenoms, Bastion, Seraph, Quoin, or any one named protagonist's unknown origin. The Ghost Program's true mission is not a false front, though policy and personnel can be imperfect. **Keeper reference:** `08_KEEPER/GHOST_PROGRAM_FOUNDING_MISSION_GOVERNANCE.md`, `02_WORLD/TAS_AND_2169_MACHINE_WAR_KEEPER.md`, and `02_WORLD/GLOBAL_MACHINE_WAR_AND_BEYOND_WALL_KEEPER.md`.
 
+## International concession houses — world expansion (no Meridian faction renumbering)
+**Eight major port cities, seven additional commercial concession houses.** These international houses do not replace Port Meridian's F01–F16 and are not new universal F17–F23. The elaborate world system is detailed in `08_KEEPER/THE_CONCESSION_HOUSES_AND_THE_CHAIN_SCHEDULE.md`.
+
+| Port | Principal industrial power | Local conflict |
+|---|---|---|
+| Meridian | Quoin Assurance / MPA and existing major firms | bonded freight, trade law and seawall liability |
+| Veyra | Calder-Firth Robotics Consortium | synthetic repair licensing versus bodily autonomy |
+| Thessa | Lorn Seed & Provision Cooperative Holdings | food patents versus seed commons |
+| Aqualis | Varis Hydro Systems | water-treatment monopoly versus safe public access |
+| Halberd | Glaive Maritime House | convoy defense versus classified coercive contracts |
+| Serein | Hesper Clinical Group | medical patent rights versus patient consent |
+| Cindervale | Emberline Energy Trust | critical energy replacements versus local grid independence |
+| Lattice | Pale Circuit Registry Trust | authenticated records versus truth and individual privacy |
+
+**Historical status:** After the 2169 global war, eight-port concentration was deliberately shaped through the **2174 Eightfold Continuity Accord** and classified **2175 Chain Schedule**. The exact sponsor of particular Phenom killings, original Machine War instigator, and any newly invented corporate connection to T.A.S. remain unproven. None of these houses has automatic authority over another port's police or current case's suspects.
+
 ## Relationship matrix, initial
 - Port Authority + Northlight: necessary technical alliance with mutual blame.
 - Aster Vale + Nacre: supplier relationship; Nacre fears Aster's compliance roadmap.
