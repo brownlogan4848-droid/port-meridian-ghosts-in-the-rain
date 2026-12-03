@@ -4,7 +4,7 @@
 **Status:** Canonical shared-world history. Material under **Keeper-only** headings is not public fact or automatic player knowledge.  
 **Period:** 2106 to the Charter of Reclamation in 2141.  
 **Previous:** [Chapter I — The Reach Before the Walls](01_THE_REACH_BEFORE_THE_WALLS.md).  
-**Next:** Chapter III — The Corporate Harbor and the Synthetic Age (2142–2168), unwritten.
+**Next:** [Chapter III — The Corporate Harbor and the Synthetic Age](03_THE_CORPORATE_HARBOR_AND_SYNTHETIC_AGE.md) (2142–2168), established.
 
 > "A wall can save a thousand lives. A contract can decide whose grandchildren are allowed to live behind it."
 >
@@ -307,9 +307,9 @@ These are independent **possible** routes for a Keeper to place evidence, not st
 | **2137–2140** | Charter negotiations reconcile municipal survival and competing concession demands |
 | **2141** | Charter of Reclamation politically creates Port Meridian; restricted Annex Zero embeds rolling improvement incentives |
 
-## 14. Future chapters and continuity boundaries
+## 14. Later chapters and continuity boundaries
 
-**Chapter III (2142–2168)** follows the new city's expansion: corporate mergers, development of transit and upper/lower city stratification, the early automation economy, the evolution of Bastion's industrial systems, and the **2159 First Synthetic Freight Accord**. The 2169 outbreak in Ashborough must be addressed only when its proper chapter arrives.
+**[Chapter III (2142–2168)](03_THE_CORPORATE_HARBOR_AND_SYNTHETIC_AGE.md)** continues with the new city's expansion: corporate mergers, development of transit and upper/lower city stratification, the early automation economy, the evolution of Bastion's industrial systems, and the **2159 First Synthetic Freight Accord**. The 2169 outbreak in Ashborough must be addressed only when its proper chapter arrives.
 
 **The global Machine War and landward military walls are later.** The defensive structures in this chapter are coastal flood works. No organized worldwide synthetic war, synthetic-utilization compact, **fully developed Ghost Program**, T.A.S. or Concordance is established in 2141. **The hidden civilian resistance that would eventually develop into the Ghost Program already has its origins in this era**; its formal name, structure, synthetic work and sanctuary arise later, on dates still undecided.
 
