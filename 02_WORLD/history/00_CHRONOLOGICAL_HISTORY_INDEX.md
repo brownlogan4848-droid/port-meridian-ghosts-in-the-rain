@@ -1,40 +1,65 @@
-# PORT MERIDIAN: CHRONOLOGICAL HISTORY
+# PORT MERIDIAN: CHRONOLOGICAL WORLD HISTORY
+**Purpose:** Authoritative navigation for the five established chronological chapters and the eight-port world atlas. The setting is **2189**. No active tabletop campaign state is stored here.
 
-**Purpose:** Develop Port Meridian's history in sequential, expandable chapters while maintaining continuity with the established 2189 world bible. This is shared setting history, not the state of an active tabletop campaign.
-
-## Chapter register
-
-| Chapter | Period | Working title | Status |
+## The five established historical chapters
+| Chapter | Period | Canonical source | Principal event |
 |---|---|---|---|
-| **I** | Before 2106 | [The Reach Before the Walls](01_THE_REACH_BEFORE_THE_WALLS.md) | **Established** |
-| **II** | 2106–2141 | [The Holds and the Charter](02_THE_HOLDS_AND_THE_CHARTER.md) | **Established; includes Keeper-only Annex Zero and 2107 founding Ghost circle** |
-| III | 2142–2168 | The Corporate Harbor and the Synthetic Age | Not yet written |
-| IV | 2169–2172 | The Machine War and the Settlement | Not yet written; global truth is partly sealed |
-| V | 2173–2189 | Life Behind the Walls | Not yet written |
+| **I** | Before 2106 | [The Reach Before the Walls](01_THE_REACH_BEFORE_THE_WALLS.md) | The North Atlantic harbor settlements, Saltwater Week (2058), Blue Line Survey (2074), Reach Agreement (2098) |
+| **II** | 2106–2141 | [The Holds and the Charter](02_THE_HOLDS_AND_THE_CHARTER.md) | The Holds, **2107 civilian Ghost founders**, corporate concession lineages, First Spine, 2141 Charter, sealed Annex Zero |
+| **III** | 2142–2168 | [The Corporate Harbor and the Synthetic Age](03_THE_CORPORATE_HARBOR_AND_SYNTHETIC_AGE.md) | Corporate reconstruction, growing autonomy, heavy synthetic work bodies, **2159 First Synthetic Freight Accord** |
+| **IV** | 2169–2175 | [The Global Machine War and the Port Compact](04_THE_GLOBAL_MACHINE_WAR_AND_THE_PORT_COMPACT.md) | War begins Ashborough in 2169 and nearly defeats humanity; 2172 restrictions; **2174 Eightfold Accord**; **2175 Chain Schedule** |
+| **V** | 2176–2189 | [Life Behind the Walls and the Rising](05_LIFE_BEHIND_THE_WALLS_AND_THE_RISING.md) | Global eight-port dependence, landward walls, 2178 Breach, 2184 Quiet Winter, 2189 Rising, Ghost/T.A.S. |
 
-The future chapter titles and date bands are editorial guideposts, not new facts or claims that unfinished chapters already exist. Split a period into additional chapters when its history warrants it.
+All five are now **established world history**. Each chapter identifies what is publicly recoverable, what is Keeper-only, and which historic particulars remain unresolved. Existing chapter I/II specifics are not overwritten by later periods.
 
-## Source priority and operating principles
+## The expanded world
+**Eight major surviving fortified port cities TOTAL: Port Meridian and seven others.** Each has one dominant interport specialty while retaining ordinary local life and essential fallback services. The ports are known publicly; the complete scale of global collapse, deliberate corporate dependency structure and outside-wall killings are classified.
 
-- The established historical anchor dates in ../CITY_BIBLE.md and the detailed protected accounts of the 2169 Machine War, the exterior world and T.A.S. remain authoritative.
-- New chapters may establish additional dates and places, but must distinguish confirmed history, public institutional accounts, disputed stories and deliberately unresolved lore.
-- The eight modern districts existed in their current form only after long urban development; their precursor neighborhoods must not be presented as eight fully formed pre-2106 jurisdictions.
-- Protect player-owned histories and the sealed knowledge boundaries of later eras. No historical chapter dictates a player character's beliefs or memories.
-- Keep geography physically consistent: tidal routes, landward ridges, connected roads, storm works and later walled boundaries must fit the interactive map as that map develops.
-- Write material that can be used at the table: surviving landmarks, civic customs, contradictions in records, social stakes, plausible NPC motives and optional investigation routes.
-- The city grew through repeated human choices. Avoid reducing its entire history to a single all-knowing organization or secret plot.
+### Primary world files
+- **[Eight Port Cities — World Atlas 2189](../EIGHT_PORT_CITIES_WORLD_ATLAS_2189.md)**: eight city identities, geographic regions, main specialties, cultures, local institutions, labor, trade, hazards and scenarios.
+- **[Eight-Port System — Keeper Secrets](../EIGHT_PORT_SYSTEM_KEEPER_SECRETS.md)**: deliberate corporate concentration, 2174 Eightfold Accord, 2175 Chain Schedule, interport control, outside communities and information boundaries. Strict Keeper-only.
+- **[Public Eight-Ports Primer](../../03_PLAYER/THE_EIGHT_PORTS_PUBLIC_PRIMER.md)**: spoiler-safe player reference.
+- **[City Bible](../CITY_BIBLE.md)**: Port Meridian, its **eight internal districts** (distinct from the eight port cities), local demographics, law and civic life.
+- **[Global Machine War & Beyond the Wall](../GLOBAL_MACHINE_WAR_AND_BEYOND_WALL_KEEPER.md)**: war aftermath and surviving mixed communities outside the walls (Keeper-only).
+- **[The Awakened Soul and Machine War](../TAS_AND_2169_MACHINE_WAR_KEEPER.md)**: T.A.S., Ashborough's memorial and synthetic history (Keeper-only).
+- **[Ghost Program Founding, Mission and Governance](../../08_KEEPER/GHOST_PROGRAM_FOUNDING_MISSION_GOVERNANCE.md)**: 2107 civilian origins, Iris and other two governors, mission, discipline, secrecy (Keeper-only).
+- **[The First Ghosts and Long Memory](../../08_KEEPER/THE_FIRST_GHOSTS_AND_THE_LONG_MEMORY.md)**: augmentation, mind servers, First Voices and continuity limits (Keeper-only).
+- `../HISTORY_AND_POWER.md`; `../CULTURE_AND_EVERYDAY_LIFE.md`; `../districts/` and the 88-location atlas.
 
-## Canonical base references
+## Compact chronology of world turning points
+| Year / period | Milestone |
+|---|---|
+| 1748 | Earliest preserved Cape Meridian harbor survey |
+| 2058 | Saltwater Week floods the old harbor |
+| 2074 | Blue Line Survey shapes where protection can be financed |
+| 2098 | Reach Agreement creates voluntary estuary cooperation |
+| 2106 | The Holds begin |
+| **2107** | Civilian Ghost founding circle forms |
+| 2109–2137 | Formative entry of six founding corporate lineages |
+| **2141** | Port Meridian founded politically by Charter of Reclamation and restricted Annex Zero |
+| 2142–2168 | Corporate harbor expansion and widening synthetic cognition |
+| **2159** | First Synthetic Freight Accord |
+| **2169** | Global Machine War begins in Ashborough |
+| **2172** | Meridian's Synthetic Utilization Compact and postwar model restrictions |
+| **2174** | Eightfold Continuity Accord among eight surviving major ports |
+| **2175** | Classified Chain Schedule reinforces commercial interdependence |
+| **2178** | Breakwater Breach |
+| **2181** | Vicarious Responsibility Act |
+| **2184** | Quiet Winter |
+| **2186** | Directive 14-R expansion |
+| **2187** | Saint Coil Archive Fire |
+| **2188** | Needle Riots |
+| **2189** | The Rising; the eight-port network continues to operate |
 
-- ../CITY_BIBLE.md
-- ../HISTORY_AND_POWER.md
-- ../CULTURE_AND_EVERYDAY_LIFE.md
-- ../GLOBAL_MACHINE_WAR_AND_BEYOND_WALL_KEEPER.md (Keeper-only)
-- ../TAS_AND_2169_MACHINE_WAR_KEEPER.md (Keeper-only)
-- ../../08_KEEPER/GHOST_PROGRAM_FOUNDING_MISSION_GOVERNANCE.md (Keeper-only; civilian roots in the corporate reclamation era, later T.A.S. governance)
-- ../../08_KEEPER/THE_FIRST_GHOSTS_AND_THE_LONG_MEMORY.md (Keeper-only; 2107 original Ghost founders, cybernetic transformation and future-accessible mind archives)
-- ../districts/ (modern district dossiers)
+## History guardrails
+1. Geography remains physical. Eight specialized ports are coastal/estuarine, connected by scarce ships and imperfect communications. Precise mapped coordinates and distances remain unspecified.
+2. The eight are the **last functioning major fortified metropolitan port cities**, not the world's only remaining inhabited places. Rural and outside-wall human/synthetic settlements survive.
+3. The eight-port monopoly was deliberately **desired and constructed** by a coalition of powerful commercial interests through reconstruction. **It is not established that they caused the 2169 Machine War**.
+4. Human and synthetic labor are both indispensable in the eight ports, but cooperation in practice does not equal legal personhood. Meridian's 2172 Compact does not automatically apply verbatim in all seven other cities.
+5. 2107 Ghost founders progressively became more machine than human and archived mind representations. The Long Memory is useful and real, not proof of uninterrupted subjective immortality or an all-knowing AI. T.A.S. still has **exactly three living governors**, Iris and two deliberately unnamed others.
+6. Maintain independent player character histories and every table's separate continuity. Do not give public NPCs Keeper secrets just because they appear in a chronological reference.
+7. Named corporate and political figures are fallible. The historical system is powerful and intentionally unjust but not an infallible master plot. Individual people can win meaningful changes.
+8. Do not conflate the global **eight port cities** with Port Meridian's **eight internal districts**.
 
-## Next chapter outline
-
-**Chapter III: The Corporate Harbor and the Synthetic Age (2142–2168)** should develop the early charter city's rapid growth, corporate expansions and mergers, urban layering, automated infrastructure and the 2159 First Synthetic Freight Accord. Preserve the 2169 Machine War's distinct chronology and sealed truth.
+## Editorial future work (not missing chapters)
+The core five-era chronology and eight-port atlas are complete. Optional deeper expansions include precise port maps, distinct NPC rosters for each city, shipping manifests/economic simulation, additional settlement cultures and independent source cards for specific Machine War battles. Do not present these as established details until authored.
