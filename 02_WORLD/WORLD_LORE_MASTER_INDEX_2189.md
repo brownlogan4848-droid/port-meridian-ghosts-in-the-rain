@@ -1,0 +1,110 @@
+# PORT MERIDIAN: GHOSTS IN THE RAIN — COMPLETE WORLD LORE REFERENCE
+## Master setting index • 2189 • Eight major port cities
+**Use:** Canon navigation for the human Keeper. This is a world sourcebook, **not a live campaign log, forced plot, or complete player handout**. Keeper-only files are clearly marked. The user's newest explicit canon decisions take precedence over stale examples.
+
+> "The world is smaller than the charts remember, but a life is no smaller for being lived at its edges."
+
+## 1. The six fixed foundations
+1. **Eight surviving major fortified port cities** worldwide: **Port Meridian, Veyra, Thessa, Aqualis, Halberd, Serein, Cindervale and Lattice.** The eight specialize in logistics, synthetic manufacturing, food, freshwater technology, defense, medicine, energy and communications respectively. They are **not** the same thing as Port Meridian's **eight internal districts**.
+2. **The global Machine War began in Ashborough in 2169**. Early independently thinking synthetic bodies were frequently bulky, durable and industrial. Machines nearly defeated humanity and collapsed the old network of national and metropolitan life. Smaller human/synthetic settlements survive beyond fortified walls.
+3. **Corporate power deliberately engineered eight-port dependency** through rebuilding, protected industrial specialization and binding concessions. The **2174 Eightfold Continuity Accord** genuinely restored trade; the classified **2175 Chain Schedule** made the dependency more profitable and hard to escape. The corporations are **not established as the original instigators of the war**.
+4. **Human and synthetic labor are both essential** for the surviving metropolitan world. Postwar human-proportioned synthetic design restrictions and memory/emotion limits can deny living individuals their choices. The Rising is not a magical universal awakening; the meaning of soul is social and philosophical.
+5. **Ghost civilian resistance began in 2107** during the Holds. Its founders gradually became more machine than human, eventually archived their minds, memories and wisdom into the secured **Long Memory**, whose **First Voices** advise later Ghosts without supernatural omniscience or guaranteed continuous conscious survival.
+6. **The Awakened Soul (T.A.S.)** is a hidden real underground town for awakened synthetics, with homes, civilian institutions and defensive training. Exactly three people govern T.A.S., **Iris and two deliberately unnamed others**. Ghosts genuinely seek survival and betterment of beings with souls and will to live. Their institutional knowledge of the full global situation is broad, but individual access remains compartmentalized.
+
+## 2. Canonical world history (five chapters)
+| Era | Link | What it fixes |
+|---|---|---|
+| **Before 2106** | [Chapter I: The Reach Before the Walls](history/01_THE_REACH_BEFORE_THE_WALLS.md) | Cape Meridian, early communities, flooding, Saltwater Week, Blue Line Survey and Reach Agreement |
+| **2106–2141** | [Chapter II: The Holds and the Charter](history/02_THE_HOLDS_AND_THE_CHARTER.md) | corporate concession roots, 2107 Ghost origin, 2141 political founding and Annex Zero |
+| **2142–2168** | [Chapter III: The Corporate Harbor and Synthetic Age](history/03_THE_CORPORATE_HARBOR_AND_SYNTHETIC_AGE.md) | urban layering, synthetic labor, 2159 freight milestone, prewar autonomy |
+| **2169–2175** | [Chapter IV: The Global Machine War and Port Compact](history/04_THE_GLOBAL_MACHINE_WAR_AND_THE_PORT_COMPACT.md) | Ashborough outbreak, near-collapse, 2172 restrictions, 2174 Accord and 2175 Chain Schedule |
+| **2176–2189** | [Chapter V: Life Behind the Walls and the Rising](history/05_LIFE_BEHIND_THE_WALLS_AND_THE_RISING.md) | landward walls, eight-port life, 2178 Breach, 2184 Quiet Winter, 2189 Rising |
+
+**[Chronological index and source priorities](history/00_CHRONOLOGICAL_HISTORY_INDEX.md)**.
+
+## 3. Core atlas and eight-port breakdown
+**[The Eight Port Cities World Atlas](EIGHT_PORT_CITIES_WORLD_ATLAS_2189.md)**: geography regions, economic specialties, everyday lives, culture, institutions, industrial dependencies, hazards and global trade routes. Mixed public/secret source: do not hand out directly without redaction.
+
+**[Port Meridian City Bible](CITY_BIBLE.md)**: 8.2m registered human residents, ~1.1m outside accurate registries and 2.4m inventoried synthetic units; eight unequal internal districts; 88 keyed locations, legal regime and major factions. Its world links are authoritative.
+
+### The seven other local city dossiers
+| Port | Detailed city dossier | Specialty |
+|---|---|---|
+| **Veyra** | [The Forge](other_ports/P02_PORT_VEYRA_THE_FORGE.md) | synthetic bodies and precision robotics |
+| **Thessa** | [The Bread Coast](other_ports/P03_PORT_THESSA_THE_BREAD_COAST.md) | food and protected agriculture |
+| **Aqualis** | [The Wells](other_ports/P04_PORT_AQUALIS_THE_WELLS.md) | purification equipment and freshwater systems |
+| **Halberd** | [The Shield](other_ports/P05_PORT_HALBERD_THE_SHIELD.md) | military training and maritime escort |
+| **Serein** | [The Mercy Coast](other_ports/P06_PORT_SEREIN_THE_MERCY_COAST.md) | medicine and regenerative systems |
+| **Cindervale** | [The Heartfire](other_ports/P07_PORT_CINDERVALE_THE_HEARTFIRE.md) | fuel, grid and energy storage |
+| **Lattice** | [The Last Signal](other_ports/P08_PORT_LATTICE_THE_LAST_SIGNAL.md) | communications, navigation and records |
+
+**[35 keyed sites across the seven ports](other_ports/SEVEN_PORTS_35_PLAYABLE_SITES_AND_LOCAL_SCENES.md)**: five per port, each placed in established quarters, with everyday use, access, conflict and evidence. There are **no maps** for these seven new cities because the Keeper did not request them.
+
+## 4. The world's working systems
+| System | Primary source | Scope |
+|---|---|---|
+| **Interport government and diplomacy** | [The Eightfold Order](global/EIGHTFOLD_GOVERNMENT_DIPLOMACY_AND_INTERPORT_LAW.md) | eight governments, Board, treaty, writs, diplomacy, political factions |
+| **Ships, freight and supply chains** | [The Eight-Port Lifeline](global/EIGHT_PORT_LIFELINE_TRADE_SHIPS_SUPPLIES_AND_TIME.md) | physical ocean transport, cargo priority, shortages, critical dependencies |
+| **Synthetic and human civil law** | [Who Counts?](global/HUMAN_SYNTHETIC_RIGHTS_CITIZENSHIP_AND_BORDER_LAW.md) | eight distinct port laws, consent, testimony, citizenship, labor and border rights |
+| **Culture and everyday life** | [The Daily World](global/EIGHT_PORT_CULTURE_LANGUAGE_MEDIA_FAMILY_AND_RITUALS.md) | family, work, leisure, religion, slang, memorials, public history, media |
+| **Technology and infrastructure** | [The Working World](global/TECHNOLOGY_CYBERNETICS_MACHINES_AND_PHYSICAL_LIMITS.md) | synth bodies, implants, memory, energy, transit, communications, limits |
+| **Populations and resource scaling** | [Who Is Left?](global/POPULATION_DENSITY_WORK_AND_RESOURCES_2189.md) | approximate seven-port populations, source-specific Meridian figures, labor/food/water realism |
+| **Weather and ocean ecology** | [The Open Sea](global/OCEANS_WEATHER_WAR_WRECKS_AND_THE_OPEN_SEA.md) | climates, salvagers, wrecks, maritime hazards and life at sea |
+| **Port Meridian's local operations** | [Living City Operations](LIVING_CITY_OPERATIONS.md) | districts, ordinary jobs, location logic, civic services |
+| **Personhood and the Rising** | [The Unfinished Self](EMERGENT_PERSONHOOD.md) | authentic synthetic inner life and no magical soul test |
+
+The eight ports retain local fallback services; no industrial specialty is exclusive at all scales. Ocean journeys take actual time, vehicles obey physics, and system failures have plausible repair choices.
+
+## 5. Strict Keeper-only world and organization files
+**Do not copy these into player handouts or a shared player-side HTML.**
+- **[Eight-Port System: Keeper Secrets](EIGHT_PORT_SYSTEM_KEEPER_SECRETS.md):** the 2175 Chain Schedule, corporate deliberate dependency and exterior suppression.
+- **[The Concession Houses](../08_KEEPER/THE_CONCESSION_HOUSES_AND_THE_CHAIN_SCHEDULE.md):** seven added corporate concession houses and Meridian's Quoin network; separate commercial actors rather than one omnipotent world state.
+- **[Global Machine War and Beyond the Wall](GLOBAL_MACHINE_WAR_AND_BEYOND_WALL_KEEPER.md):** global collapse, surviving outside settlements and systematic exterior violence.
+- **[Beyond the Eight Walls](../08_KEEPER/BEYOND_THE_EIGHT_WALLS_SURVIVOR_ENCLAVES_AND_SECURITY_WAR.md):** eight named survivor enclaves, daily living systems, NPCs and finite PMC/Phenom operations.
+- **[The Awakened Soul and the 2169 War](TAS_AND_2169_MACHINE_WAR_KEEPER.md):** T.A.S. sanctuary, Ashborough memorial and postwar restrictions.
+- **[Ghost Founding and Governance](../08_KEEPER/GHOST_PROGRAM_FOUNDING_MISSION_GOVERNANCE.md):** civilian 2107 origins, three governors, Iris, mission and hunter discipline.
+- **[The First Ghosts and the Long Memory](../08_KEEPER/THE_FIRST_GHOSTS_AND_THE_LONG_MEMORY.md):** cybernetic founders, uploads, First Voices, informed uncertainty.
+- **[Ghost Network and T.A.S. Civic Life](../08_KEEPER/GHOST_NETWORK_TAS_CIVIC_LIFE_AND_EIGHT_PORT_REACH.md):** town institutions, world listening contacts and practical organization operations.
+- **[Eight-Port Secret Reveal Ladder](../08_KEEPER/EIGHT_PORT_SECRETS_EVIDENCE_AND_REVEAL_LADDER.md):** what is public, sealed, corroborated and still unknown; three independent clue routes per major revelation.
+
+**Keep separate:** The Ghost founders' uploaded minds do not govern T.A.S. beyond its three people. The exact location of the town, two other governors' identities, first global war instigator, Phenom sponsors and particular PC secret affiliations are not invented by this book.
+
+## 6. Keeper play resources
+- **[20 optional eight-port case situations](../08_KEEPER/EIGHT_PORT_WORLD_PLAYBOOK_CASE_SEEDS_NPCS_AND_CONSEQUENCES.md):** 2 per port + 4 crossport; physical/social/record clue routes and divergent outcomes.
+- **[Recurring Cast and Relationship Web](../08_KEEPER/EIGHT_PORT_RECURRING_CAST_AND_RELATIONSHIP_WEB.md):** important NPCs, personal motives, information and trigger-based actions across ports.
+- **[35 Keyed Port Sites](other_ports/SEVEN_PORTS_35_PLAYABLE_SITES_AND_LOCAL_SCENES.md):** concrete venues without city maps.
+- **[Meridian Faction Bible](../06_FACTIONS/FACTION_BIBLE.md):** F01–F16 remain the established Meridian/world faction set; new concession houses are supporting international organizations, not renumbered global F17–F23.
+- **[Campaign Operations](../08_KEEPER/CAMPAIGN_OPERATIONS.md):** three-route mysteries, knowledge firewall, NPC autonomy, clocks, physical combat and case completion.
+
+All seeds are optional and **not active until the human Keeper chooses/establishes them in a particular table's continuity**. No worldbook edit advances in-game time or rolls a die.
+
+## 7. Player-safe public knowledge
+- **[The Eight Ports — Public Primer](../03_PLAYER/THE_EIGHT_PORTS_PUBLIC_PRIMER.md)**: concise public world introduction.
+- **[The Eight Last Harbors — Public Gazetteer](../03_PLAYER/THE_EIGHT_PORTS_PUBLIC_GAZETTEER_2189.md)**: deeper public book with every city, industry, common history, travel, culture and synthetic-rights differences.
+- **[Player Guide](../03_PLAYER/PLAYER_GUIDE.md)**: existing game entrypoint; should not receive sealed content.
+
+An ordinary Port Meridian citizen may know the existence and main specialties of all eight ports and the public history of the war. They **do not** know the corporate Chain Schedule, exact global devastation, named hidden outside communities, covert extermination campaigns, Ghost founders' digital archive, or T.A.S.'s true nature without earned evidence.
+
+**Important security caveat:** Plain Markdown labels and a client-side password embedded into a single HTML file are not genuine access controls. Do not embed Keeper secrets in a player-distributed HTML file if you require players to be unable to inspect them. Separate Keeper-only data remains the defensible option.
+
+## 8. What is fixed, and what may still be developed
+**Fixed:** eight cities and specialties; eight distinct governments; key crossport institutions; 2174 Accord and 2175 Chain Schedule; deliberate corporate dependence; 2169 global war; civilian 2107 Ghost founding; Long Memory; T.A.S. as genuine home; Iris and two unidentified governors; continued human–synthetic coexistence beyond walls; real PMC/Phenom suppression; 2189 Rising's nonmagical nature.
+
+**New scaling reference:** administrative estimates of populations and synthetic inventory in seven other ports; Meridian's original City Bible counts unchanged. These numbers aren't perfect census truth.
+
+**Deliberately open and protected:** geographic coordinates/city maps for the seven other ports (not requested), full individual founding roster and upload chronology, ultimate war spark and final battle narrative, specific Phenom contract sponsors, two unknown T.A.S. governors, exact T.A.S. location/access route, individual PC secrets, and case-specific culprits.
+
+These open questions don't prevent a Keeper from running a full campaign. They prevent the worldbook from dictating answers better discovered through play.
+
+## 9. Source priority for future work
+1. **Human Keeper's explicit canon decisions**, especially latest messages, and genuinely established outcomes of a particular table.
+2. Relevant world and rule-specific source file.
+3. This master index and the history index.
+4. Sample scene/case seeds only when selected and adapted.
+5. Public rumors are not facts unless corroborated.
+
+**No maps for the other seven ports were created.** Their quarters, sites and routes are narrative and grounded until the Keeper requests a plotted or interactive map. Port Meridian's existing map and 88 keyed locations remain untouched.
+
+## 10. The world in one paragraph
+Port Meridian was built to survive an ocean and learned to survive through debt. The Global Machine War began in Ashborough in 2169 and nearly destroyed the organized world. Eight walled maritime cities survived, each specializing in a vital craft and depending on every other for the parts, food, water, treatment, energy, protection, messages and freight needed to continue. Corporations preserved those lifelines, then made control of them into a permanent business. Outside the walls, humans and synthetics live together where the official world says little survives, even as armed contractors hunt them. A civilian movement founded in 2107 has endured through cybernetics, recorded minds and the hidden sanctuary of The Awakened Soul. In 2189, people and machines still keep one another alive while the law struggles to admit what that means.
