@@ -243,7 +243,7 @@ Each scenario needs multiple independent evidence paths and plausible material l
 
 **Keeper-only or unverified:** Corporate deliberate postwar eight-city specialization and abandonment of alternatives; the full extent of 2169 global devastation; the reality of surviving independent human–synthetic settlements beyond defended walls; systematic exterior killings; the confidential mechanisms by which corporate elites keep the eight mutually dependent; the exact knowledge held by Ghost leadership. See companion `EIGHT_PORT_SYSTEM_KEEPER_SECRETS.md`.
 
-**Undetermined:** exact maps, populations of the seven new ports, individual founders and heads of all municipal boards, precise timelines of all prewar urban foundations, present-day alliances beyond specifically authored trade relations, and which corporate executive authorized any given killing.
+**Undetermined:** exact maps, populations of the seven new ports, original city founders and many senior municipal positions, precise timelines of all prewar urban foundations, present-day alliances beyond specifically authored trade relations, and which corporate executive authorized any given killing. Seven additional local-city dossiers now establish specific civic figures, quarters and possible conflicts without fixing every elected head or sealed patron.
 
 **Do not confuse** eight global port cities with Port Meridian's **eight internal city districts**. Both are eight for different historical reasons; neither is a mystical pattern or universal system law.
 
@@ -254,3 +254,19 @@ Each scenario needs multiple independent evidence paths and plausible material l
 - `02_WORLD/history/05_LIFE_BEHIND_THE_WALLS_AND_THE_RISING.md` — the years to 2189.
 - `02_WORLD/GLOBAL_MACHINE_WAR_AND_BEYOND_WALL_KEEPER.md` — independent survivors and the real wall.
 - `08_KEEPER/THE_FIRST_GHOSTS_AND_THE_LONG_MEMORY.md` — the civilian-founded Ghost tradition and its archival inheritance.
+
+## 16. Full port dossiers for Keepers
+These dedicated companion dossiers make every port usable for a session. Each provides connected quarters, original history, local institutions, recurring human/synthetic NPCs, worker culture, interport dependencies, three independent clue routes and optional fronts. Keeper-only material is marked; none overrides existing party choices.
+
+| Port | Full playable city dossier |
+|---|---|
+| P01 — Port Meridian | [Port Meridian City Bible](CITY_BIBLE.md); [eight district dossiers](districts/) and the 88-location atlas |
+| P02 — Port Veyra | [The Forge](other_ports/P02_PORT_VEYRA_THE_FORGE.md) |
+| P03 — Port Thessa | [The Bread Coast](other_ports/P03_PORT_THESSA_THE_BREAD_COAST.md) |
+| P04 — Port Aqualis | [The Wells](other_ports/P04_PORT_AQUALIS_THE_WELLS.md) |
+| P05 — Port Halberd | [The Shield](other_ports/P05_PORT_HALBERD_THE_SHIELD.md) |
+| P06 — Port Serein | [The Mercy Coast](other_ports/P06_PORT_SEREIN_THE_MERCY_COAST.md) |
+| P07 — Port Cindervale | [The Heartfire](other_ports/P07_PORT_CINDERVALE_THE_HEARTFIRE.md) |
+| P08 — Port Lattice | [The Last Signal](other_ports/P08_PORT_LATTICE_THE_LAST_SIGNAL.md) |
+
+**Map discipline:** Each new city's exact coordinates, streets and building placements remain open until its interactive urban map is drawn. The quarters establish real contiguous functional areas rather than free-floating landmarks.
