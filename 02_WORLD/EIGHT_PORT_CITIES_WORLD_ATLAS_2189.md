@@ -270,3 +270,24 @@ These dedicated companion dossiers make every port usable for a session. Each pr
 | P08 — Port Lattice | [The Last Signal](other_ports/P08_PORT_LATTICE_THE_LAST_SIGNAL.md) |
 
 **Map discipline:** Each new city's exact coordinates, streets and building placements remain open until its interactive urban map is drawn. The quarters establish real contiguous functional areas rather than free-floating landmarks.
+
+## 17. Expanded integrated sourcebooks
+The eight-port setting now has complete companion modules for:
+- **[Master World Lore Index](WORLD_LORE_MASTER_INDEX_2189.md)** — source hierarchy, sealed versus player-safe contents.
+- **[Governments and diplomacy](global/EIGHTFOLD_GOVERNMENT_DIPLOMACY_AND_INTERPORT_LAW.md)** — independent city-states, Eightfold Board and laws.
+- **[Lifeline trade and ships](global/EIGHT_PORT_LIFELINE_TRADE_SHIPS_SUPPLIES_AND_TIME.md)** — real maritime routes, cargo delays and scarcity.
+- **[Human and synthetic rights](global/HUMAN_SYNTHETIC_RIGHTS_CITIZENSHIP_AND_BORDER_LAW.md)** — eight differentiated legal systems.
+- **[Culture and everyday life](global/EIGHT_PORT_CULTURE_LANGUAGE_MEDIA_FAMILY_AND_RITUALS.md)** — food, work, faith, language, festivals and families.
+- **[Technology and physical limits](global/TECHNOLOGY_CYBERNETICS_MACHINES_AND_PHYSICAL_LIMITS.md)** — implants, synthetic bodies, data, energy and travel.
+- **[Population and resource estimates](global/POPULATION_DENSITY_WORK_AND_RESOURCES_2189.md)** — eight-port administrative scale and limits.
+- **[The open sea and war wrecks](global/OCEANS_WEATHER_WAR_WRECKS_AND_THE_OPEN_SEA.md)** — weather and hazard logic.
+- **[35 keyed playable sites](other_ports/SEVEN_PORTS_35_PLAYABLE_SITES_AND_LOCAL_SCENES.md)** — concrete sites in the seven other ports, no city maps.
+- **[Corporate concession houses (Keeper-only)](../08_KEEPER/THE_CONCESSION_HOUSES_AND_THE_CHAIN_SCHEDULE.md)** — major regional corporate power centers.
+- **[Eight-port cast and relationships (Keeper)](../08_KEEPER/EIGHT_PORT_RECURRING_CAST_AND_RELATIONSHIP_WEB.md)**.
+- **[Eight-port cases and operating playbook (Keeper)](../08_KEEPER/EIGHT_PORT_WORLD_PLAYBOOK_CASE_SEEDS_NPCS_AND_CONSEQUENCES.md)** — 20 optional investigations.
+- **[Outside survivor enclaves (Keeper-only)](../08_KEEPER/BEYOND_THE_EIGHT_WALLS_SURVIVOR_ENCLAVES_AND_SECURITY_WAR.md)** — eight independent outside communities.
+- **[Ghost/T.A.S. global network (Keeper-only)](../08_KEEPER/GHOST_NETWORK_TAS_CIVIC_LIFE_AND_EIGHT_PORT_REACH.md)**.
+- **[Sealed truth and reveal ladder (Keeper-only)](../08_KEEPER/EIGHT_PORT_SECRETS_EVIDENCE_AND_REVEAL_LADDER.md)**.
+- **[Full public gazetteer](../03_PLAYER/THE_EIGHT_PORTS_PUBLIC_GAZETTEER_2189.md)** — spoiler-safe handout.
+
+These additions do not generate maps of other port cities or force current case outcomes. Existing Port Meridian's eight districts and 88 locations remain the detailed home region.
