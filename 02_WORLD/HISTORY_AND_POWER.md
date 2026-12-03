@@ -2,6 +2,11 @@
 
 For the city's earliest settlements and pre-2106 protection politics, read [Chapter I: The Reach Before the Walls](history/01_THE_REACH_BEFORE_THE_WALLS.md). For the financing of the first seawalls, entry of major corporate lineages and Keeper-only founding instrument **Annex Zero**, read [Chapter II: The Holds and the Charter](history/02_THE_HOLDS_AND_THE_CHARTER.md). Annex Zero is not the later Salt Ledger.
 
+## The eight-port world, 2189
+Beyond Port Meridian's eight local districts, **eight major fortified ports remain worldwide**: Port Meridian (freight/insurance), Veyra (synthetic manufacture), Thessa (food), Aqualis (water purification technology), Halberd (defense and training), Serein (medicine), Cindervale (energy), and Lattice (communications/records). The **2174 Eightfold Continuity Accord** made essential shipping workable; a **2175 corporate Chain Schedule** deliberately turned specialization, maintenance, insurance and permissions into long-term interdependence. This structure saved lives and entrenched elite control. It does not prove the corporations engineered the initial 2169 Machine War. Independent human–synthetic settlements still survive beyond walls, where Phenoms and other PMCs conduct lethal suppression operations. The complete truth is known institutionally to elite corporate leadership and the Ghost Program, not ordinary residents.
+
+See `EIGHT_PORT_CITIES_WORLD_ATLAS_2189.md`, `EIGHT_PORT_SYSTEM_KEEPER_SECRETS.md`, `history/00_CHRONOLOGICAL_HISTORY_INDEX.md`. **Keeper-only:** the secret Chain Schedule and beyond-wall atrocities are not ordinary public knowledge.
+
 ## The seawall as founding wound
 The city teaches that corporate engineering saved Cape Meridian. This is true and incomplete. The initial sea defenses were financed with transfer of local title; the disaster authority then sold future flood protection as a tiered subscription. Insurance premiums turned geography into a class system. The southern floodgate record from the 2178 Breakwater Breach contains deliberate prioritization by property value. The original documents survived in at least three distinct hands: an engineer, an insurer, and a data broker. Each has altered motives and incomplete copies. Cases 07, 21, 37 and 47 allow the player to reconstruct the event through conflict, not exposition.
 
