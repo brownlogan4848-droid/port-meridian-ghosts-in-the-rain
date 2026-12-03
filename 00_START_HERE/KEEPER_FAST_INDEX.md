@@ -4,6 +4,12 @@ No active campaign or designated player character is stored in this setting repo
 
 | Need | Primary source |
 |---|---|
+| **Complete eight-port world sourcebook master index** | `02_WORLD/WORLD_LORE_MASTER_INDEX_2189.md` — canonical history, cultures, economies, legal systems, playable sites and public/secret separation |
+| **World trade, governance, law, tech and culture** | `02_WORLD/global/` — government, Lifeline ships/supplies, personhood laws, cultural life, technologies, demographics and oceans |
+| **35 keyed non-Meridian locations** | `02_WORLD/other_ports/SEVEN_PORTS_35_PLAYABLE_SITES_AND_LOCAL_SCENES.md` — no new city maps |
+| **World cast, concessions and case playbook** | `08_KEEPER/EIGHT_PORT_RECURRING_CAST_AND_RELATIONSHIP_WEB.md`; `08_KEEPER/THE_CONCESSION_HOUSES_AND_THE_CHAIN_SCHEDULE.md`; `08_KEEPER/EIGHT_PORT_WORLD_PLAYBOOK_CASE_SEEDS_NPCS_AND_CONSEQUENCES.md` |
+| **Outside enclaves and revealed truths (sealed)** | `08_KEEPER/BEYOND_THE_EIGHT_WALLS_SURVIVOR_ENCLAVES_AND_SECURITY_WAR.md`; `08_KEEPER/EIGHT_PORT_SECRETS_EVIDENCE_AND_REVEAL_LADDER.md`; `08_KEEPER/GHOST_NETWORK_TAS_CIVIC_LIFE_AND_EIGHT_PORT_REACH.md` |
+| **Player-safe eight-port gazetteer** | `03_PLAYER/THE_EIGHT_PORTS_PUBLIC_GAZETTEER_2189.md` (do not share the Keeper-only atlas as-is) |
 | Historical chapters and city origins | `02_WORLD/history/00_CHRONOLOGICAL_HISTORY_INDEX.md`; `02_WORLD/history/01_THE_REACH_BEFORE_THE_WALLS.md`; `02_WORLD/history/02_THE_HOLDS_AND_THE_CHARTER.md` |
 | What is Port Meridian? | `02_WORLD/CITY_BIBLE.md`; `02_WORLD/HISTORY_AND_POWER.md` |
 | Eight districts, travel, streets | `02_WORLD/districts/`; `02_WORLD/MUNICIPAL_STREET_ATLAS_2189.md`; `02_WORLD/locations.json` |
