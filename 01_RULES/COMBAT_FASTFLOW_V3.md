@@ -1,5 +1,8 @@
 # COMBAT FASTFLOW v3 — authoritative tactical rules (2189)
 
+> **RAINWRIGHT v38 INTEGRATION NOTE · December 7, 2026:** Two paid actions, one reaction, the original shared natural 3d6 Attack triplet, legal LOS and cover, and GHOST half-normal-base-raw follow-up all remain as written. The downloadable v38 Rainwright terminal now links a qualifying paid Attack to its distinct optional GHOST contact: one genuine extra cartridge for a firearm, +1 Strain and an independent armor/wound packet, no new paid action or defender reaction. A separately paid Surge d6 affects only that one numeric result, never natural 3d6 criticals or GHOST matching. When a Surge prepayment crosses Strain 6, the current triggering Attack and its permitted GHOST follow-up may finish before shutdown. Keeper must establish that the optional bespoke GHOST system **already occupies two of four safe implant slots**; two additional EX two-slot Surge implants cannot coexist with it under ordinary limits. The earlier v37 illustrative three-implant combination was not a legal four-slot loadout. New v38 code and quick card are conversation download assets, not GitHub files. No live turn, resource or case was changed.
+
+
 **Status:** Reusable tabletop Fastflow v3 rules for human-Keeper games. This document governs named zones and action adjudication, preserving published weapon statistics and character-selected techniques.
 
 ## 1. Design contract — fast but physical
