@@ -11,6 +11,8 @@
 - `VM06 Crosswind Traction Mesh`: persistent powered wet/slippery traction assistance and a once/chase controlled lane-transfer maneuver, with optional linked traction assistance to a consenting following vehicle.
 - `NRG188 Quay Driving Simulator Credit`: correctly classified under Services & Vouchers, now provides a supervised training session and a single +2 Vehicles rehearsal token on a genuinely matching real chase Drive check within 30 in-world days.
 
+**Character-sheet synchronization:** The canonical HTML also corrects the derived armor table so `JA004` actually contributes **P2**. The ordinary 3,920-credit starter kit now supplies `W03 Civic 6` rather than giving away the premium-priced Kestrel 9; loaded and reserve rounds follow the Civic 6’s actual capacity. Existing character ownership and credits remain untouched.
+
 **Still scheduled for a full design audit:** primary firearm frames, melee frames, special ammunition, cyberware, armor and vehicle upgrades. They remain existing canon, not deleted or automatically overwritten. No equipment purchase or campaign-state change occurs merely by browsing or updating the catalog.
 
 ---
