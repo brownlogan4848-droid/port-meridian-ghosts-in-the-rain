@@ -1,4 +1,22 @@
-# JOHNS' SHOP — Player-facing equipment exchange (out-of-game catalog)
+# JOHNS' SHOP — Current canon / December 6, 2026
+
+**CANON OVERRIDE.** The 400-item marketplace and exact-source totals described later in this file are HISTORICAL and superseded by the user's approved Rainwright equipment consolidation. The current equipment canon contains **1,256 unique item IDs**. All earlier IDs remain valid. The canonical export files are `Port_Meridian_Rainwright_CANON_Equipment_2189.html` (standalone offline Atlas with embedded shop) and `Johns_Shop_CANON_Equipment_2189.json` (the matching structured product catalog), created from the user's most recent Rainwright Atlas. These complete files were delivered in the project's conversation and have **not** yet been copied into this GitHub repository. Therefore this markdown note is NOT a replacement for the canonical 1,256-entry data; do not regenerate the shop from the old 400-item indexes.
+
+**Counts:** Cyberware 244; Firearms 124; Melee 79; Gun mods 183; Melee mods 124; Special Ammunition 42; Field gear 335; Services & Vouchers 17; Armor 56; Vehicle mods 52. Total **1,256**.
+
+**Canonical changes:** Weapon modifications (including replacement hardware and reclassified consumable special ammunition) and field gear (including the 450-credit Phase-Cutter Chip) have completed their design passes and are established canon. The Phase-Cutter Chip makes an up-to-3m-diameter, up-to-3m-deep cut in exposed nonliving scenery after one round, with debris and visible traces. Five additional approved changes in the canonical export are:
+- `W01 Kestrel 9`: now **4,250 credits**. Its unique powered recoil can move the user up to 3m opposite the firing direction in combat or ordinary exploration (bounded physical line/landing, one use/scene, paid shot and ammo), or shove a struck movable target after TN14 resistance. Both movement and shove cannot trigger on the same shot.
+- `C10 Glassline Microedge`: removes unrelated forensic scratch-casting. The powered glass microserration can cut exposed thin nonliving seams and uses a once/scene Glassfall hit to add +1 raw or attempt to unseat vulnerable armor fasteners with a resisted trade of HP damage.
+- `JA004 Sable Thread Memorycut`: P2 nonstacking concealed adaptive armor with a short afterimage to confuse visual reacquisition when the user actually moves behind real cover.
+- `VM06 Crosswind Traction Mesh`: persistent powered wet/slippery traction assistance and a once/chase controlled lane-transfer maneuver, with optional linked traction assistance to a consenting following vehicle.
+- `NRG188 Quay Driving Simulator Credit`: correctly classified under Services & Vouchers, now provides a supervised training session and a single +2 Vehicles rehearsal token on a genuinely matching real chase Drive check within 30 in-world days.
+
+**Still scheduled for a full design audit:** primary firearm frames, melee frames, special ammunition, cyberware, armor and vehicle upgrades. They remain existing canon, not deleted or automatically overwritten. No equipment purchase or campaign-state change occurs merely by browsing or updating the catalog.
+
+---
+
+## Historical shop specification (retained for provenance; all old totals below are superseded)
+
 
 **Purpose:** When the player requests "Johns' shop", present one complete, searchable/browsable purchasing interface for **all canonical cyberware, firearm frames, melee weapons, firearm attachments/ammunition modules, and melee attachments**. This file is a shop router/presentation contract, not a separate list of changing prices. Do not replace the canonical equipment files with invented names, stats, locations, stock counts, obligations or discounts.
 
