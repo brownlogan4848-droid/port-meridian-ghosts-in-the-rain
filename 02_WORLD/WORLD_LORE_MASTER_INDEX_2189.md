@@ -7,13 +7,16 @@
 ## Ongoing chronological world expansion
 **[33-phase World Development Master Checklist](../00_START_HERE/WORLD_LORE_PHASE_MASTER_CHECKLIST.md)** tracks the complete beginning-to-end work program, phase status and individual tasks. **[Canon Decision & Conflict Register](../00_START_HERE/WORLD_CANON_DECISIONS_AND_OPEN_QUESTIONS.md)** protects fixed facts and undecided mysteries.
 
-**Phase 01 is active:** [Chapter I](history/01_THE_REACH_BEFORE_THE_WALLS.md), [origins source audit](history/01A_ORIGIN_ECOLOGY_PEOPLE_AND_MEMORY_AUDIT.md), and [The Living Reach Before the Chart](history/01B_THE_LIVING_REACH_BEFORE_THE_CHART.md). Existing lore is treated as a foundation, not declared finished without review.
+**Phase 01 is DONE (2026-12-07):** [Chapter I](history/01_THE_REACH_BEFORE_THE_WALLS.md), [origins source audit](history/01A_ORIGIN_ECOLOGY_PEOPLE_AND_MEMORY_AUDIT.md), and [The Living Reach Before the Chart](history/01B_THE_LIVING_REACH_BEFORE_THE_CHART.md). Existing lore is treated as a foundation, not declared finished without review.
 
 ### Permanent creative reference and first historical deep dive
 - [Creative Inspiration & Research Bible](../00_START_HERE/PORT_MERIDIAN_CREATIVE_INSPIRATION_AND_RESEARCH_BIBLE.md) — primary Blade Runner and Detroit references, secondary works, real-world methods, originality and tone limits.
 - [Phase 01 — First Working Shores](history/01C_THE_FIRST_WORKING_SHORES_LIVES_CROSSINGS_AND_MEMORY.md) — lived pre-1748 estuary history and persistent physical/social strata.
 - [Phase 01 — Early Reach Evidence](history/01D_EARLY_REACH_SOURCE_CARDS_AND_THREE_ROUTE_MYSTERIES.md) — six historical facts with independent clue routes and two possible present-day scene packets.
 - [Phase 01 — Public History](../03_PLAYER/CAPE_MERIDIAN_BEFORE_THE_CITY_PUBLIC_HISTORY.md) — spoiler-safe player handout.
+
+- [Seasonal lives, kinship and memorial continuity](history/01E_SEASONS_KINSHIP_MOURNING_AND_SURVIVING_CLAIMS.md) — respectful pre-1748 living social history.
+- [Phase 01 completion & continuity audit](history/01F_PHASE_01_COMPLETION_AND_CONTINUITY_AUDIT.md) — chronology, map compatibility, source ethics, evidence and handout QA.
 
 ## 1. The six fixed foundations
 1. **Eight surviving major fortified port cities** worldwide: **Port Meridian, Veyra, Thessa, Aqualis, Halberd, Serein, Cindervale and Lattice.** The eight specialize in logistics, synthetic manufacturing, food, freshwater technology, defense, medicine, energy and communications respectively. They are **not** the same thing as Port Meridian's **eight internal districts**.
