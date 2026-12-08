@@ -1,6 +1,8 @@
 # THE EIGHT-PORT LIFELINE — TRADE, SHIPS, SUPPLIES AND TIME
 **Operational world bible, 2189.** This is the physical and financial logistics of the eight surviving major ports. No teleporting freight, infinitely stocked warehouses, global instant internet, unbounded VTOL range, magical synthetic charging or crisis-per-message ticking.
 
+**Phase 10 operational expansion:** [Maritime system](10A_THE_SEA_BETWEEN_THE_CITIES.md), [Freight and reserves](10B_FREIGHT_RESERVES_AND_THE_PRICE_OF_CONTINUITY.md), [Migration and custody](10C_PASSAGE_CUSTODY_AND_THE_RIGHT_TO_LEAVE.md), [Harborline](10D_HARBORLINE_THE_FRAGMENTED_WORLD_OF_SIGNALS.md), [Keeper worksheet](10E_LOGISTICS_AND_DISRUPTION_KEEPER_WORKBOOK.md), [public travel guide](../../03_PLAYER/THE_EIGHT_PORTS_PUBLIC_TRAVEL_GUIDE_2189.md). Representative envelopes are not surveyed voyage guarantees or current fleet inventories. These chapters deepen the following established baseline.
+
 ## 1. Why the harbor matters more than a map
 The old national road and rail systems are shattered beyond defended urban regions. Working ocean-going ships remain the backbone of large-scale movement. Each city retains a fortified breakwater, cargo handling, quarantine and bonded storage; each connects to its inland neighborhoods through real roads, elevated rails, pumps and electrical links.
 

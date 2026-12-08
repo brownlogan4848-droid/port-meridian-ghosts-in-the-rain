@@ -234,6 +234,18 @@
 | C113 | LOCKED EDITORIAL | Corporate reclamation is foundational; preserve actual six lineages and dates, expand their full histories and seven foreign houses through Phase 19 and across sector phases. No proof of original war culpability. |
 | C114 | LOCKED EDITORIAL | [Compendium-first structure and depth](WORLD_COMPENDIUM_STRUCTURE_AND_DEPTH_STANDARD.md): build systems before optional cases; synthetic love, survival, memory and choice; meaningful dark intricate lore, not chore inventories. [Foundation review](REVIEWS/EDITORIAL_FOUNDATION_REVIEW_01_09.md); Phase 10 next, R05 pending. |
 
+## Phase 10 decisions — maritime system (2026-12-08)
+| ID | Status | Decision |
+|---|---|---|
+| C115 | ESTABLISHED | Passage ledger and split readiness: ship/crew, origin, receiver and finance separately confirmed; five existing families and four service layers. [10A](../02_WORLD/global/10A_THE_SEA_BETWEEN_THE_CITIES.md) |
+| C116 | ESTABLISHED | Eight freight dependency ledgers and distinct usable/committed/inaccessible reserves. [10B](../02_WORLD/global/10B_FREIGHT_RESERVES_AND_THE_PRICE_OF_CONTINUITY.md) |
+| C117 | ESTABLISHED | Passenger ride, admissible status and actual receiving arrangements distinct; local status/health/customs procedures and appeals preserve treaty and local law. [10C](../02_WORLD/global/10C_PASSAGE_CUSTODY_AND_THE_RIGHT_TO_LEAVE.md) |
+| C118 | ESTABLISHED | Harborline distinguishes outgoing acceptance, gateway receipt and recipient acknowledgment; shore promise colloquial term. [10D](../02_WORLD/global/10D_HARBORLINE_THE_FRAGMENTED_WORLD_OF_SIGNALS.md) |
+| C119 | ESTABLISHED KEEPER | Three separate dormant applications and illustrative multiport disruption, not live case outcomes. [10E](../02_WORLD/global/10E_LOGISTICS_AND_DISRUPTION_KEEPER_WORKBOOK.md) |
+| C120 | ESTABLISHED METHOD | Vessel, fuel, stock, price and timing ranges are explicitly conditional fictional planning envelopes; exact fleets, geography, rates and global balance remain undecided. [10F](../02_WORLD/global/10F_PHASE_10_SOURCE_AND_CONTINUITY_AUDIT.md) |
+
+Phase 10 individual gate complete; R05 due. No change to rules, protected truths or table state.
+
 ## Current editorial conflicts/risks to watch
 **R01 • High • New physical detail versus interactive map.** The earliest estuary may have buried streams, old landings and marsh gradients, but all exact modern placements must be compared with existing Meridian streets, 88 locations and travel connectivity. **Status:** Phase 09 reconciled comparative terrain and MR-25 with the source atlas and 88 keyed sites ([09D](../02_WORLD/global/09D_CAPE_MERIDIAN_TERRAIN_AND_LIVING_CONNECTIONS.md)); exact elevations, drainage geometry and interactive map verification are still deferred.
 

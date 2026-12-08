@@ -10,6 +10,9 @@ Every **two content phases**, perform an actual source-by-source and cumulative 
 ## Compendium reading order
 [Eight thematic volumes and depth standard](../00_START_HERE/WORLD_COMPENDIUM_STRUCTURE_AND_DEPTH_STANDARD.md) routes existing extensive lore by topic, with separate restricted sources. [Foundation review](../00_START_HERE/REVIEWS/EDITORIAL_FOUNDATION_REVIEW_01_09.md). Primary sources retain authority; no file relocation.
 
+## Phase 10 • The physical network
+[Maritime network](global/10A_THE_SEA_BETWEEN_THE_CITIES.md) · [Freight and reserves](global/10B_FREIGHT_RESERVES_AND_THE_PRICE_OF_CONTINUITY.md) · [Migration and custody](global/10C_PASSAGE_CUSTODY_AND_THE_RIGHT_TO_LEAVE.md) · [Harborline](global/10D_HARBORLINE_THE_FRAGMENTED_WORLD_OF_SIGNALS.md) · [Keeper worksheet](global/10E_LOGISTICS_AND_DISRUPTION_KEEPER_WORKBOOK.md) · [Individual QA](global/10F_PHASE_10_SOURCE_AND_CONTINUITY_AUDIT.md) · [Public travel guide](../03_PLAYER/THE_EIGHT_PORTS_PUBLIC_TRAVEL_GUIDE_2189.md). Phase 10 individual gate complete; R05 due before Phase 11.
+
 ## Ongoing chronological world expansion
 **[33-phase World Development Master Checklist](../00_START_HERE/WORLD_LORE_PHASE_MASTER_CHECKLIST.md)** tracks the complete beginning-to-end work program, phase status and individual tasks. **[Canon Decision & Conflict Register](../00_START_HERE/WORLD_CANON_DECISIONS_AND_OPEN_QUESTIONS.md)** protects fixed facts and undecided mysteries.
 
