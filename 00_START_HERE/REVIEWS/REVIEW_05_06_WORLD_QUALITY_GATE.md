@@ -114,7 +114,7 @@ A ship's actual capacity, weather, crew and safe berth determine choices. Differ
 **Current explicit approvals required: zero.** The user delegated compatible creative decisions. Waiting for the actual Phase 07 prompt is appropriate workflow, not a request to approve this completed review.
 
 ## VII. Review result and next step
-**R03 = PASS WITH CORRECTED CONTINUITY ISSUE AND DEFERRED IMPLEMENTATION DEPENDENCIES.** After verified report creation and status synchronization, mark **R03 [x] REVIEWED**, mark **Phase 07 next, still BASE**, record the report in AGENTS, master indexes, canon ledger, README and Keeper fast navigation. Do **not** call a report saved without verifying its GitHub path; do **not** begin Phase 07 before R03 is actually closed.
+**R03 = REVIEWED, PASS WITH CORRECTED CONTINUITY ISSUE AND DEFERRED IMPLEMENTATION DEPENDENCIES.** The report exists on GitHub `main`; the master checklist records **R03 [x] REVIEWED**, and AGENTS, chronological/world indexes, canon ledger, README and Keeper fast navigation link the completed sourcebooks and actual review. **Phase 07 is next and still BASE/unstarted**; no 2173–2175 new phase was quietly authored.
 
 **R04** is the next mandatory paired review: **Phases 07+08**, immediately following Phase 08 and before Phase 09.
 
