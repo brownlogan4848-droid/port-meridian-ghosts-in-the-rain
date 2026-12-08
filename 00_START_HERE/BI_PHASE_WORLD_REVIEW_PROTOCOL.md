@@ -72,6 +72,14 @@ Review player primer/handouts versus Keeper files, accidental hidden spoiler nam
 ### K — Repository, links, evidence and regression
 Fetch real edited files and full repository tree, validate relative links, headings, dates, names and references; document tested scope, unverified external URLs and remaining dependencies. Verify each commit returned, don't claim tests that were not run; repair stale navigation or statements. Scan for references to obsolete active gameplay that no longer exists.
 
+## 3A. Standing worldbuilding delegation (2026-12-07)
+The human Keeper has expressly authorized **creative decisions for the entire worldbuilding process**. The prior review categories must be applied with that authorization in mind:
+- **DELEGATED-CREATIVE:** Add original historical events, local institutions, laws, inhabitants, social systems and substantive Keeper-only setting lore **when the relevant phase reaches that topic**, provided established canon, research, originality and secrecy boundaries are preserved. Document reasoning and test across all affected sources. No repeated approval requests.
+- The identities and truths of **currently undecided sealed setting mysteries** may be authored thoughtfully under this delegation **when their subject's dedicated phase arrives**, not prematurely in other phases, and without revealing them as player knowledge.
+- Only an actual conflict with a **fixed explicit user choice**, an attempt to determine a real player's character identity/history/consent/actions, or an unresolvable historical/cultural factual issue requires separate user input before editing that specific dependent fact. This does not stop independent safe work.
+- An older "EXPLICIT KEEPER DECISION NEEDED" label can be a deferred editorial protection rather than a demand for another user command; assess it against the scope of the delegated authority at the appropriate phase. Log choices that are resolved and the sources that authorize them.
+- The review outcome may report zero required approvals. Aim for a confidently designed world, not a stack of multiple-choice prompts.
+
 ## 4. Explicit approval system, without making the Keeper manage us
 Each review produces an **Approval Register** containing only consequential choices. Categorize each as:
 - **AUTO-SAFE:** additional compatible detail within the user's approved scope. May be authored and verified, with an audit trail, without interrupting the user.
