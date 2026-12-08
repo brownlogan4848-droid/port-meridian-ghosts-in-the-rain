@@ -9,6 +9,7 @@ No active campaign or designated player character is stored in this setting repo
 | **World trade, governance, law, tech and culture** | `02_WORLD/global/` — government, Lifeline ships/supplies, personhood laws, cultural life, technologies, demographics and oceans |
 | **35 keyed non-Meridian locations** | `02_WORLD/other_ports/SEVEN_PORTS_35_PLAYABLE_SITES_AND_LOCAL_SCENES.md` — no new city maps |
 | **World cast, concessions and case playbook** | `08_KEEPER/EIGHT_PORT_RECURRING_CAST_AND_RELATIONSHIP_WEB.md`; `08_KEEPER/THE_CONCESSION_HOUSES_AND_THE_CHAIN_SCHEDULE.md`; `08_KEEPER/EIGHT_PORT_WORLD_PLAYBOOK_CASE_SEEDS_NPCS_AND_CONSEQUENCES.md` |
+| **Phase 13 — infrastructure and power** | `02_WORLD/13A_THE_MACHINERY_OF_SURVIVAL.md`; `02_WORLD/13B_THE_PRICE_OF_CONTINUITY_KEEPER.md`; `02_WORLD/13C_INFRASTRUCTURE_REFERENCE_AND_AUDIT.md` |
 | **Phase 12 — districts and travel** | `02_WORLD/12A_EIGHT_DISTRICTS_ONE_CITY.md`; `02_WORLD/12B_STREETS_TRANSFERS_AND_THE_RIGHT_TO_ARRIVE.md`; `02_WORLD/12C_THE_88_PLACES_OPERATING_ATLAS_KEEPER.md`; `02_WORLD/12D_THE_COST_OF_A_CLOSED_STREET_KEEPER.md` |
 | **R06 paired review** | `00_START_HERE/REVIEWS/REVIEW_11_12_WORLD_QUALITY_GATE.md` |
 | **Phase 11 — Meridian's sealed horizon (KEEPER ONLY)** | `02_WORLD/11A_THE_CITY_THAT_CANNOT_BE_LEFT_KEEPER.md`; `02_WORLD/11B_SEVEN_DISTANT_NAMES_AND_MERIDIANS_HORIZON.md`; `02_WORLD/11C_PHASE_11_SCOPE_AND_CONTINUITY_AUDIT.md` |
@@ -40,7 +41,7 @@ No active campaign or designated player character is stored in this setting repo
 | **R03 completed audit: Phases 05 + 06** | `00_START_HERE/REVIEWS/REVIEW_05_06_WORLD_QUALITY_GATE.md`: passed after correcting 2172 law phrasing; 32 independent arcs; Phase 07 (2173–75) cleared |
 | **R02 completed audit: Phases 03 + 04** | `00_START_HERE/REVIEWS/REVIEW_03_04_WORLD_QUALITY_GATE.md`: pass with deferred design dependencies, documented corrections, Phase 05 cleared |
 | **R01 completed audit: Phases 01 + 02** | `00_START_HERE/REVIEWS/REVIEW_01_02_WORLD_QUALITY_GATE.md`: pass with deferred decisions, 0 approvals needed now; Phase 03 cleared |
-| **33-phase worldbuilding checklist (Phases 01–12 written lore DONE; R01–R06 reviewed; Phase 13 next)** | `00_START_HERE/WORLD_LORE_PHASE_MASTER_CHECKLIST.md` |
+| **33-phase worldbuilding checklist (Phases 01–13 written lore DONE; R01–R06 reviewed; Phase 14 next; R07 after 14)** | `00_START_HERE/WORLD_LORE_PHASE_MASTER_CHECKLIST.md` |
 | **Phase 08: 2176–2189; R04 paired review** | `02_WORLD/history/05_LIFE_BEHIND_THE_WALLS_AND_THE_RISING.md`, `00_START_HERE/REVIEWS/REVIEW_07_08_WORLD_QUALITY_GATE.md` |
 | **Phase 10 maritime, freight, travel and communications** | `02_WORLD/global/10A_THE_SEA_BETWEEN_THE_CITIES.md` through `02_WORLD/global/10F_PHASE_10_SOURCE_AND_CONTINUITY_AUDIT.md` (audit routes full suite); `03_PLAYER/THE_EIGHT_PORTS_PUBLIC_TRAVEL_GUIDE_2189.md` |
 | **R05 paired review (09–10)** | `00_START_HERE/REVIEWS/REVIEW_09_10_WORLD_QUALITY_GATE.md` |
