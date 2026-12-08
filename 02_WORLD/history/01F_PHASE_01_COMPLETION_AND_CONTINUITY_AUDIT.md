@@ -83,4 +83,4 @@ The story before 1748 now has:
 - player-safe and Keeper-aware formats; and
 - an ongoing research/inspiration discipline for future phases.
 
-**Final phase status:** **DONE** for the scoped beginning-of-history foundation, without falsely certifying all unknown real historical details. **Next planned phase:** 02 — harbor settlements, navigation, industry and migration from 1748 through 2020.
+**Final phase status:** **DONE** for the scoped beginning-of-history foundation, without falsely certifying all unknown real historical details. **Next phase when this audit was authored:** 02 — harbor settlements and industrial history, 1748–2020; **that phase has since been completed.** Current next phase and paired review status are controlled by `../../00_START_HERE/WORLD_LORE_PHASE_MASTER_CHECKLIST.md`.
