@@ -184,7 +184,7 @@
 **Possible genuine endings:** Expose one sector and repair it, win selective judicial relief, negotiate an interport alternative, publish carefully and suffer backlash, shield a threatened community, or substantiate broader architecture with partial reform while network still functions.
 **Scope and firewall:** **Optional epic arc.** No automatic war-origin, Ghost, T.A.S., Phenom or Case09/A01 reveal.
 
-## The sixteen-to-eighteen case network is NOT an automatic plot web
+## These eighteen cases are NOT an automatic plot web
 The actual list is **EFT-01–EFT-18 (18 cases)**. Common institutions, names, technologies or treaty provisions are **not sufficient evidence** of one connected culprit. Link cases only if a witness, physical batch/serial, dated document, transaction, actor's actual knowledge or demonstrable shared action proves a relationship. A linked pair can still have different guilty people and separate endings.
 
 ### Distribution across scales
