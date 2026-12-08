@@ -101,7 +101,7 @@
 - **NEXT:** Phase 04 (2106–2141), then full A–K paired review R02 before Phase 05. The physical flood and financing claims from 03 should be aggressively tested against the original Holds/Charter financial mechanics in 04.
 
 ## Phase 04 canon expansion and R02 paired review (2026-12-07)
-**Phase 04 DONE. R02 for Phases 03+04: REVIEWED, PASS WITH DEFERRED DESIGN DEPENDENCIES.** [Actual mandatory R02 report](REVIEWS/REVIEW_03_04_WORLD_QUALITY_GATE.md), with documented repairs and full continuity scrutiny. **Phase 05 now next**, R03 follows completion of Phase 06.
+**Phase 04 DONE. R02 for Phases 03+04: REVIEWED, PASS WITH DEFERRED DESIGN DEPENDENCIES.** [Actual mandatory R02 report](REVIEWS/REVIEW_03_04_WORLD_QUALITY_GATE.md), with documented repairs and full continuity scrutiny. **Phase 05 has since been completed; Phase 06 is now next**, and R03 follows completion of Phase 06.
 
 **Permanent user directive:** Port Meridian is to be reworked and expanded into a deeply inhabited setting containing many independent mysterious, intensely personal, civic, corporate, inter-port, world-outside-the-walls and extraordinary arcs. The existing basic sourcebooks are foundations, **not a restrictive ceiling**; authored compatible details are genuine canon, and prior compatible material can be deepened and carefully revised with provenance. [Living Mystery Ecosystem and Campaign Depth Standard](LIVING_MYSTERY_ECOSYSTEM_AND_CAMPAIGN_DEPTH_STANDARD.md). Never assume every case is secretly one conspiracy or that a case cannot end.
 
