@@ -23,6 +23,9 @@ The human Keeper's city is the primary setting. [11A — The City That Cannot Be
 ## Phase 13 • The machinery of survival
 [Essential services and corporate control](13A_THE_MACHINERY_OF_SURVIVAL.md) · [Price of Continuity (Keeper)](13B_THE_PRICE_OF_CONTINUITY_KEEPER.md) · [Reference and audit](13C_INFRASTRUCTURE_REFERENCE_AND_AUDIT.md). Consequential systems first; no mundane inventory. Phase 14 next; R07 waits for 14.
 
+## Phase 14 • The inherited war
+[14A — Ashborough](14A_ASHBOROUGH_THE_INHERITED_WAR.md) · [14B — Families](14B_THE_FAMILIES_THE_CITY_CANNOT_COUNT.md) · [14C audit](14C_GENERATIONAL_MEMORY_AND_CONTINUITY_AUDIT.md) · [optional public reader](../03_PLAYER/ASHBOROUGH_THE_LIVING_MEMORY_PUBLIC_READER.md). Ashborough is the origin of most local war-survivor families; no PC or exact census implied. R07 due.
+
 ## Ongoing chronological world expansion
 **[33-phase World Development Master Checklist](../00_START_HERE/WORLD_LORE_PHASE_MASTER_CHECKLIST.md)** tracks the complete beginning-to-end work program, phase status and individual tasks. **[Canon Decision & Conflict Register](../00_START_HERE/WORLD_CANON_DECISIONS_AND_OPEN_QUESTIONS.md)** protects fixed facts and undecided mysteries.
 

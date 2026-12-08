@@ -19,6 +19,7 @@ The metropolitan eight-port network therefore contains on the order of **44 mill
 The numbers are not claims about the exact total number of surviving humans worldwide: outside communities exist, and their populations are not yet mapped or accurately counted.
 
 ## II. The meaning of the figures
+**Meridian-specific clarification:** most remaining Machine War survivors and descendants trace origins to Ashborough; this is not a fixed share of the full population or current district residency. [Phase 14A](../14A_ASHBOROUGH_THE_INHERITED_WAR.md) and [14C](../14C_GENERATIONAL_MEMORY_AND_CONTINUITY_AUDIT.md) give scope and bounded demand checks.
 **A body count isn't a personhood count.** Corporate registries track synthetic models, property accounts, fleet utilization and service intervals, not actual subjective experience. One individual may have an erased serial history, a replacement body or multiple obsolete registered components. Do not use the 17.7 million inventory line as a soul detector.
 
 **Registration is political.** Unregistered people still need water and medicine; removing them from a database makes official demand appear smaller. The same method can conceal hunger and housing shortages.

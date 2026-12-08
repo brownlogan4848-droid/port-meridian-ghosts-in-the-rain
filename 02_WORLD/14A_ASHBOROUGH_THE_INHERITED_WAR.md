@@ -1,0 +1,42 @@
+# ASHBOROUGH — THE INHERITED WAR
+## Volume III • Phase 14A • 2169–2189
+**Canon, with sealed facts identified.** [Ashborough wartime history](history/06B_ASHBOROUGH_THE_FIRST_YEARS_AND_PORT_MERIDIAN_WAR_2169_2172.md), [postwar generations](history/08D_THE_GENERATIONS_BEHIND_THE_WALLS_AND_EIGHT_PORT_ECHOES.md), [district dossier](districts/AS_ASHBOROUGH.md), [12A](12A_EIGHT_DISTRICTS_ONE_CITY.md). Latest explicit human Keeper clarification (2026-12-08): most surviving Machine War people in Meridian, and their children/descendants, were born in or came from Ashborough. This is a qualitative majority of the local war-linked population, not the whole city's population, an exact percentage, current residence requirement or worldwide demographic claim.
+
+## 1. A district that became an ancestry
+Before the war Ashborough was a working industrial district, not a battlefield built for machines. In 2169 its yards and neighborhoods became the first documented sustained open fighting of the global Machine War. Families sheltered, fled, returned, lost relatives and made new households. Some remained through fragmented fronts, others resettled in the other seven districts or arrived from elsewhere. The war nearly defeated humanity. The 2172 Compact marks a local regulatory turning point, not a universal peace date.
+
+Ashborough became the principal origin and cultural center of Meridian's surviving war generation and their descendants because the earliest fighting shattered its dense working communities, dispersing their survivors across the city. Relatives, former coworkers, shelter companions and local archives gave later generations reasons to return or retain an Ashborough identity even when born elsewhere. Reconstruction reused housing near those ties; the 2178 breach displaced additional families into the district. No single compulsory resettlement order, exclusive origin or numerical survivor tally is invented. Survivors from other districts and overseas retain their own histories; Ashborough's heritage is not a qualification for having suffered.
+
+Some families inherited damaged property and unfulfilled compensation claims, others skills, intact homes or commercial interests. Children of veterans did not inherit a military duty. Former fighters, civilian evacuees, bereaved families and synthetic witnesses share a place, not a uniform ideology. A prosthesis may represent rescue, injury, choice, work or disability; it never proves someone's allegiance or origin.
+
+## 2. Twenty years, not ancient history
+| Cohort in 2189 | What they could know firsthand | What the Keeper must not presume |
+|---|---|---|
+| Adults at outbreak (born 2151 or earlier for age 18 in 2169) | working life before war, local fighting, losses and recovery; approximately 38+ now | military service, a particular trauma, first aggressor |
+| Children during outbreak (born 2152–2168, approximately 21–37 now) | fragmentary or vivid memories according to actual age, experience and later recollection | all remember infancy, all hate machines |
+| Born during 2169–72 (approximately 17–20 now) | family displacement and later recovery; early memories where plausible | adult wartime service, a universal war-end date |
+| Reconstruction-born 2173–77 (approximately 12–16) | postwar institutions, 2184 cold in childhood | firsthand adult war experience; universal political belief |
+| Born after 2177 (approximately 0–11) | inherited accounts, current schools, family absence and changing city | automatic knowledge of the global collapse |
+| Synthetic war-era witnesses | specific work, rescue, fighting or losses if retained | age by chassis appearance; continuous identity from a serial or backup alone |
+
+Ages are year differences; actual birthdays can subtract one. Generational identity is overlapping, not a class system or trauma diagnosis. Adults born in 2171 can be 17 or 18 depending on birthday. The 2178 breach and 2184 Quiet Winter injured generations already shaped by war; neither is simply another name for 2169.
+
+## 3. Ashborough's public memory and private history
+The existing Ashborough Square memorial (AS-M01) depicts a human man standing over a fallen bulky synthetic, firearm aimed downward. Its construction follows the war; exact date, artist, figures and depicted event remain undecided. The same sculpture can be read as victory, self-defense, grief, cruelty or an incomplete account. Public ceremonies preserve real human loss; independent commemorations include noncombatants and machine companions. No official history is wholly false, and no family's memory establishes the war's origin alone.
+
+Archive Nine (AS-11), Second-Hand Choir Loft (AS-05), Vigil House (AS-03), Hush Garden (AS-01), Blackbell Cemetery (AS-09), Rook's Rest (AS-07) and Briar Tenements (AS-10) are established sites where people preserve testimony, care, names and contested occupancy. None is newly designated a secret Ghost base. An archived story records an account, not a complete historical verdict.
+
+**New compatible cultural practice: the second name.** Some Ashborough memorial circles keep a private name beside the official name, serial, missing-person entry or disposal code. It may be a human nickname, a name an awakened synthetic chose, or a relationship term known only to a family. This developed from separated rescue and inventory records and continues in private remembrance. It is optional, not a universal rite, religious rule or automatic proof of consciousness. Living people may choose to keep their name private or refuse a memorial in their name. The practice can preserve identities official ledgers overlook; it can also create honest disputes over mistaken attribution. No new date, founder or compulsory NPC history.
+
+## 4. Beliefs that grew from the same disaster
+- **Protective restriction:** some survivors welcome postwar controls because the threat was real. A veteran may support bounded safety certification while opposing arbitrary seizure.
+- **Rejection:** some residents turn grief into hostility toward synthetics; others into hostility toward institutions that profited from rebuilding. Such hostility can hurt innocent people, and it need not be inevitable.
+- **Reciprocal survival:** families rescued by mixed crews may reject the idea that species decides loyalty. This does not mean every machine was conscious or every rescuer harmless.
+- **Inheriting the argument:** a young adult might question a parent's wartime account while loving them. Another may adopt it, reject it or refuse to make the war the defining subject of their own life.
+- **Synthetic memory:** a witness might fear human retaliation, regret an act of wartime violence, mourn another synthetic or distrust a human who saved them. Genuine personhood and moral responsibility coexist. No one must forgive or become a spokesperson.
+
+## 5. Who profits from memory
+Quoin's historic claim and property classifications affect which losses become compensable; Nacre's housing and caregiving contracts influence whether households can remain together; Bastion and Aster Vale control significant parts of bodily repair and service records; Seraph's security contracts draw legitimacy from genuine wartime fears; Northlight's restoration helps communities survive but can reproduce priority inequalities. These are institutional incentives, not claims every firm authored a particular lie. Public educators, veterans, independent archivists and local reformers can dispute a narrative without knowing elite secrets. The planned corporate order and fear of genuine awakening are Keeper truths; original war trigger remains sealed/undecided.
+
+## 6. The present-day significance
+In 2189 the war is recent enough for living witnesses to contradict official records. Ashborough's archives and families make that contradiction particularly powerful. A veteran's testimony can reveal a genuine rescue without proving who started the war. A child's inherited account may motivate hostility or curiosity without being their own experience. An awakened synthetic's memories deserve consideration without a presumption that they are authentic in every detail. The Ghost Program and T.A.S. are not public explanations for every missing person. No particular player character's ancestry, wartime experience, views or relationships are fixed. [14B](14B_THE_FAMILIES_THE_CITY_CANNOT_COUNT.md) extends the social consequences.

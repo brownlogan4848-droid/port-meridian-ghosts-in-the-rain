@@ -1,5 +1,5 @@
 # PORT MERIDIAN — WORLD DEVELOPMENT MASTER PHASE CHECKLIST
-**Version:** 2.5 · 2026-12-08 · Repository worldbuilding plan, **not a simulated session or current campaign state**.
+**Version:** 2.6 · 2026-12-08 · Repository worldbuilding plan, **not a simulated session or current campaign state**.
 
 **Purpose:** A complete, actionable, beginning-to-end expansion plan that takes *Port Meridian: Ghosts in the Rain* from its earliest history to an independently functioning 2189 eight-port world and a human-Keeper-ready tabletop system. The human Keeper makes canon decisions; the assistant researches, proposes, writes, audits and saves source files phase by phase.
 
@@ -19,7 +19,7 @@ Port Meridian is the primary campaign city. The seven other ports are distant su
 The human Keeper prioritizes substantial world lore over mundane routine. For remaining phases, build history, institutional power, meaningful relationships, material constraints and mysteries; keep logistical, demographic and domestic details concise unless they explain consequential stakes or are needed for coherence. No filler quotas. Preserve full paired review cadence.
 
 ## How to use this checklist
-1. **Follow the current checkpoint.** Phases 01–13 written lore complete; R01–R06 reviewed; Phase 14 next; Phase 00 provides the ongoing editorial baseline. Historical phases proceed in order; later specialized topics are addressed after that foundation unless a current game requires one sooner.
+1. **Follow the current checkpoint.** Phases 01–14 written lore complete; R01–R06 reviewed; R07 due before Phase 15; Phase 00 provides the ongoing editorial baseline. Historical phases proceed in order; later specialized topics are addressed after that foundation unless a current game requires one sooner.
 2. Every phase includes **source audit → creative deepening → world causality → present-day consequences → public/secret separation → usable table content → continuity check**. A chapter existing in the repository means only **BASE**; it does **not** count as a complete phase.
 3. **[x]** means a specific item was already verified in established canon; **[ ]** means actual work remains. Completion is never inferred from the phase title or a broad prior summary. Keep these checkboxes current by editing this file on `main`.
 4. Phase statuses: **STARTED** editorial baseline; **ACTIVE** current deep-dive; **BASE** prior lore exists but full depth/validation incomplete; **PLANNED** no substantial work done; **DONE** all checked + gate reviewed.
@@ -77,7 +77,7 @@ The human Keeper prioritizes substantial world lore over mundane routine. For re
 | R04 | 07–08 | Phase 09 | **[x] REVIEWED — PASS WITH DEFERRED DECISIONS, 2026-12-08** | [R04 report](REVIEWS/REVIEW_07_08_WORLD_QUALITY_GATE.md) |
 | R05 | 09–10 | Phase 11 | **[x] REVIEWED — PASS WITH DEFERRED DECISIONS (2026-12-08)** | [Actual R05 audit](REVIEWS/REVIEW_09_10_WORLD_QUALITY_GATE.md) |
 | R06 | 11–12 | Phase 13 | **[x] REVIEWED — PASS WITH DEFERRED DECISIONS (2026-12-08)** | [Actual R06 audit](REVIEWS/REVIEW_11_12_WORLD_QUALITY_GATE.md) |
-| R07 | 13–14 | Phase 15 | [ ] WAITING FOR PHASE 14 (13 DONE) | Create `REVIEWS/REVIEW_13_14_WORLD_QUALITY_GATE.md` when due |
+| R07 | 13–14 | Phase 15 | [ ] DUE — both phases complete | Create `REVIEWS/REVIEW_13_14_WORLD_QUALITY_GATE.md` when due |
 | R08 | 15–16 | Phase 17 | [ ] PENDING | Create `REVIEWS/REVIEW_15_16_WORLD_QUALITY_GATE.md` when due |
 | R09 | 17–18 | Phase 19 | [ ] PENDING | Create `REVIEWS/REVIEW_17_18_WORLD_QUALITY_GATE.md` when due |
 | R10 | 19–20 | Phase 21 | [ ] PENDING | Create `REVIEWS/REVIEW_19_20_WORLD_QUALITY_GATE.md` when due |
@@ -359,21 +359,17 @@ Explain how essential infrastructure shaped corporate dependence and synthetic l
 
 **Exit gate: PASSED.** [13A — Machinery of Survival](../02_WORLD/13A_THE_MACHINERY_OF_SURVIVAL.md) · [13B — Price of Continuity (Keeper)](../02_WORLD/13B_THE_PRICE_OF_CONTINUITY_KEEPER.md) · [13C — Reference and audit](../02_WORLD/13C_INFRASTRUCTURE_REFERENCE_AND_AUDIT.md). Phase 14 next; R07 waits for 14.
 
-## Phase 14 — Population, households, migration and generational memory
-**Workstream:** People · **Status:** BASE
+## Phase 14 — The generations that inherited the war
+**Workstream:** People · **Status:** DONE (written lore, 2026-12-08)
 
-Ensure the world contains families, children, elders, refugees and noncombatants as real people.
+- [x] Establish Ashborough as origin of most Meridian war survivors and their descendants; preserve other origins and displacement
+- [x] Verify census categories and illustrative demand/age arithmetic; actual district density and capacity remain unmeasured
+- [x] Develop generational memory, divergent beliefs, class and corporate influence across Meridian
+- [x] Develop family, marriage, chosen kin, care, guardianship, inheritance and registration barriers at consequential level
+- [x] Preserve genuine synthetic personhood and independent choice, including grief and moral responsibility; no PC identity assigned
+- [x] Create concise public reader, three independent Keeper applications and individual audit; no routine inventory
 
-- [x] Meridian source figures and provisional eight-port demographics exist
-- [ ] Validate census, registration, synthetic inventory, migration assumptions and density against infrastructure
-- [ ] Establish class, profession and household distributions across Meridian neighborhoods; foreign context only as relevant
-- [ ] Detail education, childcare, elder care, disability, medical debt and intergenerational labor
-- [ ] Describe marriages, chosen families, guardianship, inheritance, grief and domestic conflict
-- [ ] Trace wartime veteran memory and 2189 postwar generations without controlling a PC background
-- [ ] Explore refugees, unregistered residents, movement papers and synthetic registration loopholes
-- [ ] Establish consequential family/social stakes in Meridian; outside communities and foreign influences only as needed, with protected knowledge
-
-**Exit gate:** Deliverable: demographic and family-life bible with sane capacity estimates and noncombatant profiles.
+**Exit gate: PASSED for written lore.** [14A](../02_WORLD/14A_ASHBOROUGH_THE_INHERITED_WAR.md) · [14B](../02_WORLD/14B_THE_FAMILIES_THE_CITY_CANNOT_COUNT.md) · [14C audit](../02_WORLD/14C_GENERATIONAL_MEMORY_AND_CONTINUITY_AUDIT.md) · [Public reader](../03_PLAYER/ASHBOROUGH_THE_LIVING_MEMORY_PUBLIC_READER.md). R07 due before Phase 15.
 
 ## Phase 15 — Industry, extraction, agriculture, food, energy and material economy
 **Workstream:** World systems · **Status:** BASE

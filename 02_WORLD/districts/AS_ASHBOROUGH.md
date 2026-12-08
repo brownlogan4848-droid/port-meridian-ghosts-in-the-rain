@@ -8,13 +8,13 @@
 
 **Power brokers:** Burial cooperatives, recycler families, local archivists, land trusts and municipal demolition offices.
 
-**Community:** Elders, gravekeepers, refugees, recyclers, veterans, clergy and memory technicians.
+**Community:** Elders, gravekeepers, refugees, recyclers, veterans, clergy and memory technicians. Most of Meridian's remaining Machine War survivors and their descendants were born in, came from or trace family roots to Ashborough; many now live elsewhere. [Phase 14A](../14A_ASHBOROUGH_THE_INHERITED_WAR.md) controls this qualitative local demographic canon.
 
 ## What an outsider gets wrong
 The city permits funerals for a ruined device but forbids mourners from calling it a dead person.
 
 ## Life beneath the skyline
-Families name the erased in private memory books. Repair parts and funeral tokens often occupy the same shelves.
+Families name the erased in private memory books; some maintain the second-name tradition, pairing a private name with an official entry or serial. Repair parts and funeral tokens often occupy the same shelves.
 
 ## Why the district looks this way
 Ashborough took displaced families from the 2178 breach; missing-person lists remain longer than official casualty counts.

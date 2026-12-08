@@ -93,6 +93,7 @@ A frightened resident could welcome certified controls because the war was truly
 **Ashborough Square's memorial image remains fixed**: human male standing over a downed large synthetic, firearm aimed downward. **Its erection comes after the war's end, not a Phase 06 date invented here.** Its sculptor, figures' identities, event depicted and relationship to any veteran's personal history remain unassigned. A memorial can be politically consequential without being an exact photographic report.
 
 ## 9. Three distinct war losses that continue into 2189
+**Later population clarification:** Most surviving Machine War people in Meridian and their descendants were born in or originate from Ashborough. Displacement and return dispersed these families; not all survivors are Ashborough-born or currently resident. [Phase 14A](../14A_ASHBOROUGH_THE_INHERITED_WAR.md).
 1. **Personal and family:** split records, unnamed dead, missing neighbors and changed caregiving relationships.
 2. **Physical and economic:** unrepaired rail links, submerged storage, industrial pollution, obsolete proprietary parts and old equipment too hazardous to salvage.
 3. **Political:** a city that rationalized controls in survival terms, even as particular controls harmed noncombatants and opened paths for permanent corporate advantage.
