@@ -79,6 +79,8 @@ Several customs persist in altered forms in 2189:
 
 The ancestral communities of Cape Meridian were culturally varied. Dockside speech drew from crews, migrants, inland workers and ferry families over centuries. No single accent, religion or ancestry defines an entire modern district.
 
+**Phase 03 expansion, COMPLETE (2026-12-07):** The following chapters deepen the settled facts below without changing 2058 Saltwater Week, the 2074 Survey, 2098 Reach Agreement or 2106 Holds: [flood-mechanism research and canon audit](03A_FLOOD_CENTURY_CANON_AND_RESEARCH_AUDIT_2020_2105.md), [rising water, 2020–2057](03B_RISING_WATER_AND_UNEQUAL_PROTECTION_2020_2057.md), [six days of Saltwater Week, 2058](03C_SALTWATER_WEEK_SIX_DAYS_2058.md), [Blue Line and insurance, 2059–2089](03D_BLUE_LINE_AND_THE_PRICE_OF_SAFETY_2059_2089.md), [last separate years, 2090–2105](03E_LAST_SEPARATE_YEARS_2090_2105.md), [people and civic institutions](03F_FAMILIES_RESCUERS_AND_CIVIC_INSTITUTIONS_2020_2105.md), [eight investigative evidence routes](03G_PRE_2106_FLOOD_SYSTEMS_AND_EVIDENCE_PLAYBOOK.md) and [individual completion audit](03H_PHASE_03_COMPLETION_AND_CONTINUITY_AUDIT.md). [Public version](../../03_PLAYER/CAPE_MERIDIAN_THE_FLOOD_CENTURY_PUBLIC_HISTORY.md) is spoiler-safe.
+
 ## 4. When the old harbor began to drown | 2020s–2057
 
 During the twenty-first century, heavier storm surges, rising mean sea level, shifting sediment and increasingly costly shoreline maintenance began to outpace the fragmented towns' budgets. Repeated minor floods did as much cumulative damage as dramatic storms. Saltwater entered basements; pumps ran for longer; an ordinary high tide could put a road or substation out of service.
