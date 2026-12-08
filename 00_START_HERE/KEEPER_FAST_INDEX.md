@@ -16,6 +16,8 @@ No active campaign or designated player character is stored in this setting repo
 | **1748–2020 detailed historical books and evidence** | `02_WORLD/history/02A_` through `02H_` (overview in `02_WORLD/history/00_CHRONOLOGICAL_HISTORY_INDEX.md`): wharf commerce, steam, migration, container freight, 12 historic lives, 10 evidence dossiers |
 | **Player-safe 1748–2020 public history** | `03_PLAYER/CAPE_MERIDIAN_THE_HARBOR_CENTURIES_PUBLIC_HISTORY.md` |
 | **Player-safe earliest Cape Meridian history** | `03_PLAYER/CAPE_MERIDIAN_BEFORE_THE_CITY_PUBLIC_HISTORY.md` |
+| **MANDATORY two-phase review protocol / auto continuation** | `00_START_HERE/BI_PHASE_WORLD_REVIEW_PROTOCOL.md`: every 2 phases run 11 standards, repairs, decisions and verification; routine user command is **continue with the next phase** |
+| **R01 completed audit: Phases 01 + 02** | `00_START_HERE/REVIEWS/REVIEW_01_02_WORLD_QUALITY_GATE.md`: pass with deferred decisions, 0 approvals needed now; Phase 03 cleared |
 | **33-phase worldbuilding checklist (Phases 01–02 DONE; Phase 03 next)** | `00_START_HERE/WORLD_LORE_PHASE_MASTER_CHECKLIST.md` |
 | **Fixed canon decisions, open questions and contradictions** | `00_START_HERE/WORLD_CANON_DECISIONS_AND_OPEN_QUESTIONS.md` |
 | **Earliest history depth and ecology** | `02_WORLD/history/01A_ORIGIN_ECOLOGY_PEOPLE_AND_MEMORY_AUDIT.md`; `02_WORLD/history/01B_THE_LIVING_REACH_BEFORE_THE_CHART.md` |
