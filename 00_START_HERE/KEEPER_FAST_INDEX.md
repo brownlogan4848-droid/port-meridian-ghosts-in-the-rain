@@ -13,12 +13,14 @@ No active campaign or designated player character is stored in this setting repo
 | **Permanent Blade Runner / Detroit inspiration and research standard** | `00_START_HERE/PORT_MERIDIAN_CREATIVE_INSPIRATION_AND_RESEARCH_BIBLE.md` (all future phases) |
 | **Phase 01 1700s working shore and playable source cards** | `02_WORLD/history/01C_THE_FIRST_WORKING_SHORES_LIVES_CROSSINGS_AND_MEMORY.md`; `02_WORLD/history/01D_EARLY_REACH_SOURCE_CARDS_AND_THREE_ROUTE_MYSTERIES.md` |
 | **Phase 01 completed audit and heritage** | `02_WORLD/history/01E_SEASONS_KINSHIP_MOURNING_AND_SURVIVING_CLAIMS.md`; `02_WORLD/history/01F_PHASE_01_COMPLETION_AND_CONTINUITY_AUDIT.md` |
+| **2020–2105 Flood Century complete** | `02_WORLD/history/03A_` through `03H_` (chronology index): flood science, 2058 six days, 2074 Blue Line, 2098 Reach Agreement, historic cast and eight clue dossiers |
+| **Player-safe Flood Century history** | `03_PLAYER/CAPE_MERIDIAN_THE_FLOOD_CENTURY_PUBLIC_HISTORY.md` |
 | **1748–2020 detailed historical books and evidence** | `02_WORLD/history/02A_` through `02H_` (overview in `02_WORLD/history/00_CHRONOLOGICAL_HISTORY_INDEX.md`): wharf commerce, steam, migration, container freight, 12 historic lives, 10 evidence dossiers |
 | **Player-safe 1748–2020 public history** | `03_PLAYER/CAPE_MERIDIAN_THE_HARBOR_CENTURIES_PUBLIC_HISTORY.md` |
 | **Player-safe earliest Cape Meridian history** | `03_PLAYER/CAPE_MERIDIAN_BEFORE_THE_CITY_PUBLIC_HISTORY.md` |
 | **MANDATORY two-phase review protocol / auto continuation** | `00_START_HERE/BI_PHASE_WORLD_REVIEW_PROTOCOL.md`: every 2 phases run 11 standards, repairs, decisions and verification; routine user command is **continue with the next phase** |
 | **R01 completed audit: Phases 01 + 02** | `00_START_HERE/REVIEWS/REVIEW_01_02_WORLD_QUALITY_GATE.md`: pass with deferred decisions, 0 approvals needed now; Phase 03 cleared |
-| **33-phase worldbuilding checklist (Phases 01–02 DONE; Phase 03 next)** | `00_START_HERE/WORLD_LORE_PHASE_MASTER_CHECKLIST.md` |
+| **33-phase worldbuilding checklist (Phases 01–03 DONE; Phase 04 next, then R02)** | `00_START_HERE/WORLD_LORE_PHASE_MASTER_CHECKLIST.md` |
 | **Fixed canon decisions, open questions and contradictions** | `00_START_HERE/WORLD_CANON_DECISIONS_AND_OPEN_QUESTIONS.md` |
 | **Earliest history depth and ecology** | `02_WORLD/history/01A_ORIGIN_ECOLOGY_PEOPLE_AND_MEMORY_AUDIT.md`; `02_WORLD/history/01B_THE_LIVING_REACH_BEFORE_THE_CHART.md` |
 | Historical chapters and city origins | `02_WORLD/history/00_CHRONOLOGICAL_HISTORY_INDEX.md`; `02_WORLD/history/01_THE_REACH_BEFORE_THE_WALLS.md`; `02_WORLD/history/02_THE_HOLDS_AND_THE_CHARTER.md` |
