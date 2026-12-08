@@ -28,6 +28,14 @@ Every **two content phases**, perform an actual source-by-source and cumulative 
 - [Player-safe Harbor Centuries History](../03_PLAYER/CAPE_MERIDIAN_THE_HARBOR_CENTURIES_PUBLIC_HISTORY.md); [Phase 02 completion and continuity review](history/02H_PHASE_02_COMPLETION_AND_CONTINUITY_AUDIT.md).
 - **Phase 01 and 02: DONE 2026-12-07. Next planned: Phase 03, 2020–2105 flooding, climate and finance.**
 
+### Phase 03 complete: the Flood Century (2020–2105)
+- [Source and physical research](history/03A_FLOOD_CENTURY_CANON_AND_RESEARCH_AUDIT_2020_2105.md) — why tide, surge, runoff, groundwater and insurance interact.
+- [2020–2057 early compound flood crisis](history/03B_RISING_WATER_AND_UNEQUAL_PROTECTION_2020_2057.md) · [2058 Saltwater Week six-day history](history/03C_SALTWATER_WEEK_SIX_DAYS_2058.md).
+- [2059–2089 Blue Line insurance and household recovery](history/03D_BLUE_LINE_AND_THE_PRICE_OF_SAFETY_2059_2089.md) · [2090–2105 last separate years and Reach Agreement](history/03E_LAST_SEPARATE_YEARS_2090_2105.md).
+- [Nine human-era figures and eight civic-service groups](history/03F_FAMILIES_RESCUERS_AND_CIVIC_INSTITUTIONS_2020_2105.md) · [Eight open three-route flood evidence dossiers](history/03G_PRE_2106_FLOOD_SYSTEMS_AND_EVIDENCE_PLAYBOOK.md).
+- [Public flood century history](../03_PLAYER/CAPE_MERIDIAN_THE_FLOOD_CENTURY_PUBLIC_HISTORY.md) · [Phase 03 individual QA](history/03H_PHASE_03_COMPLETION_AND_CONTINUITY_AUDIT.md).
+- **Phase 03 DONE**, with Phase 04 next; **R02 paired quality gate remains pending** until 04 finishes.
+
 ## 1. The six fixed foundations
 1. **Eight surviving major fortified port cities** worldwide: **Port Meridian, Veyra, Thessa, Aqualis, Halberd, Serein, Cindervale and Lattice.** The eight specialize in logistics, synthetic manufacturing, food, freshwater technology, defense, medicine, energy and communications respectively. They are **not** the same thing as Port Meridian's **eight internal districts**.
 2. **The global Machine War began in Ashborough in 2169**. Early independently thinking synthetic bodies were frequently bulky, durable and industrial. Machines nearly defeated humanity and collapsed the old network of national and metropolitan life. Smaller human/synthetic settlements survive beyond fortified walls.
