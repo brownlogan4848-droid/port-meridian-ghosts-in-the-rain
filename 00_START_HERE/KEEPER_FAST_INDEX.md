@@ -10,6 +10,9 @@ No active campaign or designated player character is stored in this setting repo
 | **World cast, concessions and case playbook** | `08_KEEPER/EIGHT_PORT_RECURRING_CAST_AND_RELATIONSHIP_WEB.md`; `08_KEEPER/THE_CONCESSION_HOUSES_AND_THE_CHAIN_SCHEDULE.md`; `08_KEEPER/EIGHT_PORT_WORLD_PLAYBOOK_CASE_SEEDS_NPCS_AND_CONSEQUENCES.md` |
 | **Outside enclaves and revealed truths (sealed)** | `08_KEEPER/BEYOND_THE_EIGHT_WALLS_SURVIVOR_ENCLAVES_AND_SECURITY_WAR.md`; `08_KEEPER/EIGHT_PORT_SECRETS_EVIDENCE_AND_REVEAL_LADDER.md`; `08_KEEPER/GHOST_NETWORK_TAS_CIVIC_LIFE_AND_EIGHT_PORT_REACH.md` |
 | **Player-safe eight-port gazetteer** | `03_PLAYER/THE_EIGHT_PORTS_PUBLIC_GAZETTEER_2189.md` (do not share the Keeper-only atlas as-is) |
+| **Permanent Blade Runner / Detroit inspiration and research standard** | `00_START_HERE/PORT_MERIDIAN_CREATIVE_INSPIRATION_AND_RESEARCH_BIBLE.md` (all future phases) |
+| **Phase 01 1700s working shore and playable source cards** | `02_WORLD/history/01C_THE_FIRST_WORKING_SHORES_LIVES_CROSSINGS_AND_MEMORY.md`; `02_WORLD/history/01D_EARLY_REACH_SOURCE_CARDS_AND_THREE_ROUTE_MYSTERIES.md` |
+| **Player-safe earliest Cape Meridian history** | `03_PLAYER/CAPE_MERIDIAN_BEFORE_THE_CITY_PUBLIC_HISTORY.md` |
 | **33-phase complete worldbuilding checklist (current Phase 01)** | `00_START_HERE/WORLD_LORE_PHASE_MASTER_CHECKLIST.md` |
 | **Fixed canon decisions, open questions and contradictions** | `00_START_HERE/WORLD_CANON_DECISIONS_AND_OPEN_QUESTIONS.md` |
 | **Earliest history depth and ecology** | `02_WORLD/history/01A_ORIGIN_ECOLOGY_PEOPLE_AND_MEMORY_AUDIT.md`; `02_WORLD/history/01B_THE_LIVING_REACH_BEFORE_THE_CHART.md` |
