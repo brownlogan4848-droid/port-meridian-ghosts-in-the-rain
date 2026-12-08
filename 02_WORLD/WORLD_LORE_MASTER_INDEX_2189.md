@@ -17,6 +17,9 @@ Every **two content phases**, perform an actual source-by-source and cumulative 
 [11D — The Cracks in the Official World (sealed)](11D_THE_CRACKS_IN_THE_OFFICIAL_WORLD_KEEPER.md) controls unequal civilian knowledge, deliberate corporate planning, fear of genuine awakening and T.A.S. rumors. Foreign-port primers are optional staged handouts.
 The human Keeper's city is the primary setting. [11A — The City That Cannot Be Left (sealed)](11A_THE_CITY_THAT_CANNOT_BE_LEFT_KEEPER.md) controls wall/exterior truths. [11B — Seven Distant Names](11B_SEVEN_DISTANT_NAMES_AND_MERIDIANS_HORIZON.md) preserves other ports as supporting references. [11C audit](11C_PHASE_11_SCOPE_AND_CONTINUITY_AUDIT.md). Phase 12 deepens Meridian districts; R06 follows. 
 
+## Phase 12 • The city itself
+[12A districts](12A_EIGHT_DISTRICTS_ONE_CITY.md) · [12B streets and transfers](12B_STREETS_TRANSFERS_AND_THE_RIGHT_TO_ARRIVE.md) · [12C 88-site operating atlas](12C_THE_88_PLACES_OPERATING_ATLAS_KEEPER.md) · [12D Keeper implications](12D_THE_COST_OF_A_CLOSED_STREET_KEEPER.md) · [12E audit](12E_PHASE_12_CONTINUITY_AUDIT.md) · [public reader](../03_PLAYER/MERIDIAN_DISTRICTS_PUBLIC_FIELD_GUIDE_2189.md). Written lore complete; visual HTML verification deferred; R06 due.
+
 ## Ongoing chronological world expansion
 **[33-phase World Development Master Checklist](../00_START_HERE/WORLD_LORE_PHASE_MASTER_CHECKLIST.md)** tracks the complete beginning-to-end work program, phase status and individual tasks. **[Canon Decision & Conflict Register](../00_START_HERE/WORLD_CANON_DECISIONS_AND_OPEN_QUESTIONS.md)** protects fixed facts and undecided mysteries.
 

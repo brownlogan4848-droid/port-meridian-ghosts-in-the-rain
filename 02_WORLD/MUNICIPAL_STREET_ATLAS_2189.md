@@ -152,5 +152,6 @@ District and city suffixes are implicit: e.g. **101 Caldwell Esplanade, Crownlin
 | `BW-11` | Seaward Funeral Fleet | Pier 11, Seaward Steps |
 
 ## Source priority and secrecy
+[Phase 12 operating atlas](12C_THE_88_PLACES_OPERATING_ATLAS_KEEPER.md) preserves the addresses and names here; [route reference](12B_STREETS_TRANSFERS_AND_THE_RIGHT_TO_ARRIVE.md) does not establish new surveyed roads or map coordinates. The active HTML city map was not available for Phase 12 visual inspection.
 
 The original 88 public location IDs and roles remain authoritative in `02_WORLD/locations.json`; this file authorizes their street addresses and the one additional public war memorial and bridge. Keeper-only sanctuaries, concealed routes, identities, case solutions and hidden faction locations are **not** disclosed by a public map. The atlas is a playable navigation aid, not proof that every mapped street is witnessed, navigable, safe, or unchanged after a crisis.

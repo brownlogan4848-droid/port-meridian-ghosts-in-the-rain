@@ -61,6 +61,7 @@ Human augmentation is subtle and advanced: subdermal processors, retinal overlay
 - **2189, The Rising:** more self-defense, sabotage, escapes, coerced confessions, kidnappings and staged incidents feed an emergency compliance bill.
 
 ## Eight districts as ecosystems, not levels
+[Phase 12A — Eight Districts, One City](12A_EIGHT_DISTRICTS_ONE_CITY.md) · [12B — streets and transfers](12B_STREETS_TRANSFERS_AND_THE_RIGHT_TO_ARRIVE.md) · [12C — operating atlas](12C_THE_88_PLACES_OPERATING_ATLAS_KEEPER.md) · [12D — consequences (Keeper)](12D_THE_COST_OF_A_CLOSED_STREET_KEEPER.md) · [Public district reader](../03_PLAYER/MERIDIAN_DISTRICTS_PUBLIC_FIELD_GUIDE_2189.md). Existing municipal atlas and catalog remain authoritative; functional relations are not new map geometry.
 | District | Visible promise | Hidden economic dependence | Dominant mood |
 |---|---|---|---|
 | Crownline | Security and wealth | invisible domestic labor and private courts | immaculate, lonely, paranoid |

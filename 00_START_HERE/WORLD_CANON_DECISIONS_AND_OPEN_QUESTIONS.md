@@ -274,6 +274,17 @@ Phase 11 individual audit [11C](../02_WORLD/11C_PHASE_11_SCOPE_AND_CONTINUITY_AU
 
 Primary sources: [Ghost founding and workflow](../08_KEEPER/GHOST_PROGRAM_FOUNDING_MISSION_GOVERNANCE.md), [T.A.S.](../02_WORLD/TAS_AND_2169_MACHINE_WAR_KEEPER.md), [Ghost network](../08_KEEPER/GHOST_NETWORK_TAS_CIVIC_LIFE_AND_EIGHT_PORT_REACH.md). The clarification resolves the previously open military-training choice only. Phases 21–22 deepen implementation; Phase 12 remains next.
 
+## Phase 12 decisions (2026-12-08)
+| ID | Status | Decision |
+|---|---|---|
+| C131 | ESTABLISHED | [Eight district systems](../02_WORLD/12A_EIGHT_DISTRICTS_ONE_CITY.md): compatible functional character areas, mixed classes and distinct corporate/civic dependencies; no new plotted subdivisions. |
+| C132 | ESTABLISHED METHOD | [Internal routes](../02_WORLD/12B_STREETS_TRANSFERS_AND_THE_RIGHT_TO_ARRIVE.md): separate physical access, actual service and legal/financial permission. No assumed map links, mainland route or tactical rules change. |
+| C133 | ESTABLISHED | [88-site operating atlas](../02_WORLD/12C_THE_88_PLACES_OPERATING_ATLAS_KEEPER.md) adds site-specific staff, rhythms, access and functional counterparts to canonical unchanged addresses. Counterparts are not direct roads. |
+| C134 | KEEPER EXAMPLES | [Urban consequences](../02_WORLD/12D_THE_COST_OF_A_CLOSED_STREET_KEEPER.md) are dormant independent applications; no table event or protected reveal. |
+| C135 | DESIGN-OPEN | Actual Rainwright HTML unavailable; visual alignment and precise street connectivity verification explicitly deferred to Phase 31 or earlier. Written sourcebook complete; no new map geometry. |
+
+[Phase 12 audit](../02_WORLD/12E_PHASE_12_CONTINUITY_AUDIT.md); R06 due before Phase 13.
+
 ## Current editorial conflicts/risks to watch
 **R01 • High • New physical detail versus interactive map.** The earliest estuary may have buried streams, old landings and marsh gradients, but all exact modern placements must be compared with existing Meridian streets, 88 locations and travel connectivity. **Status:** Phase 09 reconciled comparative terrain and MR-25 with the source atlas and 88 keyed sites ([09D](../02_WORLD/global/09D_CAPE_MERIDIAN_TERRAIN_AND_LIVING_CONNECTIONS.md)); exact elevations, drainage geometry and interactive map verification are still deferred.
 
