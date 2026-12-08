@@ -25,6 +25,10 @@
 
 **Next:** Phase 06, the Global Machine War and eight-port early survival (2169–2175), then the mandatory **R03 paired review of Phases 05+06 before Phase 07**. Keep the 2169 original aggressor genuinely undecided.
 
+**Phase 06 complete (2026-12-08): Global Machine War and Civilian Survival, 2169–2172.** [War research/guardrails](06A_GLOBAL_MACHINE_WAR_CANON_RESEARCH_AND_THEATER_RULES_2169_2172.md) · [Ashborough events](06B_ASHBOROUGH_THE_FIRST_YEARS_AND_PORT_MERIDIAN_WAR_2169_2172.md) · [eight theaters and lost inland cities](06C_EIGHT_WAR_THEATERS_AND_THE_LOST_INLAND_WORLD_2169_2172.md) · [civilian medical, rail, water and ship lifelines](06D_WARTIME_LIFELINES_TRAINS_HOSPITALS_WATER_AND_THE_MISSING.md) · [ten war coalitions](06E_HUMAN_SYNTHETIC_AND_MIXED_WAR_COALITIONS_2169_2172_KEEPER.md) · [2172 Synthetic Utilization Compact](06F_THE_2172_SYNTHETIC_UTILIZATION_COMPACT_LAW_AND_DEBATE.md) · [eighteen witness portraits](06G_EIGHTEEN_WARTIME_VOICES_MEMORIES_AND_MORAL_CONFLICTS.md) · [eighteen independent Keeper cases](06H_EIGHTEEN_INDEPENDENT_MACHINE_WAR_MYSTERIES_AND_CASE_ARCS.md) · [wartime physical remnants](06I_WAR_WRECKS_CHEMICAL_SCARS_AND_SURVIVING_PLACES_2189.md) · [ten Great Campaigns and machine near-victory](06L_GREAT_CAMPAIGNS_AND_THE_NEAR_FALL_OF_HUMANITY_2169_2172.md) · [Phase 06 QA](06K_PHASE_06_COMPLETION_AND_CONTINUITY_AUDIT.md) · [player-safe War Years](../../03_PLAYER/THE_WAR_YEARS_PUBLIC_HISTORY_2169_2172.md). **2169 first aggressor remains undecided.**
+
+**Phase 07 scope:** 2173 Harbor Survival Conference, 2174 Eightfold Continuity Accord, 2175 classified Chain Schedule and engineered interdependence; existing Chapter IV contains these established anchors but **Phase 06 does not complete the expansion of 2173–75**. The mandatory [R03 review](../../00_START_HERE/BI_PHASE_WORLD_REVIEW_PROTOCOL.md) of 05+06 must pass first.
+
 ## The five established historical chapters
 | Chapter | Period | Canonical source | Principal event |
 |---|---|---|---|
