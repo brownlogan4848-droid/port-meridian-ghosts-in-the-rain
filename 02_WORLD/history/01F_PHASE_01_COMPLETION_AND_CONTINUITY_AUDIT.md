@@ -1,6 +1,6 @@
 # PHASE 01 — COMPLETION & CONTINUITY AUDIT
 ## The Reach Before the Chart • Pre-1748 Cape Meridian
-**Review date:** 2026-12-07. **Status:** Phase 01 ready for DONE after roadmap and indexes are updated. This is a worldbuilding artifact, NOT a table scene, roll, session or campaign save.
+**Review date:** 2026-12-07. **Status:** Phase 01 DONE; checklist/index status synced. This is a worldbuilding artifact, NOT a table scene, roll, session or campaign save.
 
 ## Delivered source suite
 1. `01_THE_REACH_BEFORE_THE_WALLS.md` — original historical Chapter I (untouched in substance; cross-links expanded).
@@ -83,4 +83,4 @@ The story before 1748 now has:
 - player-safe and Keeper-aware formats; and
 - an ongoing research/inspiration discipline for future phases.
 
-**Recommended phase status:** **DONE** for the scoped beginning-of-history foundation, without falsely certifying all unknown real historical details. **Next planned phase:** 02 — harbor settlements, navigation, industry and migration from 1748 through 2020.
+**Final phase status:** **DONE** for the scoped beginning-of-history foundation, without falsely certifying all unknown real historical details. **Next planned phase:** 02 — harbor settlements, navigation, industry and migration from 1748 through 2020.
