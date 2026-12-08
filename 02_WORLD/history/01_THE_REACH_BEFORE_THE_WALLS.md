@@ -31,6 +31,8 @@ Three geographical facts shaped almost everything that followed:
 
 The great coastal seawalls of 2189 did not create these inequalities. They inherited and magnified them.
 
+**Phase 02 complete (1748–2020):** Detailed historical chapters [The Negotiated Harbor](02B_THE_NEGOTIATED_HARBOR_1748_TO_1839.md), [The Industrial Tide](02C_THE_INDUSTRIAL_TIDE_1840_TO_1918.md) and [The Container Coast](02D_THE_CONTAINER_COAST_1919_TO_2020.md); [12 historical lives and institutions](02E_PEOPLE_INSTITUTIONS_CULTURE_AND_EIGHT_QUARTERS_1748_TO_2020.md); [ten bounded three-route evidence dossiers](02F_THE_HARBORS_SURVIVING_EVIDENCE_AND_MODERN_CASES.md); [Phase 02 completion review](02H_PHASE_02_COMPLETION_AND_CONTINUITY_AUDIT.md). These expand, but do not replace, the fixed historical foundation of this chapter.
+
 ## 2. The first charted harbor | Eighteenth and nineteenth centuries
 
 An **1748 harbor survey** is the earliest preserved chart in the later civic archive to use the name *Cape Meridian*. The label came from a local astronomical observation and navigational reference line, not a claim that the cape stood upon Earth's prime meridian. Older spoken place names persisted among sailors and residents, and the surviving chart is not evidence of the first settlement.
