@@ -14,6 +14,9 @@ No active campaign or designated player character is stored in this setting repo
 | **Phase 01 1700s working shore and playable source cards** | `02_WORLD/history/01C_THE_FIRST_WORKING_SHORES_LIVES_CROSSINGS_AND_MEMORY.md`; `02_WORLD/history/01D_EARLY_REACH_SOURCE_CARDS_AND_THREE_ROUTE_MYSTERIES.md` |
 | **Phase 01 completed audit and heritage** | `02_WORLD/history/01E_SEASONS_KINSHIP_MOURNING_AND_SURVIVING_CLAIMS.md`; `02_WORLD/history/01F_PHASE_01_COMPLETION_AND_CONTINUITY_AUDIT.md` |
 | **Permanent many-arc living world / no forced single conspiracy** | `00_START_HERE/LIVING_MYSTERY_ECOSYSTEM_AND_CAMPAIGN_DEPTH_STANDARD.md` — eight story scales, many independent causes, evidence, outcomes |
+| **2142–2168 Phase 05 Machine Years DONE** | `02_WORLD/history/05A_`–`05I_`: generation engineering, 2159 Accord, machine memory/personhood debates, 13 people, prewar eight coastal regions |
+| **14 independent Machine Age Keeper arcs** | `02_WORLD/history/05H_FOURTEEN_INDEPENDENT_SYNTHETIC_AGE_MYSTERY_ARCS.md`: 14 distinct actor situations, 3 clue routes, actions/endings |
+| **Player-safe 2142–2168 public history** | `03_PLAYER/THE_MACHINE_YEARS_PORT_MERIDIAN_PUBLIC_HISTORY_2142_2168.md` |
 | **2106–2141 Phase 04 complete** | `02_WORLD/history/04A_`–`04H_`: holds, civic Ghost origins, the six Houses, charter, 10 historical lives, twelve separately playable arcs |
 | **12 independent dormant Keeper mystery arcs** | `02_WORLD/history/04F_TWELVE_CIVIC_CORPORATE_AND_HISTORICAL_MYSTERY_ARCS.md` — three clue routes, independent NPCs, case closure |
 | **Player-safe Holds and Charter** | `03_PLAYER/CAPE_MERIDIAN_THE_HOLDS_AND_CHARTER_PUBLIC_HISTORY.md` |
@@ -25,7 +28,7 @@ No active campaign or designated player character is stored in this setting repo
 | **MANDATORY two-phase review protocol / auto continuation** | `00_START_HERE/BI_PHASE_WORLD_REVIEW_PROTOCOL.md`: every 2 phases run 11 standards, repairs, decisions and verification; routine user command is **continue with the next phase** |
 | **R02 completed audit: Phases 03 + 04** | `00_START_HERE/REVIEWS/REVIEW_03_04_WORLD_QUALITY_GATE.md`: pass with deferred design dependencies, documented corrections, Phase 05 cleared |
 | **R01 completed audit: Phases 01 + 02** | `00_START_HERE/REVIEWS/REVIEW_01_02_WORLD_QUALITY_GATE.md`: pass with deferred decisions, 0 approvals needed now; Phase 03 cleared |
-| **33-phase worldbuilding checklist (Phases 01–04 DONE; R02 REVIEWED, Phase 05 next)** | `00_START_HERE/WORLD_LORE_PHASE_MASTER_CHECKLIST.md` |
+| **33-phase worldbuilding checklist (Phases 01–05 DONE; Phase 06 next, then R03)** | `00_START_HERE/WORLD_LORE_PHASE_MASTER_CHECKLIST.md` |
 | **Fixed canon decisions, open questions and contradictions** | `00_START_HERE/WORLD_CANON_DECISIONS_AND_OPEN_QUESTIONS.md` |
 | **Earliest history depth and ecology** | `02_WORLD/history/01A_ORIGIN_ECOLOGY_PEOPLE_AND_MEMORY_AUDIT.md`; `02_WORLD/history/01B_THE_LIVING_REACH_BEFORE_THE_CHART.md` |
 | Historical chapters and city origins | `02_WORLD/history/00_CHRONOLOGICAL_HISTORY_INDEX.md`; `02_WORLD/history/01_THE_REACH_BEFORE_THE_WALLS.md`; `02_WORLD/history/02_THE_HOLDS_AND_THE_CHARTER.md` |
