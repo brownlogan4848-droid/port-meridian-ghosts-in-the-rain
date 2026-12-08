@@ -9,7 +9,8 @@ Survival is difficult. A community needs food, safe water, basic medicine, shelt
 **The eight-port corporate world chooses not to treat these independent communities as legitimate urban equals.** Its official narratives minimize, misclassify or conceal them, partly to support emergency security and partly because autonomy undermines the Chain Schedule's economic monopoly.
 
 ## 2. The wall zones around a port
-**Inner perimeter:** civilian gates, transit, industrial inspection and residential approaches inside formal jurisdiction.
+**Controlling update:** [Phase 11A](../02_WORLD/11A_THE_CITY_THAT_CANNOT_BE_LEFT_KEEPER.md) fixes mile-high enclosure, port-only ordinary civilian movement and lethal unauthorized approaches at all eight walls; ordinary residents do not know the full enclosure or policy. No civilian land gates.
+**Inner perimeter:** internal transit, industrial inspection and residential approaches inside formal jurisdiction; no public through gate into the mainland.
 
 **Controlled exterior belt:** patrol roads, flood-control yards, old military earthworks, sealed service tunnels and licensed extraction sites immediately beyond the wall. Surveillance and force concentrated at known routes, not continuous omniscience.
 
@@ -136,7 +137,7 @@ The corporate-led survival system considers uncontrolled outside populations a s
 **Established Keeper reality:** Phenoms and other PMCs conduct actual killings and suppress outside survivors, including peaceful humans and synthetics. The acts are not merely rumor. **Specific contracts, sponsors and orders are NOT universally established**, and the Phenoms' command channel remains distinct and opaque. Elite knowledge of suppression is distributed, not the same operational knowledge in every office.
 
 ### Operational types
-**Perimeter interdiction:** A gate or road approach is closed or searched after a real alert. Civilians may be detained or refused entry; the alert may be mistaken.
+**Perimeter interdiction:** Unauthorized exterior approaches or attempted entry at the walls are subject to lethal fire, including against peaceful civilians. Internal security checks and authorized maritime admission are distinct. Detection and actual outcome are not guaranteed.
 
 **Area reconnaissance:** Drones, scouts, contracted pilots or sensors seek unauthorized construction, transmissions or transport. Weather and power create gaps.
 
@@ -155,7 +156,7 @@ No unit has perfect satellite surveillance of all ruins, unlimited aircraft fuel
 The Awakened Soul is a separate hidden underground town linked to the Ghost Program. The eight outer enclaves above do **not** become its satellites, recruits or resupply towns by mere proximity. They may or may not discover T.A.S. or one another in future stories. The Ghost Program's broad knowledge of global conditions does not mean every Ghost field hunter has every village's coordinates or the ability to send instant rescue teams.
 
 ## 6. Knowledge firewall
-**Public inside a port:** War made surrounding territory dangerous; restricted areas and patrols exist; some frontier rumors circulate.
+**Public inside a port:** War made surrounding territory dangerous; local restricted areas and rumors exist. Complete mile-high enclosure, true outside survival and lethal exclusion are not public by default.
 
 **Elite corporate/Ghost institution:** The eight are the last major fortified cities, other communities actually survive and peaceful people are sometimes killed in campaigns of suppression. The Ghost organization's founding purpose is genuine survival and coexistence.
 

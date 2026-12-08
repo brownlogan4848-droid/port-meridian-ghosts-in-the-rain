@@ -7,7 +7,7 @@
 **Phase 09 companion:** [Eight living coasts](global/09A_THE_EIGHT_COASTS_LIVING_ENVIRONMENTAL_GAZETTEER.md) and [water, weather and passage](global/09B_WATER_WEATHER_AND_PASSAGE_KEEPER_GUIDE.md) preserve the placements below while deepening habitats and recovery. [Player field reader](../03_PLAYER/THE_COASTS_WE_LIVE_BY_PUBLIC_PRIMER_2189.md).
 
 ## 1. The setting's new global premise
-By **2189**, the devastated post-2169 world contains **eight major surviving fortified port cities**. All are coastal or estuarine, have maritime access, protected civilian populations, dense urban services and inseparable **human and synthetic labor**. They are not eight equal pieces of a centralized empire. Local politics, corporate ownership, geography and law differ. A true cooperative partnership exists among some workers and families, even where statutes deny synthetic personhood.
+**Keeper reference, not a public world census.** [Phase 11A](11A_THE_CITY_THAT_CANNOT_BE_LEFT_KEEPER.md) governs concealed enclosure and exclusion; [11B](11B_SEVEN_DISTANT_NAMES_AND_MERIDIANS_HORIZON.md) limits foreign-port expansion to Meridian-facing support. By **2189**, the devastated post-2169 world contains **eight major surviving fortified port cities**. All are coastal or estuarine, have maritime access, protected civilian populations, dense urban services and inseparable **human and synthetic labor**. They are not eight equal pieces of a centralized empire. Local politics, corporate ownership, geography and law differ. A true cooperative partnership exists among some workers and families, even where statutes deny synthetic personhood.
 
 The cities became intentionally **specialized through postwar reconstruction, corporate-controlled investment and supply contracts**. Each maintains essential local emergency capacity, but its dominant specialized industry produces systems, supplies or expertise needed by all the others. That creates a global division of work **and** a politically exploitable dependence. Control of a port means more than control of a shoreline: it means leverage over seven other populations.
 
@@ -41,7 +41,7 @@ Every port contains ordinary streets, households, social institutions, places to
 ## 3. P01 — Port Meridian: The Exchange
 **Geography:** North Atlantic estuary, Cape Meridian. **Principal export:** movement and its legal permission.
 
-**City identity:** Salt rain, monumental seawalls, crowded inland gates, layered transit and eight unequal districts. The Meridian Port Authority operates the physical systems through which trade enters the city; Quoin Assurance and competing financiers make that movement insurable. Aster Vale, Northlight, Bastion, Nacre and Seraph all have large local interests. Freight never moves on a bill of lading alone: it needs hazard clearance, a berth, bonded coverage, debt verification, maintenance and a physical crew.
+**City identity:** Salt rain, monumental seawalls, restricted inland service approaches, layered transit and eight unequal districts. The Meridian Port Authority operates the physical systems through which trade enters the city; Quoin Assurance and competing financiers make that movement insurable. Aster Vale, Northlight, Bastion, Nacre and Seraph all have large local interests. Freight never moves on a bill of lading alone: it needs hazard clearance, a berth, bonded coverage, debt verification, maintenance and a physical crew.
 
 **Districts, fixed canon:** Crownline, Tidehook, Saint Coil, Lantern Mile, The Graft, Halo Stack, Ashborough and Breakwater. None is made a global specialization of its own. Meridian's trade specialty overlays their actual cultures and inequalities.
 
@@ -212,7 +212,7 @@ Every port contains ordinary streets, households, social institutions, places to
 No city holds a universal monopoly on the mere ability to perform its specialty. Its monopoly is over **industrial scale, sensitive intellectual property, specialized capital equipment, workforce concentration and favorable contracts**.
 
 ## 12. Everyday movement and boundaries
-Ordinary families know of other named ports through commercial broadcasts, ration labels, cargo manifests and school geography. The fact that there are **eight major connected port cities** can be public, though what exists outside them and how the system was imposed is not. Public messaging describes broad wasteland zones, catastrophic war damage and hazardous routes. People can suspect the official version is incomplete.
+Ordinary families know of other named ports through commercial broadcasts, ration labels, cargo manifests and school geography. The eight named maritime trade counterparts may be publicly mentioned; that these are the only remaining major fortified cities, that each has a mile-high military enclosure and that outsiders are killed at the walls are not baseline public knowledge. Public messaging describes broad wasteland zones, catastrophic war damage and hazardous routes. People can suspect the official version is incomplete.
 
 Interport migration is possible but rare, costly and watched. Typical passenger categories include crew, medical transfer, executive, sanctioned family resettlement and security personnel. Some travel clandestinely as cargo or with corrupt brokers. Arrival requires quarantine, lodging and new legal status; no free tourism or automatic citizenship. Families may be separated by distance, law and contracts.
 
@@ -241,7 +241,7 @@ Civilians, dock unions, maintenance teams, human–synthetic mutual-aid societie
 Each scenario needs multiple independent evidence paths and plausible material logistics before becoming an actual case.
 
 ## 14. Knowledge firewall: first public layer
-**Suitable as publicly available setting information:** Eight named major ports; each's primary trade specialty; dangerous external conditions; controlled shipping and travel; universal practical reliance on machine labor; Port Meridian's eight districts; common postwar memory; the existence of difficult trade and shortages.
+**Suitable as publicly available setting information:** Names and advertised specialties of trading counterparts; dangerous external conditions as reported; controlled maritime shipping and travel; practical reliance on machine labor; Port Meridian's eight districts; common postwar memory; trade and shortages. Not the verified last-eight count or military enclosure.
 
 **Keeper-only or unverified:** Corporate deliberate postwar eight-city specialization and abandonment of alternatives; the full extent of 2169 global devastation; the reality of surviving independent human–synthetic settlements beyond defended walls; systematic exterior killings; the confidential mechanisms by which corporate elites keep the eight mutually dependent; the exact knowledge held by Ghost leadership. See companion `EIGHT_PORT_SYSTEM_KEEPER_SECRETS.md`.
 

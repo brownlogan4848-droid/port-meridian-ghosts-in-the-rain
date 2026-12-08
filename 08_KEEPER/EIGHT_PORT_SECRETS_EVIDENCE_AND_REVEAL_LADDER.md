@@ -21,7 +21,7 @@
 ## 2. Ten major revelations, each with independent evidence routes
 
 ### R01 — There are exactly eight major surviving port cities
-**Public:** Eight port names, industries, specialized trade and constrained travel.
+**Public:** Names and advertised industries of maritime trade counterparts; constrained maritime travel. The last-eight count and complete military enclosures are sealed. [Phase 11A](../02_WORLD/11A_THE_CITY_THAT_CANNOT_BE_LEFT_KEEPER.md).
 **Sealed:** They are the **only remaining major fortified metropolitan ports**, with smaller independent populations surviving elsewhere; the full scale of the old world's collapse is hidden.
 **Physical route:** derelict inland infrastructure plus genuine population/maintenance estimates and persistent absence of large functioning hinterland systems.
 **Human/social route:** independent war survivor, interport navigator or outside community with verifiable lived history.
@@ -37,7 +37,7 @@
 **Limit:** proof of postwar monopoly does **not** prove the corporations started the Machine War.
 
 ### R03 — The world outside fortified walls is inhabited
-**Public:** dangerous ruins, restricted border roads, rumors of insurgents and stray survivors.
+**Public:** official danger warnings, restricted local roads and unverified rumors; no confirmed exterior mixed societies or complete enclosing wall knowledge.
 **Sealed:** independent human–synthetic communities inhabit real settlements, often peacefully cooperating.
 **Physical:** cultivated crops, water systems, household buildings, community-made repair parts and signs of ongoing habitation.
 **Social:** living residents, traders, medics, captured and later released border witnesses.
@@ -45,7 +45,7 @@
 **Limit:** one community's coexistence does not prove all outer populations are peaceful or safe.
 
 ### R04 — Contractors commit lethal outside-wall suppression
-**Public:** classified perimeter security, patrols and defensive threat warnings.
+**Public:** local restricted-area warnings and defense claims, not the concealed lethal policy. Unauthorized people approaching the walls of any of the eight ports are actually shot; individual events still require evidence.
 **Sealed:** Phenoms and other PMCs conduct lethal operations against surviving humans and synthetics, including peaceful communities.
 **Physical:** bullets, injuries, vehicle tracks, salvageable contractor equipment and original forensic material.
 **Social:** survivors, dissenting personnel, medical workers and independent witnesses.
