@@ -14,6 +14,10 @@ No active campaign or designated player character is stored in this setting repo
 | **Phase 01 1700s working shore and playable source cards** | `02_WORLD/history/01C_THE_FIRST_WORKING_SHORES_LIVES_CROSSINGS_AND_MEMORY.md`; `02_WORLD/history/01D_EARLY_REACH_SOURCE_CARDS_AND_THREE_ROUTE_MYSTERIES.md` |
 | **Phase 01 completed audit and heritage** | `02_WORLD/history/01E_SEASONS_KINSHIP_MOURNING_AND_SURVIVING_CLAIMS.md`; `02_WORLD/history/01F_PHASE_01_COMPLETION_AND_CONTINUITY_AUDIT.md` |
 | **Permanent many-arc living world / no forced single conspiracy** | `00_START_HERE/LIVING_MYSTERY_ECOSYSTEM_AND_CAMPAIGN_DEPTH_STANDARD.md` — eight story scales, many independent causes, evidence, outcomes |
+| **2173–2175 Phase 07 Eightfold Reconstruction DONE** | `02_WORLD/history/07A_`–`07J_`: eight 2173 delegates, 12 public 2174 Accord articles, **8 restricted 2175 Chain Schedule levers**, eight local politics |
+| **18 independent Eightfold Keeper arcs** | `02_WORLD/history/07H_EIGHTEEN_INDEPENDENT_EIGHTFOLD_RECONSTRUCTION_MYSTERY_ARCS_KEEPER.md`, each physical/witness/record route and real alternate endings |
+| **16 reconstructive evidence cards / 16 historic people** | `02_WORLD/history/07I_RECONSTRUCTION_PUBLIC_TREATY_SECRET_CONTRACTS_AND_PROVENANCE_CARDS.md`; `02_WORLD/history/07G_SIXTEEN_RECONSTRUCTION_LIVES_FAMILIES_AND_REFORMERS.md` |
+| **Player-safe 2173–75 Reconstruction history** | `03_PLAYER/THE_EIGHTFOLD_RECONSTRUCTION_PUBLIC_HISTORY_2173_2175.md` |
 | **2169–2172 Phase 06 Machine War anthology DONE** | `02_WORLD/history/06A_`–`06I_`, `06K_`, `06L_`: Ashborough, eight regions, global battles, 2172 Compact, civilian lifelines |
 | **10 large war campaigns / 18 diverse Keeper arcs** | `02_WORLD/history/06L_GREAT_CAMPAIGNS_AND_THE_NEAR_FALL_OF_HUMANITY_2169_2172.md`; `02_WORLD/history/06H_EIGHTEEN_INDEPENDENT_MACHINE_WAR_MYSTERIES_AND_CASE_ARCS.md` |
 | **Player-safe 2169–2172 war history** | `03_PLAYER/THE_WAR_YEARS_PUBLIC_HISTORY_2169_2172.md` |
@@ -32,7 +36,7 @@ No active campaign or designated player character is stored in this setting repo
 | **R03 completed audit: Phases 05 + 06** | `00_START_HERE/REVIEWS/REVIEW_05_06_WORLD_QUALITY_GATE.md`: passed after correcting 2172 law phrasing; 32 independent arcs; Phase 07 (2173–75) cleared |
 | **R02 completed audit: Phases 03 + 04** | `00_START_HERE/REVIEWS/REVIEW_03_04_WORLD_QUALITY_GATE.md`: pass with deferred design dependencies, documented corrections, Phase 05 cleared |
 | **R01 completed audit: Phases 01 + 02** | `00_START_HERE/REVIEWS/REVIEW_01_02_WORLD_QUALITY_GATE.md`: pass with deferred decisions, 0 approvals needed now; Phase 03 cleared |
-| **33-phase worldbuilding checklist (Phases 01–06 DONE; R03 REVIEWED; Phase 07 next)** | `00_START_HERE/WORLD_LORE_PHASE_MASTER_CHECKLIST.md` |
+| **33-phase worldbuilding checklist (Phases 01–07 DONE; Phase 08 next; R04 after Phase 08)** | `00_START_HERE/WORLD_LORE_PHASE_MASTER_CHECKLIST.md` |
 | **Fixed canon decisions, open questions and contradictions** | `00_START_HERE/WORLD_CANON_DECISIONS_AND_OPEN_QUESTIONS.md` |
 | **Earliest history depth and ecology** | `02_WORLD/history/01A_ORIGIN_ECOLOGY_PEOPLE_AND_MEMORY_AUDIT.md`; `02_WORLD/history/01B_THE_LIVING_REACH_BEFORE_THE_CHART.md` |
 | Historical chapters and city origins | `02_WORLD/history/00_CHRONOLOGICAL_HISTORY_INDEX.md`; `02_WORLD/history/01_THE_REACH_BEFORE_THE_WALLS.md`; `02_WORLD/history/02_THE_HOLDS_AND_THE_CHARTER.md` |
