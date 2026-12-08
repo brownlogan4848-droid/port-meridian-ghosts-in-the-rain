@@ -4,6 +4,8 @@
 
 > Messages were still arriving from relatives in inland cities that later atlases would omit. By the time the ports could send help, the names remained but the roads had changed.
 
+**Strategic military companion:** [Ten Great Campaigns and the Near-Fall of Humanity](06L_GREAT_CAMPAIGNS_AND_THE_NEAR_FALL_OF_HUMANITY_2169_2172.md) provides larger-scale front, naval, field, industrial and continental consequences for the distinct regional war experiences below. Neither volume identifies the first aggressor.
+
 ## I. The global chronology in four overlapping waves
 **Late 2169: The Ashborough fracture is heard abroad.** Ports and inland administrations receive reports of humans fighting independently capable industrial machines. In some regions a machine crew is preemptively seized, in others workers protect their trusted systems, in others a genuine local labor dispute becomes armed. Those events require **actual communications, transport and local people deciding**; the war has no universally synchronized "activation." 
 
