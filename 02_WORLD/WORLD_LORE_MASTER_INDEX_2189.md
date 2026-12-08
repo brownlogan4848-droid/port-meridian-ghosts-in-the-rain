@@ -29,6 +29,9 @@ The human Keeper's city is the primary setting. [11A — The City That Cannot Be
 ## Phase 15 • The economy of ownership
 [15A wealth and material production](15A_THE_ECONOMY_OF_OWNERSHIP.md) · [15B independence (Keeper)](15B_THE_PRICE_OF_INDEPENDENCE_KEEPER.md) · [15C audit](15C_MATERIAL_BALANCE_AND_CONTINUITY_AUDIT.md). No price or rules changes. Phase 16 next; R08 waits for 16.
 
+## Phase 16 • Bodies, lost technology and memory
+[16A](16A_THE_BODIES_WE_INHERITED.md) · [16B Keeper](16B_THE_WAR_THAT_STILL_HAS_PARTS_KEEPER.md) · [16C Keeper](16C_MEMORY_AND_THE_LIMITS_OF_CONTROL_KEEPER.md) · [16D audit](16D_TECHNOLOGY_REFERENCE_AND_CONTINUITY_AUDIT.md) · [public primer](../03_PLAYER/TECHNOLOGY_AND_BODY_PUBLIC_PRIMER_2189.md). Written lore complete; catalog verification deferred; R08 due.
+
 ## Ongoing chronological world expansion
 **[33-phase World Development Master Checklist](../00_START_HERE/WORLD_LORE_PHASE_MASTER_CHECKLIST.md)** tracks the complete beginning-to-end work program, phase status and individual tasks. **[Canon Decision & Conflict Register](../00_START_HERE/WORLD_CANON_DECISIONS_AND_OPEN_QUESTIONS.md)** protects fixed facts and undecided mysteries.
 

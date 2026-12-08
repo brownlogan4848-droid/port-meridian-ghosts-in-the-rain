@@ -315,6 +315,16 @@ Phase 14 complete; [R07](REVIEWS/REVIEW_13_14_WORLD_QUALITY_GATE.md) reviewed. P
 
 Phase 15 complete; Phase 16 next; R08 waits for even partner.
 
+## Phase 16 decisions (2026-12-08)
+| ID | Status | Decision |
+|---|---|---|
+| C148 | ESTABLISHED | Optional continuity brief records bounded care goals, memory preservation preferences, uncertainty and consent; no new law or mechanic. [16A](../02_WORLD/16A_THE_BODIES_WE_INHERITED.md) |
+| C149 | ESTABLISHED METHOD | Legacy artifact provenance, operability, compatibility, support and custody separated; six heritage families, no new usable devices. [16B](../02_WORLD/16B_THE_WAR_THAT_STILL_HAS_PARTS_KEEPER.md) |
+| C150 | ESTABLISHED METHOD | Three continuities distinguish function, retained records and subjective experience; no soul statistic or definitive scan. [16C](../02_WORLD/16C_MEMORY_AND_THE_LIMITS_OF_CONTROL_KEEPER.md) |
+| C151 | DEFERRED | Actual latest Rainwright item-by-item compatibility and visual map tests require current files. No new equipment or stats here. [16D](../02_WORLD/16D_TECHNOLOGY_REFERENCE_AND_CONTINUITY_AUDIT.md) |
+
+Phase 16 written lore complete; R08 due before Phase 17.
+
 ## Current editorial conflicts/risks to watch
 **R01 • High • New physical detail versus interactive map.** The earliest estuary may have buried streams, old landings and marsh gradients, but all exact modern placements must be compared with existing Meridian streets, 88 locations and travel connectivity. **Status:** Phase 09 reconciled comparative terrain and MR-25 with the source atlas and 88 keyed sites ([09D](../02_WORLD/global/09D_CAPE_MERIDIAN_TERRAIN_AND_LIVING_CONNECTIONS.md)); exact elevations, drainage geometry and interactive map verification are still deferred.
 

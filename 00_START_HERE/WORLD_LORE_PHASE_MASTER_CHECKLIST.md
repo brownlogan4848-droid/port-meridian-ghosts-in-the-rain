@@ -1,5 +1,5 @@
 # PORT MERIDIAN — WORLD DEVELOPMENT MASTER PHASE CHECKLIST
-**Version:** 2.8 · 2026-12-08 · Repository worldbuilding plan, **not a simulated session or current campaign state**.
+**Version:** 2.9 · 2026-12-08 · Repository worldbuilding plan, **not a simulated session or current campaign state**.
 
 **Purpose:** A complete, actionable, beginning-to-end expansion plan that takes *Port Meridian: Ghosts in the Rain* from its earliest history to an independently functioning 2189 eight-port world and a human-Keeper-ready tabletop system. The human Keeper makes canon decisions; the assistant researches, proposes, writes, audits and saves source files phase by phase.
 
@@ -19,7 +19,7 @@ Port Meridian is the primary campaign city. The seven other ports are distant su
 The human Keeper prioritizes substantial world lore over mundane routine. For remaining phases, build history, institutional power, meaningful relationships, material constraints and mysteries; keep logistical, demographic and domestic details concise unless they explain consequential stakes or are needed for coherence. No filler quotas. Preserve full paired review cadence.
 
 ## How to use this checklist
-1. **Follow the current checkpoint.** Phases 01–15 written lore complete; R01–R07 reviewed; Phase 16 next; Phase 00 provides the ongoing editorial baseline. Historical phases proceed in order; later specialized topics are addressed after that foundation unless a current game requires one sooner.
+1. **Follow the current checkpoint.** Phases 01–16 written lore complete; R01–R07 reviewed; R08 due before Phase 17; Phase 00 provides the ongoing editorial baseline. Historical phases proceed in order; later specialized topics are addressed after that foundation unless a current game requires one sooner.
 2. Every phase includes **source audit → creative deepening → world causality → present-day consequences → public/secret separation → usable table content → continuity check**. A chapter existing in the repository means only **BASE**; it does **not** count as a complete phase.
 3. **[x]** means a specific item was already verified in established canon; **[ ]** means actual work remains. Completion is never inferred from the phase title or a broad prior summary. Keep these checkboxes current by editing this file on `main`.
 4. Phase statuses: **STARTED** editorial baseline; **ACTIVE** current deep-dive; **BASE** prior lore exists but full depth/validation incomplete; **PLANNED** no substantial work done; **DONE** all checked + gate reviewed.
@@ -82,7 +82,7 @@ The human Keeper prioritizes substantial world lore over mundane routine. For re
 | R05 | 09–10 | Phase 11 | **[x] REVIEWED — PASS WITH DEFERRED DECISIONS (2026-12-08)** | [Actual R05 audit](REVIEWS/REVIEW_09_10_WORLD_QUALITY_GATE.md) |
 | R06 | 11–12 | Phase 13 | **[x] REVIEWED — PASS WITH DEFERRED DECISIONS (2026-12-08)** | [Actual R06 audit](REVIEWS/REVIEW_11_12_WORLD_QUALITY_GATE.md) |
 | R07 | 13–14 | Phase 15 | **[x] REVIEWED — PASS WITH DEFERRED DECISIONS (2026-12-08)** | [Actual R07 audit](REVIEWS/REVIEW_13_14_WORLD_QUALITY_GATE.md) |
-| R08 | 15–16 | Phase 17 | [ ] WAITING FOR PHASE 16 (15 DONE) | Create `REVIEWS/REVIEW_15_16_WORLD_QUALITY_GATE.md` when due |
+| R08 | 15–16 | Phase 17 | [ ] DUE — both written phases complete | Create `REVIEWS/REVIEW_15_16_WORLD_QUALITY_GATE.md` when due |
 | R09 | 17–18 | Phase 19 | [ ] PENDING | Create `REVIEWS/REVIEW_17_18_WORLD_QUALITY_GATE.md` when due |
 | R10 | 19–20 | Phase 21 | [ ] PENDING | Create `REVIEWS/REVIEW_19_20_WORLD_QUALITY_GATE.md` when due |
 | R11 | 21–22 | Phase 23 | [ ] PENDING | Create `REVIEWS/REVIEW_21_22_WORLD_QUALITY_GATE.md` when due |
@@ -386,21 +386,16 @@ Explain how essential infrastructure shaped corporate dependence and synthetic l
 
 **Exit gate: PASSED.** [15A](../02_WORLD/15A_THE_ECONOMY_OF_OWNERSHIP.md) · [15B](../02_WORLD/15B_THE_PRICE_OF_INDEPENDENCE_KEEPER.md) · [15C audit](../02_WORLD/15C_MATERIAL_BALANCE_AND_CONTINUITY_AUDIT.md). Phase 16 next; R08 waits for 16.
 
-## Phase 16 — Technology, cybernetics, medicine and manufacturing limits
-**Workstream:** World systems · **Status:** BASE
+## Phase 16 — The evolution of technology
+**Workstream:** World systems · **Status:** DONE (written lore, 2026-12-08)
+- [x] Develop chronology, augmentation, medical access, costs and rehabilitation without routine price lists
+- [x] Clarify body/synthetic generations, components, maintenance and cognition constraints; legacy Machine War families and provenance
+- [x] Develop memory, repair, backup and subjective identity; Long Memory and Concordance limits
+- [x] Set physical information/security, transport, defense and forensic boundaries; no real exploit methods
+- [x] Provide source/part/failure/support tags, public primer and individual audit; check actual written Quick Card; no new equipment
+- [ ] DEFERRED: full latest Rainwright item-level and runtime compatibility test when actual export is available; historical 400-item catalog not current
 
-Deepen hard SF constraints while respecting established 3d6 and equipment stats.
-
-- [x] Hardware/transport/energy limits and prewar/postwar synthetic generations are documented
-- [ ] Develop medical technology timeline, pricing, risks, access and implant rehabilitation
-- [ ] Classify cyborg modifications, sensory aids, artificial organs and human-machine interfaces
-- [ ] Clarify synth generations, model components, maintenance, vulnerabilities and cognition constraints
-- [ ] Set communication/software security limits, privacy and practical hacking methods
-- [ ] Describe personal vehicles, drones, boats, VTOLs, weapons, armor and forensic technology consistently
-- [ ] Explain cybernetic memory records, backups, repair identity and consciousness uncertainty
-- [ ] Cross-check proposed devices against actual current 3d6 and latest verified Rainwright catalog before game use; the 400-item shop is historical. Repo shop documents v40/1,338 as later export, but Project development may supersede it. If current files unavailable, avoid new stats and explicitly defer full catalog compatibility testing
-
-**Exit gate:** Deliverable: technology atlas plus clear manufacturer/part/failure/support tags for gameplay.
+**Exit gate:** PASSED for written lore; explicit current-catalog dependency remains. [16A](../02_WORLD/16A_THE_BODIES_WE_INHERITED.md) · [16B](../02_WORLD/16B_THE_WAR_THAT_STILL_HAS_PARTS_KEEPER.md) · [16C](../02_WORLD/16C_MEMORY_AND_THE_LIMITS_OF_CONTROL_KEEPER.md) · [16D audit](../02_WORLD/16D_TECHNOLOGY_REFERENCE_AND_CONTINUITY_AUDIT.md) · [public primer](../03_PLAYER/TECHNOLOGY_AND_BODY_PUBLIC_PRIMER_2189.md). R08 due before Phase 17.
 
 ## Phase 17 — Culture: language, faith, leisure, art, food and public memory
 **Workstream:** People · **Status:** BASE

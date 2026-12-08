@@ -2,6 +2,7 @@
 **World engineering bible.** Descriptive lore, not a replacement for 3d6 combat, signed equipment numbers or Johns' Shop item costs. Follow established world and combat rules for actual checks, protection, wounds, ammunition and range.
 
 ## 1. What 2189 technology feels like
+[Phase 16A bodies and medicine](../16A_THE_BODIES_WE_INHERITED.md), [16B wartime heritage (Keeper)](../16B_THE_WAR_THAT_STILL_HAS_PARTS_KEEPER.md), [16C memory and control (Keeper)](../16C_MEMORY_AND_THE_LIMITS_OF_CONTROL_KEEPER.md) and [16D source audit](../16D_TECHNOLOGY_REFERENCE_AND_CONTINUITY_AUDIT.md) extend this reference without creating gear stats. Use latest actual approved equipment export.
 Technology is capable, expensive, patched, bodily and labor-intensive. A city may have a manufacturer-certified cognitive core beside a fifty-year-old manual gate lever. The most sophisticated device is still vulnerable to floodwater, power shortage, owner permissions, worn bearings, bad data and a repair technician who has not slept.
 
 **Non-negotiable boundaries:** no magic, no instantaneous travel, no flying personal cars, no universal planet-wide live surveillance, no mind-control wave that works without real connectivity, no perfect body reconstruction from dead memory, no effortless total hacking, no indestructible armor, no universal soul scanner, no unlimited ammunition or clean infinite-energy engine.
@@ -102,7 +103,7 @@ The world still needs steel, copper, lithium-class battery minerals, rare indust
 **Keeper-only material pressure:** Some controlled extraction missions beyond walls overlap with security patrol routes and communities already living there. A seizure or killing can be a particular act ordered by real people with resources, not a general proof that every corporate miner is part of the Phenoms.
 
 ## 14. City services and fallible systems
-Hospitals, schools, ration offices, waste crews, air systems, courts, waterworks and housing all require staff. Wealthy clients may receive uninterrupted service, while lower-income districts rely on improvisation and delayed repairs. Services can be repaired by competent people, even if the repairs undermine a lucrative concession.
+Hospitals, schools, ration offices, waste crews, air systems, courts, waterworks and housing all require staff. Wealthy clients may buy stronger service redundancy, while lower-income districts rely on improvisation and delayed repairs; no service is guaranteed uninterrupted. Services can be repaired by competent people, even if the repairs undermine a lucrative concession.
 
 A catastrophic incident should have a physical cause: pressure, power, structure, fire, corrosion, injury, contamination, human decision or synthetic action. "The whole building fails because the story needs a crisis" is not acceptable engineering.
 
@@ -118,7 +119,7 @@ Before adding a new device, answer:
 3. What can damage, interrupt or spoof it?
 4. What does the law say and who is excluded?
 5. What can it never do?
-6. Which other port's specialty makes it possible?
+6. What actual local or imported industrial inputs make it possible? No mandatory foreign dependency for every device.
 7. What real choices would a player or NPC have around it?
 
 If the answer is "it resolves every mystery without effort" or "the corporation sees everyone all the time", redesign it. Port Meridian's technology is powerful because it is embedded in a human-controlled society, not because it is magic.
