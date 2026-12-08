@@ -1,6 +1,6 @@
 # PHASE 06 — INDIVIDUAL COMPLETION AND CONTINUITY AUDIT
 ## The Global Machine War and Civilian Survival, 2169–2172
-**Review date:** 2026-12-08 • **Editorial stage:** Phase 06 canonical source package built; individual QA performed, **final integration of canonical Chapter IV/index/checklist still required** before status DONE. Because 06 is even, mandatory **R03 cumulative review of Phases 05+06** follows immediately before Phase 07.
+**Review date:** 2026-12-08 • **Status: PHASE 06 DONE and synchronized on GitHub main.** Individual source QA complete; the original Chapter IV, both master indexes, checklist, canon ledger, AGENTS, README, Keeper fast index and player guide were updated. Mandatory [R03 cumulative review of Phases 05+06](../../00_START_HERE/REVIEWS/REVIEW_05_06_WORLD_QUALITY_GATE.md) **PASSED WITH CORRECTED CONTINUITY ISSUE**; Phase 07 now next.
 
 ## 1. Actual authored source package
 | Source | New worldbuilding contribution | Source tier |
@@ -71,7 +71,7 @@ An initial **11-file readback from GitHub `main`** covered the ten wartime Keepe
 - A potential name collision with a pre-existing Mica campaign character was corrected by renaming the unrelated new synthetic **Ilex-28**, and clarifying the firewall. No existing Mica canon was changed.
 - **No HTML interface or modern map functionality was tested**, and no active player game state was modified.
 
-**Required final checks after integration:** re-fetch Chapter IV, new 06K QA, master history/world indexes, checklist, AGENTS, player guide, README, canon decision register, Phase 05 references; verify link count and all claimed statuses. Then perform [Review 03](../../00_START_HERE/BI_PHASE_WORLD_REVIEW_PROTOCOL.md) with separate full A–K, direct corrections, and lock the gate before Phase 07.
+**Actual cumulative review and link checks completed:** R03 directly read Phase 05 and Phase 06 source packages, selected older world law/technology/war sources, both public guides and indexes: **35 distinct file readbacks, 423/423 relative Markdown links valid across those review batches**, Phase 05 14/14 and Phase 06 18/18 case evidence/action/endings structures, 10/10 war campaigns, 18/18 voices, 10/10 war coalitions, 8/8 Phase 05 and 9/9 Phase 06 tasks. The [R03 report](../../00_START_HERE/REVIEWS/REVIEW_05_06_WORLD_QUALITY_GATE.md) records a real correction: the old Chapter IV's implication of prior universal synthetic legal personhood was amended to match the 2159 local Accord and the 2172 wartime restriction. **Final report/status re-fetch is required before declaring exact post-report link totals**, and no HTML UI/map or actual live campaign was tested.
 
 ## 6. Unearned truths deliberately preserved
 - The first aggressor, exact war ignition event, single first shot and definitive universal final day.
@@ -99,6 +99,6 @@ A future phase can resolve a **properly scoped** Keeper-only truth under the hum
 **R03-G MEDIUM:** Machine or medevac action bypasses 3d6 rules, real zone geometry, energy, trained crews, travel and reasonable availability.
 
 ## 8. Result and next gate
-**Phase 06 individual quality: PASS, subject to final sourcebook integration/readback and R03 correction pass.** This is a genuinely larger history: 10 strategic campaigns, 8 distinct coast theaters, other lost inland cultures, 10 war coalitions, 18 historical witnesses, 18 independent cases, a real humanitarian system reference and the 2172 law.
+**Phase 06 individual quality: PASS and DONE; the mandatory R03 review was performed, its major ambiguity repaired, and Phase 07 is cleared.** This is a genuinely larger history: 10 strategic campaigns, 8 distinct coast theaters, other lost inland cultures, 10 war coalitions, 18 historical witnesses, 18 independent cases, a real humanitarian system reference and the 2172 law.
 
-**When integrated:** mark Phase 06 DONE and immediately execute **mandatory R03 across both 05 and 06**. Do **not** begin Phase 07 until the review document is saved and the linked checklist says REVIEWED. Phase 07 will then develop **2173–2175 engineered Eightfold dependency**, which is not silently completed by this wartime phase.
+**Integration and R03 are complete:** both phases and their canonical supplements are saved. [R03](../../00_START_HERE/REVIEWS/REVIEW_05_06_WORLD_QUALITY_GATE.md) is marked REVIEWED in the master checklist. Phase 07 may begin on the next human Keeper request. Phase 07 will then develop **2173–2175 engineered Eightfold dependency**, which is not silently completed by this wartime phase.
