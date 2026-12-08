@@ -7,6 +7,8 @@
 
 **Phase 01 full source suite:** [origins audit](01A_ORIGIN_ECOLOGY_PEOPLE_AND_MEMORY_AUDIT.md) · [living estuary](01B_THE_LIVING_REACH_BEFORE_THE_CHART.md) · [first working shores](01C_THE_FIRST_WORKING_SHORES_LIVES_CROSSINGS_AND_MEMORY.md) · [six independent historical evidence dossiers](01D_EARLY_REACH_SOURCE_CARDS_AND_THREE_ROUTE_MYSTERIES.md) · [public handout](../../03_PLAYER/CAPE_MERIDIAN_BEFORE_THE_CITY_PUBLIC_HISTORY.md). **[Inspiration and Research Bible](../../00_START_HERE/PORT_MERIDIAN_CREATIVE_INSPIRATION_AND_RESEARCH_BIBLE.md)** governs creative methodology for every phase.
 
+**Phase 01 completion:** [Seasonal life, kinship and memorials](01E_SEASONS_KINSHIP_MOURNING_AND_SURVIVING_CLAIMS.md) · [Phase 01 review](01F_PHASE_01_COMPLETION_AND_CONTINUITY_AUDIT.md). Phase 01 **DONE** 2026-12-07. Next chronological depth phase: **02, harbor settlements 1748–2020**.
+
 ## The five established historical chapters
 | Chapter | Period | Canonical source | Principal event |
 |---|---|---|---|
