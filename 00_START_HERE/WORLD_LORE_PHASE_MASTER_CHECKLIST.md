@@ -42,7 +42,9 @@ The previous setting was far too narrow when framed as just a few simple campaig
 - **Phase 06 — DONE (2026-12-08).** Comprehensive 2169–2172 global war history, ten strategic campaigns, eight regional theaters, ten autonomous war coalitions, 18 diverse historic voices, 18 independent cases, human/machine medical/rail/ship lifelines, 2172 local Synthetic Utilization Compact, public handout and [individual QA](../02_WORLD/history/06K_PHASE_06_COMPLETION_AND_CONTINUITY_AUDIT.md).
 - **R03 (Phases 05+06) — REVIEWED, PASS WITH CORRECTED CONTINUITY ISSUE AND DEFERRED IMPLEMENTATION DEPENDENCIES (2026-12-08).** [Full A–K cumulative review](REVIEWS/REVIEW_05_06_WORLD_QUALITY_GATE.md): corrected 2172 Compact wording, protected 2173–75 Phase 07 scope and verified 32 independent evidence-based arcs.
 - **Phase 07 — DONE (2026-12-08).** 2173 Conference, public 2174 twelve-article Accord, restricted 2175 eight-lever Chain Schedule, 8 city cultures, 16 historic people, 16 documentary source cards, 18 independent mystery arcs, player-safe history and [individual Phase 07 audit](../02_WORLD/history/07J_PHASE_07_COMPLETION_AND_CONTINUITY_AUDIT.md).
-- **Next phase: 08 — Postwar Institutions, Catastrophes and the Rising (2176–2189).** Mandatory **R04 (07+08) WAITING FOR PHASE 08**; perform full cumulative A–K review after completing 08 and before Phase 09.
+- **Phase 08 — DONE (2026-12-08).** Seven dated dossiers across five connected sources, plus public reader and [individual QA](../02_WORLD/history/08F_PHASE_08_COMPLETION_AND_CONTINUITY_AUDIT.md).
+- **R04 (Phases 07+08) — REVIEWED, PASS WITH DEFERRED DECISIONS.** [Full A–K audit](REVIEWS/REVIEW_07_08_WORLD_QUALITY_GATE.md).
+- **Next: Phase 09** (Global geography, oceans, climate and damaged biosphere).
 - **Protected uncertainties:** exact fictional national geography, individual Indigenous nation/language/treaty, historic street alignment, document survival and specific case culprits. These are deliberate, not secretly decided.
 - **No play effect:** changing this checklist does not advance time, resolve a case or assign character backstory.
 
@@ -57,7 +59,7 @@ The previous setting was far too narrow when framed as just a few simple campaig
 | R01 | 01–02 | Phase 03 | **[x] REVIEWED — PASS WITH DEFERRED DECISIONS, 2026-12-07** | [R01 actual audit](REVIEWS/REVIEW_01_02_WORLD_QUALITY_GATE.md) |
 | R02 | 03–04 | Phase 05 | **[x] REVIEWED — PASS WITH DEFERRED DESIGN DEPENDENCIES, 2026-12-07** | [Actual R02 QA](REVIEWS/REVIEW_03_04_WORLD_QUALITY_GATE.md) |
 | R03 | 05–06 | Phase 07 | **[x] REVIEWED — PASS WITH CORRECTED CONTINUITY ISSUE AND DEFERRED IMPLEMENTATION DEPENDENCIES, 2026-12-08** | [Actual R03 report](REVIEWS/REVIEW_05_06_WORLD_QUALITY_GATE.md) |
-| R04 | 07–08 | Phase 09 | [ ] WAITING FOR PHASE 08 (07 DONE) | Perform full paired quality audit after Phase 08, before 09; report to `REVIEWS/REVIEW_07_08_WORLD_QUALITY_GATE.md` |
+| R04 | 07–08 | Phase 09 | **[x] REVIEWED — PASS WITH DEFERRED DECISIONS, 2026-12-08** | [R04 report](REVIEWS/REVIEW_07_08_WORLD_QUALITY_GATE.md) |
 | R05 | 09–10 | Phase 11 | [ ] PENDING | Create `REVIEWS/REVIEW_09_10_WORLD_QUALITY_GATE.md` when due |
 | R06 | 11–12 | Phase 13 | [ ] PENDING | Create `REVIEWS/REVIEW_11_12_WORLD_QUALITY_GATE.md` when due |
 | R07 | 13–14 | Phase 15 | [ ] PENDING | Create `REVIEWS/REVIEW_13_14_WORLD_QUALITY_GATE.md` when due |
@@ -78,7 +80,7 @@ The previous setting was far too narrow when framed as just a few simple campaig
 ### First review result
 **[R01: Phases 01+02, actual independent audit](REVIEWS/REVIEW_01_02_WORLD_QUALITY_GATE.md) — PASSED WITH DEFERRED DECISIONS.** Three stale documentary references repaired, 27/27 links valid in the 14 reviewed core source files, no critical/major defect found in scope. Specific location of Cape Meridian, responsibly researched original communities and exact ancient map placements remain undecided. **Phase 03 is cleared to start when requested.**
 
-**Current second review:** [R02 actual source-by-source 03+04 review](REVIEWS/REVIEW_03_04_WORLD_QUALITY_GATE.md) — reviewed PASS WITH DEFERRED DESIGN DEPENDENCIES. The next paired review **R03 follows Phase 06**, before Phase 07; Phase 05 has since been completed and Phase 06 is now next.
+**Current second review:** [R02 actual source-by-source 03+04 review](REVIEWS/REVIEW_03_04_WORLD_QUALITY_GATE.md) — reviewed PASS WITH DEFERRED DESIGN DEPENDENCIES. The later R03 and R04 reviews have since cleared.
 
 ## Completion definition for EVERY phase
 - [ ] Read the primary canonical sources and identify contradictions before drafting new facts.
@@ -221,7 +223,7 @@ Deepen regional wartime history while protecting the unknown ignition, moral com
 - [x] Provide veteran testimonies that disagree for believable reasons and don't dictate any PC's experiences
 - [x] Establish how 2172 body/memory/emotion restrictions were argued and implemented locally
 
-**Individual exit gate: PASSED.** Ten original global military/civilian campaigns; eight distinct regional wartime histories plus lost inland world; Ashborough civilian and battlefield chronicle; ten wartime autonomous coalitions; clinics, rail, V-TOL, shipping, water, electricity, shelter and missing names; 2172 local Compact nine legal chapters; 18 war witnesses, 18 independent three-route Keeper mysteries; war wrecks/2189 aftermath; player-safe history and [actual 06K QA](../02_WORLD/history/06K_PHASE_06_COMPLETION_AND_CONTINUITY_AUDIT.md). **R03 05+06 is now DUE and MUST PASS before Phase 07.**
+**Individual exit gate: PASSED.** Ten original global military/civilian campaigns; eight distinct regional wartime histories plus lost inland world; Ashborough civilian and battlefield chronicle; ten wartime autonomous coalitions; clinics, rail, V-TOL, shipping, water, electricity, shelter and missing names; 2172 local Compact nine legal chapters; 18 war witnesses, 18 independent three-route Keeper mysteries; war wrecks/2189 aftermath; player-safe history and [actual 06K QA](../02_WORLD/history/06K_PHASE_06_COMPLETION_AND_CONTINUITY_AUDIT.md). **R03 05+06 subsequently passed.**
 
 **Canonical books:** [06A research](../02_WORLD/history/06A_GLOBAL_MACHINE_WAR_CANON_RESEARCH_AND_THEATER_RULES_2169_2172.md) · [06B Ashborough](../02_WORLD/history/06B_ASHBOROUGH_THE_FIRST_YEARS_AND_PORT_MERIDIAN_WAR_2169_2172.md) · [06C eight theaters](../02_WORLD/history/06C_EIGHT_WAR_THEATERS_AND_THE_LOST_INLAND_WORLD_2169_2172.md) · [06D lifelines](../02_WORLD/history/06D_WARTIME_LIFELINES_TRAINS_HOSPITALS_WATER_AND_THE_MISSING.md) · [06E war coalitions](../02_WORLD/history/06E_HUMAN_SYNTHETIC_AND_MIXED_WAR_COALITIONS_2169_2172_KEEPER.md) · [06F Meridian Compact](../02_WORLD/history/06F_THE_2172_SYNTHETIC_UTILIZATION_COMPACT_LAW_AND_DEBATE.md) · [06G eighteen voices](../02_WORLD/history/06G_EIGHTEEN_WARTIME_VOICES_MEMORIES_AND_MORAL_CONFLICTS.md) · [06H eighteen cases](../02_WORLD/history/06H_EIGHTEEN_INDEPENDENT_MACHINE_WAR_MYSTERIES_AND_CASE_ARCS.md) · [06I modern war remnants](../02_WORLD/history/06I_WAR_WRECKS_CHEMICAL_SCARS_AND_SURVIVING_PLACES_2189.md) · [06L ten major campaigns](../02_WORLD/history/06L_GREAT_CAMPAIGNS_AND_THE_NEAR_FALL_OF_HUMANITY_2169_2172.md) · [06K individual audit](../02_WORLD/history/06K_PHASE_06_COMPLETION_AND_CONTINUITY_AUDIT.md) · [public 2169–2172 history](../03_PLAYER/THE_WAR_YEARS_PUBLIC_HISTORY_2169_2172.md).
 
@@ -241,25 +243,25 @@ Show how rescue infrastructure became the corporations' chosen world order.
 - [x] Write early whistleblowers, opponents, public benefits and unintended consequences
 - [x] Audit that eightfold economic design does not prove any named actor started the Machine War
 
-**Individual exit gate: PASSED.** Actual [07J individual audit](../02_WORLD/history/07J_PHASE_07_COMPLETION_AND_CONTINUITY_AUDIT.md) and fully updated canon. Public 2174 treaty and restricted 2175 design are separate, with 2173 staggered Conference/8 delegates, 6 relief cases, 12 public treaty article functions/8 ratifications, 8 restricted contract dependency levers, 8 distinct port political societies, real maritime/credit/service examples, 16 historical humans/synthetics, 18 independent three-route Keeper arcs and 16 document/provenance cards. The 2169 first aggressor remains unresolved. **R04 is WAITING FOR PHASE 08, not reviewed yet.**
+**Individual exit gate: PASSED.** Actual [07J individual audit](../02_WORLD/history/07J_PHASE_07_COMPLETION_AND_CONTINUITY_AUDIT.md) and fully updated canon. Public 2174 treaty and restricted 2175 design are separate, with 2173 staggered Conference/8 delegates, 6 relief cases, 12 public treaty article functions/8 ratifications, 8 restricted contract dependency levers, 8 distinct port political societies, real maritime/credit/service examples, 16 historical humans/synthetics, 18 independent three-route Keeper arcs and 16 document/provenance cards. The 2169 first aggressor remains unresolved. **[R04](REVIEWS/REVIEW_07_08_WORLD_QUALITY_GATE.md) subsequently passed after Phase 08.**
 
 **Phase 07 canonical sources:** [07A scope/research](../02_WORLD/history/07A_EIGHTFOLD_RECONSTRUCTION_CANON_AND_RESEARCH_AUDIT_2173_2175.md) · [07B 2173 Conference](../02_WORLD/history/07B_THE_2173_HARBOR_SURVIVAL_CONFERENCE_AND_THE_EIGHT_DELEGATIONS.md) · [07C 2174 public Accord](../02_WORLD/history/07C_THE_PUBLIC_2174_EIGHTFOLD_CONTINUITY_ACCORD.md) · [07D restricted 2175 Chain Schedule](../02_WORLD/history/07D_THE_CLASSIFIED_2175_CHAIN_SCHEDULE_AND_EIGHT_DEPENDENCY_LEVERS_KEEPER.md) · [07E eight port politics and other places](../02_WORLD/history/07E_EIGHT_PORT_RATIFICATIONS_AND_THE_PLACES_LEFT_OFF_THE_CHART.md) · [07F trade/finance/technical systems](../02_WORLD/history/07F_EIGHTFOLD_TRADE_CREDIT_CERTIFICATION_AND_REAL_ALTERNATIVES.md) · [07G sixteen lives](../02_WORLD/history/07G_SIXTEEN_RECONSTRUCTION_LIVES_FAMILIES_AND_REFORMERS.md) · [07H eighteen Keeper case arcs](../02_WORLD/history/07H_EIGHTEEN_INDEPENDENT_EIGHTFOLD_RECONSTRUCTION_MYSTERY_ARCS_KEEPER.md) · [07I treaty/contract provenance](../02_WORLD/history/07I_RECONSTRUCTION_PUBLIC_TREATY_SECRET_CONTRACTS_AND_PROVENANCE_CARDS.md) · [07J QA](../02_WORLD/history/07J_PHASE_07_COMPLETION_AND_CONTINUITY_AUDIT.md) · [public player history](../03_PLAYER/THE_EIGHTFOLD_RECONSTRUCTION_PUBLIC_HISTORY_2173_2175.md).
 
 ## Phase 08 — Postwar institutions, catastrophes and Rising (2176–2189)
-**Workstream:** History · **Status:** BASE
+**Workstream:** History · **Status:** DONE
 
 Make the road from postwar survival to 2189 visible across two decades.
 
 - [x] Preserve 2178 Breakwater Breach; 2181 liability law; 2184 Quiet Winter; 2186 Directive 14-R; 2187 archive fire; 2188 Needle Riots; 2189 Rising
-- [ ] Connect each event to who actually owned, operated and repaired the physical systems involved
-- [ ] Define its economic effects, memorials, witnesses, contested public accounts and later legal changes
-- [ ] Track school cohorts, wartime veterans, postwar-born adults and long-serving synthetic memories
-- [ ] Establish how media and public suspicion grew without everyone suddenly knowing global secrets
-- [ ] Show institutional reform alongside reaction, opportunism and human/synthetic mutual aid
-- [ ] Build crossport echoes without copy-pasting Meridian's local events worldwide
-- [ ] Audit Concordance escalation and 14-R limits against actual technology and law
+- [x] Connect each event to who actually owned, operated and repaired the physical systems involved
+- [x] Define its economic effects, memorials, witnesses, contested public accounts and later legal changes
+- [x] Track school cohorts, wartime veterans, postwar-born adults and long-serving synthetic memories
+- [x] Establish how media and public suspicion grew without everyone suddenly knowing global secrets
+- [x] Show institutional reform alongside reaction, opportunism and human/synthetic mutual aid
+- [x] Build crossport echoes without copy-pasting Meridian's local events worldwide
+- [x] Audit Concordance escalation and 14-R limits against actual technology and law
 
-**Exit gate:** Deliverable: 2176–2189 event dossiers with chronologies, public testimony and present-day consequences.
+**Exit gate: PASSED.** [08A floods and liability](../02_WORLD/history/08A_POSTWAR_STORMS_LAW_AND_PUBLIC_MEMORY_2176_2183.md) · [08B grid and retrieval](../02_WORLD/history/08B_NINE_WEEKS_OF_COLD_AND_THE_RETRIEVAL_STATE_2184_2186.md) · [08C fire, riots and Rising (Keeper)](../02_WORLD/history/08C_ASH_ON_THE_RECORD_NEEDLE_AND_THE_RISING_2187_2189_KEEPER.md) · [08D generations and eight port echoes](../02_WORLD/history/08D_THE_GENERATIONS_BEHIND_THE_WALLS_AND_EIGHT_PORT_ECHOES.md) · [08E ten optional investigations (Keeper)](../02_WORLD/history/08E_TEN_POSTWAR_MYSTERIES_AND_PROVENANCE_KEEPER.md) · [08F completion audit](../02_WORLD/history/08F_PHASE_08_COMPLETION_AND_CONTINUITY_AUDIT.md) · [Player-safe reader](../03_PLAYER/LIFE_BEHIND_THE_WALLS_PUBLIC_HISTORY_2176_2189.md). Mandatory [R04](REVIEWS/REVIEW_07_08_WORLD_QUALITY_GATE.md) reviewed; Phase 09 next.
 
 
 # BOOK II — THE PHYSICAL AND EVERYDAY WORLD

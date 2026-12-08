@@ -17,7 +17,7 @@ The city occupies a fictional North Atlantic estuary at Cape Meridian. Ashboroug
 
 ## Ashborough Square Machine War Memorial · AS-M01
 
-**Address:** **1 Ashborough Square, Ashborough, Port Meridian.** This is a public landmark above the 88 indexed sites. Its existing world-bible monument shows a human figure aiming downward at a fallen, bulky first-generation machine. The war began in Ashborough in 2169; the monument marks its official conclusion. Identities and inscription are not yet fixed and should not be invented on a public sign.
+**Address:** **1 Ashborough Square, Ashborough, Port Meridian.** This is a public landmark above the 88 indexed sites. Its existing world-bible monument shows a human figure aiming downward at a fallen, bulky first-generation machine. The war began in Ashborough in 2169; the monument was erected after the war and commemorates its ending; it does not establish a universal date for the end of fighting. Identities and inscription are not yet fixed and should not be invented on a public sign.
 
 ## Official addresses for the existing 88 indexed locations
 

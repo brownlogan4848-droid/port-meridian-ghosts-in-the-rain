@@ -10,7 +10,6 @@ Your character may be a specialist hunter, investigator, contractor or another r
 
 **Public history of Cape Meridian:** [Before the City, the Reach and the Water](CAPE_MERIDIAN_BEFORE_THE_CITY_PUBLIC_HISTORY.md) covers the inhabited estuary before its first surviving 1748 civic chart. [The Harbor That Became a City](CAPE_MERIDIAN_THE_HARBOR_CENTURIES_PUBLIC_HISTORY.md) covers 1748–2020 commerce, industry, migration, workers and changing infrastructure. These are **background materials, not required conclusions for your character**.
 
-**Public history of Cape Meridian:** [Before the City, the Reach and the Water](CAPE_MERIDIAN_BEFORE_THE_CITY_PUBLIC_HISTORY.md) covers the inhabited estuary before 1748. [The Harbor That Became a City](CAPE_MERIDIAN_THE_HARBOR_CENTURIES_PUBLIC_HISTORY.md) covers 1748–2020 commerce, industry, migration, labor and civic infrastructure. These are historical background, not required conclusions for your character.
 
 **Flood Century reading:** [When the Water Reached the Doors, 2020–2105](CAPE_MERIDIAN_THE_FLOOD_CENTURY_PUBLIC_HISTORY.md) covers Saltwater Week, the Blue Line, relief and the lead-up to the Holds without revealing future classified mysteries or requiring any character belief.
 
@@ -21,6 +20,8 @@ Your character may be a specialist hunter, investigator, contractor or another r
 **Public Machine War history:** [The War Years (2169–2172)](THE_WAR_YEARS_PUBLIC_HISTORY_2169_2172.md) explains Ashborough's 2169 fighting, civilian survival, the global wartime crisis, and Meridian's 2172 Synthetic Utilization Compact without classified current outside-world or Ghost information. It does not assign any PC a war memory, injury or allegiance.
 
 **Public Reconstruction history:** [Eight Harbors, One Continuity (2173–2175)](THE_EIGHTFOLD_RECONSTRUCTION_PUBLIC_HISTORY_2173_2175.md) explains the 2173 Conference, the genuinely lifesaving 2174 Eightfold Accord, eight different city industries and public controversies over 2175 service costs, without revealing restricted contractual architecture, corporate intentionality or hidden outside communities.
+
+**Postwar public history:** [Life Behind the Walls (2176–2189)](LIFE_BEHIND_THE_WALLS_PUBLIC_HISTORY_2176_2189.md) follows the Breakwater Breach, Quiet Winter, Saint Coil fire and the public debate around the Rising.
 
 ## Eight neighborhoods, eight kinds of trouble
 

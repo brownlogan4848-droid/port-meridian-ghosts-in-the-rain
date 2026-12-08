@@ -3,6 +3,8 @@
 **Status:** Canonical shared-world history with Keeper-only truths explicitly marked. Final chapter of the initial Port Meridian/world historical arc. Use the Eight-Port Atlas and the protected Chain Schedule dossier for the broader system.
 **Fixed anchors:** 2178 Breakwater Breach; 2181 Vicarious Responsibility Act; 2184 Quiet Winter; 2186 Directive 14-R expansion; 2187 Saint Coil Archive Fire; 2188 Needle Riots; 2189 Rising. Eight surviving major port cities in all.
 
+**Phase 08 sourcebooks (2026-12-08):** [08A floods and liability](08A_POSTWAR_STORMS_LAW_AND_PUBLIC_MEMORY_2176_2183.md) · [08B grid and retrieval](08B_NINE_WEEKS_OF_COLD_AND_THE_RETRIEVAL_STATE_2184_2186.md) · [08C fire, riots and Rising (Keeper)](08C_ASH_ON_THE_RECORD_NEEDLE_AND_THE_RISING_2187_2189_KEEPER.md) · [08D generations and eight port echoes](08D_THE_GENERATIONS_BEHIND_THE_WALLS_AND_EIGHT_PORT_ECHOES.md) · [08E ten optional investigations (Keeper)](08E_TEN_POSTWAR_MYSTERIES_AND_PROVENANCE_KEEPER.md) · [08F completion audit](08F_PHASE_08_COMPLETION_AND_CONTINUITY_AUDIT.md). [Public history](../../03_PLAYER/LIFE_BEHIND_THE_WALLS_PUBLIC_HISTORY_2176_2189.md). No new atlas sites or campaign state.
+
 > "They taught us the sea was the enemy. Then they built a wall on the other side of the city."
 > — Anonymous Port Meridian street graffito, observed in different forms.
 

@@ -36,7 +36,8 @@ No active campaign or designated player character is stored in this setting repo
 | **R03 completed audit: Phases 05 + 06** | `00_START_HERE/REVIEWS/REVIEW_05_06_WORLD_QUALITY_GATE.md`: passed after correcting 2172 law phrasing; 32 independent arcs; Phase 07 (2173–75) cleared |
 | **R02 completed audit: Phases 03 + 04** | `00_START_HERE/REVIEWS/REVIEW_03_04_WORLD_QUALITY_GATE.md`: pass with deferred design dependencies, documented corrections, Phase 05 cleared |
 | **R01 completed audit: Phases 01 + 02** | `00_START_HERE/REVIEWS/REVIEW_01_02_WORLD_QUALITY_GATE.md`: pass with deferred decisions, 0 approvals needed now; Phase 03 cleared |
-| **33-phase worldbuilding checklist (Phases 01–07 DONE; Phase 08 next; R04 after Phase 08)** | `00_START_HERE/WORLD_LORE_PHASE_MASTER_CHECKLIST.md` |
+| **33-phase worldbuilding checklist (Phases 01–08 DONE; R04 reviewed; Phase 09 next)** | `00_START_HERE/WORLD_LORE_PHASE_MASTER_CHECKLIST.md` |
+| **Phase 08: 2176–2189; R04 paired review** | `02_WORLD/history/05_LIFE_BEHIND_THE_WALLS_AND_THE_RISING.md`, `00_START_HERE/REVIEWS/REVIEW_07_08_WORLD_QUALITY_GATE.md` |
 | **Fixed canon decisions, open questions and contradictions** | `00_START_HERE/WORLD_CANON_DECISIONS_AND_OPEN_QUESTIONS.md` |
 | **Earliest history depth and ecology** | `02_WORLD/history/01A_ORIGIN_ECOLOGY_PEOPLE_AND_MEMORY_AUDIT.md`; `02_WORLD/history/01B_THE_LIVING_REACH_BEFORE_THE_CHART.md` |
 | Historical chapters and city origins | `02_WORLD/history/00_CHRONOLOGICAL_HISTORY_INDEX.md`; `02_WORLD/history/01_THE_REACH_BEFORE_THE_WALLS.md`; `02_WORLD/history/02_THE_HOLDS_AND_THE_CHARTER.md` |

@@ -101,7 +101,7 @@
 - **NEXT:** Phase 04 (2106–2141), then full A–K paired review R02 before Phase 05. The physical flood and financing claims from 03 should be aggressively tested against the original Holds/Charter financial mechanics in 04.
 
 ## Phase 04 canon expansion and R02 paired review (2026-12-07)
-**Phase 04 DONE. R02 for Phases 03+04: REVIEWED, PASS WITH DEFERRED DESIGN DEPENDENCIES.** [Actual mandatory R02 report](REVIEWS/REVIEW_03_04_WORLD_QUALITY_GATE.md), with documented repairs and full continuity scrutiny. **Phase 05 has since been completed; Phase 06 is now next**, and R03 follows completion of Phase 06.
+**Phase 04 DONE. R02 for Phases 03+04: REVIEWED, PASS WITH DEFERRED DESIGN DEPENDENCIES.** [Actual mandatory R02 report](REVIEWS/REVIEW_03_04_WORLD_QUALITY_GATE.md), with documented repairs and full continuity scrutiny. **Phases 05–08 and R03–R04 have since cleared.**
 
 **Permanent user directive:** Port Meridian is to be reworked and expanded into a deeply inhabited setting containing many independent mysterious, intensely personal, civic, corporate, inter-port, world-outside-the-walls and extraordinary arcs. The existing basic sourcebooks are foundations, **not a restrictive ceiling**; authored compatible details are genuine canon, and prior compatible material can be deepened and carefully revised with provenance. [Living Mystery Ecosystem and Campaign Depth Standard](LIVING_MYSTERY_ECOSYSTEM_AND_CAMPAIGN_DEPTH_STANDARD.md). Never assume every case is secretly one conspiracy or that a case cannot end.
 
@@ -174,7 +174,7 @@
 **Phase 07 NOW NEXT (R03 PASSED):** 2173 Harbor Survival Conference, 2174 Eightfold Continuity Accord, 2175 classified Chain Schedule; another ambitious independently playable sourcebook era, not a three-mission railroad. Full delegated creative authority remains active, subject to PC ownership and protected fixed rulings.
 
 ## Phase 07: The Eightfold Reconstruction (2173–2175) — canonical expansion (2026-12-08)
-**Phase 07 DONE**, all 8 tasks complete. **R03 was previously REVIEWED**, [Phase 07 individual source QA](../02_WORLD/history/07J_PHASE_07_COMPLETION_AND_CONTINUITY_AUDIT.md) is complete after integration, and **R04 is WAITING FOR EVEN PHASE 08**, not approved or passed yet. This ledger records newly canonical, **actual** historic facts, not proposals or mandatory present-day storylines.
+**Phase 07 DONE**, all 8 tasks complete. **R03 was previously REVIEWED**, [Phase 07 individual source QA](../02_WORLD/history/07J_PHASE_07_COMPLETION_AND_CONTINUITY_AUDIT.md) is complete after integration, and **[R04](REVIEWS/REVIEW_07_08_WORLD_QUALITY_GATE.md) has since passed after Phase 08.** This ledger records newly canonical, **actual** historic facts, not proposals or mandatory present-day storylines.
 
 **The distinction fundamental to this era:** the **2173 Conference** made nonbinding provisional decisions; the **2174 Eightfold Continuity Accord** was a public, useful, locally ratified interport treaty; the **2175 Chain Schedule** was a later deliberately restrictive **private contract and finance architecture**, separate from the **2141 Meridian Annex Zero** and the **2189 Salt Ledger**. The elite designed postwar dependence; no newly established fact makes them the original 2169 war instigator.
 
@@ -198,11 +198,23 @@
 | C095 | ESTABLISHED KEEPER | **Eighteen** EFT-01–18 **dormant** separate case arcs, all with independently obtainable (A) physical/(B) social/(C) archival paths, real next actions and multiple endings | `02_WORLD/history/07H_EIGHTEEN_INDEPENDENT_EIGHTFOLD_RECONSTRUCTION_MYSTERY_ARCS_KEEPER.md`; only EFT-18 necessarily targets systemic design |
 | C096 | ESTABLISHED KEEPER | **Sixteen** provenance cards distinguish 2173 draft, 2174 treaty/implementations and 2175 private riders, including legitimate source privacy and contaminated records | 07I; no one file establishes global culprit/each settlement's fate |
 | C097 | ESTABLISHED PUBLIC | [Eight Harbors, One Continuity — 2173–75](../03_PLAYER/THE_EIGHTFOLD_RECONSTRUCTION_PUBLIC_HISTORY_2173_2175.md) includes public history/controversy, omits the Chain Schedule and protected current inhabited-world strategic intelligence | player-safe handout; public isn't automatic PC knowledge |
-| C098 | VERIFIED EDITORIAL | Phase 07 individual QA and original Chapter IV, world/chronology indexes, README, AGENTS, Keeper fast index, player guide and checklist integrated on `main`; **Phase 08 next; R04 after 08** | `02_WORLD/history/07J_PHASE_07_COMPLETION_AND_CONTINUITY_AUDIT.md` |
+| C098 | VERIFIED EDITORIAL | Phase 07 individual QA and original Chapter IV, world/chronology indexes, README, AGENTS, Keeper fast index, player guide and checklist integrated on `main`; later Phase 08 and R04 also complete | `02_WORLD/history/07J_PHASE_07_COMPLETION_AND_CONTINUITY_AUDIT.md` |
 
 **Protected/undecided (not a request for routine approvals):** exact 2169 first shot and ultimate worldwide ending, identities on Ashborough Square statue, full Ghost founding lineage, other two T.A.S. governors and sanctuary location, any modern individual Phenom sponsor, particular future clinic/current case culpability until evidence is set, exact foreign port coordinates/census, and all player-owned memories. Historic Four-Well viability **in 2175** is decided; its exact **2189** fate is **not**.
 
-**Next sourcebook phase:** 08, 2176–2189 civic life, postwar catastrophes and the Rising. It should honor new 2173–75 institutions without flattening every later incident into one 2175 contract. Following full Phase 08 authoring, perform the actual mandatory **R04 paired cumulative review of 07+08 before Phase 09**. No approval queue required to begin 08.
+## Phase 08 decisions: 2176–2189
+| ID | Status | Decision | Source and limits |
+|---|---|---|---|
+| C099 | ESTABLISHED KEEPER | The Breach's physical constraints and unequal routing both mattered; a separate sign-off for deviations survives | [08A](../02_WORLD/history/08A_POSTWAR_STORMS_LAW_AND_PUBLIC_MEMORY_2176_2183.md); particular signers not assigned |
+| C100 | ESTABLISHED, LOCAL | 2181 owner liability is not a lease invoice, search power or general medical consent | [08A](../02_WORLD/history/08A_POSTWAR_STORMS_LAW_AND_PUBLIC_MEMORY_2176_2183.md) |
+| C101 | ESTABLISHED, LOCAL | Quiet Winter rationing lasted nine weeks; feeder status does not establish building service | [08B](../02_WORLD/history/08B_NINE_WEEKS_OF_COLD_AND_THE_RETRIEVAL_STATE_2184_2186.md); not a global outage |
+| C102 | ESTABLISHED, LOCAL | 2186 expansion and later post-2188 S-RED are distinct; registry, license, bond and warrant attest to different things | [08B](../02_WORLD/history/08B_NINE_WEEKS_OF_COLD_AND_THE_RETRIEVAL_STATE_2184_2186.md) |
+| C103 | ESTABLISHED | Archive custody, clinic-lot provenance and media copies show different kinds of failure and survival | [08C](../02_WORLD/history/08C_ASH_ON_THE_RECORD_NEEDLE_AND_THE_RISING_2187_2189_KEEPER.md); no central or historical culprit newly fixed |
+| C104 | ESTABLISHED KEEPER | Concordance is a contested path from safety proposals to compatible local service and possible coercion, not a guaranteed 2189 activation | [08C](../02_WORLD/history/08C_ASH_ON_THE_RECORD_NEEDLE_AND_THE_RISING_2187_2189_KEEPER.md) |
+| C105 | ESTABLISHED | Cohorts, daily life and eight distinct civic responses | [08D](../02_WORLD/history/08D_THE_GENERATIONS_BEHIND_THE_WALLS_AND_EIGHT_PORT_ECHOES.md); no global war end implied |
+| C106 | ESTABLISHED KEEPER | Ten optional PW situations with separate routes and endings | [08E](../02_WORLD/history/08E_TEN_POSTWAR_MYSTERIES_AND_PROVENANCE_KEEPER.md); not live incidents or new numbered published cases |
+
+**[R04](REVIEWS/REVIEW_07_08_WORLD_QUALITY_GATE.md) reviewed; zero approvals required for Phase 09.** Exact historical culprits, protected people and map geometry remain deferred at the relevant design gates.
 
 ## Current editorial conflicts/risks to watch
 **R01 • High • New physical detail versus interactive map.** The earliest estuary may have buried streams, old landings and marsh gradients, but all exact modern placements must be compared with existing Meridian streets, 88 locations and travel connectivity. **Status:** pending map-linked review, no objective contradiction claimed.
