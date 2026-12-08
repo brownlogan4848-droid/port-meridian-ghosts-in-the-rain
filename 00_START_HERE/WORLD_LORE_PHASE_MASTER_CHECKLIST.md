@@ -1,5 +1,5 @@
 # PORT MERIDIAN — WORLD DEVELOPMENT MASTER PHASE CHECKLIST
-**Version:** 1.0 · 2026-12-07 · Repository worldbuilding plan, **not a simulated session or current campaign state**.
+**Version:** 1.1 · 2026-12-07 · Repository worldbuilding plan, **not a simulated session or current campaign state**.
 
 **Purpose:** A complete, actionable, beginning-to-end expansion plan that takes *Port Meridian: Ghosts in the Rain* from its earliest history to an independently functioning 2189 eight-port world and a human-Keeper-ready tabletop system. The human Keeper makes canon decisions; the assistant researches, proposes, writes, audits and saves source files phase by phase.
 
@@ -94,6 +94,8 @@ Build the rules for expanding lore without contradictory or leaked canon.
 - [x] Assign authority, public/secret audiences and source/index links to all new Phase 01 lore topics; keep doing this for later phases
 - [ ] Establish release/version stamps for public gazetteer, Keeper book, website data and generated adventures
 - [ ] Add automated checks for broken links, duplicate names, date errors, accidental secret words and incompatible files
+
+- [x] Install mandatory two-phase cumulative review protocol: 16 pair gates, A–K audit, approval register, first R01 actual report and "continue with the next phase" automatic routing. [Review Protocol](BI_PHASE_WORLD_REVIEW_PROTOCOL.md) / [R01 Results](REVIEWS/REVIEW_01_02_WORLD_QUALITY_GATE.md).
 
 **Exit gate:** Deliverable: stable editorial protocol, change log, contradiction ledger and links that always indicate the current canon.
 
