@@ -1,6 +1,8 @@
 # THE GHOST PROGRAM — FOUNDING, PURPOSE, GOVERNANCE AND KNOWLEDGE
 **Status: Canonical shared-world, Keeper-only. User-defined five foundational answers, 2026-11-30.** This is worldbuilding, not a live tabletop update. Keep player knowledge, public rumor and Keeper truth separate. Does not imply any specific player character has discovered T.A.S. or the secret global history.
 
+**Expanded Keeper-only civilian origins:** [The First Circle, 2107–2141](../02_WORLD/history/04C_THE_FIRST_CIRCLE_CIVILIAN_RESISTANCE_2107_2141_KEEPER.md) establishes the Window Ledger, two-custodian evidence practice, ethical disagreements and local limited operations under Holds. The original founders' identities/count, eventual mind-upload dates and Long Memory conscious-continuity question remain appropriately protected. It does **not** make the public Open Shore Petition a Ghost-controlled front or transfer the group's future synth sanctuary mission backward into the year 2107.
+
 ## 1. Civilian origins before the Ghost Program's modern form
 The Ghost Program arose from a group of **ordinary Port Meridian-area civilians** who banded together long ago when they saw corporations moving into the region under the banner of reconstruction and reclamation. The people saw that rebuilding could also give corporate interests enduring power over land, services, residents and the future of their home. They withdrew into secrecy and protected one another. **The original founding circle formed in 2107**, as an organized secret civilian group in the old Cape Meridian harbor communities. Over many decades, this network **became the modern Ghost Program**.
 
