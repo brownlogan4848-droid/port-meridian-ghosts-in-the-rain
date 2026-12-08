@@ -27,6 +27,11 @@
 
 **[Mandatory R02 quality review of Phases 03+04](00_START_HERE/REVIEWS/REVIEW_03_04_WORLD_QUALITY_GATE.md)** — passed with documented fixes and deferred map/specific lore research. This review and the [permanent many-story design standard](00_START_HERE/LIVING_MYSTERY_ECOSYSTEM_AND_CAMPAIGN_DEPTH_STANDARD.md) govern future world expansion.
 
+## Phase 05 complete: The Machine Years (2142–2168)
+[Science and canon boundaries](02_WORLD/history/05A_SYNTHETIC_AGE_CANON_SCIENCE_AND_TECHNOLOGY_AUDIT.md) · [prewar industrial city](02_WORLD/history/05B_THE_CITY_THAT_EMPLOYED_MACHINES_2142_2158.md) · [specific **2159 First Synthetic Freight Accord**](02_WORLD/history/05C_THE_2159_FIRST_SYNTHETIC_FREIGHT_ACCORD.md) · [machine memory and testimony](02_WORLD/history/05D_THE_YEARS_OF_MEMORY_REFUSAL_AND_TESTIMONY_2160_2168.md) · [chassis and memory engineering](02_WORLD/history/05E_PREWAR_SYNTHETIC_GENERATIONS_MEMORY_AND_SAFETY_BIBLE.md) · [prewar eight-region trade](02_WORLD/history/05F_PREWAR_EIGHT_COASTAL_REGIONS_AND_MACHINE_TRADE_2142_2168.md) · [thirteen historical human/machine lives](02_WORLD/history/05G_THIRTEEN_LIVES_THE_SYNTHETIC_AGE_AND_ORDINARY_WORLD.md) · [fourteen independent synthetic-age mysteries](02_WORLD/history/05H_FOURTEEN_INDEPENDENT_SYNTHETIC_AGE_MYSTERY_ARCS.md) · [safe player history](03_PLAYER/THE_MACHINE_YEARS_PORT_MERIDIAN_PUBLIC_HISTORY_2142_2168.md) · [Phase 05 QA](02_WORLD/history/05I_PHASE_05_COMPLETION_AND_CONTINUITY_AUDIT.md).
+
+**Next Phase 06:** 2169–2175 Global Machine War, Port Compact and the eight surviving harbor foundations; then **mandatory R03 review of Phases 05+06** before Phase 07. Existing history remains a foundation for expanded **canonical** setting work, not a ceiling on the world's mysteries or extraordinary events.
+
 ## Start here
 1. [Keeper quick start](00_START_HERE/KEEPER_BOOTSTRAP.md): how to build and run your own game.
 2. [Source index](00_START_HERE/KEEPER_FAST_INDEX.md): where each kind of canon lives.
