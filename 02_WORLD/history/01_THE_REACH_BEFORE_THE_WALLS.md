@@ -11,6 +11,8 @@
 >
 > — Attributed to an unnamed harbor archivist in a later oral history; authorship unverified.
 
+**Additional Phase 01 canonical detail:** [The First Working Shores](01C_THE_FIRST_WORKING_SHORES_LIVES_CROSSINGS_AND_MEMORY.md) introduces the inhabited working environments and a small original pre-1748 harbor cast. [Evidence of the First Reach](01D_EARLY_REACH_SOURCE_CARDS_AND_THREE_ROUTE_MYSTERIES.md) gives six historical source cards and independent clue routes. [Public historical excerpt](../../03_PLAYER/CAPE_MERIDIAN_BEFORE_THE_CITY_PUBLIC_HISTORY.md) is safe to share with players. All exact historical geography must be checked against [Municipal Street Atlas 2189](../MUNICIPAL_STREET_ATLAS_2189.md) and the existing interactive map.
+
 ## 1. The place before the city
 
 Port Meridian occupies a fictional North Atlantic estuary on Cape Meridian. Long before one government claimed it, the region was a system of navigable deep channels, tidal flats, sheltered coves, wooded higher banks, storm-beaten outer reaches and creeks threading brackish wetlands. The cape's physical usefulness and its danger were inseparable. Ships could shelter and repair there, but storms pushed salt water inland through narrow openings and over the low ground.
