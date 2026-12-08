@@ -1,6 +1,6 @@
 # PHASE 01 — THE REACH BEFORE THE FIRST HARBOR CHART
 ## Source audit, safe additions and unanswered founding questions
-**Working phase:** 01 of `00_START_HERE/WORLD_LORE_PHASE_MASTER_CHECKLIST.md`. **Status:** IN PROGRESS, not complete. **Period:** before 1748, with links to later 2189 physical and social history.
+**Working phase:** 01 of `00_START_HERE/WORLD_LORE_PHASE_MASTER_CHECKLIST.md`. **Status:** INITIAL AUDIT COMPLETE; overall Phase 01 DONE on 2026-12-07. **Period:** before 1748, with links to later 2189 physical and social history.
 **Scope:** Audit the established Chapter I, deepen plausible physical/societal inheritance without inventing specific real Indigenous nations, and identify what can be canonized now versus what needs deliberate human-Keeper choice.
 
 ## 1. Sources audited
@@ -122,4 +122,4 @@ Before marking Phase 01 DONE in the master checklist:
 - Make available at least three independent routes for any central historic revelation.
 - Add any final chosen names or dates to the canon ledger after explicit Keeper approval.
 
-**Progress as of 2026-12-07:** audited sources and existing 2189 municipal map labels; new physical/social world canon is in `01B_THE_LIVING_REACH_BEFORE_THE_CHART.md` and `01C_THE_FIRST_WORKING_SHORES_LIVES_CROSSINGS_AND_MEMORY.md`; six bounded clue cards in `01D_EARLY_REACH_SOURCE_CARDS_AND_THREE_ROUTE_MYSTERIES.md`; a player-safe history in `03_PLAYER/CAPE_MERIDIAN_BEFORE_THE_CITY_PUBLIC_HISTORY.md`. **Phase 01 stays ACTIVE pending final cultural-landscape/memorial check and source-link QA.** Exact Indigenous nation names, treaties and modern watercourse coordinates remain deliberately undecided.
+**Phase 01 completed 2026-12-07:** audited sources and the 2189 municipal atlas; 01B/01C establish material and human life, 01D contains six bounded investigative evidence cards, 01E handles seasonality/kinship/mourning respectfully, 01F reviews continuity and source links, and `03_PLAYER/CAPE_MERIDIAN_BEFORE_THE_CITY_PUBLIC_HISTORY.md` provides safe public history. Exact Indigenous nation names, treaties and specific ancient watercourse coordinates remain deliberately undecided for responsible later research, not Phase 01 deficits.
