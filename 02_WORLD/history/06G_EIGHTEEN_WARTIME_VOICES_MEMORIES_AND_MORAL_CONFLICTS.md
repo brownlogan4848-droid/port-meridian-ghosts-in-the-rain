@@ -105,11 +105,11 @@ Each card gives **voice, motive, limit, and surviving potential evidence**, with
 **Knowledge:** orders within one local security post and the release appeal. **Not:** a first-war mastermind or every detainee's fate.
 **Traces:** detention custody, hospital service records, civilian appeal witness. **No blanket forgiveness** for subsequent helpful behavior.
 
-### WIT-18 — Mica-28, an independent machine salvage helper
+### WIT-18 — Ilex-28, an independent machine salvage helper
 **Synthetic; disputed region, 2172.** Helped retrieve mixed war wounded, then refused to disclose a hiding civilian's address to an armed patrol. A later official called this disobedience; the civilian believed it was a lifesaving choice.
 **Knowledge:** actual salvage sites and a protected person, not any prophetic war secret.
 **Traces:** physically recovered patient transfer tags, separate protected testimony with consent, patrol incident reports.
-**Name firewall:** **Mica-28 is unrelated to any modern MICA-series character** absent a specifically documented hardware/design lineage. If this name risks confusion at an actual table, a Keeper may use its serial without implying identity. This source does not alter or reveal the existing Mica case truth.
+**Character firewall:** Ilex-28's history does not establish any modern synthetic's origin, war allegiance, identity or relationship with an unrelated existing case.
 
 ## The war's six different kinds of memory
 - **Official victory memory:** events simplified into courage and survival, often with genuine acts and omitted victims.
