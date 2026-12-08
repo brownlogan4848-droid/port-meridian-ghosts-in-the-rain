@@ -285,6 +285,16 @@ Primary sources: [Ghost founding and workflow](../08_KEEPER/GHOST_PROGRAM_FOUNDI
 
 [Phase 12 audit](../02_WORLD/12E_PHASE_12_CONTINUITY_AUDIT.md) and [R06](REVIEWS/REVIEW_11_12_WORLD_QUALITY_GATE.md) complete; Phase 13 next. R06 repaired public Synthetic Age spoiler, staged foreign handouts, conditional Concordance pressure and power redundancy. Visual alignment remains deferred.
 
+## Phase 13 decisions (2026-12-08)
+| ID | Status | Decision |
+|---|---|---|
+| C136 | ESTABLISHED | Continuity Docket records physical feasibility, lifesaving authority and commercial priority separately; rooted in existing inquiry, Breach and Quiet Winter procedures, not new law or central database. [13A](../02_WORLD/13A_THE_MACHINERY_OF_SURVIVAL.md) |
+| C137 | ESTABLISHED METHOD | Interconnected service architecture, finite redundancy, reciprocal human/synthetic labor and safe refusal; all capacity examples illustrative, no surveyed grid or exact facilities newly fixed. |
+| C138 | KEEPER EXAMPLES | Three separate optional institutional consequences; no active case or Ghost affiliation. [13B](../02_WORLD/13B_THE_PRICE_OF_CONTINUITY_KEEPER.md) |
+| C139 | LOCKED EDITORIAL | Prioritize consequential lore, avoid mundane exhaustive detail; maintain full phase/review gates. [13C](../02_WORLD/13C_INFRASTRUCTURE_REFERENCE_AND_AUDIT.md) |
+
+Phase 13 complete; Phase 14 next; R07 waits for even partner. Reconciled 08A public knowledge with 11A. No changes to protected mysteries, rules or map.
+
 ## Current editorial conflicts/risks to watch
 **R01 • High • New physical detail versus interactive map.** The earliest estuary may have buried streams, old landings and marsh gradients, but all exact modern placements must be compared with existing Meridian streets, 88 locations and travel connectivity. **Status:** Phase 09 reconciled comparative terrain and MR-25 with the source atlas and 88 keyed sites ([09D](../02_WORLD/global/09D_CAPE_MERIDIAN_TERRAIN_AND_LIVING_CONNECTIONS.md)); exact elevations, drainage geometry and interactive map verification are still deferred.
 
