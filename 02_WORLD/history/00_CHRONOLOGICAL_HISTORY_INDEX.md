@@ -13,6 +13,10 @@
 
 **Next chronological depth pass:** Phase 03 (2020–2105) flood and finance crisis. Existing Chapter I dates remain unchanged.
 
+**Phase 03 complete (2026-12-07), 2020–2105:** [hydrology and canon audit](03A_FLOOD_CENTURY_CANON_AND_RESEARCH_AUDIT_2020_2105.md) · [rising water](03B_RISING_WATER_AND_UNEQUAL_PROTECTION_2020_2057.md) · [2058 six days](03C_SALTWATER_WEEK_SIX_DAYS_2058.md) · [2059–2089 Blue Line](03D_BLUE_LINE_AND_THE_PRICE_OF_SAFETY_2059_2089.md) · [2090–2105 negotiations](03E_LAST_SEPARATE_YEARS_2090_2105.md) · [historic cast and civic life](03F_FAMILIES_RESCUERS_AND_CIVIC_INSTITUTIONS_2020_2105.md) · [eight three-route flood evidence dossiers](03G_PRE_2106_FLOOD_SYSTEMS_AND_EVIDENCE_PLAYBOOK.md) · [player-safe public history](../../03_PLAYER/CAPE_MERIDIAN_THE_FLOOD_CENTURY_PUBLIC_HISTORY.md) · [individual Phase 03 QA](03H_PHASE_03_COMPLETION_AND_CONTINUITY_AUDIT.md).
+
+**Upcoming work:** Phase 04 (2106–2141 Holds, Ghost founders and Charter); then **R02 mandatory paired review of 03+04** before Phase 05.
+
 ## The five established historical chapters
 | Chapter | Period | Canonical source | Principal event |
 |---|---|---|---|
