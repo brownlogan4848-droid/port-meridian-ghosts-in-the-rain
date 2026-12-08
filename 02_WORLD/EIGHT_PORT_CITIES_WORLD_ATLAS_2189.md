@@ -4,6 +4,8 @@
 > "There are eight harbors left to civilization. Each one can save the others. Each one can starve the others."
 > — Popular interport freight proverb; attribution unknown.
 
+**Phase 09 companion:** [Eight living coasts](global/09A_THE_EIGHT_COASTS_LIVING_ENVIRONMENTAL_GAZETTEER.md) and [water, weather and passage](global/09B_WATER_WEATHER_AND_PASSAGE_KEEPER_GUIDE.md) preserve the placements below while deepening habitats and recovery. [Player field reader](../03_PLAYER/THE_COASTS_WE_LIVE_BY_PUBLIC_PRIMER_2189.md).
+
 ## 1. The setting's new global premise
 By **2189**, the devastated post-2169 world contains **eight major surviving fortified port cities**. All are coastal or estuarine, have maritime access, protected civilian populations, dense urban services and inseparable **human and synthetic labor**. They are not eight equal pieces of a centralized empire. Local politics, corporate ownership, geography and law differ. A true cooperative partnership exists among some workers and families, even where statutes deny synthetic personhood.
 

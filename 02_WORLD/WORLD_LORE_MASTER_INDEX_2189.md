@@ -5,7 +5,7 @@
 > "The world is smaller than the charts remember, but a life is no smaller for being lived at its edges."
 
 ## Mandatory cumulative quality gates
-Every **two content phases**, perform an actual source-by-source and cumulative review before the next phase: [World Review Protocol](../00_START_HERE/BI_PHASE_WORLD_REVIEW_PROTOCOL.md), [16-gate checklist](../00_START_HERE/WORLD_LORE_PHASE_MASTER_CHECKLIST.md), [R01 completed review of Phases 01–02](../00_START_HERE/REVIEWS/REVIEW_01_02_WORLD_QUALITY_GATE.md). **Phases 01–08 complete; [R04 (07+08)](../00_START_HERE/REVIEWS/REVIEW_07_08_WORLD_QUALITY_GATE.md) reviewed; Phase 09 next.** Protect user-approved canon and do not demand answers for optional unknowns.
+Every **two content phases**, perform an actual source-by-source and cumulative review before the next phase: [World Review Protocol](../00_START_HERE/BI_PHASE_WORLD_REVIEW_PROTOCOL.md), [16-gate checklist](../00_START_HERE/WORLD_LORE_PHASE_MASTER_CHECKLIST.md), [R01 completed review of Phases 01–02](../00_START_HERE/REVIEWS/REVIEW_01_02_WORLD_QUALITY_GATE.md). **Phases 01–09 complete; [R04 (07+08)](../00_START_HERE/REVIEWS/REVIEW_07_08_WORLD_QUALITY_GATE.md) reviewed. Phase 10 next, then R05.** Protect user-approved canon and do not demand answers for optional unknowns.
 
 ## Ongoing chronological world expansion
 **[33-phase World Development Master Checklist](../00_START_HERE/WORLD_LORE_PHASE_MASTER_CHECKLIST.md)** tracks the complete beginning-to-end work program, phase status and individual tasks. **[Canon Decision & Conflict Register](../00_START_HERE/WORLD_CANON_DECISIONS_AND_OPEN_QUESTIONS.md)** protects fixed facts and undecided mysteries.
@@ -112,6 +112,7 @@ Every **two content phases**, perform an actual source-by-source and cumulative 
 | **Technology and infrastructure** | [The Working World](global/TECHNOLOGY_CYBERNETICS_MACHINES_AND_PHYSICAL_LIMITS.md) | synth bodies, implants, memory, energy, transit, communications, limits |
 | **Populations and resource scaling** | [Who Is Left?](global/POPULATION_DENSITY_WORK_AND_RESOURCES_2189.md) | approximate seven-port populations, source-specific Meridian figures, labor/food/water realism |
 | **Weather and ocean ecology** | [The Open Sea](global/OCEANS_WEATHER_WAR_WRECKS_AND_THE_OPEN_SEA.md) | climates, salvagers, wrecks, maritime hazards and life at sea |
+| **Phase 09 coastal setting** | [Gazetteer](global/09A_THE_EIGHT_COASTS_LIVING_ENVIRONMENTAL_GAZETTEER.md) · [Hazards and passage](global/09B_WATER_WEATHER_AND_PASSAGE_KEEPER_GUIDE.md) · [Ruins and resource rights](global/09C_WHAT_GREW_BACK_RUINS_AND_RESOURCE_RIGHTS.md) · [Meridian terrain](global/09D_CAPE_MERIDIAN_TERRAIN_AND_LIVING_CONNECTIONS.md) · [Keeper situations](global/09E_EIGHT_COASTAL_MYSTERIES_KEEPER.md) | [Phase audit](global/09F_PHASE_09_SOURCE_AND_CONTINUITY_AUDIT.md) · [Player primer](../03_PLAYER/THE_COASTS_WE_LIVE_BY_PUBLIC_PRIMER_2189.md) |
 | **Port Meridian's local operations** | [Living City Operations](LIVING_CITY_OPERATIONS.md) | districts, ordinary jobs, location logic, civic services |
 | **Personhood and the Rising** | [The Unfinished Self](EMERGENT_PERSONHOOD.md) | authentic synthetic inner life and no magical soul test |
 

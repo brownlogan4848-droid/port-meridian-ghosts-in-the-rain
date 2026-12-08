@@ -44,7 +44,8 @@ The previous setting was far too narrow when framed as just a few simple campaig
 - **Phase 07 — DONE (2026-12-08).** 2173 Conference, public 2174 twelve-article Accord, restricted 2175 eight-lever Chain Schedule, 8 city cultures, 16 historic people, 16 documentary source cards, 18 independent mystery arcs, player-safe history and [individual Phase 07 audit](../02_WORLD/history/07J_PHASE_07_COMPLETION_AND_CONTINUITY_AUDIT.md).
 - **Phase 08 — DONE (2026-12-08).** Seven dated dossiers across five connected sources, plus public reader and [individual QA](../02_WORLD/history/08F_PHASE_08_COMPLETION_AND_CONTINUITY_AUDIT.md).
 - **R04 (Phases 07+08) — REVIEWED, PASS WITH DEFERRED DECISIONS.** [Full A–K audit](REVIEWS/REVIEW_07_08_WORLD_QUALITY_GATE.md).
-- **Next: Phase 09** (Global geography, oceans, climate and damaged biosphere).
+- **Phase 09 — DONE (2026-12-08).** Eight living coasts, five corridor families, four hazard bands, recovery and extraction, Meridian terrain audit, eight optional investigations and [individual QA](../02_WORLD/global/09F_PHASE_09_SOURCE_AND_CONTINUITY_AUDIT.md).
+- **Next: Phase 10** (maritime network, migration, travel and communications). R05 waits for Phase 10.
 - **Protected uncertainties:** exact fictional national geography, individual Indigenous nation/language/treaty, historic street alignment, document survival and specific case culprits. These are deliberate, not secretly decided.
 - **No play effect:** changing this checklist does not advance time, resolve a case or assign character backstory.
 
@@ -60,7 +61,7 @@ The previous setting was far too narrow when framed as just a few simple campaig
 | R02 | 03–04 | Phase 05 | **[x] REVIEWED — PASS WITH DEFERRED DESIGN DEPENDENCIES, 2026-12-07** | [Actual R02 QA](REVIEWS/REVIEW_03_04_WORLD_QUALITY_GATE.md) |
 | R03 | 05–06 | Phase 07 | **[x] REVIEWED — PASS WITH CORRECTED CONTINUITY ISSUE AND DEFERRED IMPLEMENTATION DEPENDENCIES, 2026-12-08** | [Actual R03 report](REVIEWS/REVIEW_05_06_WORLD_QUALITY_GATE.md) |
 | R04 | 07–08 | Phase 09 | **[x] REVIEWED — PASS WITH DEFERRED DECISIONS, 2026-12-08** | [R04 report](REVIEWS/REVIEW_07_08_WORLD_QUALITY_GATE.md) |
-| R05 | 09–10 | Phase 11 | [ ] PENDING | Create `REVIEWS/REVIEW_09_10_WORLD_QUALITY_GATE.md` when due |
+| R05 | 09–10 | Phase 11 | [ ] WAITING FOR PHASE 10 (09 DONE) | Create `REVIEWS/REVIEW_09_10_WORLD_QUALITY_GATE.md` after Phase 10 |
 | R06 | 11–12 | Phase 13 | [ ] PENDING | Create `REVIEWS/REVIEW_11_12_WORLD_QUALITY_GATE.md` when due |
 | R07 | 13–14 | Phase 15 | [ ] PENDING | Create `REVIEWS/REVIEW_13_14_WORLD_QUALITY_GATE.md` when due |
 | R08 | 15–16 | Phase 17 | [ ] PENDING | Create `REVIEWS/REVIEW_15_16_WORLD_QUALITY_GATE.md` when due |
@@ -261,26 +262,26 @@ Make the road from postwar survival to 2189 visible across two decades.
 - [x] Build crossport echoes without copy-pasting Meridian's local events worldwide
 - [x] Audit Concordance escalation and 14-R limits against actual technology and law
 
-**Exit gate: PASSED.** [08A floods and liability](../02_WORLD/history/08A_POSTWAR_STORMS_LAW_AND_PUBLIC_MEMORY_2176_2183.md) · [08B grid and retrieval](../02_WORLD/history/08B_NINE_WEEKS_OF_COLD_AND_THE_RETRIEVAL_STATE_2184_2186.md) · [08C fire, riots and Rising (Keeper)](../02_WORLD/history/08C_ASH_ON_THE_RECORD_NEEDLE_AND_THE_RISING_2187_2189_KEEPER.md) · [08D generations and eight port echoes](../02_WORLD/history/08D_THE_GENERATIONS_BEHIND_THE_WALLS_AND_EIGHT_PORT_ECHOES.md) · [08E ten optional investigations (Keeper)](../02_WORLD/history/08E_TEN_POSTWAR_MYSTERIES_AND_PROVENANCE_KEEPER.md) · [08F completion audit](../02_WORLD/history/08F_PHASE_08_COMPLETION_AND_CONTINUITY_AUDIT.md) · [Player-safe reader](../03_PLAYER/LIFE_BEHIND_THE_WALLS_PUBLIC_HISTORY_2176_2189.md). Mandatory [R04](REVIEWS/REVIEW_07_08_WORLD_QUALITY_GATE.md) reviewed; Phase 09 next.
+**Exit gate: PASSED.** [08A floods and liability](../02_WORLD/history/08A_POSTWAR_STORMS_LAW_AND_PUBLIC_MEMORY_2176_2183.md) · [08B grid and retrieval](../02_WORLD/history/08B_NINE_WEEKS_OF_COLD_AND_THE_RETRIEVAL_STATE_2184_2186.md) · [08C fire, riots and Rising (Keeper)](../02_WORLD/history/08C_ASH_ON_THE_RECORD_NEEDLE_AND_THE_RISING_2187_2189_KEEPER.md) · [08D generations and eight port echoes](../02_WORLD/history/08D_THE_GENERATIONS_BEHIND_THE_WALLS_AND_EIGHT_PORT_ECHOES.md) · [08E ten optional investigations (Keeper)](../02_WORLD/history/08E_TEN_POSTWAR_MYSTERIES_AND_PROVENANCE_KEEPER.md) · [08F completion audit](../02_WORLD/history/08F_PHASE_08_COMPLETION_AND_CONTINUITY_AUDIT.md) · [Player-safe reader](../03_PLAYER/LIFE_BEHIND_THE_WALLS_PUBLIC_HISTORY_2176_2189.md). Mandatory [R04](REVIEWS/REVIEW_07_08_WORLD_QUALITY_GATE.md) reviewed; Phase 09 has since cleared.
 
 
 # BOOK II — THE PHYSICAL AND EVERYDAY WORLD
 
 ## Phase 09 — Global geography, oceans, climate and damaged biosphere
-**Workstream:** World systems · **Status:** BASE
+**Workstream:** World systems · **Status:** DONE
 
 Ground weather, terrain, ecology, salvage and surviving habitability.
 
 - [x] Retain broad fictional coasts for eight ports without fabricated coordinates
-- [ ] Delineate regions, oceans, plausible crossings, habitats and hazard intensity
-- [ ] Trace climate risks and water, soil, fish and storm cycles region by region
-- [ ] Specify what prewar nature survived and which contamination zones genuinely endanger life
-- [ ] Develop wildlife, fisheries, pests and coastal agriculture without false total sterilization
-- [ ] Describe abandoned roads, rail, cables, dams, ports, mining and ruin distribution
-- [ ] Identify realistic natural-resource sources and extraction conflicts with inhabitants
-- [ ] Reconcile Meridian terrain/map with canonical eight districts and physical connections
+- [x] Delineate regions, oceans, plausible crossings, habitats and hazard intensity
+- [x] Trace climate risks and water, soil, fish and storm cycles region by region
+- [x] Specify what prewar nature survived and which contamination zones genuinely endanger life
+- [x] Develop wildlife, fisheries, pests and coastal agriculture without false total sterilization
+- [x] Describe abandoned roads, rail, cables, dams, ports, mining and ruin distribution
+- [x] Identify realistic natural-resource sources and extraction conflicts with inhabitants
+- [x] Reconcile Meridian terrain/map with canonical eight districts and physical connections
 
-**Exit gate:** Deliverable: grounded ecological/environmental gazetteer, qualitative hazard bands, no mandatory seven-port maps.
+**Exit gate: PASSED.** [Eight living coasts](../02_WORLD/global/09A_THE_EIGHT_COASTS_LIVING_ENVIRONMENTAL_GAZETTEER.md) · [Water, weather and passage](../02_WORLD/global/09B_WATER_WEATHER_AND_PASSAGE_KEEPER_GUIDE.md) · [Recovering habitats, ruins and resources](../02_WORLD/global/09C_WHAT_GREW_BACK_RUINS_AND_RESOURCE_RIGHTS.md) · [Cape Meridian terrain and access](../02_WORLD/global/09D_CAPE_MERIDIAN_TERRAIN_AND_LIVING_CONNECTIONS.md) · [Eight Keeper coastal mysteries](../02_WORLD/global/09E_EIGHT_COASTAL_MYSTERIES_KEEPER.md) · [Phase 09 individual audit](../02_WORLD/global/09F_PHASE_09_SOURCE_AND_CONTINUITY_AUDIT.md) · [Public field reader](../03_PLAYER/THE_COASTS_WE_LIVE_BY_PUBLIC_PRIMER_2189.md). R05 waits for Phase 10; no new schematic or surveyed foreign-port map.
 
 ## Phase 10 — Maritime network, migration, travel and communications
 **Workstream:** World systems · **Status:** BASE

@@ -1,6 +1,8 @@
 # THE OPEN SEA — OCEANS, WEATHER, WRECKS AND MARITIME LIFE
 **Global environmental lore, 2189.** This is a physical world, not a map of instantaneous routes. The eight major cities survive because deepwater harbors and ships remain useful after land infrastructure collapsed. Their seas are dangerous but not universally impassable, and ordinary life continues on the coast.
 
+**Audience:** Sourcebook for the Keeper; the section on the illegal sea includes protected truths. Use the [public coastal reader](../../03_PLAYER/THE_COASTS_WE_LIVE_BY_PUBLIC_PRIMER_2189.md) at the table. The [Phase 09 gazetteer](09A_THE_EIGHT_COASTS_LIVING_ENVIRONMENTAL_GAZETTEER.md), [passage and hazards](09B_WATER_WEATHER_AND_PASSAGE_KEEPER_GUIDE.md) and [ruins and resource claims](09C_WHAT_GREW_BACK_RUINS_AND_RESOURCE_RIGHTS.md) deepen this baseline.
+
 ## 1. The ocean survived the war
 The Global Machine War devastated much of the old urban network. It did not destroy the oceans or turn every coast into toxic sludge. The sea continues to carry fish, algae, storms, currents, microorganisms, ships, wrecks, floating debris and lives unrelated to human politics. Some waters are contaminated by fuel, chemical spill or drowned industry; other regions recover ecologically when shipping and fishing pressure declines.
 
@@ -30,7 +32,7 @@ Exact calendars and meteorological extremes are regional and not already dated f
 
 **Corrupted beacon:** An old automated navigation aid broadcasts incomplete or false position data after years of drift. It is not automatically an enemy hacker or Ghost signal.
 
-**Fuel and coolant bloom:** Industrial contaminants spread along tides or currents, threatening fish and drinking-water intakes. Sample provenance matters; one visual stain isn't proof of who discharged it.
+**Spill or contaminated runoff:** Tides and currents may carry industrial contaminants to fish habitat or drinking-water intakes. A spill isn't itself an algal bloom; sample provenance and exposure matter, and a visual stain doesn't prove what happened or who caused it.
 
 **Storm-wall cascade:** Floodgates, tidal timing and harbor pumps interact. Delayed closure can save a ship and inundate a district. A good engineer must consider actual geometry and capacity, not a single "open/close" puzzle.
 

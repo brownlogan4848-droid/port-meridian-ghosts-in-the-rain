@@ -23,6 +23,8 @@ Your character may be a specialist hunter, investigator, contractor or another r
 
 **Postwar public history:** [Life Behind the Walls (2176–2189)](LIFE_BEHIND_THE_WALLS_PUBLIC_HISTORY_2176_2189.md) follows the Breakwater Breach, Quiet Winter, Saint Coil fire and the public debate around the Rising.
 
+**Public coastal field reader:** [The Coasts We Live By](THE_COASTS_WE_LIVE_BY_PUBLIC_PRIMER_2189.md) explains what a weather, harbor or harvest notice actually means for different people, with a look at all eight coasts.
+
 ## Eight neighborhoods, eight kinds of trouble
 
 - **Crownline:** vertical wealth, private clinics, household synths, contract law and polished violence.

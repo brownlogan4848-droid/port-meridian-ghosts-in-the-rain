@@ -216,8 +216,19 @@
 
 **[R04](REVIEWS/REVIEW_07_08_WORLD_QUALITY_GATE.md) reviewed; zero approvals required for Phase 09.** Exact historical culprits, protected people and map geometry remain deferred at the relevant design gates.
 
+## Phase 09 decisions: geography, ecology and work
+| ID | Status | Decision | Source and limits |
+|---|---|---|---|
+| C107 | ESTABLISHED | Eight distinct coast ecologies and seasonal livelihoods on existing broad placements | [09A](../02_WORLD/global/09A_THE_EIGHT_COASTS_LIVING_ENVIRONMENTAL_GAZETTEER.md); no invented coordinates, present-day species inventory or trade timetable |
+| C108 | ESTABLISHED | Five corridor families and four activity-specific hazard bands; distinguish harbor condition from actual through-passage | [09B](../02_WORLD/global/09B_WATER_WEATHER_AND_PASSAGE_KEEPER_GUIDE.md); no automatic right of passage, speed or capacity |
+| C109 | ESTABLISHED | Recovery and hazards are patchy; abandoned transport, waterways, extraction and habitats have different states, uses and affected people | [09C](../02_WORLD/global/09C_WHAT_GREW_BACK_RUINS_AND_RESOURCE_RIGHTS.md); no global sterilization, new total contamination zone or open revelation |
+| C110 | VERIFIED EDITORIAL | Eight district terrains and MR-25 reconciled with the atlas and 88 keyed sites; bridge loss remains specific to one table | [09D](../02_WORLD/global/09D_CAPE_MERIDIAN_TERRAIN_AND_LIVING_CONNECTIONS.md); no change to coordinates, endpoints or shared default state |
+| C111 | ESTABLISHED KEEPER | Eight optional EC situations, each with local truth and independent evidence routes | [09E](../02_WORLD/global/09E_EIGHT_COASTAL_MYSTERIES_KEEPER.md); not new live cases or proof of one conspiracy |
+
+**Phase 09 verified and complete. Phase 10 next; R05 is waiting for its even partner.** [Phase audit](../02_WORLD/global/09F_PHASE_09_SOURCE_AND_CONTINUITY_AUDIT.md). No Keeper approval needed for routine continuation.
+
 ## Current editorial conflicts/risks to watch
-**R01 • High • New physical detail versus interactive map.** The earliest estuary may have buried streams, old landings and marsh gradients, but all exact modern placements must be compared with existing Meridian streets, 88 locations and travel connectivity. **Status:** pending map-linked review, no objective contradiction claimed.
+**R01 • High • New physical detail versus interactive map.** The earliest estuary may have buried streams, old landings and marsh gradients, but all exact modern placements must be compared with existing Meridian streets, 88 locations and travel connectivity. **Status:** Phase 09 reconciled comparative terrain and MR-25 with the source atlas and 88 keyed sites ([09D](../02_WORLD/global/09D_CAPE_MERIDIAN_TERRAIN_AND_LIVING_CONNECTIONS.md)); exact elevations, drainage geometry and interactive map verification are still deferred.
 
 **R02 • Medium • Global industrial specialization versus local autonomy.** Each city dominates one industrial export; no city completely lacks water, food, power, medicine or repair. **Status:** already protected by atlas; audit any future device or shortage.
 

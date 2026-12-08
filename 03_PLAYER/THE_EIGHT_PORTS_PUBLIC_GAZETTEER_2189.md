@@ -5,6 +5,8 @@
 > "We are eight harbors that trade what the others need. When the sea closes, every city counts the missing ships."
 > — Passage from a common maritime civics primer.
 
+**Companion:** [The Coasts We Live By](THE_COASTS_WE_LIVE_BY_PUBLIC_PRIMER_2189.md) covers everyday weather, landscapes, fisheries and port work from a public vantage.
+
 ## Welcome to a world rebuilt by sea
 The Global Machine War, which began in Ashborough in 2169, brought devastation across the world. Protected coastal harbors became centers for rebuilding. Today the surviving interport community recognizes **eight major fortified port cities**. They are separated by difficult ocean routes and linked by cargo, crews, communication and shared technical needs.
 
