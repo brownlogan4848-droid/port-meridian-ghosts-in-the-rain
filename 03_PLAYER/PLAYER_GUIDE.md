@@ -12,6 +12,8 @@ Your character may be a specialist hunter, investigator, contractor or another r
 
 **Public history of Cape Meridian:** [Before the City, the Reach and the Water](CAPE_MERIDIAN_BEFORE_THE_CITY_PUBLIC_HISTORY.md) covers the inhabited estuary before 1748. [The Harbor That Became a City](CAPE_MERIDIAN_THE_HARBOR_CENTURIES_PUBLIC_HISTORY.md) covers 1748–2020 commerce, industry, migration, labor and civic infrastructure. These are historical background, not required conclusions for your character.
 
+**Flood Century reading:** [When the Water Reached the Doors, 2020–2105](CAPE_MERIDIAN_THE_FLOOD_CENTURY_PUBLIC_HISTORY.md) covers Saltwater Week, the Blue Line, relief and the lead-up to the Holds without revealing future classified mysteries or requiring any character belief.
+
 ## Eight neighborhoods, eight kinds of trouble
 
 - **Crownline:** vertical wealth, private clinics, household synths, contract law and polished violence.
