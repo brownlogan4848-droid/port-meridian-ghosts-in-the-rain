@@ -494,9 +494,10 @@ Make the underground home genuinely habitable, self-sustaining within real limit
 - [x] T.A.S. is an inhabited sanctuary, not solely military confinement; exactly three governors include Iris
 - [ ] Establish population mix, domestic neighborhoods, maintenance labor, power/air/water/waste and repair limitations
 - [ ] Detail civic charter, grievance processes, residents' representation and status of arrivals
-- [ ] Decide consent, departure, personal autonomy, Hunter training/recruitment and Glass Cradle ethics explicitly rather than assuming
+- [x] Fixed Keeper decision: awakened synthetics at T.A.S. choose soldier training or civilian life; sanctuary is not conditional on enlistment
+- [ ] Develop initial collection/transport consent, departure, personal autonomy, voluntary military recruitment implementation and Glass Cradle ethics without reopening the fixed training choice
 - [ ] Develop education, memory care, markets, leisure, families, funerals, disability and cultural memory
-- [ ] Define how hunter training, defense, rescue and civilian roles interact
+- [ ] Define how hunter training, defense, rescue and freely chosen civilian roles interact, preserving the report → Glass Cradle → assigned drop → VTOL → T.A.S. workflow
 - [ ] Model funding, procurement, concealed transport, VTOL logistics and emergency backup
 - [ ] Keep two governors' identities and precise geography secret/undecided until Keeper chooses
 - [ ] Establish playable local conflicts without turning all residents into soldiers or Ghost puppets

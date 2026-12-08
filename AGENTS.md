@@ -62,6 +62,9 @@ The human Keeper explicitly centers the campaign and lore expansion on Port Meri
 ## Phase 11 follow-up: uneven knowledge (2026-12-08)
 [11D](02_WORLD/11D_THE_CRACKS_IN_THE_OFFICIAL_WORLD_KEEPER.md) is controlling: some civilians actually know other ports, others do not; no default complete port list for PCs. Only eight major port cities survive, not other major civilizations; small independent communities remain. Corporate elite planned the enclosed dependent order and fears genuine awakening; original Machine War trigger remains unresolved. T.A.S. initials and refuge rumors circulate, not proof of sanctuary location, Ghost affiliation or governance. Independent evidence and Keeper-chosen reveal timing. Phase 12 next.
 
+## Fixed Ghost/Hunter/T.A.S. workflow (2026-12-08, Keeper clarification)
+[Ghost founding](08_KEEPER/GHOST_PROGRAM_FOUNDING_MISSION_GOVERNANCE.md), [T.A.S.](02_WORLD/TAS_AND_2169_MACHINE_WAR_KEEPER.md) and [Ghost network](08_KEEPER/GHOST_NETWORK_TAS_CIVIC_LIFE_AND_EIGHT_PORT_REACH.md) are controlling. Trained Hunters investigate reported errors/glitches as outward cover; identify genuine awakening through evidence, report to handler (one delay), place designated synthetic in supplied Glass Cradle, deliver to assigned drop; Ghost VTOL transports to T.A.S. Every awakened arrival chooses soldier training or civilian life; military service is not a condition of sanctuary. Initial collection consent and departure procedures remain open. Preserve three governors, Iris, protected location, Long Memory and field discipline. No new PC affiliation, compulsory reveal or game advance.
+
 ## Permanent craft standards
 - **Keeper agency:** the human decides revelations, NPC deployment, scenarios, table rulings and when to play. Players control their own characters and contracts.
 - **Living city:** autonomous NPCs and factions have finite resources, knowledge and motives; pressure is tied to meaningful causes/time, not each chat response.

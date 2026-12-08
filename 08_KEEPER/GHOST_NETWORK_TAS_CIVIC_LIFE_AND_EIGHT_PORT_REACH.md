@@ -27,7 +27,7 @@ Some Ghosts advocate transparency and slow civic change; some fear disclosure wi
 
 **The Long Memory Access Hall:** Authenticated terminals for qualified Ghost initiates consulting the founder archive. Only portions of the archive are reachable from ordinary interfaces; the exact memory-server chamber remains unknown. It has maintenance technicians, storage limitations and access accountability.
 
-**The Guard Yards:** Controlled defensive ranges, tactical classrooms, emergency drills and rescue instruction. Training is real, strenuous and materially constrained. **Not every resident is a soldier.** Training can be selected for survival tasks, investigation or protective roles; residents' precise obligations, rights of refusal and policy disagreements remain developing lore rather than automatic coercion.
+**The Guard Yards:** Controlled defensive ranges, tactical classrooms, emergency drills and rescue instruction. Training is real, strenuous and materially constrained. **Not every resident is a soldier.** Military training is an elective path, not a condition of sanctuary. A resident may choose civilian life. Specific civic obligations, military service terms and wider departure rights remain developing lore.
 
 **The Common Atrium:** Meeting place for resident speeches, grievances, memorial services, concerts and announcements. People can seek acknowledgment from the three governors; no one is guaranteed the answer they want.
 
@@ -43,17 +43,17 @@ The governing body maintains responsibility for the settlement's long-term survi
 **Resident involvement:** Neighborhood assemblies, technical work groups, grievance meetings and voluntary associations can advise the government, propose changes, organize supplies and argue publicly within the town. They are **not additional governors**. The three can be criticized, mistaken or challenged without the archive overruling them.
 
 ## V. The Ghost field system
-**Assignment:** A handler passes a credible case concerning a potentially deviant or awakened synthetic. A designation is an allegation, not proof of danger or personhood.
+**Assignment:** The Ghost Program sends trained Hunters under the outward-facing guise of investigating reported synthetic errors, glitches and anomalous behavior. A handler passes a case; the actual concealed mission is to identify awakened synthetic people. A designation is an allegation, not proof of danger or personhood.
 
 **Investigation:** Hunters gather physical evidence, witnesses and records; make contextual judgments about actual harm and independent will; maintain source provenance and chain of custody.
 
 **Reporting:** One requested delay for further investigation can defer an assessment. The hunter must file at the next deadline. A false report can endanger the subject and the Program; a good-faith assessment can still be imperfect.
 
-**Collection:** A designated synthetic may be secured in a physical **Glass Cradle** at an authorized drop for actual VTOL collection. The cradle requires power, containment equipment, injury observation, transport clearance and a crew. It does not confer infallible classification or erase memory automatically.
+**Collection:** Following a report identifying genuine awakening, the synthetic designated for collection is placed in a supplied physical **Glass Cradle**, transported to the specific assigned drop and collected by a Ghost Program VTOL for transport to T.A.S. The cradle requires power, containment equipment, injury observation, transport clearance and a crew. It does not confer infallible classification or erase memory automatically.
 
-**Arrival:** The Program's hidden system moves collected subjects toward T.A.S., where injured or disoriented arrivals require care, assessment and safety management. The **consent policy for all possible arrivals and rules about leaving** are not yet established as a single universal canon, and should not be silently converted into compulsory detention or guaranteed freedom. The organization intends sanctuary and protection, but cases can reveal procedural failures or disputes.
+**Arrival:** The Program's hidden system brings collected subjects to T.A.S., where injured or disoriented arrivals require care, assessment and safety management. The **consent policy for all possible arrivals and rules about leaving** are not yet established as a single universal canon, and should not be silently converted into compulsory detention or guaranteed freedom. The organization intends sanctuary and protection, but cases can reveal procedural failures or disputes.
 
-**Preparation:** Some people enter technical training, investigative support or combat defense according to their assignments and choices, and some remain civilian residents. Certain trained awakened synthetic soldiers operate covertly as synthetic hunters, locating others who may need protection.
+**Preparation:** Awakened arrivals choose between soldier training and civilian life. A civilian may pursue technical, social, creative, care or other roles without military enlistment. The choice is genuine and not a prerequisite for safety or belonging. Certain trained awakened synthetic soldiers operate covertly as synthetic hunters, locating others who may need protection.
 
 **Hunter discipline:** An unjustified refusal of an order that **causes deaths or mission failure** results in suspension and removal of weapons until further notice. Mere disagreement, justified refusal or unrelated failure does not meet all requirements. The Baseline is a professional/psychological assessment, not a metaphysical soul detector.
 
@@ -102,7 +102,7 @@ The 2174 Eightfold Accord genuinely preserved humanity; the 2175 Chain Schedule 
 - Exact location and physical entrances of T.A.S., its emergency evacuation plan and population beyond hundreds.
 - Identity, nature and distinct values of the two governors besides Iris.
 - Names and exact biographies of the 2107 founding Ghosts, original upload dates and whether archived consciousness continued.
-- Whether every newly collected synthetic may freely leave and under precisely what protections; the exact formal sanctuary charter.
+- Initial collection/transport consent, whether every newly collected synthetic may freely leave and under precisely what protections; the exact formal sanctuary charter. The choice of soldier training versus civilian life is fixed.
 - Exact number and location of Ghost cells, names of worldwide contacts and any existing NPC's affiliation.
 - Whether a Ghost team has ever confronted a specific Phenom border unit and what the evidence shows.
 - The yellow-eyed man's identity and affiliation; the first Machine War's definitive instigator.
