@@ -10,6 +10,8 @@ Your character may be a specialist hunter, investigator, contractor or another r
 
 **Public history of Cape Meridian:** [Before the City, the Reach and the Water](CAPE_MERIDIAN_BEFORE_THE_CITY_PUBLIC_HISTORY.md) covers the inhabited estuary before its first surviving 1748 civic chart. [The Harbor That Became a City](CAPE_MERIDIAN_THE_HARBOR_CENTURIES_PUBLIC_HISTORY.md) covers 1748–2020 commerce, industry, migration, workers and changing infrastructure. These are **background materials, not required conclusions for your character**.
 
+**Public history of Cape Meridian:** [Before the City, the Reach and the Water](CAPE_MERIDIAN_BEFORE_THE_CITY_PUBLIC_HISTORY.md) covers the inhabited estuary before 1748. [The Harbor That Became a City](CAPE_MERIDIAN_THE_HARBOR_CENTURIES_PUBLIC_HISTORY.md) covers 1748–2020 commerce, industry, migration, labor and civic infrastructure. These are historical background, not required conclusions for your character.
+
 ## Eight neighborhoods, eight kinds of trouble
 
 - **Crownline:** vertical wealth, private clinics, household synths, contract law and polished violence.
