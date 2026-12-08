@@ -3,6 +3,8 @@
 
 **Start with [the World Lore Master Index](../WORLD_LORE_MASTER_INDEX_2189.md)** for the complete eight-port setting, its laws, trade, cultures, technology, NPCs, global companies and playable sites. This file remains the authoritative chronological route.
 
+**Editorial deepening:** The [33-phase worldbuilding checklist](../../00_START_HERE/WORLD_LORE_PHASE_MASTER_CHECKLIST.md) tracks unfinished depth passes without changing existing canon. Phase 01 starts with [the source audit](01A_ORIGIN_ECOLOGY_PEOPLE_AND_MEMORY_AUDIT.md) and [the pre-chart estuary addendum](01B_THE_LIVING_REACH_BEFORE_THE_CHART.md).
+
 ## The five established historical chapters
 | Chapter | Period | Canonical source | Principal event |
 |---|---|---|---|
