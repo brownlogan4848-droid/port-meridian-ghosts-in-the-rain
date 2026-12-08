@@ -78,6 +78,28 @@
 
 **Following review:** R02 (Phases 03+04) **PENDING**, to be performed at the end of Phase 04 and before Phase 05. The review must test whether historical flood mechanisms, financial risk, the Blue Line Survey and 2106 Holds form a physically and politically coherent progression.
 
+## Phase 03 release, delegated creative authority and R02 schedule (2026-12-07)
+**Phase 03: DONE.** [Flood Century science and canon audit](../02_WORLD/history/03A_FLOOD_CENTURY_CANON_AND_RESEARCH_AUDIT_2020_2105.md), [2058 six-day event history](../02_WORLD/history/03C_SALTWATER_WEEK_SIX_DAYS_2058.md), [2074 Blue Line underwriting](../02_WORLD/history/03D_BLUE_LINE_AND_THE_PRICE_OF_SAFETY_2059_2089.md), [2098 agreement/2105 negotiations](../02_WORLD/history/03E_LAST_SEPARATE_YEARS_2090_2105.md), and [individual audit](../02_WORLD/history/03H_PHASE_03_COMPLETION_AND_CONTINUITY_AUDIT.md) explain the old coast's transition toward 2106 Holds. **R02 (Phases 03+04) remains PENDING until Phase 04 is done.**
+
+**Standing creative authority:** On 2026-12-07, the human Keeper expressly delegated broad creative decisions for **the whole worldbuilding program**. Assistant can author original canon consistent with user-established facts and the Inspiration Bible without routine approval. When a future phase expressly addresses a presently unknown Keeper-only setting answer, it may be developed and sealed under delegated authority; it is not automatically player knowledge. Real player-character choices, identity/backstory/consent, contradictions to fixed user facts and unverified claims about real Indigenous peoples remain outside that delegation. [Full decision rules](BI_PHASE_WORLD_REVIEW_PROTOCOL.md).
+
+| ID | Status | Phase 03 new canon | Primary source / firewall |
+|---|---|---|---|
+| C031 | LOCKED EDITORIAL | Broad creative worldbuilding choices are delegated; user only needs to say "continue with the next phase". R02 due after 04 | `AGENTS.md`; `00_START_HERE/BI_PHASE_WORLD_REVIEW_PROTOCOL.md` |
+| C032 | ESTABLISHED | 2020s–2057 compound tide/runoff/groundwater issues, partial high-Quay raises, local salinity monitoring, local drainage, shelter and credit disputes | `02_WORLD/history/03B_RISING_WATER_AND_UNEQUAL_PROTECTION_2020_2057.md`; specific real-world coordinates and casualty counts not fixed |
+| C033 | LOCKED + EXPANDED | Saltwater Week remains six damaging days in 2058; the day-by-day social/engineering response is original bounded historical detail | `02_WORLD/history/03C_SALTWATER_WEEK_SIX_DAYS_2058.md`; no exact fatality, named single storm or chosen intentional culprit |
+| C034 | ESTABLISHED | The 2074 Blue Line Survey used exposure, infrastructure, maintenance and public benefit estimates; later financing simplified map treatments and sometimes penalized already vulnerable households | `02_WORLD/history/03D_BLUE_LINE_AND_THE_PRICE_OF_SAFETY_2059_2089.md`; not a new legal caste test or a literal immutable single line |
+| C035 | LOCKED + EXPANDED | 2098 Reach Agreement voluntarily coordinated forecasts, emergency routes and technical planning without tax/land seizure; 2101–2105 defenses failed to secure common authority/funding | `02_WORLD/history/03E_LAST_SEPARATE_YEARS_2090_2105.md`; 2106 Holds still begin separately |
+| C036 | ESTABLISHED | Nine historic civic figures and eight aid/repair organizations with finite resources and conflicting choices | `02_WORLD/history/03F_FAMILIES_RESCUERS_AND_CIVIC_INSTITUTIONS_2020_2105.md`; no automatic Ghost or PC family ties |
+| C037 | ESTABLISHED | Eight distinct FLD historical evidence cards and three optional Keeper situations, with physical/witness/record paths | `02_WORLD/history/03G_PRE_2106_FLOOD_SYSTEMS_AND_EVIDENCE_PLAYBOOK.md`; no case culprit, document survival or active clocks pre-decided |
+| C038 | ESTABLISHED | Spoiler-safe public Flood Century handout and separate individual QA | `03_PLAYER/CAPE_MERIDIAN_THE_FLOOD_CENTURY_PUBLIC_HISTORY.md`; `02_WORLD/history/03H_PHASE_03_COMPLETION_AND_CONTINUITY_AUDIT.md` |
+
+### Creative decisions and intentional uncertainties retained
+- **Resolved creatively:** How Saltwater Week's six-day hazard unfolded in broad mechanisms; how Blue Line science and financing interacted; how the Reach Agreement operated; what ordinary civic people and mutual-aid groups did. These are **original setting canon**, not claims copied from real locations.
+- **Reserved for a genuine future historical/geographic requirement:** precise named Indigenous polities and actual treaties, exact modern buried drain locations and original chart custody. The user delegated creativity but not permission to fabricate specific real-world cultural facts.
+- **Undecided case material:** actual 2058 fatality count, individual criminal negligence, who deliberately suppressed an engineering alternative, exact lost document survival and direct links to the 2107 Ghost founders. No source announces a culprit without evidence.
+- **NEXT:** Phase 04 (2106–2141), then full A–K paired review R02 before Phase 05. The physical flood and financing claims from 03 should be aggressively tested against the original Holds/Charter financial mechanics in 04.
+
 ## Current editorial conflicts/risks to watch
 **R01 • High • New physical detail versus interactive map.** The earliest estuary may have buried streams, old landings and marsh gradients, but all exact modern placements must be compared with existing Meridian streets, 88 locations and travel connectivity. **Status:** pending map-linked review, no objective contradiction claimed.
 
