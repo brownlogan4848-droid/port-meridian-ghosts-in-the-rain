@@ -77,6 +77,7 @@ A future Phase 07 can narrate 2173–2175 consolidation after the worst phases q
 - `06G`: many individual wartime voices and contradictory but honestly situated witness accounts.
 - `06H`: large roster of playable distinct local and world evidence cases, each three independent clue routes and possible real completion.
 - `06I`: physical wrecks, contamination, afterlife of service systems and 2189 legacy, preserving the modern 88-site street atlas.
+- `06L`: [ten major military/civilian campaigns](06L_GREAT_CAMPAIGNS_AND_THE_NEAR_FALL_OF_HUMANITY_2169_2172.md), material machine near-victory and global strategic geography with no universal command.
 - `06J`: only player-safe public war history, no comprehensive outside-world revelation.
 - `06K`: phase-specific QA and integration with canonical Chapter IV.
 - **Mandatory R03** full cumulative 05+06 A–K review, correction commits, updated canon ledger/checklist/indexes, Phase 07 released **only once review passes**.
