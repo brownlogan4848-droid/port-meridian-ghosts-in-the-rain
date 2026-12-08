@@ -8,6 +8,8 @@ Your character may be a specialist hunter, investigator, contractor or another r
 
 **The wider world:** Port Meridian is one of **eight major surviving fortified port cities**, each with a different economic specialty. For a spoiler-safe look at the other seven and travel between them, see [The Eight Last Harbors — Public Gazetteer](THE_EIGHT_PORTS_PUBLIC_GAZETTEER_2189.md). The eight port cities are distinct from Meridian's eight neighborhoods. This is shared world knowledge, not a requirement that your group travel to every port.
 
+**Public history of Cape Meridian:** [Before the City, the Reach and the Water](CAPE_MERIDIAN_BEFORE_THE_CITY_PUBLIC_HISTORY.md) covers the inhabited estuary before its first surviving 1748 civic chart. [The Harbor That Became a City](CAPE_MERIDIAN_THE_HARBOR_CENTURIES_PUBLIC_HISTORY.md) covers 1748–2020 commerce, industry, migration, workers and changing infrastructure. These are **background materials, not required conclusions for your character**.
+
 ## Eight neighborhoods, eight kinds of trouble
 
 - **Crownline:** vertical wealth, private clinics, household synths, contract law and polished violence.
