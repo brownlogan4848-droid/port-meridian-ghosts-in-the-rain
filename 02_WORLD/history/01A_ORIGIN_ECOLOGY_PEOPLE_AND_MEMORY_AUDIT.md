@@ -122,4 +122,4 @@ Before marking Phase 01 DONE in the master checklist:
 - Make available at least three independent routes for any central historic revelation.
 - Add any final chosen names or dates to the canon ledger after explicit Keeper approval.
 
-**Progress:** audited sources and identified safe physical/social directions; deeper chapter writing, evidence card expansion and Keeper decisions remain open. This phase stays **ACTIVE**.
+**Progress as of 2026-12-07:** audited sources and existing 2189 municipal map labels; new physical/social world canon is in `01B_THE_LIVING_REACH_BEFORE_THE_CHART.md` and `01C_THE_FIRST_WORKING_SHORES_LIVES_CROSSINGS_AND_MEMORY.md`; six bounded clue cards in `01D_EARLY_REACH_SOURCE_CARDS_AND_THREE_ROUTE_MYSTERIES.md`; a player-safe history in `03_PLAYER/CAPE_MERIDIAN_BEFORE_THE_CITY_PUBLIC_HISTORY.md`. **Phase 01 stays ACTIVE pending final cultural-landscape/memorial check and source-link QA.** Exact Indigenous nation names, treaties and modern watercourse coordinates remain deliberately undecided.
