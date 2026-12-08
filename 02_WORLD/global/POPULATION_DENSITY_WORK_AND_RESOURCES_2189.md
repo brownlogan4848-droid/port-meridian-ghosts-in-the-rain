@@ -59,6 +59,7 @@ Each port contains:
 A poor neighborhood is not necessarily a lawless war zone, and a wealthy district is not invariably cruel. Institutions can both protect and exploit the same residents.
 
 ## VI. Interport dependence and bargaining
+[Phase 15A](../15A_THE_ECONOMY_OF_OWNERSHIP.md) expands Meridian's material production chains and ownership economy; [15C](../15C_MATERIAL_BALANCE_AND_CONTINUITY_AUDIT.md) supplies illustrative balances. No new exact production or population figures.
 At this scale, ports have reserve stores, alternate repair sources and emergency plans, but not a realistic route to autarky. An industrial embargo first strains prices, then maintenance capacity, then health and safety over actual time. A city can lawfully or clandestinely cultivate alternatives with investment, cooperation and serious risks.
 
 People who labor in multiple ports may share family ties, professional standards and informal repair networks; they aren't permanently locked into their city's specialty like assigned jobs in a symbolic dystopian competition.

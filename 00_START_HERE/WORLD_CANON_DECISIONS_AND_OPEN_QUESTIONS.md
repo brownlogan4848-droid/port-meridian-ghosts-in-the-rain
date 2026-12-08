@@ -305,6 +305,16 @@ Phase 13 complete; Phase 14 next; R07 waits for even partner. Reconciled 08A pub
 
 Phase 14 complete; [R07](REVIEWS/REVIEW_13_14_WORLD_QUALITY_GATE.md) reviewed. Phase 15 next. Corrected age cohort wording and clarified false commercial essential-load designation. No new approval required.
 
+## Phase 15 decisions (2026-12-08)
+| ID | Status | Decision |
+|---|---|---|
+| C144 | ESTABLISHED | Exit balance is an informal term for practical and disputed financial obstacles to leaving a specific work/service/housing arrangement. Not a law, currency, automatic debt or new player statistic. [15A](../02_WORLD/15A_THE_ECONOMY_OF_OWNERSHIP.md) |
+| C145 | ESTABLISHED METHOD | Seven functional material chains and four overlapping markets; finite repair, processing and independent enterprise; no exact resource deposits or exclusive new monopolies. [15B](../02_WORLD/15B_THE_PRICE_OF_INDEPENDENCE_KEEPER.md) |
+| C146 | DESIGN-OPEN | All material/household/enterprise arithmetic conditional; no measured capacity, fixed tax/wage schedule or economy simulation. [15C](../02_WORLD/15C_MATERIAL_BALANCE_AND_CONTINUITY_AUDIT.md) |
+| C147 | SOURCE CONTROL | Historical 400-item catalog is not current. Repo shop header records later v40/1,338 export; latest actual Project export must be verified for Phase 16 item QA. No gear changes here. |
+
+Phase 15 complete; Phase 16 next; R08 waits for even partner.
+
 ## Current editorial conflicts/risks to watch
 **R01 • High • New physical detail versus interactive map.** The earliest estuary may have buried streams, old landings and marsh gradients, but all exact modern placements must be compared with existing Meridian streets, 88 locations and travel connectivity. **Status:** Phase 09 reconciled comparative terrain and MR-25 with the source atlas and 88 keyed sites ([09D](../02_WORLD/global/09D_CAPE_MERIDIAN_TERRAIN_AND_LIVING_CONNECTIONS.md)); exact elevations, drainage geometry and interactive map verification are still deferred.
 
