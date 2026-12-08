@@ -1,7 +1,10 @@
 # PORT MERIDIAN — WORLD DEVELOPMENT MASTER PHASE CHECKLIST
-**Version:** 1.2 · 2026-12-07 · Repository worldbuilding plan, **not a simulated session or current campaign state**.
+**Version:** 1.3 · 2026-12-07 · Repository worldbuilding plan, **not a simulated session or current campaign state**.
 
 **Purpose:** A complete, actionable, beginning-to-end expansion plan that takes *Port Meridian: Ghosts in the Rain* from its earliest history to an independently functioning 2189 eight-port world and a human-Keeper-ready tabletop system. The human Keeper makes canon decisions; the assistant researches, proposes, writes, audits and saves source files phase by phase.
+
+## Permanent living-mystery depth protocol (Keeper directive, 2026-12-07)
+The previous setting was far too narrow when framed as just a few simple campaign mysteries and one ultimate secret. The human Keeper has expressly delegated **substantive canon creation, reworking and expansion**. [Living Mystery Ecosystem and Campaign Depth](LIVING_MYSTERY_ECOSYSTEM_AND_CAMPAIGN_DEPTH_STANDARD.md) is mandatory for **every future phase and paired review**: eight story scales, independent causes, actual historical truths, bounded open secrets, three independent clues per important mystery, autonomous NPCs with finite resources, multiple endings, and no forced all-cases-to-one-conspiracy. Existing lore is **foundation and continuity**, never a creative size limit. Correct stale/basic material and record repairs; don't blindly preserve contradictions or retcon explicit user rulings.
 
 ## Permanent inspiration and research protocol (human Keeper directive, 2026-12-07)
 **[PORT MERIDIAN — CREATIVE INSPIRATION & RESEARCH BIBLE](PORT_MERIDIAN_CREATIVE_INSPIRATION_AND_RESEARCH_BIBLE.md)** is mandatory for every phase. **Primary:** *Blade Runner* across its book/film/faithful licensed forms and *Detroit: Become Human*. **Selective secondary:** *Citizen Sleeper*, *Disco Elysium*, *Ghost in the Shell*, *The Expanse* and *Andor*. Pair fiction craft with verified real-world history, hydrology, social systems and technology. Preserve an independent Port Meridian voice and do not copy protected characters, iconic settings, plots, dialogue or game mechanics. Each future phase report must describe which inspirations informed the work and the distinct Port Meridian transformation.
@@ -33,7 +36,8 @@
 - **Phase 02 source suite:** `02_WORLD/history/02A_HARBOR_CENTURIES_SOURCE_AUDIT_AND_HISTORICAL_DESIGN.md` through `02H_PHASE_02_COMPLETION_AND_CONTINUITY_AUDIT.md`; public edition: `03_PLAYER/CAPE_MERIDIAN_THE_HARBOR_CENTURIES_PUBLIC_HISTORY.md`.
 - **R01 (Phases 01–02) — REVIEWED: PASS WITH DEFERRED DECISIONS (2026-12-07).** [Actual retrospective quality report](REVIEWS/REVIEW_01_02_WORLD_QUALITY_GATE.md) • 11 audit standards, 3 documentation repairs, 3 deferred high-impact questions, **0 approvals needed now**.
 - **Phase 03 — DONE (2026-12-07):** flood science and lived history, 2058 Saltwater Week, 2074 Blue Line, 2098 Reach Agreement, eight evidence dossiers and [individual QA](../02_WORLD/history/03H_PHASE_03_COMPLETION_AND_CONTINUITY_AUDIT.md).
-- **Next phase: 04 — 2106 Holds, 2107 Ghost civilian founding and the 2141 Charter.** **R02 (03+04) is WAITING FOR PHASE 04**, and will run before Phase 05.
+- **Phase 04 — DONE (2026-12-07).** Six lineage histories, strong civic opposition, 2107 First Circle, 2141 Charter and Annex distinctions, 12 independent fully playable arc structures, public/keeper versions. [Phase 04 individual QA](../02_WORLD/history/04H_PHASE_04_COMPLETION_AND_CONTINUITY_AUDIT.md).
+- **R02 (Phases 03+04) — DUE NOW**. Mandatory two-phase cumulative review must run and pass **before Phase 05**. [Review protocol](BI_PHASE_WORLD_REVIEW_PROTOCOL.md).
 - **Protected uncertainties:** exact fictional national geography, individual Indigenous nation/language/treaty, historic street alignment, document survival and specific case culprits. These are deliberate, not secretly decided.
 - **No play effect:** changing this checklist does not advance time, resolve a case or assign character backstory.
 
@@ -46,7 +50,7 @@
 | Review | Pair | Gate before | Status | Written report |
 |---|---|---|---|---|
 | R01 | 01–02 | Phase 03 | **[x] REVIEWED — PASS WITH DEFERRED DECISIONS, 2026-12-07** | [R01 actual audit](REVIEWS/REVIEW_01_02_WORLD_QUALITY_GATE.md) |
-| R02 | 03–04 | Phase 05 | [ ] WAITING FOR PHASE 04 (03 DONE) | Create `REVIEWS/REVIEW_03_04_WORLD_QUALITY_GATE.md` when due |
+| R02 | 03–04 | Phase 05 | [ ] DUE (03+04 DONE; audit in progress) | Create `REVIEWS/REVIEW_03_04_WORLD_QUALITY_GATE.md` when due |
 | R03 | 05–06 | Phase 07 | [ ] PENDING | Create `REVIEWS/REVIEW_05_06_WORLD_QUALITY_GATE.md` when due |
 | R04 | 07–08 | Phase 09 | [ ] PENDING | Create `REVIEWS/REVIEW_07_08_WORLD_QUALITY_GATE.md` when due |
 | R05 | 09–10 | Phase 11 | [ ] PENDING | Create `REVIEWS/REVIEW_09_10_WORLD_QUALITY_GATE.md` when due |
@@ -160,20 +164,22 @@ Show how the coast became vulnerable and why normal people agreed to dangerous b
 **Completed source suite:** [research audit](../02_WORLD/history/03A_FLOOD_CENTURY_CANON_AND_RESEARCH_AUDIT_2020_2105.md), [2020–2057 rising water](../02_WORLD/history/03B_RISING_WATER_AND_UNEQUAL_PROTECTION_2020_2057.md), [2058 six-day disaster](../02_WORLD/history/03C_SALTWATER_WEEK_SIX_DAYS_2058.md), [2059–2089 Blue Line](../02_WORLD/history/03D_BLUE_LINE_AND_THE_PRICE_OF_SAFETY_2059_2089.md), [2090–2105 separate years](../02_WORLD/history/03E_LAST_SEPARATE_YEARS_2090_2105.md), [historic people and civic groups](../02_WORLD/history/03F_FAMILIES_RESCUERS_AND_CIVIC_INSTITUTIONS_2020_2105.md), [eight three-route evidence dossiers](../02_WORLD/history/03G_PRE_2106_FLOOD_SYSTEMS_AND_EVIDENCE_PLAYBOOK.md), [public history](../03_PLAYER/CAPE_MERIDIAN_THE_FLOOD_CENTURY_PUBLIC_HISTORY.md), and [Phase 03 audit](../02_WORLD/history/03H_PHASE_03_COMPLETION_AND_CONTINUITY_AUDIT.md).
 
 ## Phase 04 — The Holds, the 2107 Ghost founders and the 2141 Charter
-**Workstream:** Origins · **Status:** BASE
+**Workstream:** Origins · **Status:** DONE (2026-12-07)
 
 Resolve how civic survival became rolling private contracts while hidden resistance formed.
 
 - [x] Preserve 2106 Holds, 2107 original civilian Ghost core, 2109–2137 corporate lineage entries and 2141 Charter/Annex Zero
-- [ ] Specify which ordinary services were financed by which obligations; what citizens paid and received
-- [ ] Trace formation of the first wall, 2125 Interlock Surge, 2134 petition and rescue institutions
-- [ ] Build believable founder-era civic opposition without naming the unknown First Ghosts prematurely
-- [ ] Determine how evidence of 2107 resistance might survive as rumor without revealing classified continuity
-- [ ] Give the six corporate precursors distinct early workers, local critics, achievements and failures
-- [ ] Write 3–5 charter compromises that still cause disputes in 2189
-- [ ] Test that Annex Zero is separate from 2175 Chain Schedule, Salt Ledger and Eightfold Board
+- [x] Specify which ordinary services were financed by which obligations; what citizens paid and received
+- [x] Trace formation of the first wall, 2125 Interlock Surge, 2134 petition and rescue institutions
+- [x] Build believable founder-era civic opposition without naming the unknown First Ghosts prematurely
+- [x] Determine how evidence of 2107 resistance might survive as rumor without revealing classified continuity
+- [x] Give the six corporate precursors distinct early workers, local critics, achievements and failures
+- [x] Write 3–5 charter compromises that still cause disputes in 2189
+- [x] Test that Annex Zero is separate from 2175 Chain Schedule, Salt Ledger and Eightfold Board
 
-**Exit gate:** Deliverable: Keeper/public charter companion and playable historical debt/eviction/easement records.
+**Individual Phase 04 exit gate: PASSED.** Full Keeper/public charter companion, historically causal finance and civic safety, six lineages with rivals/internal dissent, civilian 2107 origin, 10 people and 12 independently playable modern arcs; [individual source QA](../02_WORLD/history/04H_PHASE_04_COMPLETION_AND_CONTINUITY_AUDIT.md). **R02 03+04 review now DUE before Phase 05.**
+
+**Canonical deliverables:** [research/fixed dates](../02_WORLD/history/04A_RECLAMATION_ERA_CANON_RESEARCH_AND_DESIGN_AUDIT.md) · [Holds, First Spine and real contracts](../02_WORLD/history/04B_HOLDS_HOUSEHOLDS_FIRST_SPINE_AND_COLLATERAL_2106_2124.md) · [the 2107 secret civilian Circle](../02_WORLD/history/04C_THE_FIRST_CIRCLE_CIVILIAN_RESISTANCE_2107_2141_KEEPER.md) · [six houses, Interlock and Petition](../02_WORLD/history/04D_INTERLOCK_PETITION_SIX_HOUSES_AND_THE_CHARTER_DEBATES_2125_2140.md) · [public Charter rights + restricted Annex](../02_WORLD/history/04E_2141_CHARTER_PUBLIC_RIGHTS_SECRET_ANNEX_AND_MODERN_LEGAL_FAULTLINES.md) · [twelve complete mystery arcs](../02_WORLD/history/04F_TWELVE_CIVIC_CORPORATE_AND_HISTORICAL_MYSTERY_ARCS.md) · [historical people and culture](../02_WORLD/history/04G_RECLAMATION_GENERATIONS_PEOPLE_CULTURE_AND_EIGHT_HARBORS.md) · [public handout](../03_PLAYER/CAPE_MERIDIAN_THE_HOLDS_AND_CHARTER_PUBLIC_HISTORY.md) · [Phase 04 QA](../02_WORLD/history/04H_PHASE_04_COMPLETION_AND_CONTINUITY_AUDIT.md).
 
 ## Phase 05 — Synthetic Age, industrial cognition and everyday coexistence (2142–2168)
 **Workstream:** History · **Status:** BASE
