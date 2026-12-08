@@ -139,7 +139,7 @@ Track status in `00_START_HERE/WORLD_LORE_PHASE_MASTER_CHECKLIST.md`. Use:
 - `REVIEWED PASS` / `REVIEWED PASS WITH DEFERRED DECISIONS` only after actual audit and links/commits verified;
 - `BLOCKED` if critical/major faults make the relevant part unusable.
 
-**Initial R01 (Phases 01–02) has been completed as a retrospective review:** [R01 Quality Gate](REVIEWS/REVIEW_01_02_WORLD_QUALITY_GATE.md) — PASS WITH DEFERRED DECISIONS. All 15 future pair reviews remain pending until their even phase completes.
+**Initial R01 (Phases 01–02) has been completed as a retrospective review:** [R01 Quality Gate](REVIEWS/REVIEW_01_02_WORLD_QUALITY_GATE.md) — PASS WITH DEFERRED DECISIONS. [R02 actual review of Phases 03–04](REVIEWS/REVIEW_03_04_WORLD_QUALITY_GATE.md) also completed, PASS WITH DEFERRED DESIGN DEPENDENCIES. **R03–R16, the remaining 14 reviews, stay pending until their even phases finish.**
 
 ## 9. The quality target
 A phase pair passes only when the setting becomes more **coherent, inhabited, original, fair to real human complexities, usable by an actual Keeper and consistent with its own history**. More names and words are not success metrics. A good audit may remove poor additions, reduce false certainty, identify unearned secrets, or strengthen a single ordinary life into a better piece of worldbuilding.
