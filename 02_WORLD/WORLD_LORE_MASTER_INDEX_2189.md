@@ -4,6 +4,9 @@
 
 > "The world is smaller than the charts remember, but a life is no smaller for being lived at its edges."
 
+## Mandatory cumulative quality gates
+Every **two content phases**, perform an actual source-by-source and cumulative review before the next phase: [World Review Protocol](../00_START_HERE/BI_PHASE_WORLD_REVIEW_PROTOCOL.md), [16-gate checklist](../00_START_HERE/WORLD_LORE_PHASE_MASTER_CHECKLIST.md), [R01 completed review of Phases 01–02](../00_START_HERE/REVIEWS/REVIEW_01_02_WORLD_QUALITY_GATE.md). **Next planned phase: 03; R02 follows completion of Phase 04.** Protect user-approved canon and do not demand answers for optional unknowns.
+
 ## Ongoing chronological world expansion
 **[33-phase World Development Master Checklist](../00_START_HERE/WORLD_LORE_PHASE_MASTER_CHECKLIST.md)** tracks the complete beginning-to-end work program, phase status and individual tasks. **[Canon Decision & Conflict Register](../00_START_HERE/WORLD_CANON_DECISIONS_AND_OPEN_QUESTIONS.md)** protects fixed facts and undecided mysteries.
 
