@@ -10,6 +10,8 @@
 >
 > — Unattributed line copied into a later pamphlet about the Reclamation Charter.
 
+**Historic preconditions, now detailed in Phase 03:** [2020–2057 accumulating hazard](03B_RISING_WATER_AND_UNEQUAL_PROTECTION_2020_2057.md), [2058 Saltwater Week](03C_SALTWATER_WEEK_SIX_DAYS_2058.md), [2059–2089 Blue Line finance](03D_BLUE_LINE_AND_THE_PRICE_OF_SAFETY_2059_2089.md), and [2090–2105 Reach Agreement/defense proposals](03E_LAST_SEPARATE_YEARS_2090_2105.md). These are independently dated predecessor policies and debates; they **do not** establish that Quoin (2109), Northlight (2112) or Bastion (2118) secretly existed earlier. [Phase 03 continuity audit](03H_PHASE_03_COMPLETION_AND_CONTINUITY_AUDIT.md) protects the handoff.
+
 ## 1. The investment nobody could refuse | 2106
 
 In 2106 Cape Meridian was not yet the unified city of Port Meridian. It consisted of separate harbor jurisdictions joined by tides, labor, ferries, old obligations and the failing **2098 Reach Agreement**. The first integrated barrier proposals had been drawn, but the region lacked the authority to acquire a continuous shoreline, borrow against common revenues or guarantee coordinated maintenance.
