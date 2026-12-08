@@ -3,6 +3,9 @@
 
 **Purpose:** A complete, actionable, beginning-to-end expansion plan that takes *Port Meridian: Ghosts in the Rain* from its earliest history to an independently functioning 2189 eight-port world and a human-Keeper-ready tabletop system. The human Keeper makes canon decisions; the assistant researches, proposes, writes, audits and saves source files phase by phase.
 
+## Permanent inspiration and research protocol (human Keeper directive, 2026-12-07)
+**[PORT MERIDIAN — CREATIVE INSPIRATION & RESEARCH BIBLE](PORT_MERIDIAN_CREATIVE_INSPIRATION_AND_RESEARCH_BIBLE.md)** is mandatory for every phase. **Primary:** *Blade Runner* across its book/film/faithful licensed forms and *Detroit: Become Human*. **Selective secondary:** *Citizen Sleeper*, *Disco Elysium*, *Ghost in the Shell*, *The Expanse* and *Andor*. Pair fiction craft with verified real-world history, hydrology, social systems and technology. Preserve an independent Port Meridian voice and do not copy protected characters, iconic settings, plots, dialogue or game mechanics. Each future phase report must describe which inspirations informed the work and the distinct Port Meridian transformation.
+
 ## How to use this checklist
 1. **Start with Phase 01.** Phase 00 provides the editorial baseline. Historical phases proceed in order; later specialized topics are addressed after that foundation unless a current game requires one sooner.
 2. Every phase includes **source audit → creative deepening → world causality → present-day consequences → public/secret separation → usable table content → continuity check**. A chapter existing in the repository means only **BASE**; it does **not** count as a complete phase.
@@ -27,7 +30,7 @@
 - **Editorial Phase 00:** baseline performed, several permanent documentation/validation subitems still unchecked.
 - **Phase 01 source:** `02_WORLD/history/01_THE_REACH_BEFORE_THE_WALLS.md`; completed first audit: `02_WORLD/history/01A_ORIGIN_ECOLOGY_PEOPLE_AND_MEMORY_AUDIT.md`; first canon deepening: `02_WORLD/history/01B_THE_LIVING_REACH_BEFORE_THE_CHART.md`.
 - **Do not treat future phases as incomplete canon:** their existing source facts remain fixed while depth work is pending.
-- **Immediate next deliverable:** Continue Phase 01 with historical inhabitants' lived social detail, a physically checked watershed/2189 map overlay, more grounded evidence examples and a public/secret review; first estuary addendum and canon question ledger are now saved.
+- **Immediate next deliverable:** Final Phase 01 cultural-landscape/memorial continuity review and repository checks, then status to DONE and proceed chronologically into Phase 02 (1748–2020). Do not force names, sacred sites or precise map geometry without adequate sources.
 
 ## Completion definition for EVERY phase
 - [ ] Read the primary canonical sources and identify contradictions before drafting new facts.
@@ -52,7 +55,7 @@ Build the rules for expanding lore without contradictory or leaked canon.
 - [x] Define separate status labels: Fixed / Derived / Proposed / Keeper-only / Public rumor / Undecided
 - [x] Initialize a dated [canon decision and conflict ledger](WORLD_CANON_DECISIONS_AND_OPEN_QUESTIONS.md) with source paths, approvals, reversals and protected unknowns; keep updating it each phase
 - [x] Initialize an [inter-source contradiction/dependency watchlist](WORLD_CANON_DECISIONS_AND_OPEN_QUESTIONS.md); keep checking old examples before each substantive update
-- [ ] Assign an authoritative home, public/secret audience and navigation links to every new lore topic
+- [x] Assign authority, public/secret audiences and source/index links to all new Phase 01 lore topics; keep doing this for later phases
 - [ ] Establish release/version stamps for public gazetteer, Keeper book, website data and generated adventures
 - [ ] Add automated checks for broken links, duplicate names, date errors, accidental secret words and incompatible files
 
@@ -63,18 +66,18 @@ Build the rules for expanding lore without contradictory or leaked canon.
 
 Begin at the actual beginning: land, people, continuity and colonial record limits, without inventing real Indigenous nations.
 
-**Work completed so far:** verified Chapter I against the 2107/2141 history, recorded early-era open decisions in the canon register, added the first physical/social canon supplement `02_WORLD/history/01B_THE_LIVING_REACH_BEFORE_THE_CHART.md`. Detailed cultural names and exact modern hydrology remain unfinished.
+**Work completed so far:** verified Chapter I against the later chronology and 2189 geography; added the 01A audit, 01B ecology/habitation chapter, 01C early working-shores history, 01D six historical clue dossiers, and a spoiler-safe player handout. The original inhabitants' detailed specific names/ceremonies and exact historical map placement remain deliberately unestablished. A final review of burial/memorial landscapes and a full link/privacy check precede marking Phase 01 DONE.
 
 - [x] Reuse the established fictional North Atlantic Cape Meridian estuary, Meridian Reach and Hollow Sound
 - [x] Preserve that Indigenous communities predate the 1748 chart and their descendants/claims continue into 2189
-- [ ] Define the actual watershed, tide channels, soils, ecology, protected coves and seasonal risks without contradicting the Meridian city map
-- [ ] Describe multiple communities' livelihoods, seasonal movement, trade and enduring kinship without treating a people as extinct
-- [ ] Identify ethically sound boundaries: no real-nation/treaty/language names until region is located and appropriately researched
-- [ ] Establish how later land/deed systems systematically erased or distorted older use claims
-- [ ] Define early travel, material crafts, food preservation, rescue knowledge, burial and memorial landscapes
-- [ ] Create 4–6 small physical/archival traces that remain discoverable in 2189 and three routes to each consequential fact
-- [ ] Add a public history version and a Keeper-only disputed record/version
-- [ ] Reconcile new physical locations with Ashborough, Breakwater, Tidehook and the eight proto-districts
+- [x] Establish the qualitative watershed, tidal zones, soils/ecology, sheltered and exposed water, and seasonal hazards, checked against the existing municipal atlas; exact geometries remain an explicit future map dependency
+- [x] Establish varied earlier shoreline communities, livelihood networks, seasonal movement, family ties and continuing Indigenous presence, with unnamed specific original nations held open for responsible source work
+- [x] Document careful Indigenous history/terminology boundaries from Smithsonian NMAI, without inventing nation names, treaties, rituals or sacred sites
+- [x] Show how the 1748 navigational chart and later land/deed systems could omit genuine use without making any single surveyor universally malicious
+- [ ] Further deepen burial/memorial customs and living community-specific care where historically and geographically supportable; early travel, boat repair, food storage and rescue knowledge already developed
+- [x] Write six separate historical source cards with independent physical, witness and record routes and limitations for 2189 investigations
+- [x] Publish separate spoiler-safe pre-1748 player history and Keeper-only source disputes/alternate interpretations
+- [x] Check qualitative physical relationships against all eight precursors, Living City Operations and Municipal Street Atlas; deliberately do not assign unverified map coordinates
 
 **Exit gate:** Deliverable: Chapter I origins addendum, evidence ledger, present-day remnants, public/secret splits.
 
