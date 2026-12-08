@@ -31,6 +31,16 @@ Treat the different works as **inspirational approaches**, not one canon that we
 **Do not import:** Elle or her personal history, Black Lotus conspiracies or setting-specific 2032 dates.
 **Source:** [Alcon Entertainment series page](https://www.alconent.com/asg/blade-runner-black-lotus). Comics/short films should be reviewed individually for actual provenance before claiming a lore fact.
 
+### The official shorts, licensed Titan comics and newer screen continuity
+**Film-connected shorts:** Alcon lists *Blade Runner Black Out 2022*, *2036: Nexus Dawn* and *2048: Nowhere to Run*. Treat them as **studies in how an enormous historical world can be suggested by small, consequential intermediate events**: a damaged record, a corporate demonstration, an endangered ordinary person and the accumulating effects of law. **Do not import** their fictional events, EMP/blackout consequences, character arcs or copy their scenes into Port Meridian.
+**Source:** [Alcon official shorts collection](https://www.alconent.com/shorts).
+
+**Licensed Titan/Alcon comics:** *Blade Runner: Origins*; *Blade Runner 2019*, *2029* and *2039*; *Tokyo Nexus* and *Black Lotus*-related publishing. Official publishing sources confirm these licensed extensions have their own publication chronology. Their best use for Port Meridian is learning how creators sustain **varied personal investigations across decades while maintaining one city's accumulated memory**. Do not carry over named comic characters, cases, series continuity or specific reveals. Verify each particular title before treating a story detail as authentic.
+**Sources:** [Titan Comics / Alcon chronology](https://titan-comics.com/news/blade-runner-comics-universe-timeline-revealed/), [Alcon Publishing](https://www.alconent.com/publishing).
+
+**Recent series:** *Blade Runner 2099* premiered on Prime Video in November 2026, according to its official distributor. It is a **new optional screen-inspiration source for later review**, not yet a source for any asserted detailed adaptation techniques beyond official summaries and not a reason to alter our 2189 chronology or introduce its specific characters. Treat it critically on its own merits before applying an observation.
+**Sources:** [Amazon official series information](https://www.aboutamazon.com/news/entertainment/blade-runner-2099-prime-video), [Prime Video official listing](https://www.primevideo.com/detail/0LB7N1ZYZ2AFOEXO5IJ1YUWQVF).
+
 ### Westwood's *Blade Runner* (1997 game) and Free League's licensed *Blade Runner RPG*
 **Learn from:** investigative freedom, repeat visits to changing places, NPCs that react to incomplete information, multiple endings, an actual case with witnesses and technical evidence. The tabletop adaptation particularly emphasizes cases alongside corporate and existential conflicts.
 **Port Meridian translation:** three independent clue routes; hostile and compassionate interpretations can be tested; cases can be concluded, postponed or declined; the same witness may act differently after public exposure.
