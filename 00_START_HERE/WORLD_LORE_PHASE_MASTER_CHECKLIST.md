@@ -1,5 +1,5 @@
 # PORT MERIDIAN — WORLD DEVELOPMENT MASTER PHASE CHECKLIST
-**Version:** 1.5 · 2026-12-07 · Repository worldbuilding plan, **not a simulated session or current campaign state**.
+**Version:** 1.6 · 2026-12-08 · Repository worldbuilding plan, **not a simulated session or current campaign state**.
 
 **Purpose:** A complete, actionable, beginning-to-end expansion plan that takes *Port Meridian: Ghosts in the Rain* from its earliest history to an independently functioning 2189 eight-port world and a human-Keeper-ready tabletop system. The human Keeper makes canon decisions; the assistant researches, proposes, writes, audits and saves source files phase by phase.
 
@@ -39,7 +39,8 @@ The previous setting was far too narrow when framed as just a few simple campaig
 - **Phase 04 — DONE (2026-12-07).** Six lineage histories, strong civic opposition, 2107 First Circle, 2141 Charter and Annex distinctions, 12 independent fully playable arc structures, public/keeper versions. [Phase 04 individual QA](../02_WORLD/history/04H_PHASE_04_COMPLETION_AND_CONTINUITY_AUDIT.md).
 - **R02 (Phases 03+04) — REVIEWED, PASS WITH DEFERRED DESIGN DEPENDENCIES (2026-12-07).** [Full A–K review](REVIEWS/REVIEW_03_04_WORLD_QUALITY_GATE.md): two documented corrections, no critical/major defect identified in tested scope; Phase 05 cleared.
 - **Phase 05 — DONE (2026-12-07).** Detailed 2142–2168 city/industrial chronology; 2159 First Synthetic Freight Accord and actual Tidehook rescue; machine safety, memory and testimony; thirteen human/machine lives; eight prewar coast regions; fourteen fully structured independent arcs and a public history. [Individual QA](../02_WORLD/history/05I_PHASE_05_COMPLETION_AND_CONTINUITY_AUDIT.md).
-- **Next phase: 06 — The Global Machine War and the Port Compact (2169–2175).** **R03 (05+06) WAITING FOR PHASE 06**, then mandatory cumulative review before Phase 07.
+- **Phase 06 — DONE (2026-12-08).** Comprehensive 2169–2172 global war history, ten strategic campaigns, eight regional theaters, ten autonomous war coalitions, 18 diverse historic voices, 18 independent cases, human/machine medical/rail/ship lifelines, 2172 local Synthetic Utilization Compact, public handout and [individual QA](../02_WORLD/history/06K_PHASE_06_COMPLETION_AND_CONTINUITY_AUDIT.md).
+- **R03 (Phases 05+06) — DUE NOW.** Must conduct and commit full cumulative A–K review and correct defects **before Phase 07**. [Review protocol](BI_PHASE_WORLD_REVIEW_PROTOCOL.md).
 - **Protected uncertainties:** exact fictional national geography, individual Indigenous nation/language/treaty, historic street alignment, document survival and specific case culprits. These are deliberate, not secretly decided.
 - **No play effect:** changing this checklist does not advance time, resolve a case or assign character backstory.
 
@@ -53,7 +54,7 @@ The previous setting was far too narrow when framed as just a few simple campaig
 |---|---|---|---|---|
 | R01 | 01–02 | Phase 03 | **[x] REVIEWED — PASS WITH DEFERRED DECISIONS, 2026-12-07** | [R01 actual audit](REVIEWS/REVIEW_01_02_WORLD_QUALITY_GATE.md) |
 | R02 | 03–04 | Phase 05 | **[x] REVIEWED — PASS WITH DEFERRED DESIGN DEPENDENCIES, 2026-12-07** | [Actual R02 QA](REVIEWS/REVIEW_03_04_WORLD_QUALITY_GATE.md) |
-| R03 | 05–06 | Phase 07 | [ ] WAITING FOR PHASE 06 (05 DONE) | Create `REVIEWS/REVIEW_05_06_WORLD_QUALITY_GATE.md` when due |
+| R03 | 05–06 | Phase 07 | [ ] DUE NOW (05+06 DONE, paired audit pending) | [Review protocol](BI_PHASE_WORLD_REVIEW_PROTOCOL.md); report to `REVIEWS/REVIEW_05_06_WORLD_QUALITY_GATE.md` |
 | R04 | 07–08 | Phase 09 | [ ] PENDING | Create `REVIEWS/REVIEW_07_08_WORLD_QUALITY_GATE.md` when due |
 | R05 | 09–10 | Phase 11 | [ ] PENDING | Create `REVIEWS/REVIEW_09_10_WORLD_QUALITY_GATE.md` when due |
 | R06 | 11–12 | Phase 13 | [ ] PENDING | Create `REVIEWS/REVIEW_11_12_WORLD_QUALITY_GATE.md` when due |
@@ -204,21 +205,25 @@ Make the first machine generations, scientific decisions and industrial relation
 **Canonical source package:** [05A science and source guardrails](../02_WORLD/history/05A_SYNTHETIC_AGE_CANON_SCIENCE_AND_TECHNOLOGY_AUDIT.md) · [05B 2142–58 social/industrial history](../02_WORLD/history/05B_THE_CITY_THAT_EMPLOYED_MACHINES_2142_2158.md) · [05C verified 2159 rescue and accord](../02_WORLD/history/05C_THE_2159_FIRST_SYNTHETIC_FREIGHT_ACCORD.md) · [05D 2160–68 memory, testimony, personhood](../02_WORLD/history/05D_THE_YEARS_OF_MEMORY_REFUSAL_AND_TESTIMONY_2160_2168.md) · [05E functional generations/chassis/memory limits](../02_WORLD/history/05E_PREWAR_SYNTHETIC_GENERATIONS_MEMORY_AND_SAFETY_BIBLE.md) · [05F prewar eight coastal regions and independent trade](../02_WORLD/history/05F_PREWAR_EIGHT_COASTAL_REGIONS_AND_MACHINE_TRADE_2142_2168.md) · [05G thirteen living human/machine portraits](../02_WORLD/history/05G_THIRTEEN_LIVES_THE_SYNTHETIC_AGE_AND_ORDINARY_WORLD.md) · [05H fourteen independent 2189 arc designs](../02_WORLD/history/05H_FOURTEEN_INDEPENDENT_SYNTHETIC_AGE_MYSTERY_ARCS.md) · [05I individual QA](../02_WORLD/history/05I_PHASE_05_COMPLETION_AND_CONTINUITY_AUDIT.md) · [public Machine Years](../03_PLAYER/THE_MACHINE_YEARS_PORT_MERIDIAN_PUBLIC_HISTORY_2142_2168.md).
 
 ## Phase 06 — Global Machine War and civilian survival (2169–2172)
-**Workstream:** History · **Status:** BASE
+**Workstream:** History · **Status:** DONE (2026-12-08)
 
 Deepen regional wartime history while protecting the unknown ignition, moral complexity and player backstories.
 
 - [x] War begins in Ashborough in 2169, expands globally and machines nearly defeat humanity
 - [x] Preserve Ashborough Square memorial's man-over-bulky-machine composition without identifying either figure
-- [ ] Build geographically credible military and civilian campaigns, logistics and stages over real time
-- [ ] Describe emergency shelters, hospitals, evacuation trains, naval lifelines, failed utilities and machine/human alliances
-- [ ] Keep the global cause, first attacker and exact war-end dates deliberately open until Keeper decision
-- [ ] Give each port-region a different historical war experience and survivor memory
-- [ ] Track first-generation machines' types, damage, power, repair and war wrecks
-- [ ] Provide veteran testimonies that disagree for believable reasons and don't dictate any PC's experiences
-- [ ] Establish how 2172 body/memory/emotion restrictions were argued and implemented locally
+- [x] Build geographically credible military and civilian campaigns, logistics and stages over real time
+- [x] Describe emergency shelters, hospitals, evacuation trains, naval lifelines, failed utilities and machine/human alliances
+- [x] Keep the global cause, first attacker and exact war-end dates deliberately open until Keeper decision
+- [x] Give each port-region a different historical war experience and survivor memory
+- [x] Track first-generation machines' types, damage, power, repair and war wrecks
+- [x] Provide veteran testimonies that disagree for believable reasons and don't dictate any PC's experiences
+- [x] Establish how 2172 body/memory/emotion restrictions were argued and implemented locally
 
-**Exit gate:** Deliverable: war-era regional anthology with battlefield/civilian evidence sources and protected mysteries.
+**Individual exit gate: PASSED.** Ten original global military/civilian campaigns; eight distinct regional wartime histories plus lost inland world; Ashborough civilian and battlefield chronicle; ten wartime autonomous coalitions; clinics, rail, V-TOL, shipping, water, electricity, shelter and missing names; 2172 local Compact nine legal chapters; 18 war witnesses, 18 independent three-route Keeper mysteries; war wrecks/2189 aftermath; player-safe history and [actual 06K QA](../02_WORLD/history/06K_PHASE_06_COMPLETION_AND_CONTINUITY_AUDIT.md). **R03 05+06 is now DUE and MUST PASS before Phase 07.**
+
+**Canonical books:** [06A research](../02_WORLD/history/06A_GLOBAL_MACHINE_WAR_CANON_RESEARCH_AND_THEATER_RULES_2169_2172.md) · [06B Ashborough](../02_WORLD/history/06B_ASHBOROUGH_THE_FIRST_YEARS_AND_PORT_MERIDIAN_WAR_2169_2172.md) · [06C eight theaters](../02_WORLD/history/06C_EIGHT_WAR_THEATERS_AND_THE_LOST_INLAND_WORLD_2169_2172.md) · [06D lifelines](../02_WORLD/history/06D_WARTIME_LIFELINES_TRAINS_HOSPITALS_WATER_AND_THE_MISSING.md) · [06E war coalitions](../02_WORLD/history/06E_HUMAN_SYNTHETIC_AND_MIXED_WAR_COALITIONS_2169_2172_KEEPER.md) · [06F Meridian Compact](../02_WORLD/history/06F_THE_2172_SYNTHETIC_UTILIZATION_COMPACT_LAW_AND_DEBATE.md) · [06G eighteen voices](../02_WORLD/history/06G_EIGHTEEN_WARTIME_VOICES_MEMORIES_AND_MORAL_CONFLICTS.md) · [06H eighteen cases](../02_WORLD/history/06H_EIGHTEEN_INDEPENDENT_MACHINE_WAR_MYSTERIES_AND_CASE_ARCS.md) · [06I modern war remnants](../02_WORLD/history/06I_WAR_WRECKS_CHEMICAL_SCARS_AND_SURVIVING_PLACES_2189.md) · [06L ten major campaigns](../02_WORLD/history/06L_GREAT_CAMPAIGNS_AND_THE_NEAR_FALL_OF_HUMANITY_2169_2172.md) · [06K individual audit](../02_WORLD/history/06K_PHASE_06_COMPLETION_AND_CONTINUITY_AUDIT.md) · [public 2169–2172 history](../03_PLAYER/THE_WAR_YEARS_PUBLIC_HISTORY_2169_2172.md).
+
+**Phase division:** This phase ends in **2172** with no universal fixed war-end date. **Phase 07** is 2173–2175 Eightfold reconstruction: 2173 Conference, 2174 Accord and secret 2175 Chain Schedule.
 
 ## Phase 07 — Eightfold Reconstruction and engineered dependency (2173–2175)
 **Workstream:** History · **Status:** BASE
