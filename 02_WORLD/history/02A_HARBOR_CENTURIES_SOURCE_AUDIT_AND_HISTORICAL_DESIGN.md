@@ -48,7 +48,7 @@ These are original fictional planning divisions, not historical dates borrowed f
 `02D` — 1919–2020, changing employment and infrastructures: regulatory response, container terminals, trucking and highways, decline of small wharves, digitization and unequal exposure.
 `02E` — people, culture, households, music/food, eight district precursors, 10+ independent historically situated NPCs/institutions with limited choices.
 `02F` — original historic artifacts, 2189 keyed uses and multiple clue routes to consequential facts.
-`02G` — a spoiler-safe public historical account.
+The separate player-safe account is `../../03_PLAYER/CAPE_MERIDIAN_THE_HARBOR_CENTURIES_PUBLIC_HISTORY.md` (not a nonexistent 02G file).
 `02H` — independent canon, geography, period, source, privacy and link audit.
 
 ## 6. Phase 02 editorial questions we may leave appropriately open
