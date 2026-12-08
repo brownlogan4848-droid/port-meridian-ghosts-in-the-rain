@@ -1,0 +1,149 @@
+# PORT MERIDIAN — CREATIVE INSPIRATION & RESEARCH BIBLE
+## Permanent reference for all 33 worldbuilding phases, 2189
+**Status:** ACTIVE WORLD-DESIGN STANDARD, established 2026-12-07 at the human Keeper's request.
+**Purpose:** The user explicitly selected **Blade Runner** (original book, movies and faithful adaptations) and **Detroit: Become Human** as foundational inspirational touchstones. This guide adds carefully chosen secondary references, honest real-world research, a distinctive Port Meridian creative compass and practical tests for every future sourcebook.
+**Important:** Inspiration is about **technique, atmosphere, ethical tension, materials, institutions and decisions**. Port Meridian is an independent original fictional world with its own 2107 Ghost Program, global 2169 Machine War, eight fortified specialized ports, 3d6 mechanics and characters. Do not transplant protected characters, dialogue, music, logos, plot reveals, distinctive props, corporation names, tests or fictional historical events from any reference.
+
+## 1. Primary pillar: BLADE RUNNER across its meaningful forms
+Treat the different works as **inspirational approaches**, not one canon that we must import. Philip K. Dick's novel and the film continuity differ; multiple screen/game/comic continuities can coexist as adaptations without being equally authoritative for the same fictional event. Our world uses none of those events literally.
+
+### Philip K. Dick, *Do Androids Dream of Electric Sheep?* (1968)
+**Learn from:** the friction between empathy and the institutional definition of a person; ecological grief; ordinary people trying to maintain status, routines and attachments amid societal decay; uneasy sanctioned hunters; apparently trivial objects holding enormous emotional weight.
+**Port Meridian translation:** a synthetic's replacement knuckle joint, a family's shared meal, a damaged housing receipt or a shopkeeper's grieving routine can matter more than another grand speech. A police/contract test measures particular responses, not the truth of a soul. Environmental loss affects food, living habitats and what is treasured.
+**Do not import:** Mercerism, mood organs, electric-animal status system, Voigt-Kampff test, Deckard, specific plot beats, or claim the film and book have identical continuity.
+**Primary source:** [Penguin Random House book page](https://www.penguinrandomhouse.com/books/40617/do-androids-dream-of-electric-sheep-by-philip-k-dick/).
+
+### *Blade Runner* (1982, especially original film and carefully studied cuts)
+**Learn from:** crowded layered streets, language and migration, businesses operating under enormous structures, constantly repurposed old architecture, rain and reflections used as atmosphere rather than endless stage fog, hardboiled investigation inside a compromised institution, melancholy about limited time.
+**Port Meridian translation:** signage over repair shops, old seawall stones under a bonded terminal, an archive clerk keeping a paper copy in a city that declares everything digitized. Follow people at work before a chase begins. Let an investigator be skilled yet unable to settle a moral question by finding the correct box to tick.
+**Do not import:** flying police spinners (Port Meridian cars do not fly), Tyrell, the iconic monologues, replicant registration terms, famous scenes or the exact Los Angeles skyline.
+**Historical source:** [American Film Institute catalog](https://catalog.afi.com/Film/68260-BLADE-RUNNER); [Library of Congress film record](https://www.loc.gov/item/96515384/).
+
+### *Blade Runner 2049* (2017)
+**Learn from:** scale, silence, loneliness, the political consequences of remembered or manufactured history, contrast between huge empty structures and a single vulnerable life, evidence whose meaning changes when the investigator's assumptions change.
+**Port Meridian translation:** vast inactive drydock doors, flood-battered half-demolished neighborhoods, rows of contract archives, private memorials inside failed power works. A verified fact may reframe a person's choices without preassigning a prophesied identity or forcing a savior narrative.
+**Do not import:** the child/birth revelation, Wallaces' specific program, K, Joi, the memory designer arc or an equivalent "chosen synth" twist.
+**Primary source:** [Sony Pictures synopsis](https://www.sonypictures.co.uk/index.php/movies/blade-runner-2049).
+
+### *Blade Runner: Black Lotus* (2021) and other licensed expansions
+**Learn from:** fractured memory, hostile institutional assumptions about identity, how a different protagonist can expose a familiar city's contradictions. Only adapt what is verifiably part of the recognized screen universe or what can be framed as an unrelated narrative technique.
+**Port Meridian translation:** damaged service histories and disputed testimony can create intimate mysteries, but memories always need provenance and a living context.
+**Do not import:** Elle or her personal history, Black Lotus conspiracies or setting-specific 2032 dates.
+**Source:** [Alcon Entertainment series page](https://www.alconent.com/asg/blade-runner-black-lotus). Comics/short films should be reviewed individually for actual provenance before claiming a lore fact.
+
+### Westwood's *Blade Runner* (1997 game) and Free League's licensed *Blade Runner RPG*
+**Learn from:** investigative freedom, repeat visits to changing places, NPCs that react to incomplete information, multiple endings, an actual case with witnesses and technical evidence. The tabletop adaptation particularly emphasizes cases alongside corporate and existential conflicts.
+**Port Meridian translation:** three independent clue routes; hostile and compassionate interpretations can be tested; cases can be concluded, postponed or declined; the same witness may act differently after public exposure.
+**Do not import:** individual licensed adventure/case plots, exact test systems, mechanics, characters, art assets or game text. Our 3d6 rules and our 50 core cases remain our own.
+**Sources:** [GOG's 1997 game page](https://www.gog.com/en/game/blade_runner), [Free League licensed RPG](https://freeleaguepublishing.com/games/blade-runner-rpg/), [Case File resource philosophy](https://freeleaguepublishing.com/shop/blade-runner-rpg/asset-pack/).
+
+## 2. Primary pillar: DETROIT: BECOME HUMAN (2018)
+**Learn from:** android personhood made intimate through ordinary domestic life; distinct viewpoints; human violence and human care; the experience of being assigned a useful role and then making a personal choice; forks that actually change relationships and future circumstances.
+**Port Meridian translation:** an awakened synth may want to keep teaching a child, refuse a memory wipe, stay with a human coworker, remain politically neutral, become a soldier, hide from both factions or harm someone out of fear. Human allies and opponents act according to genuine relationships, livelihood and memory. Multiple lines of investigation and different feasible resolutions; consequences carry into later scenes.
+**Do not import:** Connor/Kara/Markus, CyberLife, Jericho, the blue-triangle visual marker, red-wall protest sequences, deviant status as a single binary switch, scripted mass revolution, or a test that declares metaphysical personhood. Our Ghost Program, T.A.S. and Rising remain wholly original and more ambiguous.
+**Design caution:** Do not collapse synthetic rights into one-to-one borrowed imagery from a specific real human oppression history, or make all human characters oppressors and all synth characters uniformly virtuous.
+**Source:** [Quantic Dream official press kit](https://www.quanticdream.com/en/detroit-become-human/presskit), [PlayStation developer launch discussion](https://blog.playstation.com/2018/03/01/detroit-become-human-launches-may-25/).
+
+## 3. Supporting influences: selective techniques, not copied worlds
+**Citizen Sleeper** (Jump Over the Age / Fellow Traveller): survival through maintenance labor, bodily dependence on proprietary care, economic precarity, relationships built in small everyday acts, community as something negotiated and built. Perfect for T.A.S., Johns' shop, debt economies and synthetic repair politics. **No literal digitized worker protagonist or space station.** [Official publisher](https://www.fellowtraveller.games/citizen-sleeper).
+
+**Disco Elysium** (ZA/UM): a wounded city's layers of political memory, failed institutions, contradictory local witnesses, mundane comedy amid tragedy and investigations that reveal the investigator's limitations. Perfect for Saint Coil records and disputed land. **No copying Revachol, voices, lore, skill system or text style.** [Official PlayStation listing](https://www.playstation.com/en-us/games/disco-elysium/).
+
+**Ghost in the Shell** (Shirow Masamune's manga and Oshii's 1995 film as distinct treatments): the material and philosophical stakes of cybernetic bodies, identity records, direct neural technologies and how architecture conveys a technological society. Perfect for Long Memory, medicine, security and synthetic identity. **No "ghost hacking" that trivially rewrites anyone's mind, no Section 9 copy, no puppet-master reveal.** [Official franchise discussion](https://theghostintheshell.jp/en/feature/interview02_1), [Production I.G](https://productionig.com/contents/works_sp/16_/index.html).
+
+**The Expanse** (James S. A. Corey): logistical scarcity, contested access to resources, maritime analogues of convoy politics, institutional power limited by fuel, distance and physical systems. Perfect for eight ports' actual trade and rescue. **No spacecraft or other direct setting imports.** [Publisher series page](https://www.penguinrandomhouse.com/series/TXE/the-expanse/).
+
+**Andor** (Lucasfilm): rebellion and bureaucracy built through workers, communities, complicity, personal tradeoffs and opaque institutions rather than an all-powerful secret rebel network. Useful for the 2107 Ghost civilian foundation and competing corporate departments. **No Empire/Rebellion faction transplant or preordained overthrow.** [Lucasfilm production overview](https://www.lucasfilm.com/productions/andor/).
+
+### A deliberate hierarchy
+1. **Port Meridian's existing canon and the Keeper's decisions** are binding.
+2. **Blade Runner + Detroit: Become Human** are persistent high-priority tone and storytelling lenses.
+3. **The chosen supporting works** inform specific subjects when useful.
+4. **Real-world science, history, law and human geography** discipline the plausibility of everything.
+5. New inspiration can be added to the library with a source, intended use and originality check; it is not secretly added to canon.
+
+No reference overrides a player character's agency or forces a specific arc.
+
+## 4. The original Port Meridian signature
+**Theme in one sentence:** Eight walled maritime societies survived a global machine war by relying on synthetic labor; corporations turned that mutual dependence into a profitable legal architecture, while living people and machines continually make choices that their contracts cannot contain.
+
+**Unique recurring motifs:**
+- seawalls that physically save lives while routing water and danger toward the less insured;
+- landward walls that restrict travel and hide surviving communities;
+- maritime debt and cargo clearance controlling medicine, food and human passage;
+- the distinction between a **recorded truth** and a **truth the institution recognizes**;
+- genuinely collaborative human–synthetic survival, not inevitable sides;
+- the 2107 civilians who became increasingly mechanical yet preserve humanity through memory;
+- a hidden synthetic town that has kitchens, arguments, repairs and elections/disagreements, not just soldiers;
+- incomplete archives, contingent witnesses and material proof rather than an omniscient camera;
+- old rain-dark city masonry beside new contracts, real freight networks and human-scale generosity.
+
+**Visual rhythm:** wet glass; rust and old stone; orange maintenance lamps; slowly rotating hazard beacons; silence in enormous industrial interiors; laundry above dockside repair yards; bright weather when the false sense of safety is most unsettling. Night and rain are tools, **not mandatory weather in every scene**.
+
+**The sound world:** distant foghorns; actual pumps; electric grid hum; footsteps on wet stairs; cargo-chain clank; muffled voices through rain; a market seller bargaining over a hot meal; a damaged synthetic joint catching at a doorframe. Don't copy copyrighted scores, songs or soundtracks.
+
+**The moral rhythm:** the person who saves lives may enforce an unjust contract; a synthetic may possess inner life and cause serious harm; a veteran's fear may be understandable and politically manipulated; a company may be simultaneously indispensable and predatory. No universal virtue test.
+
+## 5. Scene-making standard: the five-sense and consequence check
+For a substantial place or lore scene, choose **some**, not all, of these:
+1. One **ordinary activity** (selling food, repairing a seal, comforting a child, calling an absent partner).
+2. One **material anchor** (storm gate, ferry, ledger, worn tool, oxygen system).
+3. One **institutional consequence** (insurance, land claim, permit, debt, right to refuse, classification).
+4. One **individual viewpoint** that may be mistaken and wants something specific.
+5. One **possible change** caused by time, a player choice, an NPC decision or a documented failure.
+
+If the scene is only neon, gunfire, smoke and a "deviant" speech, it is thin. If the scene could take place in any cyberpunk city with names replaced, add the tide, insurance, freight, older strata or lived history.
+
+### Exact tone scale
+- **Noir:** evidence can be valid and devastating; trust is a choice but not foolish by definition.
+- **Human intimacy:** laughter, meals, love, grief, awkwardness and small kindness persist.
+- **Structural dread:** oppressive routines usually work through paperwork, rent, maintenance and risk allocation.
+- **Violence:** swift, frightening, physically costly, leaving witnesses, damage and aftercare.
+- **Hope:** earned through real mutual aid and imperfect choices; no automatic revolution or moral awakening imposed by the Keeper.
+- **Spectacle:** rare, consequential, grounded. Bigger doesn't mean better.
+
+## 6. Phase-by-phase application guide
+| Phase cluster | Primary influence | Secondary discipline | What to create |
+|---|---|---|---|
+| **01–04 Early origins and the Holds** | Blade Runner / Disco: layered records and places; Andor: civic roots | NOAA hydrology, NPS cultural landscapes, Smithsonian Indigenous history guidance | the harbor long before neon; lived practices, deeds, erased names, rescue obligations, earlier materials and institutions |
+| **05 Prewar synthetics** | Blade Runner / Detroit / Ghost in the Shell | robotics, industrial safety, labor history | synthetic generations and normal human relationships preceding conflict |
+| **06 The Machine War** | Blade Runner 2049 for historical ruin; Andor for civilian logistics | emergency management, military logistics, medical supply | fractured testimonies, individual battles and moral agency; avoid definitive war culprit |
+| **07–08 Eightfold recovery and Rising** | Blade Runner corporate power; Detroit for intimate rights | political economy, port law, infrastructure | how reconstruction helps people and creates a lasting monopoly |
+| **09–17 Habitats, cities, people and culture** | Blade Runner's urban layering, Citizen Sleeper's everyday survival | NOAA, NPS, urban planning, supply-chain studies | eight cultures, ordinary work, schools, neighborhood life and material services |
+| **18–20 Law, firms and security** | Blade Runner / Disco / Andor | evidence, legal process, occupational safety, procurement | fallible institutions, procedural violence and genuine safeguards |
+| **21–24 Ghost, T.A.S., synthetic selfhood** | Detroit, Citizen Sleeper, Ghost in the Shell; Blade Runner's ambiguity | care ethics, medicine, systems and thermodynamics | a living sanctuary, information limits, consent, archive continuity and personal choices |
+| **25–28 NPCs, living city and rules** | 1997 Blade Runner game and Free League RPG for case craft; Disco for witnesses | three-route investigations, 3d6 probability and clocks | active but bounded NPCs, open outcomes, technical clues and playable evidence |
+| **29–32 Terminal, publication and QA** | licensed tabletop case-file presentation and Detroit branching clarity | accessibility, data modeling, security and testing | usable Keeper tools, private secrets, player handouts and measurable audit gates |
+
+## 7. Responsible real-world foundation
+The fiction reference library tells us *how it feels*; actual research tells us *how it works*. For Phase 01 and later:
+- **[NOAA: What Is an Estuary?](https://oceanservice.noaa.gov/facts/estuary.html)** and **[NOAA Estuary Habitat](https://www.fisheries.noaa.gov/national/habitat-conservation/estuary-habitat)** for tidal salinity, wetlands, fish nurseries, sediment and storm moderation.
+- **[NPS Cultural Landscape Research](https://www.nps.gov/subjects/culturallandscapes/research.htm)** for site history, oral/documentary sources, archaeological record and landscape continuity; a city is a palimpsest.
+- **[Smithsonian NMAI Native Knowledge 360°](https://americanindian.si.edu/nk360/about/essential-understandings)** and **[Appropriate Terminology](https://americanindian.si.edu/nk360/informational/impact-words-tips)** for avoiding ungrounded generalized Indigenous identities and erasure.
+- Phase-specific sources later: resilient infrastructure, wastewater treatment, shipping, industrial standards, medical ethics, legal systems, migration, occupational health and food.
+- Compare methods with `00_START_HERE/WORLD_LORE_PHASE_MASTER_CHECKLIST.md`; keep source URLs/claims next to what they support, especially after naming a new practice or standard.
+
+## 8. Uniqueness and copyright gate
+Before adopting an inspired idea, ask:
+1. Is it a **general narrative/design principle** or a recognizable borrowed fictional person, scene, named institution or plot?
+2. What in **Port Meridian's seawalls, maritime supply, eight-port politics, Ghost history and actual character choices** transforms it into its own situation?
+3. Does this create a **duplicate of an iconic copyrighted device** (e.g., personality test identical in form and scoring to another fiction)? Replace it with a genuinely distinctive, bounded alternative or omit it.
+4. Does it violate canon (flying cars, universal soul detection, perfect hacks, one automatic revolution, global war conspirator without proof)?
+5. Does it invent a revelation or make a real player's choices irrelevant?
+6. Is the proposed lore **public, Keeper-only, disputed, or undecided**, and does the source actually verify the external fact claimed?
+
+**Use influences with boldness and restraint.** A compelling aesthetic is not copying a street scene. A profound question about synthetic life is not importing a chosen-character arc. A working city with its own history has more to offer than imitation.
+
+## 9. Editorial workflow: always consult this guide
+Every new worldbuilding phase packet should include:
+```md
+Primary Blade Runner / Detroit technique:
+Other inspiration used and why:
+Real-world technical/historical sources:
+Port Meridian-specific transformation:
+What existing canon remains fixed:
+What is PUBLIC / KEEPER-ONLY / DISPUTED / UNDECIDED:
+Material consequences and ordinary lives:
+Originality and player-agency check:
+```
+Update the phase checklist and canonical source files only after the links and contradictions have been reviewed. A new inspiration does not itself create new canon characters or historical facts.
