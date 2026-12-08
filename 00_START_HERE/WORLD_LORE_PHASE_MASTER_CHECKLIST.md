@@ -26,11 +26,11 @@
 **Research methods used, not canon:** Real urban resilience planning focuses on governance, basic services, infrastructure, economy and risk; sandbox cyberpunk tools focus on useful places, faction incentives and missions; node-based mysteries emphasize multiple independent routes; progress clocks work best when tied to actual fictional circumstances. The links are in the Methods section below.
 
 ## Current checkpoint
-- **Current active lore phase: 01 — first inhabitants, estuary and long memory before 1748.**
+- **Phase 01 — DONE (2026-12-07).** The full pre-1748 history, lived shoreline, memorial ethics, six source-card investigations, public handout and continuity QA are saved.
 - **Editorial Phase 00:** baseline performed, several permanent documentation/validation subitems still unchecked.
-- **Phase 01 source:** `02_WORLD/history/01_THE_REACH_BEFORE_THE_WALLS.md`; completed first audit: `02_WORLD/history/01A_ORIGIN_ECOLOGY_PEOPLE_AND_MEMORY_AUDIT.md`; first canon deepening: `02_WORLD/history/01B_THE_LIVING_REACH_BEFORE_THE_CHART.md`.
+- **Completed source suite:** `02_WORLD/history/01_THE_REACH_BEFORE_THE_WALLS.md` and `01A_` through `01F_` Phase 01 supplements; player history at `03_PLAYER/CAPE_MERIDIAN_BEFORE_THE_CITY_PUBLIC_HISTORY.md`.
 - **Do not treat future phases as incomplete canon:** their existing source facts remain fixed while depth work is pending.
-- **Immediate next deliverable:** Final Phase 01 cultural-landscape/memorial continuity review and repository checks, then status to DONE and proceed chronologically into Phase 02 (1748–2020). Do not force names, sacred sites or precise map geometry without adequate sources.
+- **Next planned phase: 02 — harbor settlements, navigation, industry and migration (1748–2020).** Existing Chapter I provides its backbone; the deepening pass has not begun. No need to map other port cities.
 
 ## Completion definition for EVERY phase
 - [ ] Read the primary canonical sources and identify contradictions before drafting new facts.
@@ -62,11 +62,11 @@ Build the rules for expanding lore without contradictory or leaked canon.
 **Exit gate:** Deliverable: stable editorial protocol, change log, contradiction ledger and links that always indicate the current canon.
 
 ## Phase 01 — First inhabitants, estuary and long memory before 1748
-**Workstream:** Origins · **Status:** ACTIVE
+**Workstream:** Origins · **Status:** DONE (2026-12-07)
 
 Begin at the actual beginning: land, people, continuity and colonial record limits, without inventing real Indigenous nations.
 
-**Work completed so far:** verified Chapter I against the later chronology and 2189 geography; added the 01A audit, 01B ecology/habitation chapter, 01C early working-shores history, 01D six historical clue dossiers, and a spoiler-safe player handout. The original inhabitants' detailed specific names/ceremonies and exact historical map placement remain deliberately unestablished. A final review of burial/memorial landscapes and a full link/privacy check precede marking Phase 01 DONE.
+**Completion review:** Chapter I audited against 2189 urban geography; added 01A audit, 01B ecology, 01C working shores/early lives, 01D six independent historical clue dossiers, 01E seasonal family/mourning/cultural landscape, 01F continuity & secrecy QA, and the public handout. See [Phase 01 completion audit](../02_WORLD/history/01F_PHASE_01_COMPLETION_AND_CONTINUITY_AUDIT.md). Exact burial places and actual Indigenous nation identifiers remain purposely undecided, not falsely invented.
 
 - [x] Reuse the established fictional North Atlantic Cape Meridian estuary, Meridian Reach and Hollow Sound
 - [x] Preserve that Indigenous communities predate the 1748 chart and their descendants/claims continue into 2189
@@ -74,7 +74,7 @@ Begin at the actual beginning: land, people, continuity and colonial record limi
 - [x] Establish varied earlier shoreline communities, livelihood networks, seasonal movement, family ties and continuing Indigenous presence, with unnamed specific original nations held open for responsible source work
 - [x] Document careful Indigenous history/terminology boundaries from Smithsonian NMAI, without inventing nation names, treaties, rituals or sacred sites
 - [x] Show how the 1748 navigational chart and later land/deed systems could omit genuine use without making any single surveyor universally malicious
-- [ ] Further deepen burial/memorial customs and living community-specific care where historically and geographically supportable; early travel, boat repair, food storage and rescue knowledge already developed
+- [x] Establish burial/remembrance landscape safeguards and social responsibility through 01E, with community-specific sacred sites/customs deliberately undecided pending responsible geography/cultural source research
 - [x] Write six separate historical source cards with independent physical, witness and record routes and limitations for 2189 investigations
 - [x] Publish separate spoiler-safe pre-1748 player history and Keeper-only source disputes/alternate interpretations
 - [x] Check qualitative physical relationships against all eight precursors, Living City Operations and Municipal Street Atlas; deliberately do not assign unverified map coordinates
