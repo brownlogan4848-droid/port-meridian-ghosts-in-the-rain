@@ -14,6 +14,8 @@ Your character may be a specialist hunter, investigator, contractor or another r
 
 **Flood Century reading:** [When the Water Reached the Doors, 2020–2105](CAPE_MERIDIAN_THE_FLOOD_CENTURY_PUBLIC_HISTORY.md) covers Saltwater Week, the Blue Line, relief and the lead-up to the Holds without revealing future classified mysteries or requiring any character belief.
 
+**Public 2106–2141 history:** [The Years They Built the Wall](CAPE_MERIDIAN_THE_HOLDS_AND_CHARTER_PUBLIC_HISTORY.md) covers the Holds, First Spine, 2134 Open Shore Petition and the 2141 founding Charter. It explains public history without Keeper-only Ghost identities, restricted Annex texts or mandatory PC beliefs.
+
 ## Eight neighborhoods, eight kinds of trouble
 
 - **Crownline:** vertical wealth, private clinics, household synths, contract law and polished violence.
