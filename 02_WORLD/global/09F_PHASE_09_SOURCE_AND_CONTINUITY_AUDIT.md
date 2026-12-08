@@ -1,5 +1,5 @@
 # PHASE 09 • Source, creative and continuity audit
-**Date:** 2026-12-08. **Scope:** eight broad regions, climate and coast ecology, wrecks/resources, qualitative hazards, and Meridian topology. This is the **individual** exit audit; **paired R05 waits for Phase 10** per the [review protocol](../../00_START_HERE/BI_PHASE_WORLD_REVIEW_PROTOCOL.md). That distinction is deliberate.
+**Date:** 2026-12-08. **Scope:** eight broad regions, climate and coast ecology, wrecks/resources, qualitative hazards, and Meridian topology. This is the **individual** exit audit; **paired R05 subsequently completed after Phase 10** per the [review protocol](../../00_START_HERE/BI_PHASE_WORLD_REVIEW_PROTOCOL.md). That distinction is deliberate.
  
 ## Project Bible applied
 | Requirement | What shaped the work |
@@ -23,4 +23,4 @@
  
 **Creative depth follow-up:** [What the Coast Collects](09G_WHAT_THE_COAST_COLLECTS_KEEPER.md) deliberately connects the eight optional cases to contrasting civic and household pressures. Three worked treatments show separate coverage, labor and care mechanisms. This is Keeper material, not a public handout or a new phase. The [living-mystery design standard](../../00_START_HERE/LIVING_MYSTERY_ECOSYSTEM_AND_CAMPAIGN_DEPTH_STANDARD.md) carries the thematic test into future phases.
 
-**Next:** Phase 10, maritime network, migration, travel and communications, then the cumulative R05 review of 09+10 before Phase 11.
+**Subsequent handoff:** [Phase 10 audit](10F_PHASE_10_SOURCE_AND_CONTINUITY_AUDIT.md) and [R05 paired review](../../00_START_HERE/REVIEWS/REVIEW_09_10_WORLD_QUALITY_GATE.md) are complete; Phase 11 next.

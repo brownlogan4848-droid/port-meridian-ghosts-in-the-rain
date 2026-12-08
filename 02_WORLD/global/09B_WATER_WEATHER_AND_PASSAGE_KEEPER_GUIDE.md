@@ -2,6 +2,8 @@
 ## Phase 09B • What a crossing or closure actually means
 **Keeper setting aid, not travel rules or navigation advice.** Read with [09A coastal gazetteer](09A_THE_EIGHT_COASTS_LIVING_ENVIRONMENTAL_GAZETTEER.md), [Open Sea](OCEANS_WEATHER_WAR_WRECKS_AND_THE_OPEN_SEA.md) and the [Eight-Port Lifeline](EIGHT_PORT_LIFELINE_TRADE_SHIPS_SUPPLIES_AND_TIME.md). Use the time bands below qualitatively. Vessel performance, papers, full travel procedure and communications are Phase 10.
 
+**Operational continuation:** [10A maritime system](10A_THE_SEA_BETWEEN_THE_CITIES.md) adds vessel and route envelopes, [10B freight and reserves](10B_FREIGHT_RESERVES_AND_THE_PRICE_OF_CONTINUITY.md) adds throughput, and [10D Harborline](10D_HARBORLINE_THE_FRAGMENTED_WORLD_OF_SIGNALS.md) distinguishes a received notice from actual repair. These are conditional planning aids, not a surveyed coast or a change to hazard bands.
+
 ## Passage is a sequence, not a line
 | Established corridor family | Physical route logic | What has to line up | What waiting feels like |
 |---|---|---|---|

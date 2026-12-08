@@ -1,5 +1,5 @@
 # PORT MERIDIAN — WORLD DEVELOPMENT MASTER PHASE CHECKLIST
-**Version:** 2.0 · 2026-12-08 · Repository worldbuilding plan, **not a simulated session or current campaign state**.
+**Version:** 2.1 · 2026-12-08 · Repository worldbuilding plan, **not a simulated session or current campaign state**.
 
 **Purpose:** A complete, actionable, beginning-to-end expansion plan that takes *Port Meridian: Ghosts in the Rain* from its earliest history to an independently functioning 2189 eight-port world and a human-Keeper-ready tabletop system. The human Keeper makes canon decisions; the assistant researches, proposes, writes, audits and saves source files phase by phase.
 
@@ -13,7 +13,7 @@ The previous setting was far too narrow when framed as just a few simple campaig
 [Compendium structure and depth](WORLD_COMPENDIUM_STRUCTURE_AND_DEPTH_STANDARD.md) and [foundation review 01–09](REVIEWS/EDITORIAL_FOUNDATION_REVIEW_01_09.md) govern continuation. Preserve the existing extensive lore. Build history, systems and institutions before cases; emphasize corporate reclamation and power, synthetic love, survival, memory and choice, and Ghost/Hunter institutional history. Avoid mundane routine quotas. Deep cases are optional applications, not substitutes for worldbuilding.
 
 ## How to use this checklist
-1. **Follow the current checkpoint.** Phases 01–10 are recorded complete; R01–R04 reviewed; R05 due before Phase 11; Phase 00 provides the ongoing editorial baseline. Historical phases proceed in order; later specialized topics are addressed after that foundation unless a current game requires one sooner.
+1. **Follow the current checkpoint.** Phases 01–10 are complete; R01–R05 reviewed; Phase 11 next; Phase 00 provides the ongoing editorial baseline. Historical phases proceed in order; later specialized topics are addressed after that foundation unless a current game requires one sooner.
 2. Every phase includes **source audit → creative deepening → world causality → present-day consequences → public/secret separation → usable table content → continuity check**. A chapter existing in the repository means only **BASE**; it does **not** count as a complete phase.
 3. **[x]** means a specific item was already verified in established canon; **[ ]** means actual work remains. Completion is never inferred from the phase title or a broad prior summary. Keep these checkboxes current by editing this file on `main`.
 4. Phase statuses: **STARTED** editorial baseline; **ACTIVE** current deep-dive; **BASE** prior lore exists but full depth/validation incomplete; **PLANNED** no substantial work done; **DONE** all checked + gate reviewed.
@@ -48,7 +48,7 @@ The previous setting was far too narrow when framed as just a few simple campaig
 - **Phase 08 — DONE (2026-12-08).** Seven dated dossiers across five connected sources, plus public reader and [individual QA](../02_WORLD/history/08F_PHASE_08_COMPLETION_AND_CONTINUITY_AUDIT.md).
 - **R04 (Phases 07+08) — REVIEWED, PASS WITH DEFERRED DECISIONS.** [Full A–K audit](REVIEWS/REVIEW_07_08_WORLD_QUALITY_GATE.md).
 - **Phase 09 — DONE (2026-12-08).** Eight living coasts, five corridor families, four hazard bands, recovery and extraction, Meridian terrain audit, eight optional investigations and [individual QA](../02_WORLD/global/09F_PHASE_09_SOURCE_AND_CONTINUITY_AUDIT.md).
-- **Phase 10 — DONE (2026-12-08).** Maritime system, freight/reserve planning, border and custody, Harborline and logistics workbook. **R05 DUE before Phase 11.**
+- **Phase 10 — DONE (2026-12-08).** Maritime system, freight/reserve planning, border and custody, Harborline and logistics workbook. **R05 REVIEWED — PASS WITH DEFERRED DECISIONS. Phase 11 next.** [Paired review](REVIEWS/REVIEW_09_10_WORLD_QUALITY_GATE.md).
 - **Protected uncertainties:** exact fictional national geography, individual Indigenous nation/language/treaty, historic street alignment, document survival and specific case culprits. These are deliberate, not secretly decided.
 - **No play effect:** changing this checklist does not advance time, resolve a case or assign character backstory.
 
@@ -64,7 +64,7 @@ The previous setting was far too narrow when framed as just a few simple campaig
 | R02 | 03–04 | Phase 05 | **[x] REVIEWED — PASS WITH DEFERRED DESIGN DEPENDENCIES, 2026-12-07** | [Actual R02 QA](REVIEWS/REVIEW_03_04_WORLD_QUALITY_GATE.md) |
 | R03 | 05–06 | Phase 07 | **[x] REVIEWED — PASS WITH CORRECTED CONTINUITY ISSUE AND DEFERRED IMPLEMENTATION DEPENDENCIES, 2026-12-08** | [Actual R03 report](REVIEWS/REVIEW_05_06_WORLD_QUALITY_GATE.md) |
 | R04 | 07–08 | Phase 09 | **[x] REVIEWED — PASS WITH DEFERRED DECISIONS, 2026-12-08** | [R04 report](REVIEWS/REVIEW_07_08_WORLD_QUALITY_GATE.md) |
-| R05 | 09–10 | Phase 11 | [ ] DUE — both phases complete | Create `REVIEWS/REVIEW_09_10_WORLD_QUALITY_GATE.md` after Phase 10 |
+| R05 | 09–10 | Phase 11 | **[x] REVIEWED — PASS WITH DEFERRED DECISIONS (2026-12-08)** | [Actual R05 audit](REVIEWS/REVIEW_09_10_WORLD_QUALITY_GATE.md) |
 | R06 | 11–12 | Phase 13 | [ ] PENDING | Create `REVIEWS/REVIEW_11_12_WORLD_QUALITY_GATE.md` when due |
 | R07 | 13–14 | Phase 15 | [ ] PENDING | Create `REVIEWS/REVIEW_13_14_WORLD_QUALITY_GATE.md` when due |
 | R08 | 15–16 | Phase 17 | [ ] PENDING | Create `REVIEWS/REVIEW_15_16_WORLD_QUALITY_GATE.md` when due |
@@ -284,7 +284,7 @@ Ground weather, terrain, ecology, salvage and surviving habitability.
 - [x] Identify realistic natural-resource sources and extraction conflicts with inhabitants
 - [x] Reconcile Meridian terrain/map with canonical eight districts and physical connections
 
-**Exit gate: PASSED.** [Eight living coasts](../02_WORLD/global/09A_THE_EIGHT_COASTS_LIVING_ENVIRONMENTAL_GAZETTEER.md) · [Water, weather and passage](../02_WORLD/global/09B_WATER_WEATHER_AND_PASSAGE_KEEPER_GUIDE.md) · [Recovering habitats, ruins and resources](../02_WORLD/global/09C_WHAT_GREW_BACK_RUINS_AND_RESOURCE_RIGHTS.md) · [Cape Meridian terrain and access](../02_WORLD/global/09D_CAPE_MERIDIAN_TERRAIN_AND_LIVING_CONNECTIONS.md) · [Eight Keeper coastal mysteries](../02_WORLD/global/09E_EIGHT_COASTAL_MYSTERIES_KEEPER.md) · [Phase 09 individual audit](../02_WORLD/global/09F_PHASE_09_SOURCE_AND_CONTINUITY_AUDIT.md) · [Public field reader](../03_PLAYER/THE_COASTS_WE_LIVE_BY_PUBLIC_PRIMER_2189.md). R05 waits for Phase 10; no new schematic or surveyed foreign-port map.
+**Exit gate: PASSED.** [Eight living coasts](../02_WORLD/global/09A_THE_EIGHT_COASTS_LIVING_ENVIRONMENTAL_GAZETTEER.md) · [Water, weather and passage](../02_WORLD/global/09B_WATER_WEATHER_AND_PASSAGE_KEEPER_GUIDE.md) · [Recovering habitats, ruins and resources](../02_WORLD/global/09C_WHAT_GREW_BACK_RUINS_AND_RESOURCE_RIGHTS.md) · [Cape Meridian terrain and access](../02_WORLD/global/09D_CAPE_MERIDIAN_TERRAIN_AND_LIVING_CONNECTIONS.md) · [Eight Keeper coastal mysteries](../02_WORLD/global/09E_EIGHT_COASTAL_MYSTERIES_KEEPER.md) · [Phase 09 individual audit](../02_WORLD/global/09F_PHASE_09_SOURCE_AND_CONTINUITY_AUDIT.md) · [Public field reader](../03_PLAYER/THE_COASTS_WE_LIVE_BY_PUBLIC_PRIMER_2189.md). R05 subsequently reviewed; no new schematic or surveyed foreign-port map.
 
 ## Phase 10 — Maritime network, migration, travel and communications
 **Workstream:** World systems · **Status:** DONE (2026-12-08)
@@ -300,7 +300,7 @@ Turn interport distance, transit and information into actual logistical obstacle
 - [x] Build travel cost/timing bands without arbitrary exact distances or instantaneous deliveries
 - [x] Create crisis templates where no route or solution is automatic
 
-**Exit gate: PASSED (individual audit).** [Maritime system](../02_WORLD/global/10A_THE_SEA_BETWEEN_THE_CITIES.md) · [Freight](../02_WORLD/global/10B_FREIGHT_RESERVES_AND_THE_PRICE_OF_CONTINUITY.md) · [Passage](../02_WORLD/global/10C_PASSAGE_CUSTODY_AND_THE_RIGHT_TO_LEAVE.md) · [Harborline](../02_WORLD/global/10D_HARBORLINE_THE_FRAGMENTED_WORLD_OF_SIGNALS.md) · [Keeper worksheet](../02_WORLD/global/10E_LOGISTICS_AND_DISRUPTION_KEEPER_WORKBOOK.md) · [Public travel](../03_PLAYER/THE_EIGHT_PORTS_PUBLIC_TRAVEL_GUIDE_2189.md) · [Individual QA](../02_WORLD/global/10F_PHASE_10_SOURCE_AND_CONTINUITY_AUDIT.md). R05 DUE before Phase 11.
+**Exit gate: PASSED (individual audit).** [Maritime system](../02_WORLD/global/10A_THE_SEA_BETWEEN_THE_CITIES.md) · [Freight](../02_WORLD/global/10B_FREIGHT_RESERVES_AND_THE_PRICE_OF_CONTINUITY.md) · [Passage](../02_WORLD/global/10C_PASSAGE_CUSTODY_AND_THE_RIGHT_TO_LEAVE.md) · [Harborline](../02_WORLD/global/10D_HARBORLINE_THE_FRAGMENTED_WORLD_OF_SIGNALS.md) · [Keeper worksheet](../02_WORLD/global/10E_LOGISTICS_AND_DISRUPTION_KEEPER_WORKBOOK.md) · [Public travel](../03_PLAYER/THE_EIGHT_PORTS_PUBLIC_TRAVEL_GUIDE_2189.md) · [Individual QA](../02_WORLD/global/10F_PHASE_10_SOURCE_AND_CONTINUITY_AUDIT.md). R05 reviewed; Phase 11 cleared.
 
 ## Phase 11 — Seven other ports as full urban societies
 **Workstream:** Cities · **Status:** BASE

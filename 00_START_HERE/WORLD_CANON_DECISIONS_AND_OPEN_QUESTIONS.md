@@ -225,14 +225,14 @@
 | C110 | VERIFIED EDITORIAL | Eight district terrains and MR-25 reconciled with the atlas and 88 keyed sites; bridge loss remains specific to one table | [09D](../02_WORLD/global/09D_CAPE_MERIDIAN_TERRAIN_AND_LIVING_CONNECTIONS.md); no change to coordinates, endpoints or shared default state |
 | C111 | ESTABLISHED KEEPER | Eight optional EC situations, each with local truth and independent evidence routes | [09E](../02_WORLD/global/09E_EIGHT_COASTAL_MYSTERIES_KEEPER.md); not new live cases or proof of one conspiracy |
 
-**Phase 09 verified and complete. Phase 10 next; R05 is waiting for its even partner.** [Phase audit](../02_WORLD/global/09F_PHASE_09_SOURCE_AND_CONTINUITY_AUDIT.md). No Keeper approval needed for routine continuation.
+**Phase 09 verified and complete; Phase 10 and R05 subsequently completed.** [Phase audit](../02_WORLD/global/09F_PHASE_09_SOURCE_AND_CONTINUITY_AUDIT.md). No Keeper approval needed for routine continuation.
 
 ## Compendium clarification (2026-12-08)
 | ID | Status | Decision |
 |---|---|---|
 | C112 | LOCKED KEEPER-ONLY | Most Synthetic Hunters are created through the Ghost Program, per explicit human Keeper clarification. Organizational origin; exact recruitment, proportion, body manufacture, species mix and individual origins remain open. [Primary source](../08_KEEPER/GHOST_PROGRAM_FOUNDING_MISSION_GOVERNANCE.md). |
 | C113 | LOCKED EDITORIAL | Corporate reclamation is foundational; preserve actual six lineages and dates, expand their full histories and seven foreign houses through Phase 19 and across sector phases. No proof of original war culpability. |
-| C114 | LOCKED EDITORIAL | [Compendium-first structure and depth](WORLD_COMPENDIUM_STRUCTURE_AND_DEPTH_STANDARD.md): build systems before optional cases; synthetic love, survival, memory and choice; meaningful dark intricate lore, not chore inventories. [Foundation review](REVIEWS/EDITORIAL_FOUNDATION_REVIEW_01_09.md); Phase 10 next, R05 pending. |
+| C114 | LOCKED EDITORIAL | [Compendium-first structure and depth](WORLD_COMPENDIUM_STRUCTURE_AND_DEPTH_STANDARD.md): build systems before optional cases; synthetic love, survival, memory and choice; meaningful dark intricate lore, not chore inventories. [Foundation review](REVIEWS/EDITORIAL_FOUNDATION_REVIEW_01_09.md); Phase 10 and R05 subsequently completed. |
 
 ## Phase 10 decisions — maritime system (2026-12-08)
 | ID | Status | Decision |
@@ -244,7 +244,7 @@
 | C119 | ESTABLISHED KEEPER | Three separate dormant applications and illustrative multiport disruption, not live case outcomes. [10E](../02_WORLD/global/10E_LOGISTICS_AND_DISRUPTION_KEEPER_WORKBOOK.md) |
 | C120 | ESTABLISHED METHOD | Vessel, fuel, stock, price and timing ranges are explicitly conditional fictional planning envelopes; exact fleets, geography, rates and global balance remain undecided. [10F](../02_WORLD/global/10F_PHASE_10_SOURCE_AND_CONTINUITY_AUDIT.md) |
 
-Phase 10 individual gate complete; R05 due. No change to rules, protected truths or table state.
+Phase 10 and [R05](REVIEWS/REVIEW_09_10_WORLD_QUALITY_GATE.md) complete; Phase 11 next. No change to rules, protected truths or table state. R05 corrected dimensional language in 10A, clarified reserve-floor timing in 10E, and updated navigation. No new approvals needed.
 
 ## Current editorial conflicts/risks to watch
 **R01 • High • New physical detail versus interactive map.** The earliest estuary may have buried streams, old landings and marsh gradients, but all exact modern placements must be compared with existing Meridian streets, 88 locations and travel connectivity. **Status:** Phase 09 reconciled comparative terrain and MR-25 with the source atlas and 88 keyed sites ([09D](../02_WORLD/global/09D_CAPE_MERIDIAN_TERRAIN_AND_LIVING_CONNECTIONS.md)); exact elevations, drainage geometry and interactive map verification are still deferred.

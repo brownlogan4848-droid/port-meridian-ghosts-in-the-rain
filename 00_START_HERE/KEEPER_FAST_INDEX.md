@@ -37,8 +37,10 @@ No active campaign or designated player character is stored in this setting repo
 | **R03 completed audit: Phases 05 + 06** | `00_START_HERE/REVIEWS/REVIEW_05_06_WORLD_QUALITY_GATE.md`: passed after correcting 2172 law phrasing; 32 independent arcs; Phase 07 (2173–75) cleared |
 | **R02 completed audit: Phases 03 + 04** | `00_START_HERE/REVIEWS/REVIEW_03_04_WORLD_QUALITY_GATE.md`: pass with deferred design dependencies, documented corrections, Phase 05 cleared |
 | **R01 completed audit: Phases 01 + 02** | `00_START_HERE/REVIEWS/REVIEW_01_02_WORLD_QUALITY_GATE.md`: pass with deferred decisions, 0 approvals needed now; Phase 03 cleared |
-| **33-phase worldbuilding checklist (Phases 01–09 DONE; Phase 10 next; R05 afterward)** | `00_START_HERE/WORLD_LORE_PHASE_MASTER_CHECKLIST.md` |
+| **33-phase worldbuilding checklist (Phases 01–10 DONE; R01–R05 reviewed; Phase 11 next)** | `00_START_HERE/WORLD_LORE_PHASE_MASTER_CHECKLIST.md` |
 | **Phase 08: 2176–2189; R04 paired review** | `02_WORLD/history/05_LIFE_BEHIND_THE_WALLS_AND_THE_RISING.md`, `00_START_HERE/REVIEWS/REVIEW_07_08_WORLD_QUALITY_GATE.md` |
+| **Phase 10 maritime, freight, travel and communications** | `02_WORLD/global/10A_THE_SEA_BETWEEN_THE_CITIES.md` through `02_WORLD/global/10F_PHASE_10_SOURCE_AND_CONTINUITY_AUDIT.md` (audit routes full suite); `03_PLAYER/THE_EIGHT_PORTS_PUBLIC_TRAVEL_GUIDE_2189.md` |
+| **R05 paired review (09–10)** | `00_START_HERE/REVIEWS/REVIEW_09_10_WORLD_QUALITY_GATE.md` |
 | **Phase 09 geography, water, coast economies and terrain** | `02_WORLD/global/09A_THE_EIGHT_COASTS_LIVING_ENVIRONMENTAL_GAZETTEER.md`, `02_WORLD/global/09F_PHASE_09_SOURCE_AND_CONTINUITY_AUDIT.md` |
 | **Phase 09 deeper Keeper pressures: corporations to households** | `02_WORLD/global/09G_WHAT_THE_COAST_COLLECTS_KEEPER.md` |
 | **Fixed canon decisions, open questions and contradictions** | `00_START_HERE/WORLD_CANON_DECISIONS_AND_OPEN_QUESTIONS.md` |
