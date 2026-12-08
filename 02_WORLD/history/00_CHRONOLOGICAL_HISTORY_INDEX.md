@@ -21,6 +21,10 @@
 
 **Permanent expansion beyond three mystery plots:** [Living Mystery Ecosystem and Campaign Depth](../../00_START_HERE/LIVING_MYSTERY_ECOSYSTEM_AND_CAMPAIGN_DEPTH_STANDARD.md). **R02** mandatory review of 03–04 must be completed before Phase 05.
 
+**Phase 05 complete (2026-12-07), 2142–2168 machine-industrial deepening:** [05A science and canon audit](05A_SYNTHETIC_AGE_CANON_SCIENCE_AND_TECHNOLOGY_AUDIT.md) · [05B civic/industrial history](05B_THE_CITY_THAT_EMPLOYED_MACHINES_2142_2158.md) · [05C 2159 First Synthetic Freight Accord](05C_THE_2159_FIRST_SYNTHETIC_FREIGHT_ACCORD.md) · [05D machine memory/refusal/testimony 2160–2168](05D_THE_YEARS_OF_MEMORY_REFUSAL_AND_TESTIMONY_2160_2168.md) · [05E technical generations and limits](05E_PREWAR_SYNTHETIC_GENERATIONS_MEMORY_AND_SAFETY_BIBLE.md) · [05F living prewar coastal regions](05F_PREWAR_EIGHT_COASTAL_REGIONS_AND_MACHINE_TRADE_2142_2168.md) · [05G thirteen human/machine portraits](05G_THIRTEEN_LIVES_THE_SYNTHETIC_AGE_AND_ORDINARY_WORLD.md) · [05H fourteen independent Keeper arcs](05H_FOURTEEN_INDEPENDENT_SYNTHETIC_AGE_MYSTERY_ARCS.md) · [Phase 05 individual QA](05I_PHASE_05_COMPLETION_AND_CONTINUITY_AUDIT.md) · [public Machine Years](../../03_PLAYER/THE_MACHINE_YEARS_PORT_MERIDIAN_PUBLIC_HISTORY_2142_2168.md).
+
+**Next:** Phase 06, the Global Machine War and eight-port early survival (2169–2175), then the mandatory **R03 paired review of Phases 05+06 before Phase 07**. Keep the 2169 original aggressor genuinely undecided.
+
 ## The five established historical chapters
 | Chapter | Period | Canonical source | Principal event |
 |---|---|---|---|
