@@ -1,6 +1,6 @@
 # PHASE 03 — COMPLETION & CONTINUITY AUDIT
 ## 2020–2105: Flooding, finance, rescue and the last separate harbors
-**Review date:** 2026-12-07 • **Status:** Phase-specific QA complete; final checklist/index link verification to be synchronized in the same editorial pass. **R02 is not due until Phase 04 completes.**
+**Review date:** 2026-12-07 • **Status: DONE and verified on GitHub main.** Phase 03 individual QA complete; R02 is **WAITING FOR PHASE 04**, when the two-phase cumulative review will run.
 
 ## 1. Completed source package
 1. `03A_FLOOD_CENTURY_CANON_AND_RESEARCH_AUDIT_2020_2105.md` — fixed anchor chronology, coastal flood mechanisms, water and risk classes, source bibliography and originality guardrails.
@@ -84,11 +84,11 @@ Deliberately unresolved rather than false details:
 A human Keeper's express delegation of broad **creative worldbuilding discretion** allows compatible added institutions, names, events and civic decisions. That does not transfer control of player-character identity or authorize contradicting fixed mysteries without careful future lore review. No routine approval is required for Phase 04.
 
 ## 9. Verification scope and paired gate
-**Completed draft-source check:** eight authored canonical/public Phase 03 files fetched back from GitHub main; full untruncated repository tree retrieved; **13 internal relative links** examined with **one temporary expected missing target**, this completion audit before it existed. After creation, re-run link validation, site-ID checks, public leak scan and source/index verification. Do not report the temporary pre-creation missing link as a final defect.
+**Final verified integration check:** all **nine** Phase 03 source/public files (03A–03H plus the player handout) fetched from GitHub `main` and checked against the untruncated recursive repository tree: **13/13 internal links resolve**. A second check fetched **12** sourcebook/index/rules-navigation reference files and verified **258/258 internal links**. Combined check: **271/271 relative links resolve across 21 checked files**. All **10 modern site IDs** referenced in the evidence playbook occur in the real Municipal Street Atlas. The public Flood Century handout passed an exact-term check for Ghost Program, T.A.S., Long Memory, Chain Schedule, Phenoms, First Voices and Iris. **Eight of eight Phase 03-specific checklist tasks are checked; Phase 04 remains BASE.** These checks confirm internal paths/site IDs/term separation, not accessibility or actual HTML map behavior. External cited research URLs were not all independently link-tested.
 
 **Phase 03 is the ODD partner in the new review cadence:** individual review is due now, paired R02 must follow **Phase 04**, immediately **before** Phase 05. R01 already cleared the start of 03. No premature paired review may be claimed.
 
 ## 10. Closure
-**Phase 03 DONE after repository integration and final verification.** Its initial foundation has a credible storm-water model, clear financial chain, distinct human memories and a playable 2189 evidence layer. The new chronology leads into 2106 Holds without changing their foundational date or implying the public knew future elite conspiracies.
+**Phase 03 DONE, repository integration and final verification performed.** Its initial foundation has a credible storm-water model, clear financial chain, distinct human memories and a playable 2189 evidence layer. The new chronology leads into 2106 Holds without changing their foundational date or implying the public knew future elite conspiracies.
 
 **Next planned authoring:** Phase 04 — 2106 Holds, 2107 civilian Ghost founders and the 2141 charter. Then **R02** reviews 03+04 cumulatively before Phase 05.
