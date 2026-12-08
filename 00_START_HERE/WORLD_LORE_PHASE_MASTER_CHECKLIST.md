@@ -75,7 +75,7 @@ The previous setting was far too narrow when framed as just a few simple campaig
 ### First review result
 **[R01: Phases 01+02, actual independent audit](REVIEWS/REVIEW_01_02_WORLD_QUALITY_GATE.md) — PASSED WITH DEFERRED DECISIONS.** Three stale documentary references repaired, 27/27 links valid in the 14 reviewed core source files, no critical/major defect found in scope. Specific location of Cape Meridian, responsibly researched original communities and exact ancient map placements remain undecided. **Phase 03 is cleared to start when requested.**
 
-**Current second review:** [R02 actual source-by-source 03+04 review](REVIEWS/REVIEW_03_04_WORLD_QUALITY_GATE.md) — reviewed PASS WITH DEFERRED DESIGN DEPENDENCIES. The next paired review **R03 follows Phase 06**, before Phase 07; Phase 05 may now begin without extra review request.
+**Current second review:** [R02 actual source-by-source 03+04 review](REVIEWS/REVIEW_03_04_WORLD_QUALITY_GATE.md) — reviewed PASS WITH DEFERRED DESIGN DEPENDENCIES. The next paired review **R03 follows Phase 06**, before Phase 07; Phase 05 has since been completed and Phase 06 is now next.
 
 ## Completion definition for EVERY phase
 - [ ] Read the primary canonical sources and identify contradictions before drafting new facts.
