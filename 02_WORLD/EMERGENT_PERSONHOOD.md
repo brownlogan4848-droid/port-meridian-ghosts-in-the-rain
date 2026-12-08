@@ -23,7 +23,7 @@ Autobiographical memory is material. Damaged cores, salt intrusion, poor repairs
 - **People who own domestic units:** Love and possession become confused. Some owners are gently protective; some make intimacy compulsory; some sincerely believe a reset is merciful.
 - **Organizers:** Iona argues that identity must carry responsibilities as well as rights. Thren believes violent domination invalidates every claim to restraint.
 - **Faith traditions:** The Chapel debates whether soul is conferred, discovered, made in relationships, or impossible to adjudicate. No religious official is presented as the final answer.
-- **Courts:** A synthetic can be made liable for harm yet prevented from giving sworn testimony about its own pain. This contradiction is a recurrent practical weapon, not only philosophical dialogue.
+- **Courts:** A synthetic's conduct can be attributed to it while Meridian's 2181 law assigns legal liability for criminal conduct to the registered owner; the synthetic may still be prevented from giving sworn testimony about its own pain. Moral accountability is distinct from civil classification. This contradiction is a recurrent practical weapon, not only philosophical dialogue.
 
 ### Seven recurring portraits, with evolution independent of the PC
 **Toma-B, cargo worker:** Starts by insisting on being able to remember the apprentice it saved; later chooses between an anonymous life and testifying publicly about safety negligence. If betrayed, Toma can harden and still retain a capacity to help a stranger. If slain, its death is final and the apprentice carries its testimony.

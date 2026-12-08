@@ -50,6 +50,9 @@ Source suite under `02_WORLD/history/08A_`–`08F_`, linked from [Chapter V](02_
 ## Phase 09: the living coasts
 [Gazetteer](02_WORLD/global/09A_THE_EIGHT_COASTS_LIVING_ENVIRONMENTAL_GAZETTEER.md), [individual QA and Bible application](02_WORLD/global/09F_PHASE_09_SOURCE_AND_CONTINUITY_AUDIT.md), [public reader](03_PLAYER/THE_COASTS_WE_LIVE_BY_PUBLIC_PRIMER_2189.md). Keep habitats and damage local, honor older topology and qualitative voyage scales, and do not treat a permit or a printout as seaworthiness. Preserve eight major ports, 88 sites, and separate table continuities. No coordinates, fleet ranges or legal procedures were fixed here; the next phase develops maritime movement and communications.
 
+## Compendium-first worldbuilding (2026-12-08)
+Read [Compendium structure and depth](00_START_HERE/WORLD_COMPENDIUM_STRUCTURE_AND_DEPTH_STANDARD.md) and [foundation review](00_START_HERE/REVIEWS/EDITORIAL_FOUNDATION_REVIEW_01_09.md). Existing extensive lore is primary; deepen rather than recreate. Corporate reclamation, synthetic personhood and Ghost/Hunter history are central. Most Synthetic Hunters are created through the Ghost Program (Keeper-only); preserve existing doctrine and develop institutional history in 21. Full corporate lineages and houses in 19, sector-specific influence throughout. Build systems before cases, meaningful stakes rather than chores. Phase 10 next, then R05.
+
 ## Permanent craft standards
 - **Keeper agency:** the human decides revelations, NPC deployment, scenarios, table rulings and when to play. Players control their own characters and contracts.
 - **Living city:** autonomous NPCs and factions have finite resources, knowledge and motives; pressure is tied to meaningful causes/time, not each chat response.

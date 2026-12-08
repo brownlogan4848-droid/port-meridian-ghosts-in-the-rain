@@ -33,7 +33,7 @@ Some Ghosts advocate transparency and slow civic change; some fear disclosure wi
 
 **The Quiet Reservoir:** Critical life-support stores, water/coolant routing and emergency power reserves. Guards cannot protect the town by sealing every exit forever without eventually suffocating or starving the people they serve.
 
-These **seven functional civic areas** are not a fixed dungeon layout; physical connections and exact entrances remain secret and may be developed for an eventual playable environment.
+These **eight functional civic areas** are not a fixed dungeon layout; physical connections and exact entrances remain secret and may be developed for an eventual playable environment.
 
 ## IV. Governance and the three people
 **Iris is one of exactly three people who govern T.A.S.** She is also an established handler of field Ghost hunters. Two further people exist in the government, but their names, body types, origins, genders, ages, views and identities are intentionally **not** invented.

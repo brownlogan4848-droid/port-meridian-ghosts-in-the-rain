@@ -227,6 +227,13 @@
 
 **Phase 09 verified and complete. Phase 10 next; R05 is waiting for its even partner.** [Phase audit](../02_WORLD/global/09F_PHASE_09_SOURCE_AND_CONTINUITY_AUDIT.md). No Keeper approval needed for routine continuation.
 
+## Compendium clarification (2026-12-08)
+| ID | Status | Decision |
+|---|---|---|
+| C112 | LOCKED KEEPER-ONLY | Most Synthetic Hunters are created through the Ghost Program, per explicit human Keeper clarification. Organizational origin; exact recruitment, proportion, body manufacture, species mix and individual origins remain open. [Primary source](../08_KEEPER/GHOST_PROGRAM_FOUNDING_MISSION_GOVERNANCE.md). |
+| C113 | LOCKED EDITORIAL | Corporate reclamation is foundational; preserve actual six lineages and dates, expand their full histories and seven foreign houses through Phase 19 and across sector phases. No proof of original war culpability. |
+| C114 | LOCKED EDITORIAL | [Compendium-first structure and depth](WORLD_COMPENDIUM_STRUCTURE_AND_DEPTH_STANDARD.md): build systems before optional cases; synthetic love, survival, memory and choice; meaningful dark intricate lore, not chore inventories. [Foundation review](REVIEWS/EDITORIAL_FOUNDATION_REVIEW_01_09.md); Phase 10 next, R05 pending. |
+
 ## Current editorial conflicts/risks to watch
 **R01 • High • New physical detail versus interactive map.** The earliest estuary may have buried streams, old landings and marsh gradients, but all exact modern placements must be compared with existing Meridian streets, 88 locations and travel connectivity. **Status:** Phase 09 reconciled comparative terrain and MR-25 with the source atlas and 88 keyed sites ([09D](../02_WORLD/global/09D_CAPE_MERIDIAN_TERRAIN_AND_LIVING_CONNECTIONS.md)); exact elevations, drainage geometry and interactive map verification are still deferred.
 

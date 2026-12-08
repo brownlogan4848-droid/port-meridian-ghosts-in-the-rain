@@ -80,6 +80,9 @@ The human Keeper has expressly authorized **creative decisions for the entire wo
 - An older "EXPLICIT KEEPER DECISION NEEDED" label can be a deferred editorial protection rather than a demand for another user command; assess it against the scope of the delegated authority at the appropriate phase. Log choices that are resolved and the sources that authorize them.
 - The review outcome may report zero required approvals. Aim for a confidently designed world, not a stack of multiple-choice prompts.
 
+## 3B. Compendium depth (2026-12-08)
+Apply the [compendium standard](WORLD_COMPENDIUM_STRUCTURE_AND_DEPTH_STANDARD.md) in every A–K review: system/history first, corporate causality, synthetic interiority and Hunter doctrine where relevant, consequential stakes rather than routine quotas; cases must be intricate independent applications, not a proxy for completed world lore. Assess actual depth, not file/arc counts. Preserve previous paired cadence.
+
 ## 4. Explicit approval system, without making the Keeper manage us
 Each review produces an **Approval Register** containing only consequential choices. Categorize each as:
 - **AUTO-SAFE:** additional compatible detail within the user's approved scope. May be authored and verified, with an audit trail, without interrupting the user.

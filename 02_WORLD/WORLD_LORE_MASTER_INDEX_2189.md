@@ -7,6 +7,9 @@
 ## Mandatory cumulative quality gates
 Every **two content phases**, perform an actual source-by-source and cumulative review before the next phase: [World Review Protocol](../00_START_HERE/BI_PHASE_WORLD_REVIEW_PROTOCOL.md), [16-gate checklist](../00_START_HERE/WORLD_LORE_PHASE_MASTER_CHECKLIST.md), [R01 completed review of Phases 01–02](../00_START_HERE/REVIEWS/REVIEW_01_02_WORLD_QUALITY_GATE.md). **Phases 01–09 complete; [R04 (07+08)](../00_START_HERE/REVIEWS/REVIEW_07_08_WORLD_QUALITY_GATE.md) reviewed. Phase 10 next, then R05.** Protect user-approved canon and do not demand answers for optional unknowns.
 
+## Compendium reading order
+[Eight thematic volumes and depth standard](../00_START_HERE/WORLD_COMPENDIUM_STRUCTURE_AND_DEPTH_STANDARD.md) routes existing extensive lore by topic, with separate restricted sources. [Foundation review](../00_START_HERE/REVIEWS/EDITORIAL_FOUNDATION_REVIEW_01_09.md). Primary sources retain authority; no file relocation.
+
 ## Ongoing chronological world expansion
 **[33-phase World Development Master Checklist](../00_START_HERE/WORLD_LORE_PHASE_MASTER_CHECKLIST.md)** tracks the complete beginning-to-end work program, phase status and individual tasks. **[Canon Decision & Conflict Register](../00_START_HERE/WORLD_CANON_DECISIONS_AND_OPEN_QUESTIONS.md)** protects fixed facts and undecided mysteries.
 

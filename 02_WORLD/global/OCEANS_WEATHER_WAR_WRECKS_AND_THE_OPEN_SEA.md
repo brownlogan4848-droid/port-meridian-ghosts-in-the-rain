@@ -61,7 +61,7 @@ The Machine War began in **Ashborough in 2169** and expanded around the planet. 
 **Port Meridian's Ashborough Square memorial** retains its exact established form: a man standing over a downed enormous bulky machine, gun aimed downward. The identity and historical accuracy of both figures remain open.
 
 ## 6. Underwater and coastal ruins
-**Cable landings:** Lattice and other ports can recover portions of prewar fiber networks. A broken cable takes physical repair, qualified divers and ship time. A line restored doesn't automatically provide global omniscience.
+**Cable landings:** Lattice and other ports can recover portions of prewar fiber networks. A broken deep-ocean span requires specialized cable-vessel recovery and repair equipment; qualified divers may be relevant in suitable shallow water. A shore termination or backhaul fault may instead require land-side repair. A line restored doesn't automatically provide global omniscience.
 
 **Offshore platforms:** Former energy, communications and aquaculture sites may be abandoned, partially working or occupied. Fuel, freshwater, storms and safety limit habitation.
 

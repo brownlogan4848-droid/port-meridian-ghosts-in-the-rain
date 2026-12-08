@@ -1,5 +1,5 @@
 # PORT MERIDIAN — WORLD DEVELOPMENT MASTER PHASE CHECKLIST
-**Version:** 1.8 · 2026-12-08 · Repository worldbuilding plan, **not a simulated session or current campaign state**.
+**Version:** 1.9 · 2026-12-08 · Repository worldbuilding plan, **not a simulated session or current campaign state**.
 
 **Purpose:** A complete, actionable, beginning-to-end expansion plan that takes *Port Meridian: Ghosts in the Rain* from its earliest history to an independently functioning 2189 eight-port world and a human-Keeper-ready tabletop system. The human Keeper makes canon decisions; the assistant researches, proposes, writes, audits and saves source files phase by phase.
 
@@ -9,8 +9,11 @@ The previous setting was far too narrow when framed as just a few simple campaig
 ## Permanent inspiration and research protocol (human Keeper directive, 2026-12-07)
 **[PORT MERIDIAN — CREATIVE INSPIRATION & RESEARCH BIBLE](PORT_MERIDIAN_CREATIVE_INSPIRATION_AND_RESEARCH_BIBLE.md)** is mandatory for every phase. **Primary:** *Blade Runner* across its book/film/faithful licensed forms and *Detroit: Become Human*. **Selective secondary:** *Citizen Sleeper*, *Disco Elysium*, *Ghost in the Shell*, *The Expanse* and *Andor*. Pair fiction craft with verified real-world history, hydrology, social systems and technology. Preserve an independent Port Meridian voice and do not copy protected characters, iconic settings, plots, dialogue or game mechanics. Each future phase report must describe which inspirations informed the work and the distinct Port Meridian transformation.
 
+## Compendium-first correction (2026-12-08)
+[Compendium structure and depth](WORLD_COMPENDIUM_STRUCTURE_AND_DEPTH_STANDARD.md) and [foundation review 01–09](REVIEWS/EDITORIAL_FOUNDATION_REVIEW_01_09.md) govern continuation. Preserve the existing extensive lore. Build history, systems and institutions before cases; emphasize corporate reclamation and power, synthetic love, survival, memory and choice, and Ghost/Hunter institutional history. Avoid mundane routine quotas. Deep cases are optional applications, not substitutes for worldbuilding.
+
 ## How to use this checklist
-1. **Follow the current checkpoint.** Phases 01 and 02 are complete; Phase 00 provides the ongoing editorial baseline. Historical phases proceed in order; later specialized topics are addressed after that foundation unless a current game requires one sooner.
+1. **Follow the current checkpoint.** Phases 01–09 are recorded complete; R01–R04 reviewed; Phase 10 next, then R05; Phase 00 provides the ongoing editorial baseline. Historical phases proceed in order; later specialized topics are addressed after that foundation unless a current game requires one sooner.
 2. Every phase includes **source audit → creative deepening → world causality → present-day consequences → public/secret separation → usable table content → continuity check**. A chapter existing in the repository means only **BASE**; it does **not** count as a complete phase.
 3. **[x]** means a specific item was already verified in established canon; **[ ]** means actual work remains. Completion is never inferred from the phase title or a broad prior summary. Keep these checkboxes current by editing this file on `main`.
 4. Phase statuses: **STARTED** editorial baseline; **ACTIVE** current deep-dive; **BASE** prior lore exists but full depth/validation incomplete; **PLANNED** no substantial work done; **DONE** all checked + gate reviewed.
@@ -359,7 +362,7 @@ Ensure the world contains families, children, elders, refugees and noncombatants
 - [ ] Describe marriages, chosen families, guardianship, inheritance, grief and domestic conflict
 - [ ] Trace wartime veteran memory and 2189 postwar generations without controlling a PC background
 - [ ] Explore refugees, unregistered residents, movement papers and synthetic registration loopholes
-- [ ] Write ordinary family/social scenes for every port and outside community
+- [ ] Establish consequential family/social stakes across ports and outside communities; illustrative scenes only where they illuminate lore
 
 **Exit gate:** Deliverable: demographic and family-life bible with sane capacity estimates and noncombatant profiles.
 
@@ -408,7 +411,7 @@ Make life worth preserving, not only dystopian suffering.
 - [ ] Explore class-coded leisure, media, school propaganda, graffiti and counterculture
 - [ ] Detail memorials, holidays, funeral customs and how archives select what is remembered
 - [ ] Make humor, friendship, small kindness, hobbies and everyday joy common in scene design
-- [ ] Create atmospheric but usable day-in-the-life vignettes for each port/district
+- [ ] Develop distinctive culture, public memory and consequential lived experience rather than exhaustive daily routines
 
 **Exit gate:** Deliverable: player-facing culture atlas and Keeper cultural conflict cues.
 
@@ -437,7 +440,7 @@ Give every institution authority, limits, appeal routes and real opponents.
 Make power granular and fallible rather than one omnipotent evil network.
 
 - [x] Meridian F01–F16 and seven additional global concession houses are documented
-- [ ] Define each major firm's founding, services, workforce, holdings, rivals, debt and geographic footprint
+- [ ] Integrate full histories of all six founding Meridian corporate lineages from actual reclamation entry through 2189, and the seven international concession houses: leadership generations, acquisitions, inventions, subsidiaries, labor, assets, finances, rivals, political influence, genuine achievements, hidden wrongdoing, dissent and limits; trace corporate influence in earlier sector phases too
 - [ ] Develop departments, dissenters, shareholders, subsidiaries, contractors and competing incentives
 - [ ] Audit control chain: concessions, 2141 Annex Zero, 2175 Chain Schedule, insurer, utility and Salt Ledger distinctions
 - [ ] Create faction relationship maps with finite knowledge, assets, response times and costs
@@ -454,7 +457,7 @@ Describe security institutions without making every patrol a faceless combat enc
 
 - [x] Halberd defense industry, Meridian MCP/Seraph roles, Phenoms' special political insulation and outside killing are canon
 - [ ] Define municipal police stations, investigative responsibilities, patrol schedules and resources
-- [ ] Differentiate legitimate retrieval, corporate asset recovery, military convoy escort and illegal operations
+- [ ] Differentiate public-facing Synthetic Hunters, corporate asset recovery, lawful retrieval, military escort, Phenoms and illegal operations; keep majority Ghost origin restricted
 - [ ] Build ports' border walls, surveillance gaps, medical rescue and emergency services
 - [ ] Detail PMCs' recruiting, contracts, training, logistics, legal justifications and rivalries
 - [ ] Preserve uncertainty about Phenoms' ultimate patrons and any particular raid sponsor
@@ -470,7 +473,8 @@ Describe security institutions without making every patrol a faceless combat enc
 Make the Ghost lineage a lived history with preserved but fallible testimony.
 
 - [x] 2107 civilian founding, progressive augmentation and later Long Memory mind archive are fixed
-- [ ] Build stage-by-stage movement from civic protection to international survival organization
+- [ ] Build stage-by-stage movement from civic protection to international survival organization, preserving existing Ghost and Hunter sources
+- [ ] Dedicated Keeper-only Synthetic Hunter institutional history: most are created through Ghost Program (explicit canon); creation/preparation, recruitment, training, roles, doctrine, handlers, funding, accountability, contested orders, Baseline limits and secrecy; exact ratios, species and individual origins not presumed
 - [ ] Preserve the original founders' unknown identities and upload dates unless explicitly decided
 - [ ] Detail actual surgery/repair economics, memory capture, archive cooling, server custody and physical backups
 - [ ] Distinguish archived First Voices' incomplete memories from current Ghost leaders' observations
@@ -488,7 +492,7 @@ Make the underground home genuinely habitable, self-sustaining within real limit
 - [x] T.A.S. is an inhabited sanctuary, not solely military confinement; exactly three governors include Iris
 - [ ] Establish population mix, domestic neighborhoods, maintenance labor, power/air/water/waste and repair limitations
 - [ ] Detail civic charter, grievance processes, residents' representation and status of arrivals
-- [ ] Decide consent, departure, personal autonomy and Glass Cradle ethics explicitly rather than assuming
+- [ ] Decide consent, departure, personal autonomy, Hunter training/recruitment and Glass Cradle ethics explicitly rather than assuming
 - [ ] Develop education, memory care, markets, leisure, families, funerals, disability and cultural memory
 - [ ] Define how hunter training, defense, rescue and civilian roles interact
 - [ ] Model funding, procurement, concealed transport, VTOL logistics and emergency backup
@@ -519,7 +523,7 @@ Ensure the world beyond official borders is varied, functional and not simply em
 Support human/synth personhood dilemmas without reducing them to a software switch.
 
 - [x] The Rising is emergent and real, not a magical universal event or soul-positive scanner
-- [ ] Describe diverse cognitive/selfhood developments and how upbringing, trauma and bonds shape individuals
+- [ ] Deepen actual synthetic selfhood: love and being loved, pain, survival, grief, private desire, culpability, consent, trauma and bonds; distinguish Keeper truth from external proof and disputed philosophy
 - [ ] Separate behavior, legal evidence, clinical distress, owner narratives and genuine private intention
 - [ ] Establish memory copy/continuity and medical consent limits, especially loss or suppression
 - [ ] Deepen Concordance technical/legal/industrial prerequisites and ways to resist it
@@ -570,7 +574,7 @@ Make the world react to players without punishing them for each message or prete
 Create mysteries with real source trails and endings that can change the setting.
 
 - [x] 50 modular dossiers, 20 world case seeds and three independent clue-route doctrine exist
-- [ ] Audit all existing cases for usable context, witnesses, custody, source facts and alternatives
+- [ ] Audit existing cases for layered truths, meaningful moral conflicts, institutional history, witnesses, custody, independently obtainable evidence, alternatives and consequential closure; deepen shallow cases instead of multiplying them
 - [ ] Ensure every central revelation has physical, witness and records approaches
 - [ ] Link cases to local services, material stakes, ordinary lives and actual time windows
 - [ ] Build modular crime types: missing persons, corporate fraud, murder, historical revision, environmental harm, labor dispute
