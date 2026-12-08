@@ -14,6 +14,9 @@ No active campaign or designated player character is stored in this setting repo
 | **Phase 01 1700s working shore and playable source cards** | `02_WORLD/history/01C_THE_FIRST_WORKING_SHORES_LIVES_CROSSINGS_AND_MEMORY.md`; `02_WORLD/history/01D_EARLY_REACH_SOURCE_CARDS_AND_THREE_ROUTE_MYSTERIES.md` |
 | **Phase 01 completed audit and heritage** | `02_WORLD/history/01E_SEASONS_KINSHIP_MOURNING_AND_SURVIVING_CLAIMS.md`; `02_WORLD/history/01F_PHASE_01_COMPLETION_AND_CONTINUITY_AUDIT.md` |
 | **Permanent many-arc living world / no forced single conspiracy** | `00_START_HERE/LIVING_MYSTERY_ECOSYSTEM_AND_CAMPAIGN_DEPTH_STANDARD.md` — eight story scales, many independent causes, evidence, outcomes |
+| **2169–2172 Phase 06 Machine War anthology DONE** | `02_WORLD/history/06A_`–`06I_`, `06K_`, `06L_`: Ashborough, eight regions, global battles, 2172 Compact, civilian lifelines |
+| **10 large war campaigns / 18 diverse Keeper arcs** | `02_WORLD/history/06L_GREAT_CAMPAIGNS_AND_THE_NEAR_FALL_OF_HUMANITY_2169_2172.md`; `02_WORLD/history/06H_EIGHTEEN_INDEPENDENT_MACHINE_WAR_MYSTERIES_AND_CASE_ARCS.md` |
+| **Player-safe 2169–2172 war history** | `03_PLAYER/THE_WAR_YEARS_PUBLIC_HISTORY_2169_2172.md` |
 | **2142–2168 Phase 05 Machine Years DONE** | `02_WORLD/history/05A_`–`05I_`: generation engineering, 2159 Accord, machine memory/personhood debates, 13 people, prewar eight coastal regions |
 | **14 independent Machine Age Keeper arcs** | `02_WORLD/history/05H_FOURTEEN_INDEPENDENT_SYNTHETIC_AGE_MYSTERY_ARCS.md`: 14 distinct actor situations, 3 clue routes, actions/endings |
 | **Player-safe 2142–2168 public history** | `03_PLAYER/THE_MACHINE_YEARS_PORT_MERIDIAN_PUBLIC_HISTORY_2142_2168.md` |
