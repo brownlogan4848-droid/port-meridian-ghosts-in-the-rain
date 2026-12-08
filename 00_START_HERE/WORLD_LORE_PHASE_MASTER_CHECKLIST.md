@@ -1,5 +1,5 @@
 # PORT MERIDIAN — WORLD DEVELOPMENT MASTER PHASE CHECKLIST
-**Version:** 2.3 · 2026-12-08 · Repository worldbuilding plan, **not a simulated session or current campaign state**.
+**Version:** 2.4 · 2026-12-08 · Repository worldbuilding plan, **not a simulated session or current campaign state**.
 
 **Purpose:** A complete, actionable, beginning-to-end expansion plan that takes *Port Meridian: Ghosts in the Rain* from its earliest history to an independently functioning 2189 eight-port world and a human-Keeper-ready tabletop system. The human Keeper makes canon decisions; the assistant researches, proposes, writes, audits and saves source files phase by phase.
 
@@ -13,10 +13,10 @@ The previous setting was far too narrow when framed as just a few simple campaig
 [Compendium structure and depth](WORLD_COMPENDIUM_STRUCTURE_AND_DEPTH_STANDARD.md) and [foundation review 01–09](REVIEWS/EDITORIAL_FOUNDATION_REVIEW_01_09.md) govern continuation. Preserve the existing extensive lore. Build history, systems and institutions before cases; emphasize corporate reclamation and power, synthetic love, survival, memory and choice, and Ghost/Hunter institutional history. Avoid mundane routine quotas. Deep cases are optional applications, not substitutes for worldbuilding.
 
 ## Meridian-first scope (Keeper directive, 2026-12-08)
-Port Meridian is the primary campaign city. The seven other ports are distant supporting references, not seven additional equal-depth settings. All future phases prioritize Meridian's eight districts, six corporate lineages, local institutions, residents, Hunters, Ghosts, T.A.S., Phenoms and nearby independent survivors. Keep earlier eight-port lore as canon and use it only where it illuminates Meridian. [11A](../02_WORLD/11A_THE_CITY_THAT_CANNOT_BE_LEFT_KEEPER.md) fixes the sealed mile-high military enclosure of all eight ports, sole ordinary port exit, lethal unauthorized approach policy and independent human–synthetic coexistence as a threat to corporate control. Public sources must not reveal the last-eight reality, full enclosure, outside survivors or lethal policy by default. Phase 12 next; R06 immediately afterward.
+Port Meridian is the primary campaign city. The seven other ports are distant supporting references, not seven additional equal-depth settings. All future phases prioritize Meridian's eight districts, six corporate lineages, local institutions, residents, Hunters, Ghosts, T.A.S., Phenoms and nearby independent survivors. Keep earlier eight-port lore as canon and use it only where it illuminates Meridian. [11A](../02_WORLD/11A_THE_CITY_THAT_CANNOT_BE_LEFT_KEEPER.md) fixes the sealed mile-high military enclosure of all eight ports, sole ordinary port exit, lethal unauthorized approach policy and independent human–synthetic coexistence as a threat to corporate control. Public sources must not reveal the last-eight reality, full enclosure, outside survivors or lethal policy by default. Phase 12 written lore and R06 complete; Phase 13 next.
 
 ## How to use this checklist
-1. **Follow the current checkpoint.** Phases 01–12 written lore complete; R01–R05 reviewed; R06 due before Phase 13; Phase 00 provides the ongoing editorial baseline. Historical phases proceed in order; later specialized topics are addressed after that foundation unless a current game requires one sooner.
+1. **Follow the current checkpoint.** Phases 01–12 written lore complete; R01–R06 reviewed; Phase 13 next; Phase 00 provides the ongoing editorial baseline. Historical phases proceed in order; later specialized topics are addressed after that foundation unless a current game requires one sooner.
 2. Every phase includes **source audit → creative deepening → world causality → present-day consequences → public/secret separation → usable table content → continuity check**. A chapter existing in the repository means only **BASE**; it does **not** count as a complete phase.
 3. **[x]** means a specific item was already verified in established canon; **[ ]** means actual work remains. Completion is never inferred from the phase title or a broad prior summary. Keep these checkboxes current by editing this file on `main`.
 4. Phase statuses: **STARTED** editorial baseline; **ACTIVE** current deep-dive; **BASE** prior lore exists but full depth/validation incomplete; **PLANNED** no substantial work done; **DONE** all checked + gate reviewed.
@@ -36,6 +36,9 @@ Port Meridian is the primary campaign city. The seven other ports are distant su
 **Research methods used, not canon:** Real urban resilience planning focuses on governance, basic services, infrastructure, economy and risk; sandbox cyberpunk tools focus on useful places, faction incentives and missions; node-based mysteries emphasize multiple independent routes; progress clocks work best when tied to actual fictional circumstances. The links are in the Methods section below.
 
 ## Current checkpoint
+
+- **Phase 11 — DONE.** Meridian-first horizon; concealed mile-high enclosure, lethal exclusion, independent coexistence, uneven civilian awareness, corporate planning/fear of awakening and T.A.S. rumors. [11D](../02_WORLD/11D_THE_CRACKS_IN_THE_OFFICIAL_WORLD_KEEPER.md); fixed Hunter pipeline and free military/civilian choice recorded.
+- **Phase 12 — DONE (written lore).** Eight district systems, written route model, 88-site atlas, optional local situations and public guide. [Audit](../02_WORLD/12E_PHASE_12_CONTINUITY_AUDIT.md). Exact active Rainwright visual alignment deferred. **R06 REVIEWED — PASS WITH DEFERRED DECISIONS. Phase 13 next.** [Review](REVIEWS/REVIEW_11_12_WORLD_QUALITY_GATE.md).
 - **Phase 01 — DONE (2026-12-07).** Pre-1748 estuary and inhabited shore history, six source cards, public handout, heritage and map-respect QA.
 - **Phase 02 — DONE (2026-12-07).** Three chronological new harbor histories (1748–1839 / 1840–1918 / 1919–2020), 12 historical people, 10 institutional types, 10 three-route evidence dossiers, player-safe harbor history, source and geography audit.
 - **Editorial Phase 00:** continuing documentation/validation work; it is not a substitute for phase-specific reviews.
@@ -68,7 +71,7 @@ Port Meridian is the primary campaign city. The seven other ports are distant su
 | R03 | 05–06 | Phase 07 | **[x] REVIEWED — PASS WITH CORRECTED CONTINUITY ISSUE AND DEFERRED IMPLEMENTATION DEPENDENCIES, 2026-12-08** | [Actual R03 report](REVIEWS/REVIEW_05_06_WORLD_QUALITY_GATE.md) |
 | R04 | 07–08 | Phase 09 | **[x] REVIEWED — PASS WITH DEFERRED DECISIONS, 2026-12-08** | [R04 report](REVIEWS/REVIEW_07_08_WORLD_QUALITY_GATE.md) |
 | R05 | 09–10 | Phase 11 | **[x] REVIEWED — PASS WITH DEFERRED DECISIONS (2026-12-08)** | [Actual R05 audit](REVIEWS/REVIEW_09_10_WORLD_QUALITY_GATE.md) |
-| R06 | 11–12 | Phase 13 | [ ] DUE — both written phases complete | Create `REVIEWS/REVIEW_11_12_WORLD_QUALITY_GATE.md` when due |
+| R06 | 11–12 | Phase 13 | **[x] REVIEWED — PASS WITH DEFERRED DECISIONS (2026-12-08)** | [Actual R06 audit](REVIEWS/REVIEW_11_12_WORLD_QUALITY_GATE.md) |
 | R07 | 13–14 | Phase 15 | [ ] PENDING | Create `REVIEWS/REVIEW_13_14_WORLD_QUALITY_GATE.md` when due |
 | R08 | 15–16 | Phase 17 | [ ] PENDING | Create `REVIEWS/REVIEW_15_16_WORLD_QUALITY_GATE.md` when due |
 | R09 | 17–18 | Phase 19 | [ ] PENDING | Create `REVIEWS/REVIEW_17_18_WORLD_QUALITY_GATE.md` when due |
@@ -318,7 +321,7 @@ Turn interport distance, transit and information into actual logistical obstacle
 - [x] Maintain independent evidence routes, no compulsory revelation, no map or rules changes; reserve structural detail for 12–13/20 and nearby exterior society expansion for 23
 - [x] Complete individual audit and verify saved canon
 
-**Exit gate: PASSED (individual audit).** [11A — The City That Cannot Be Left (sealed)](../02_WORLD/11A_THE_CITY_THAT_CANNOT_BE_LEFT_KEEPER.md) · [11B — Seven Distant Names](../02_WORLD/11B_SEVEN_DISTANT_NAMES_AND_MERIDIANS_HORIZON.md) · [11C — Scope and continuity audit](../02_WORLD/11C_PHASE_11_SCOPE_AND_CONTINUITY_AUDIT.md). R06 waits for Phase 12; Phase 12 is next.
+**Exit gate: PASSED (individual audit).** [11A — The City That Cannot Be Left (sealed)](../02_WORLD/11A_THE_CITY_THAT_CANNOT_BE_LEFT_KEEPER.md) · [11B — Seven Distant Names](../02_WORLD/11B_SEVEN_DISTANT_NAMES_AND_MERIDIANS_HORIZON.md) · [11C — Scope and continuity audit](../02_WORLD/11C_PHASE_11_SCOPE_AND_CONTINUITY_AUDIT.md). R06 subsequently reviewed after Phase 12.
 
 ## Phase 12 — Port Meridian eight districts, blocks and urban connectivity
 **Workstream:** Cities · **Status:** DONE — written lore (visual verification deferred, 2026-12-08)
@@ -334,7 +337,7 @@ Preserve the interactive map and make its eight neighborhoods feel continuous an
 - [x] Audit district social class diversity and avoid all-poor/all-rich mono-neighborhoods
 - [ ] DEFERRED VISUAL VERIFICATION: compare actual current Rainwright HTML labels and route geometry when available (Phase 31 or earlier); not performed in Phase 12
 
-**Exit gate:** PASSED for written lore with explicit deferred visual dependency. [12A](../02_WORLD/12A_EIGHT_DISTRICTS_ONE_CITY.md) · [12B](../02_WORLD/12B_STREETS_TRANSFERS_AND_THE_RIGHT_TO_ARRIVE.md) · [12C](../02_WORLD/12C_THE_88_PLACES_OPERATING_ATLAS_KEEPER.md) · [12D](../02_WORLD/12D_THE_COST_OF_A_CLOSED_STREET_KEEPER.md) · [12E audit](../02_WORLD/12E_PHASE_12_CONTINUITY_AUDIT.md) · [public reader](../03_PLAYER/MERIDIAN_DISTRICTS_PUBLIC_FIELD_GUIDE_2189.md). Canonical written atlas and 88 IDs/names/addresses verified; no claim of HTML/map runtime validation. R06 due before Phase 13.
+**Exit gate:** PASSED for written lore with explicit deferred visual dependency. [12A](../02_WORLD/12A_EIGHT_DISTRICTS_ONE_CITY.md) · [12B](../02_WORLD/12B_STREETS_TRANSFERS_AND_THE_RIGHT_TO_ARRIVE.md) · [12C](../02_WORLD/12C_THE_88_PLACES_OPERATING_ATLAS_KEEPER.md) · [12D](../02_WORLD/12D_THE_COST_OF_A_CLOSED_STREET_KEEPER.md) · [12E audit](../02_WORLD/12E_PHASE_12_CONTINUITY_AUDIT.md) · [public reader](../03_PLAYER/MERIDIAN_DISTRICTS_PUBLIC_FIELD_GUIDE_2189.md). Canonical written atlas and 88 IDs/names/addresses verified; no claim of HTML/map runtime validation. R06 reviewed; Phase 13 cleared.
 
 ## Phase 13 — Infrastructure: water, power, air, waste, flood defense, housing
 **Workstream:** Cities · **Status:** BASE

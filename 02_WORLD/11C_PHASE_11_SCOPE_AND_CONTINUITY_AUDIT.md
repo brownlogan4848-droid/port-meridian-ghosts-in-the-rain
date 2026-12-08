@@ -1,5 +1,5 @@
 # PHASE 11 • Scope and continuity audit
-**2026-12-08.** User redirected development toward Port Meridian, keeping the seven other ports supporting lore. Phase 11 is re-scoped from seven equal-depth urban sourcebooks to Meridian-centered world horizon, concealed enclosure and outside-world stakes. This is an individual audit; R06 occurs after Phase 12.
+**2026-12-08.** User redirected development toward Port Meridian, keeping the seven other ports supporting lore. Phase 11 is re-scoped from seven equal-depth urban sourcebooks to Meridian-centered world horizon, concealed enclosure and outside-world stakes. This is the dated individual audit; [R06](../00_START_HERE/REVIEWS/REVIEW_11_12_WORLD_QUALITY_GATE.md) subsequently completed after Phase 12. [11D](11D_THE_CRACKS_IN_THE_OFFICIAL_WORLD_KEEPER.md) and C129–130 record later knowledge and Hunter/T.A.S. clarifications.
 | Requirement | Evidence |
 |---|---|
 | Preserve existing other-port dossiers and trade | [11B](11B_SEVEN_DISTANT_NAMES_AND_MERIDIANS_HORIZON.md), seven linked original dossiers, local relevance only |

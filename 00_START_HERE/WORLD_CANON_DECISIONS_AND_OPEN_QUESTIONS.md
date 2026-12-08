@@ -283,7 +283,7 @@ Primary sources: [Ghost founding and workflow](../08_KEEPER/GHOST_PROGRAM_FOUNDI
 | C134 | KEEPER EXAMPLES | [Urban consequences](../02_WORLD/12D_THE_COST_OF_A_CLOSED_STREET_KEEPER.md) are dormant independent applications; no table event or protected reveal. |
 | C135 | DESIGN-OPEN | Actual Rainwright HTML unavailable; visual alignment and precise street connectivity verification explicitly deferred to Phase 31 or earlier. Written sourcebook complete; no new map geometry. |
 
-[Phase 12 audit](../02_WORLD/12E_PHASE_12_CONTINUITY_AUDIT.md); R06 due before Phase 13.
+[Phase 12 audit](../02_WORLD/12E_PHASE_12_CONTINUITY_AUDIT.md) and [R06](REVIEWS/REVIEW_11_12_WORLD_QUALITY_GATE.md) complete; Phase 13 next. R06 repaired public Synthetic Age spoiler, staged foreign handouts, conditional Concordance pressure and power redundancy. Visual alignment remains deferred.
 
 ## Current editorial conflicts/risks to watch
 **R01 • High • New physical detail versus interactive map.** The earliest estuary may have buried streams, old landings and marsh gradients, but all exact modern placements must be compared with existing Meridian streets, 88 locations and travel connectivity. **Status:** Phase 09 reconciled comparative terrain and MR-25 with the source atlas and 88 keyed sites ([09D](../02_WORLD/global/09D_CAPE_MERIDIAN_TERRAIN_AND_LIVING_CONNECTIONS.md)); exact elevations, drainage geometry and interactive map verification are still deferred.
