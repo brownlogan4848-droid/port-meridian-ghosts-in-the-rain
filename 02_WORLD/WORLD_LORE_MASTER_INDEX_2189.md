@@ -34,14 +34,14 @@ Every **two content phases**, perform an actual source-by-source and cumulative 
 - [2059–2089 Blue Line insurance and household recovery](history/03D_BLUE_LINE_AND_THE_PRICE_OF_SAFETY_2059_2089.md) · [2090–2105 last separate years and Reach Agreement](history/03E_LAST_SEPARATE_YEARS_2090_2105.md).
 - [Nine human-era figures and eight civic-service groups](history/03F_FAMILIES_RESCUERS_AND_CIVIC_INSTITUTIONS_2020_2105.md) · [Eight open three-route flood evidence dossiers](history/03G_PRE_2106_FLOOD_SYSTEMS_AND_EVIDENCE_PLAYBOOK.md).
 - [Public flood century history](../03_PLAYER/CAPE_MERIDIAN_THE_FLOOD_CENTURY_PUBLIC_HISTORY.md) · [Phase 03 individual QA](history/03H_PHASE_03_COMPLETION_AND_CONTINUITY_AUDIT.md).
-- **Phase 03 DONE**, with Phase 04 next; **R02 paired quality gate remains pending** until 04 finishes.
+- **Phases 03 and 04 DONE; R02 paired review is COMPLETE**, Phase 05 next. [R02 actual audit](../00_START_HERE/REVIEWS/REVIEW_03_04_WORLD_QUALITY_GATE.md).
 
 ### Phase 04 complete: Holds, First Ghosts, six Houses and Charter (2106–2141)
 - [Phase 04 original canon/research](history/04A_RECLAMATION_ERA_CANON_RESEARCH_AND_DESIGN_AUDIT.md) · [real Holds and First Spine](history/04B_HOLDS_HOUSEHOLDS_FIRST_SPINE_AND_COLLATERAL_2106_2124.md) · [early First Ghost civilian secrets](history/04C_THE_FIRST_CIRCLE_CIVILIAN_RESISTANCE_2107_2141_KEEPER.md).
 - [2125–2140 Interlock, public resistance and six corporate lineages](history/04D_INTERLOCK_PETITION_SIX_HOUSES_AND_THE_CHARTER_DEBATES_2125_2140.md) · [2141 Charter rights and restricted Annex Zero](history/04E_2141_CHARTER_PUBLIC_RIGHTS_SECRET_ANNEX_AND_MODERN_LEGAL_FAULTLINES.md).
 - [**TWELVE independent modern Keeper mystery arcs**](history/04F_TWELVE_CIVIC_CORPORATE_AND_HISTORICAL_MYSTERY_ARCS.md) · [10 civilian historic lives and district culture](history/04G_RECLAMATION_GENERATIONS_PEOPLE_CULTURE_AND_EIGHT_HARBORS.md) · [Phase 04 individual QA](history/04H_PHASE_04_COMPLETION_AND_CONTINUITY_AUDIT.md).
 - [Spoiler-safe 2106–2141 public history](../03_PLAYER/CAPE_MERIDIAN_THE_HOLDS_AND_CHARTER_PUBLIC_HISTORY.md).
-- [**PERMANENT living mystery ecosystem standard**](../00_START_HERE/LIVING_MYSTERY_ECOSYSTEM_AND_CAMPAIGN_DEPTH_STANDARD.md): city is not three missions + one universal mastermind. Eight story scales, independent long-running arcs, evidence, autonomy and multiple real endings. **Phases 03 & 04 DONE; mandatory R02 paired review precedes Phase 05.**
+- [**PERMANENT living mystery ecosystem standard**](../00_START_HERE/LIVING_MYSTERY_ECOSYSTEM_AND_CAMPAIGN_DEPTH_STANDARD.md): city is not three missions + one universal mastermind. Eight story scales, independent long-running arcs, evidence, autonomy and multiple real endings. **Phases 03 & 04 DONE; [R02 paired review](../00_START_HERE/REVIEWS/REVIEW_03_04_WORLD_QUALITY_GATE.md) PASSED; Phase 05 cleared.**
 
 ## 1. The six fixed foundations
 1. **Eight surviving major fortified port cities** worldwide: **Port Meridian, Veyra, Thessa, Aqualis, Halberd, Serein, Cindervale and Lattice.** The eight specialize in logistics, synthetic manufacturing, food, freshwater technology, defense, medicine, energy and communications respectively. They are **not** the same thing as Port Meridian's **eight internal districts**.
