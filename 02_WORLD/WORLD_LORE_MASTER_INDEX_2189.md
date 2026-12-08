@@ -5,7 +5,7 @@
 > "The world is smaller than the charts remember, but a life is no smaller for being lived at its edges."
 
 ## Mandatory cumulative quality gates
-Every **two content phases**, perform an actual source-by-source and cumulative review before the next phase: [World Review Protocol](../00_START_HERE/BI_PHASE_WORLD_REVIEW_PROTOCOL.md), [16-gate checklist](../00_START_HERE/WORLD_LORE_PHASE_MASTER_CHECKLIST.md), [R01 completed review of Phases 01–02](../00_START_HERE/REVIEWS/REVIEW_01_02_WORLD_QUALITY_GATE.md). **Next planned phase: 03; R02 follows completion of Phase 04.** Protect user-approved canon and do not demand answers for optional unknowns.
+Every **two content phases**, perform an actual source-by-source and cumulative review before the next phase: [World Review Protocol](../00_START_HERE/BI_PHASE_WORLD_REVIEW_PROTOCOL.md), [16-gate checklist](../00_START_HERE/WORLD_LORE_PHASE_MASTER_CHECKLIST.md), [R01 completed review of Phases 01–02](../00_START_HERE/REVIEWS/REVIEW_01_02_WORLD_QUALITY_GATE.md). **Phases 01–05 complete; reviews R01 and R02 passed. Phase 06 next, then R03 review of 05–06 before Phase 07.** Protect user-approved canon and do not demand answers for optional unknowns.
 
 ## Ongoing chronological world expansion
 **[33-phase World Development Master Checklist](../00_START_HERE/WORLD_LORE_PHASE_MASTER_CHECKLIST.md)** tracks the complete beginning-to-end work program, phase status and individual tasks. **[Canon Decision & Conflict Register](../00_START_HERE/WORLD_CANON_DECISIONS_AND_OPEN_QUESTIONS.md)** protects fixed facts and undecided mysteries.
@@ -42,6 +42,13 @@ Every **two content phases**, perform an actual source-by-source and cumulative 
 - [**TWELVE independent modern Keeper mystery arcs**](history/04F_TWELVE_CIVIC_CORPORATE_AND_HISTORICAL_MYSTERY_ARCS.md) · [10 civilian historic lives and district culture](history/04G_RECLAMATION_GENERATIONS_PEOPLE_CULTURE_AND_EIGHT_HARBORS.md) · [Phase 04 individual QA](history/04H_PHASE_04_COMPLETION_AND_CONTINUITY_AUDIT.md).
 - [Spoiler-safe 2106–2141 public history](../03_PLAYER/CAPE_MERIDIAN_THE_HOLDS_AND_CHARTER_PUBLIC_HISTORY.md).
 - [**PERMANENT living mystery ecosystem standard**](../00_START_HERE/LIVING_MYSTERY_ECOSYSTEM_AND_CAMPAIGN_DEPTH_STANDARD.md): city is not three missions + one universal mastermind. Eight story scales, independent long-running arcs, evidence, autonomy and multiple real endings. **Phases 03 & 04 DONE; [R02 paired review](../00_START_HERE/REVIEWS/REVIEW_03_04_WORLD_QUALITY_GATE.md) PASSED; Phase 05 cleared.**
+
+### Phase 05 complete: The Machine Years, 2142–2168
+- [Science and canonical history boundary](history/05A_SYNTHETIC_AGE_CANON_SCIENCE_AND_TECHNOLOGY_AUDIT.md) · [2142–2158 city, labor and industry](history/05B_THE_CITY_THAT_EMPLOYED_MACHINES_2142_2158.md) · [**2159 First Synthetic Freight Accord**](history/05C_THE_2159_FIRST_SYNTHETIC_FREIGHT_ACCORD.md).
+- [2160–2168 machine memory, care, testimony and independent thought](history/05D_THE_YEARS_OF_MEMORY_REFUSAL_AND_TESTIMONY_2160_2168.md) · [prewar body/control generations and physical limits](history/05E_PREWAR_SYNTHETIC_GENERATIONS_MEMORY_AND_SAFETY_BIBLE.md).
+- [Prewar eight coastal regions with global cities still alive](history/05F_PREWAR_EIGHT_COASTAL_REGIONS_AND_MACHINE_TRADE_2142_2168.md) · [thirteen human and synthetic historical people](history/05G_THIRTEEN_LIVES_THE_SYNTHETIC_AGE_AND_ORDINARY_WORLD.md) · [**fourteen additional independent 2189 Keeper mysteries**](history/05H_FOURTEEN_INDEPENDENT_SYNTHETIC_AGE_MYSTERY_ARCS.md).
+- [Player-safe public Machine Years](../03_PLAYER/THE_MACHINE_YEARS_PORT_MERIDIAN_PUBLIC_HISTORY_2142_2168.md) · [Phase 05 individual QA](history/05I_PHASE_05_COMPLETION_AND_CONTINUITY_AUDIT.md).
+- **Phase 05 DONE**; the next chronological build is **Phase 06 (2169–2175)**. **R03** cumulative pair review is due after **06**, before 07.
 
 ## 1. The six fixed foundations
 1. **Eight surviving major fortified port cities** worldwide: **Port Meridian, Veyra, Thessa, Aqualis, Halberd, Serein, Cindervale and Lattice.** The eight specialize in logistics, synthetic manufacturing, food, freshwater technology, defense, medicine, energy and communications respectively. They are **not** the same thing as Port Meridian's **eight internal districts**.
