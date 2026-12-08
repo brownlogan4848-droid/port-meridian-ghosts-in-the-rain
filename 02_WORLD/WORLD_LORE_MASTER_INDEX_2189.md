@@ -18,6 +18,13 @@
 - [Seasonal lives, kinship and memorial continuity](history/01E_SEASONS_KINSHIP_MOURNING_AND_SURVIVING_CLAIMS.md) — respectful pre-1748 living social history.
 - [Phase 01 completion & continuity audit](history/01F_PHASE_01_COMPLETION_AND_CONTINUITY_AUDIT.md) — chronology, map compatibility, source ethics, evidence and handout QA.
 
+### The harbor centuries, Phase 02 complete
+- [Phase 02 research and source audit](history/02A_HARBOR_CENTURIES_SOURCE_AUDIT_AND_HISTORICAL_DESIGN.md).
+- [1748–1839: The Negotiated Harbor](history/02B_THE_NEGOTIATED_HARBOR_1748_TO_1839.md); [1840–1918: The Industrial Tide](history/02C_THE_INDUSTRIAL_TIDE_1840_TO_1918.md); [1919–2020: The Container Coast](history/02D_THE_CONTAINER_COAST_1919_TO_2020.md).
+- [Historical cast, institutions and eight developing quarters](history/02E_PEOPLE_INSTITUTIONS_CULTURE_AND_EIGHT_QUARTERS_1748_TO_2020.md); [10 three-route historical source dossiers](history/02F_THE_HARBORS_SURVIVING_EVIDENCE_AND_MODERN_CASES.md).
+- [Player-safe Harbor Centuries History](../03_PLAYER/CAPE_MERIDIAN_THE_HARBOR_CENTURIES_PUBLIC_HISTORY.md); [Phase 02 completion and continuity review](history/02H_PHASE_02_COMPLETION_AND_CONTINUITY_AUDIT.md).
+- **Phase 01 and 02: DONE 2026-12-07. Next planned: Phase 03, 2020–2105 flooding, climate and finance.**
+
 ## 1. The six fixed foundations
 1. **Eight surviving major fortified port cities** worldwide: **Port Meridian, Veyra, Thessa, Aqualis, Halberd, Serein, Cindervale and Lattice.** The eight specialize in logistics, synthetic manufacturing, food, freshwater technology, defense, medicine, energy and communications respectively. They are **not** the same thing as Port Meridian's **eight internal districts**.
 2. **The global Machine War began in Ashborough in 2169**. Early independently thinking synthetic bodies were frequently bulky, durable and industrial. Machines nearly defeated humanity and collapsed the old network of national and metropolitan life. Smaller human/synthetic settlements survive beyond fortified walls.
