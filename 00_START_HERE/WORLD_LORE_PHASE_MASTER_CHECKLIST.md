@@ -1,5 +1,5 @@
 # PORT MERIDIAN — WORLD DEVELOPMENT MASTER PHASE CHECKLIST
-**Version:** 2.6 · 2026-12-08 · Repository worldbuilding plan, **not a simulated session or current campaign state**.
+**Version:** 2.7 · 2026-12-08 · Repository worldbuilding plan, **not a simulated session or current campaign state**.
 
 **Purpose:** A complete, actionable, beginning-to-end expansion plan that takes *Port Meridian: Ghosts in the Rain* from its earliest history to an independently functioning 2189 eight-port world and a human-Keeper-ready tabletop system. The human Keeper makes canon decisions; the assistant researches, proposes, writes, audits and saves source files phase by phase.
 
@@ -13,13 +13,13 @@ The previous setting was far too narrow when framed as just a few simple campaig
 [Compendium structure and depth](WORLD_COMPENDIUM_STRUCTURE_AND_DEPTH_STANDARD.md) and [foundation review 01–09](REVIEWS/EDITORIAL_FOUNDATION_REVIEW_01_09.md) govern continuation. Preserve the existing extensive lore. Build history, systems and institutions before cases; emphasize corporate reclamation and power, synthetic love, survival, memory and choice, and Ghost/Hunter institutional history. Avoid mundane routine quotas. Deep cases are optional applications, not substitutes for worldbuilding.
 
 ## Meridian-first scope (Keeper directive, 2026-12-08)
-Port Meridian is the primary campaign city. The seven other ports are distant supporting references, not seven additional equal-depth settings. All future phases prioritize Meridian's eight districts, six corporate lineages, local institutions, residents, Hunters, Ghosts, T.A.S., Phenoms and nearby independent survivors. Keep earlier eight-port lore as canon and use it only where it illuminates Meridian. [11A](../02_WORLD/11A_THE_CITY_THAT_CANNOT_BE_LEFT_KEEPER.md) fixes the sealed mile-high military enclosure of all eight ports, sole ordinary port exit, lethal unauthorized approach policy and independent human–synthetic coexistence as a threat to corporate control. Public sources must not reveal the last-eight reality, full enclosure, outside survivors or lethal policy by default. Phase 12 written lore and R06 complete; Phase 13 next.
+Port Meridian is the primary campaign city. The seven other ports are distant supporting references, not seven additional equal-depth settings. All future phases prioritize Meridian's eight districts, six corporate lineages, local institutions, residents, Hunters, Ghosts, T.A.S., Phenoms and nearby independent survivors. Keep earlier eight-port lore as canon and use it only where it illuminates Meridian. [11A](../02_WORLD/11A_THE_CITY_THAT_CANNOT_BE_LEFT_KEEPER.md) fixes the sealed mile-high military enclosure of all eight ports, sole ordinary port exit, lethal unauthorized approach policy and independent human–synthetic coexistence as a threat to corporate control. Public sources must not reveal the last-eight reality, full enclosure, outside survivors or lethal policy by default. Phases 01–14 written lore and R01–R07 complete; Phase 15 next.
 
 ## Relevance filter (2026-12-08)
 The human Keeper prioritizes substantial world lore over mundane routine. For remaining phases, build history, institutional power, meaningful relationships, material constraints and mysteries; keep logistical, demographic and domestic details concise unless they explain consequential stakes or are needed for coherence. No filler quotas. Preserve full paired review cadence.
 
 ## How to use this checklist
-1. **Follow the current checkpoint.** Phases 01–14 written lore complete; R01–R06 reviewed; R07 due before Phase 15; Phase 00 provides the ongoing editorial baseline. Historical phases proceed in order; later specialized topics are addressed after that foundation unless a current game requires one sooner.
+1. **Follow the current checkpoint.** Phases 01–14 written lore complete; R01–R07 reviewed; Phase 15 next; Phase 00 provides the ongoing editorial baseline. Historical phases proceed in order; later specialized topics are addressed after that foundation unless a current game requires one sooner.
 2. Every phase includes **source audit → creative deepening → world causality → present-day consequences → public/secret separation → usable table content → continuity check**. A chapter existing in the repository means only **BASE**; it does **not** count as a complete phase.
 3. **[x]** means a specific item was already verified in established canon; **[ ]** means actual work remains. Completion is never inferred from the phase title or a broad prior summary. Keep these checkboxes current by editing this file on `main`.
 4. Phase statuses: **STARTED** editorial baseline; **ACTIVE** current deep-dive; **BASE** prior lore exists but full depth/validation incomplete; **PLANNED** no substantial work done; **DONE** all checked + gate reviewed.
@@ -40,7 +40,9 @@ The human Keeper prioritizes substantial world lore over mundane routine. For re
 
 ## Current checkpoint
 
-- **Phase 13 — DONE.** Essential systems and six-house dependence, Continuity Docket, synthetic labor and consequential coercion; bounded scale and individual QA. [13C](../02_WORLD/13C_INFRASTRUCTURE_REFERENCE_AND_AUDIT.md). Phase 14 next; R07 after 14.
+- **Phase 14 — DONE.** Ashborough origin of most local war survivors/descendants; generations, family, disputed status and personhood. [Audit](../02_WORLD/14C_GENERATIONAL_MEMORY_AND_CONTINUITY_AUDIT.md). **R07 reviewed — PASS WITH DEFERRED DECISIONS. Phase 15 next.** [Review](REVIEWS/REVIEW_13_14_WORLD_QUALITY_GATE.md).
+
+- **Phase 13 — DONE.** Essential systems and six-house dependence, Continuity Docket, synthetic labor and consequential coercion; bounded scale and individual QA. [13C](../02_WORLD/13C_INFRASTRUCTURE_REFERENCE_AND_AUDIT.md). Phase 14 and R07 subsequently complete; Phase 15 next.
 
 - **Phase 11 — DONE.** Meridian-first horizon; concealed mile-high enclosure, lethal exclusion, independent coexistence, uneven civilian awareness, corporate planning/fear of awakening and T.A.S. rumors. [11D](../02_WORLD/11D_THE_CRACKS_IN_THE_OFFICIAL_WORLD_KEEPER.md); fixed Hunter pipeline and free military/civilian choice recorded.
 - **Phase 12 — DONE (written lore).** Eight district systems, written route model, 88-site atlas, optional local situations and public guide. [Audit](../02_WORLD/12E_PHASE_12_CONTINUITY_AUDIT.md). Exact active Rainwright visual alignment deferred. **R06 REVIEWED — PASS WITH DEFERRED DECISIONS. Phase 13 next.** [Review](REVIEWS/REVIEW_11_12_WORLD_QUALITY_GATE.md).
@@ -77,7 +79,7 @@ The human Keeper prioritizes substantial world lore over mundane routine. For re
 | R04 | 07–08 | Phase 09 | **[x] REVIEWED — PASS WITH DEFERRED DECISIONS, 2026-12-08** | [R04 report](REVIEWS/REVIEW_07_08_WORLD_QUALITY_GATE.md) |
 | R05 | 09–10 | Phase 11 | **[x] REVIEWED — PASS WITH DEFERRED DECISIONS (2026-12-08)** | [Actual R05 audit](REVIEWS/REVIEW_09_10_WORLD_QUALITY_GATE.md) |
 | R06 | 11–12 | Phase 13 | **[x] REVIEWED — PASS WITH DEFERRED DECISIONS (2026-12-08)** | [Actual R06 audit](REVIEWS/REVIEW_11_12_WORLD_QUALITY_GATE.md) |
-| R07 | 13–14 | Phase 15 | [ ] DUE — both phases complete | Create `REVIEWS/REVIEW_13_14_WORLD_QUALITY_GATE.md` when due |
+| R07 | 13–14 | Phase 15 | **[x] REVIEWED — PASS WITH DEFERRED DECISIONS (2026-12-08)** | [Actual R07 audit](REVIEWS/REVIEW_13_14_WORLD_QUALITY_GATE.md) |
 | R08 | 15–16 | Phase 17 | [ ] PENDING | Create `REVIEWS/REVIEW_15_16_WORLD_QUALITY_GATE.md` when due |
 | R09 | 17–18 | Phase 19 | [ ] PENDING | Create `REVIEWS/REVIEW_17_18_WORLD_QUALITY_GATE.md` when due |
 | R10 | 19–20 | Phase 21 | [ ] PENDING | Create `REVIEWS/REVIEW_19_20_WORLD_QUALITY_GATE.md` when due |
@@ -357,7 +359,7 @@ Explain how essential infrastructure shaped corporate dependence and synthetic l
 - [x] Trace consequential household, labor and care harms and independent alternatives; no mundane inventory or new compulsory cases
 - [x] Complete individual source audit; preserve all prior map, rules and protected canon
 
-**Exit gate: PASSED.** [13A — Machinery of Survival](../02_WORLD/13A_THE_MACHINERY_OF_SURVIVAL.md) · [13B — Price of Continuity (Keeper)](../02_WORLD/13B_THE_PRICE_OF_CONTINUITY_KEEPER.md) · [13C — Reference and audit](../02_WORLD/13C_INFRASTRUCTURE_REFERENCE_AND_AUDIT.md). Phase 14 next; R07 waits for 14.
+**Exit gate: PASSED.** [13A — Machinery of Survival](../02_WORLD/13A_THE_MACHINERY_OF_SURVIVAL.md) · [13B — Price of Continuity (Keeper)](../02_WORLD/13B_THE_PRICE_OF_CONTINUITY_KEEPER.md) · [13C — Reference and audit](../02_WORLD/13C_INFRASTRUCTURE_REFERENCE_AND_AUDIT.md). Phase 14 and R07 subsequently complete.
 
 ## Phase 14 — The generations that inherited the war
 **Workstream:** People · **Status:** DONE (written lore, 2026-12-08)
@@ -369,7 +371,7 @@ Explain how essential infrastructure shaped corporate dependence and synthetic l
 - [x] Preserve genuine synthetic personhood and independent choice, including grief and moral responsibility; no PC identity assigned
 - [x] Create concise public reader, three independent Keeper applications and individual audit; no routine inventory
 
-**Exit gate: PASSED for written lore.** [14A](../02_WORLD/14A_ASHBOROUGH_THE_INHERITED_WAR.md) · [14B](../02_WORLD/14B_THE_FAMILIES_THE_CITY_CANNOT_COUNT.md) · [14C audit](../02_WORLD/14C_GENERATIONAL_MEMORY_AND_CONTINUITY_AUDIT.md) · [Public reader](../03_PLAYER/ASHBOROUGH_THE_LIVING_MEMORY_PUBLIC_READER.md). R07 due before Phase 15.
+**Exit gate: PASSED for written lore.** [14A](../02_WORLD/14A_ASHBOROUGH_THE_INHERITED_WAR.md) · [14B](../02_WORLD/14B_THE_FAMILIES_THE_CITY_CANNOT_COUNT.md) · [14C audit](../02_WORLD/14C_GENERATIONAL_MEMORY_AND_CONTINUITY_AUDIT.md) · [Public reader](../03_PLAYER/ASHBOROUGH_THE_LIVING_MEMORY_PUBLIC_READER.md). R07 reviewed; Phase 15 cleared.
 
 ## Phase 15 — Industry, extraction, agriculture, food, energy and material economy
 **Workstream:** World systems · **Status:** BASE

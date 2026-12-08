@@ -303,7 +303,7 @@ Phase 13 complete; Phase 14 next; R07 waits for even partner. Reconciled 08A pub
 | C142 | ESTABLISHED | Independent disputed-status files preserve uncertain identity/relationship claims; not new legal standing or mandatory death declaration. [14B](../02_WORLD/14B_THE_FAMILIES_THE_CITY_CANNOT_COUNT.md) |
 | C143 | DESIGN-OPEN | Exact district census, usable land area, service capacity and migration counts unknown; bounded planning checks only. [14C](../02_WORLD/14C_GENERATIONAL_MEMORY_AND_CONTINUITY_AUDIT.md) |
 
-Phase 14 authored; R07 due before Phase 15.
+Phase 14 complete; [R07](REVIEWS/REVIEW_13_14_WORLD_QUALITY_GATE.md) reviewed. Phase 15 next. Corrected age cohort wording and clarified false commercial essential-load designation. No new approval required.
 
 ## Current editorial conflicts/risks to watch
 **R01 • High • New physical detail versus interactive map.** The earliest estuary may have buried streams, old landings and marsh gradients, but all exact modern placements must be compared with existing Meridian streets, 88 locations and travel connectivity. **Status:** Phase 09 reconciled comparative terrain and MR-25 with the source atlas and 88 keyed sites ([09D](../02_WORLD/global/09D_CAPE_MERIDIAN_TERRAIN_AND_LIVING_CONNECTIONS.md)); exact elevations, drainage geometry and interactive map verification are still deferred.

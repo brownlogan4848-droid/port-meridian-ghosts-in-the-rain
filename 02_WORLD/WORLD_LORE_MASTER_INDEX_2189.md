@@ -5,7 +5,7 @@
 > "The world is smaller than the charts remember, but a life is no smaller for being lived at its edges."
 
 ## Mandatory cumulative quality gates
-Every **two content phases**, perform an actual source-by-source and cumulative review before the next phase: [World Review Protocol](../00_START_HERE/BI_PHASE_WORLD_REVIEW_PROTOCOL.md), [16-gate checklist](../00_START_HERE/WORLD_LORE_PHASE_MASTER_CHECKLIST.md), [R01 completed review of Phases 01–02](../00_START_HERE/REVIEWS/REVIEW_01_02_WORLD_QUALITY_GATE.md). **Phases 01–13 written lore complete; [R06 (11+12)](../00_START_HERE/REVIEWS/REVIEW_11_12_WORLD_QUALITY_GATE.md) reviewed. Phase 14 next; R07 after 14; active map verification deferred.** Protect user-approved canon and do not demand answers for optional unknowns.
+Every **two content phases**, perform an actual source-by-source and cumulative review before the next phase: [World Review Protocol](../00_START_HERE/BI_PHASE_WORLD_REVIEW_PROTOCOL.md), [16-gate checklist](../00_START_HERE/WORLD_LORE_PHASE_MASTER_CHECKLIST.md), [R01 completed review of Phases 01–02](../00_START_HERE/REVIEWS/REVIEW_01_02_WORLD_QUALITY_GATE.md). **Phases 01–14 written lore complete; [R07 (13+14)](../00_START_HERE/REVIEWS/REVIEW_13_14_WORLD_QUALITY_GATE.md) reviewed. Phase 15 next; active map verification deferred.** Protect user-approved canon and do not demand answers for optional unknowns.
 
 ## Compendium reading order
 [Eight thematic volumes and depth standard](../00_START_HERE/WORLD_COMPENDIUM_STRUCTURE_AND_DEPTH_STANDARD.md) routes existing extensive lore by topic, with separate restricted sources. [Foundation review](../00_START_HERE/REVIEWS/EDITORIAL_FOUNDATION_REVIEW_01_09.md). Primary sources retain authority; no file relocation.
@@ -21,10 +21,10 @@ The human Keeper's city is the primary setting. [11A — The City That Cannot Be
 [12A districts](12A_EIGHT_DISTRICTS_ONE_CITY.md) · [12B streets and transfers](12B_STREETS_TRANSFERS_AND_THE_RIGHT_TO_ARRIVE.md) · [12C 88-site operating atlas](12C_THE_88_PLACES_OPERATING_ATLAS_KEEPER.md) · [12D Keeper implications](12D_THE_COST_OF_A_CLOSED_STREET_KEEPER.md) · [12E audit](12E_PHASE_12_CONTINUITY_AUDIT.md) · [public reader](../03_PLAYER/MERIDIAN_DISTRICTS_PUBLIC_FIELD_GUIDE_2189.md). Written lore complete; visual HTML verification deferred; R06 reviewed; Phase 13 next.
 
 ## Phase 13 • The machinery of survival
-[Essential services and corporate control](13A_THE_MACHINERY_OF_SURVIVAL.md) · [Price of Continuity (Keeper)](13B_THE_PRICE_OF_CONTINUITY_KEEPER.md) · [Reference and audit](13C_INFRASTRUCTURE_REFERENCE_AND_AUDIT.md). Consequential systems first; no mundane inventory. Phase 14 next; R07 waits for 14.
+[Essential services and corporate control](13A_THE_MACHINERY_OF_SURVIVAL.md) · [Price of Continuity (Keeper)](13B_THE_PRICE_OF_CONTINUITY_KEEPER.md) · [Reference and audit](13C_INFRASTRUCTURE_REFERENCE_AND_AUDIT.md). Consequential systems first; no mundane inventory. Phase 14 and R07 subsequently complete.
 
 ## Phase 14 • The inherited war
-[14A — Ashborough](14A_ASHBOROUGH_THE_INHERITED_WAR.md) · [14B — Families](14B_THE_FAMILIES_THE_CITY_CANNOT_COUNT.md) · [14C audit](14C_GENERATIONAL_MEMORY_AND_CONTINUITY_AUDIT.md) · [optional public reader](../03_PLAYER/ASHBOROUGH_THE_LIVING_MEMORY_PUBLIC_READER.md). Ashborough is the origin of most local war-survivor families; no PC or exact census implied. R07 due.
+[14A — Ashborough](14A_ASHBOROUGH_THE_INHERITED_WAR.md) · [14B — Families](14B_THE_FAMILIES_THE_CITY_CANNOT_COUNT.md) · [14C audit](14C_GENERATIONAL_MEMORY_AND_CONTINUITY_AUDIT.md) · [optional public reader](../03_PLAYER/ASHBOROUGH_THE_LIVING_MEMORY_PUBLIC_READER.md). Ashborough is the origin of most local war-survivor families; no PC or exact census implied. R07 reviewed.
 
 ## Ongoing chronological world expansion
 **[33-phase World Development Master Checklist](../00_START_HERE/WORLD_LORE_PHASE_MASTER_CHECKLIST.md)** tracks the complete beginning-to-end work program, phase status and individual tasks. **[Canon Decision & Conflict Register](../00_START_HERE/WORLD_CANON_DECISIONS_AND_OPEN_QUESTIONS.md)** protects fixed facts and undecided mysteries.
