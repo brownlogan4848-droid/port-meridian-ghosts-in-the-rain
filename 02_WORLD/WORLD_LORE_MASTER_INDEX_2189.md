@@ -4,6 +4,11 @@
 
 > "The world is smaller than the charts remember, but a life is no smaller for being lived at its edges."
 
+## Ongoing chronological world expansion
+**[33-phase World Development Master Checklist](../00_START_HERE/WORLD_LORE_PHASE_MASTER_CHECKLIST.md)** tracks the complete beginning-to-end work program, phase status and individual tasks. **[Canon Decision & Conflict Register](../00_START_HERE/WORLD_CANON_DECISIONS_AND_OPEN_QUESTIONS.md)** protects fixed facts and undecided mysteries.
+
+**Phase 01 is active:** [Chapter I](history/01_THE_REACH_BEFORE_THE_WALLS.md), [origins source audit](history/01A_ORIGIN_ECOLOGY_PEOPLE_AND_MEMORY_AUDIT.md), and [The Living Reach Before the Chart](history/01B_THE_LIVING_REACH_BEFORE_THE_CHART.md). Existing lore is treated as a foundation, not declared finished without review.
+
 ## 1. The six fixed foundations
 1. **Eight surviving major fortified port cities** worldwide: **Port Meridian, Veyra, Thessa, Aqualis, Halberd, Serein, Cindervale and Lattice.** The eight specialize in logistics, synthetic manufacturing, food, freshwater technology, defense, medicine, energy and communications respectively. They are **not** the same thing as Port Meridian's **eight internal districts**.
 2. **The global Machine War began in Ashborough in 2169**. Early independently thinking synthetic bodies were frequently bulky, durable and industrial. Machines nearly defeated humanity and collapsed the old network of national and metropolitan life. Smaller human/synthetic settlements survive beyond fortified walls.
