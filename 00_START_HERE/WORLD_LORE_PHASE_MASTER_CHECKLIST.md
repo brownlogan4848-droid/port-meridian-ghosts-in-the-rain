@@ -1,0 +1,638 @@
+# PORT MERIDIAN — WORLD DEVELOPMENT MASTER PHASE CHECKLIST
+**Version:** 1.0 · 2026-12-07 · Repository worldbuilding plan, **not a simulated session or current campaign state**.
+
+**Purpose:** A complete, actionable, beginning-to-end expansion plan that takes *Port Meridian: Ghosts in the Rain* from its earliest history to an independently functioning 2189 eight-port world and a human-Keeper-ready tabletop system. The human Keeper makes canon decisions; the assistant researches, proposes, writes, audits and saves source files phase by phase.
+
+## How to use this checklist
+1. **Start with Phase 01.** Phase 00 provides the editorial baseline. Historical phases proceed in order; later specialized topics are addressed after that foundation unless a current game requires one sooner.
+2. Every phase includes **source audit → creative deepening → world causality → present-day consequences → public/secret separation → usable table content → continuity check**. A chapter existing in the repository means only **BASE**; it does **not** count as a complete phase.
+3. **[x]** means a specific item was already verified in established canon; **[ ]** means actual work remains. Completion is never inferred from the phase title or a broad prior summary. Keep these checkboxes current by editing this file on `main`.
+4. Phase statuses: **STARTED** editorial baseline; **ACTIVE** current deep-dive; **BASE** prior lore exists but full depth/validation incomplete; **PLANNED** no substantial work done; **DONE** all checked + gate reviewed.
+5. Every new canon statement receives a source path and audience label: **PUBLIC**, **KEEPER-ONLY**, **DISPUTED/RUMOR**, **PROPOSED**, or **DELIBERATELY UNDECIDED**. A source's truth level is never magically the same as a character's actual knowledge.
+6. No wholesale retroactive rewrite. **Fix contradictions with a logged decision, or flag them pending a Keeper ruling.** Preserve the 2107 Ghost origin, 2169 war, 2174/75 network, eight global ports, Meridian's eight districts/88 sites and T.A.S.'s three governors unless the human explicitly changes them.
+7. For actual historical/technical research, use real-world sources to understand **plausible systems**, not copy their setting, text, factions, corporate names or rules. Document the source separately.
+8. **Campaigns are separate.** Lore editing does not simulate a scene, advance a clock, spend a resource, reveal PC secrets or change an actual group's log.
+9. No seven-port maps in scope. Real detailed city-map work focuses on existing Port Meridian; other ports need operational sites and believable travel links, not unnecessary cartography.
+10. For each delivered phase, report **files edited, checks completed, open canon decisions, continuity risks, and the next phase**. Save and verify the GitHub changes instead of only describing them in chat.
+
+## What already exists, and what the checklist still demands
+**Established backbone:** Five historical chapters; eight-port atlas; seven city dossiers and 35 new sites; transport, law, culture, technology and population reference books; 50 modular cases and 20 additional seeds; Ghost/T.A.S. histories; outside communities; basic factions, 3d6 rules, Johns' Shop and an evolving Rainwright HTML terminal.
+
+**Major remaining depth:** Deep pre-1748 lived history; historical generational causality; fully physical neighborhood/service dependencies; ordinary institutions and household economies; actor-by-actor corporate decision chains; grounded war civilian histories; exact operational Ghost/T.A.S. consent/governance questions; crossport evidence and travel in play; exhaustive item/case/UI audits; dependable automated continuity tests.
+
+**Research methods used, not canon:** Real urban resilience planning focuses on governance, basic services, infrastructure, economy and risk; sandbox cyberpunk tools focus on useful places, faction incentives and missions; node-based mysteries emphasize multiple independent routes; progress clocks work best when tied to actual fictional circumstances. The links are in the Methods section below.
+
+## Current checkpoint
+- **Current active lore phase: 01 — first inhabitants, estuary and long memory before 1748.**
+- **Editorial Phase 00:** baseline performed, several permanent documentation/validation subitems still unchecked.
+- **Phase 01 source:** `02_WORLD/history/01_THE_REACH_BEFORE_THE_WALLS.md`; first depth audit: `02_WORLD/history/01A_ORIGIN_ECOLOGY_PEOPLE_AND_MEMORY_AUDIT.md`.
+- **Do not treat future phases as incomplete canon:** their existing source facts remain fixed while depth work is pending.
+- **Immediate next deliverable:** concrete Phase 01 lived-history addendum, vetted environment/social continuity, 2189 evidence hooks and a clear approval ledger for any unresolved sensitive names or geographic facts.
+
+## Completion definition for EVERY phase
+- [ ] Read the primary canonical sources and identify contradictions before drafting new facts.
+- [ ] Separate existing fixed canon, new safe derivations, proposals and protected unanswered mysteries.
+- [ ] Deepen the topic through **real actors, everyday lives, material systems and historical causes**, not decorative names alone.
+- [ ] Show how the new information changes or survives into **2189**.
+- [ ] Produce usable Keeper scene/character/evidence material, including three independent routes for central revelations.
+- [ ] Provide a safe public-facing summary where appropriate, and keep secrets off player surfaces.
+- [ ] Verify links, source ownership, dates, numbers, physical logic and affected references; log any decisions.
+- [ ] Mark the phase **DONE** only after those conditions and its specific checklist are met.
+
+
+# BOOK I — CANON AND THE LONG HISTORY
+
+## Phase 00 — Canon, scope and source control
+**Workstream:** Editorial · **Status:** STARTED
+
+Build the rules for expanding lore without contradictory or leaked canon.
+
+- [x] Confirm the live setting repository on `main` is a reusable human-Keeper sourcebook, not an active campaign
+- [x] Establish the five canonical historical chapters, eight major port cities, eight Meridian districts and 2107/2169/2174/2175/2189 anchors
+- [x] Define separate status labels: Fixed / Derived / Proposed / Keeper-only / Public rumor / Undecided
+- [ ] Create and maintain a dated canon decision/change ledger with source paths, explicit approvals and reversals
+- [ ] Create a contradiction/dependency log and check old examples before each substantive update
+- [ ] Assign an authoritative home, public/secret audience and navigation links to every new lore topic
+- [ ] Establish release/version stamps for public gazetteer, Keeper book, website data and generated adventures
+- [ ] Add automated checks for broken links, duplicate names, date errors, accidental secret words and incompatible files
+
+**Exit gate:** Deliverable: stable editorial protocol, change log, contradiction ledger and links that always indicate the current canon.
+
+## Phase 01 — First inhabitants, estuary and long memory before 1748
+**Workstream:** Origins · **Status:** ACTIVE
+
+Begin at the actual beginning: land, people, continuity and colonial record limits, without inventing real Indigenous nations.
+
+- [x] Reuse the established fictional North Atlantic Cape Meridian estuary, Meridian Reach and Hollow Sound
+- [x] Preserve that Indigenous communities predate the 1748 chart and their descendants/claims continue into 2189
+- [ ] Define the actual watershed, tide channels, soils, ecology, protected coves and seasonal risks without contradicting the Meridian city map
+- [ ] Describe multiple communities' livelihoods, seasonal movement, trade and enduring kinship without treating a people as extinct
+- [ ] Identify ethically sound boundaries: no real-nation/treaty/language names until region is located and appropriately researched
+- [ ] Establish how later land/deed systems systematically erased or distorted older use claims
+- [ ] Define early travel, material crafts, food preservation, rescue knowledge, burial and memorial landscapes
+- [ ] Create 4–6 small physical/archival traces that remain discoverable in 2189 and three routes to each consequential fact
+- [ ] Add a public history version and a Keeper-only disputed record/version
+- [ ] Reconcile new physical locations with Ashborough, Breakwater, Tidehook and the eight proto-districts
+
+**Exit gate:** Deliverable: Chapter I origins addendum, evidence ledger, present-day remnants, public/secret splits.
+
+## Phase 02 — Harbor settlements, navigation, industry and migration (1748–2020)
+**Workstream:** Origins · **Status:** BASE
+
+Turn the old Cape Meridian into lived generations, not a prelude that only exists for future corporations.
+
+- [x] Preserve 1748 as earliest surviving *civic chart* using Cape Meridian, not first human settlement
+- [x] Preserve eight predecessor communities and their later district footprints
+- [ ] Date successive waves of shipbuilding, wharves, foundries, trade, fishing, health services, land claims and migration
+- [ ] Develop work practices, labor organization, local government, mutual aid, civic rivalries and transport links
+- [ ] Trace how private waterfront ownership and flood exposure shaped family wealth over generations
+- [ ] Write 6–10 ordinary historical people, families or institutions with bounded, sourceable influence
+- [ ] Establish foodways, dialect mixtures, religion/secular traditions, festivals and public memorials without stereotypes
+- [ ] Plant discoverable buildings, old road beds, deeds, graves, ship records, cargo markers and flood lines
+- [ ] Distinguish recoverable public history from contested claims; avoid inventing a single secret all-powerful founder
+
+**Exit gate:** Deliverable: century-by-century Cape Meridian civic and industrial history with persistent 2189 artifacts.
+
+## Phase 03 — Flooding, climate, finance and rescue (2020–2105)
+**Workstream:** Origins · **Status:** BASE
+
+Show how the coast became vulnerable and why normal people agreed to dangerous bargains.
+
+- [x] Retain six-day 2058 Saltwater Week, 2074 Blue Line Survey and 2098 Reach Agreement
+- [ ] Specify storm/water mechanisms, flood frequency bands, salt infiltration and actual infrastructure damages
+- [ ] Develop insurance, relief funding, housing relocation, informal shelters and contested benefit maps
+- [ ] Show environmental consequences for fishing, wetlands, drinking water, roads and disease
+- [ ] Build family/social histories of rescue successes and omissions, including varied corporate ancestors
+- [ ] Document regional political compromises and the 2101–2105 failed barrier negotiations
+- [ ] Tie the physical remains of destroyed streets to today's connected municipal geography
+- [ ] Write three independent document/witness/physical routes to one historic flood or land-claim dispute
+
+**Exit gate:** Deliverable: practical pre-2106 hazard and human response dossier with maps only where existing Meridian map needs fidelity.
+
+## Phase 04 — The Holds, the 2107 Ghost founders and the 2141 Charter
+**Workstream:** Origins · **Status:** BASE
+
+Resolve how civic survival became rolling private contracts while hidden resistance formed.
+
+- [x] Preserve 2106 Holds, 2107 original civilian Ghost core, 2109–2137 corporate lineage entries and 2141 Charter/Annex Zero
+- [ ] Specify which ordinary services were financed by which obligations; what citizens paid and received
+- [ ] Trace formation of the first wall, 2125 Interlock Surge, 2134 petition and rescue institutions
+- [ ] Build believable founder-era civic opposition without naming the unknown First Ghosts prematurely
+- [ ] Determine how evidence of 2107 resistance might survive as rumor without revealing classified continuity
+- [ ] Give the six corporate precursors distinct early workers, local critics, achievements and failures
+- [ ] Write 3–5 charter compromises that still cause disputes in 2189
+- [ ] Test that Annex Zero is separate from 2175 Chain Schedule, Salt Ledger and Eightfold Board
+
+**Exit gate:** Deliverable: Keeper/public charter companion and playable historical debt/eviction/easement records.
+
+## Phase 05 — Synthetic Age, industrial cognition and everyday coexistence (2142–2168)
+**Workstream:** History · **Status:** BASE
+
+Make the first machine generations, scientific decisions and industrial relationships coherent before the war.
+
+- [x] Preserve 2159 First Synthetic Freight Accord and heavy first-generation bodies
+- [ ] Map technological milestones from fixed automata to persistent memory and licensed independent judgment
+- [ ] Establish which jobs needed large bodies, why those bodies were not universal combatants and their real limits
+- [ ] Build changing human/synthetic labor relations, unions, families, clinics, service laws and testimony
+- [ ] Define memory and emotion constraints before the 2172 crackdown; no magical awakening detector
+- [ ] Write competing safety engineers, owners, independent machines, politicians and worker witnesses
+- [ ] Establish trade links among precursor regions of seven future ports without a premature global Eightfold monopoly
+- [ ] Identify plausible technical/social pressures without fixing who triggered the 2169 war
+
+**Exit gate:** Deliverable: prewar synthetic generation and technology history that can generate witnesses, hardware and dilemmas.
+
+## Phase 06 — Global Machine War and civilian survival (2169–2172)
+**Workstream:** History · **Status:** BASE
+
+Deepen regional wartime history while protecting the unknown ignition, moral complexity and player backstories.
+
+- [x] War begins in Ashborough in 2169, expands globally and machines nearly defeat humanity
+- [x] Preserve Ashborough Square memorial's man-over-bulky-machine composition without identifying either figure
+- [ ] Build geographically credible military and civilian campaigns, logistics and stages over real time
+- [ ] Describe emergency shelters, hospitals, evacuation trains, naval lifelines, failed utilities and machine/human alliances
+- [ ] Keep the global cause, first attacker and exact war-end dates deliberately open until Keeper decision
+- [ ] Give each port-region a different historical war experience and survivor memory
+- [ ] Track first-generation machines' types, damage, power, repair and war wrecks
+- [ ] Provide veteran testimonies that disagree for believable reasons and don't dictate any PC's experiences
+- [ ] Establish how 2172 body/memory/emotion restrictions were argued and implemented locally
+
+**Exit gate:** Deliverable: war-era regional anthology with battlefield/civilian evidence sources and protected mysteries.
+
+## Phase 07 — Eightfold Reconstruction and engineered dependency (2173–2175)
+**Workstream:** History · **Status:** BASE
+
+Show how rescue infrastructure became the corporations' chosen world order.
+
+- [x] Preserve 2173 Harbor Survival Conference, 2174 Eightfold Continuity Accord and secret 2175 Chain Schedule
+- [x] Preserve exactly eight major fortified port cities and smaller outside settlements
+- [ ] Define credible delegates, public arguments, relief triage and local ratification disputes
+- [ ] Detail each port's original industrial advantage and why similar inland centers were excluded
+- [ ] Show how licensing, bond default, insurance, freight corridors and maintenance become durable dependencies
+- [ ] Separate legitimate technical standards from deliberately exclusionary certification
+- [ ] Write early whistleblowers, opponents, public benefits and unintended consequences
+- [ ] Audit that eightfold economic design does not prove any named actor started the Machine War
+
+**Exit gate:** Deliverable: treaty-era operating history and competing treaty/contract versions with provenance.
+
+## Phase 08 — Postwar institutions, catastrophes and Rising (2176–2189)
+**Workstream:** History · **Status:** BASE
+
+Make the road from postwar survival to 2189 visible across two decades.
+
+- [x] Preserve 2178 Breakwater Breach; 2181 liability law; 2184 Quiet Winter; 2186 Directive 14-R; 2187 archive fire; 2188 Needle Riots; 2189 Rising
+- [ ] Connect each event to who actually owned, operated and repaired the physical systems involved
+- [ ] Define its economic effects, memorials, witnesses, contested public accounts and later legal changes
+- [ ] Track school cohorts, wartime veterans, postwar-born adults and long-serving synthetic memories
+- [ ] Establish how media and public suspicion grew without everyone suddenly knowing global secrets
+- [ ] Show institutional reform alongside reaction, opportunism and human/synthetic mutual aid
+- [ ] Build crossport echoes without copy-pasting Meridian's local events worldwide
+- [ ] Audit Concordance escalation and 14-R limits against actual technology and law
+
+**Exit gate:** Deliverable: 2176–2189 event dossiers with chronologies, public testimony and present-day consequences.
+
+
+# BOOK II — THE PHYSICAL AND EVERYDAY WORLD
+
+## Phase 09 — Global geography, oceans, climate and damaged biosphere
+**Workstream:** World systems · **Status:** BASE
+
+Ground weather, terrain, ecology, salvage and surviving habitability.
+
+- [x] Retain broad fictional coasts for eight ports without fabricated coordinates
+- [ ] Delineate regions, oceans, plausible crossings, habitats and hazard intensity
+- [ ] Trace climate risks and water, soil, fish and storm cycles region by region
+- [ ] Specify what prewar nature survived and which contamination zones genuinely endanger life
+- [ ] Develop wildlife, fisheries, pests and coastal agriculture without false total sterilization
+- [ ] Describe abandoned roads, rail, cables, dams, ports, mining and ruin distribution
+- [ ] Identify realistic natural-resource sources and extraction conflicts with inhabitants
+- [ ] Reconcile Meridian terrain/map with canonical eight districts and physical connections
+
+**Exit gate:** Deliverable: grounded ecological/environmental gazetteer, qualitative hazard bands, no mandatory seven-port maps.
+
+## Phase 10 — Maritime network, migration, travel and communications
+**Workstream:** World systems · **Status:** BASE
+
+Turn interport distance, transit and information into actual logistical obstacles.
+
+- [x] Eight-Port Lifeline, coastal shipping, escorts, incomplete cables and courier networks exist
+- [ ] Establish representative ship classes, crew structures, cargo capacities and range/fuel assumptions
+- [ ] Create route families, transfer hubs, common papers, travel restrictions and seasonality
+- [ ] Add import/export ledgers for each city and contingency alternatives
+- [ ] Define quarantine, passenger passage, smuggling, customs and interport appeals
+- [ ] Detail radio, subsea cable, limited satellites, latency, interception and physical records
+- [ ] Build travel cost/timing bands without arbitrary exact distances or instantaneous deliveries
+- [ ] Create crisis templates where no route or solution is automatic
+
+**Exit gate:** Deliverable: Keeper logistics worksheet and public travel reference with realistic dependencies.
+
+## Phase 11 — Seven other ports as full urban societies
+**Workstream:** Cities · **Status:** BASE
+
+Deepen seven port dossiers without drawing unnecessary maps.
+
+- [x] Seven city identities, industrial specialties, five quarters and five keyed locations each are documented
+- [ ] Specify class housing, nonindustrial neighborhoods, civic services and demographic diversity per city
+- [ ] Deepen local electoral institutions, competing labor unions and informal power networks
+- [ ] Make each port's laws, art, markets, schools, faith and major public memory distinct
+- [ ] Give each city local crises not reducible to one corporate villain or its signature product
+- [ ] Add at least six key civic institutions and a robust interdependent NPC network per port
+- [ ] Make port entry, hospital access, public documents, transport and emergency routes playable
+- [ ] Run a one-session travel/medical/labor mystery test in every city without a drawn map
+
+**Exit gate:** Deliverable: seven detailed lived-in city books with quick-reference scene cards.
+
+## Phase 12 — Port Meridian eight districts, blocks and urban connectivity
+**Workstream:** Cities · **Status:** BASE
+
+Preserve the interactive map and make its eight neighborhoods feel continuous and accessible.
+
+- [x] Port Meridian has eight districts and 88 existing keyed locations
+- [ ] Audit every district's contiguous streets, ferries, rails, alleys, service roads and transit constraints
+- [ ] Establish district/subdistrict identities, sight lines, crowd density, indoor-public space and night/day rhythms
+- [ ] Add ordinary amenities, schools, housing, clinics, shops and shared recreational locations
+- [ ] Connect flood gates, inland military wall, old town strata and functional service tunnels
+- [ ] Give each keyed location a civic use, inhabitants, service schedule, access and plausible connections
+- [ ] Audit district social class diversity and avoid all-poor/all-rich mono-neighborhoods
+- [ ] Check physical routes and labeled locations against existing HTML map, without changing map geometry by accident
+
+**Exit gate:** Deliverable: complete human-readable urban reference that agrees with the canonical interactive city map.
+
+## Phase 13 — Infrastructure: water, power, air, waste, flood defense, housing
+**Workstream:** Cities · **Status:** BASE
+
+Answer how millions live and what happens when one essential service fails.
+
+- [ ] Diagram local water treatment, distribution, drainage and sewage with real redundancy
+- [ ] Describe grid generation, substations, backups, blackout priority and emergency repair
+- [ ] Detail food delivery, storage, refrigeration, waste, pest/disease control and emergency relief
+- [ ] Identify housing stock, sanitation, heat/cooling, ventilation and maintenance debt by class
+- [ ] Establish hospital capacities, ambulances, sanitation inspectors, fire rescue and storm evacuation
+- [ ] Model who staffs services, how synth/human crews coordinate and whose rights are denied
+- [ ] Add ordinary operating failures, maintenance windows and repair alternatives
+- [ ] Define disaster response and how local government/corporations legally share responsibility
+
+**Exit gate:** Deliverable: service-by-service operational atlas with failure/recovery examples.
+
+## Phase 14 — Population, households, migration and generational memory
+**Workstream:** People · **Status:** BASE
+
+Ensure the world contains families, children, elders, refugees and noncombatants as real people.
+
+- [x] Meridian source figures and provisional eight-port demographics exist
+- [ ] Validate census, registration, synthetic inventory, migration assumptions and density against infrastructure
+- [ ] Establish class, profession and household distributions across neighborhoods and ports
+- [ ] Detail education, childcare, elder care, disability, medical debt and intergenerational labor
+- [ ] Describe marriages, chosen families, guardianship, inheritance, grief and domestic conflict
+- [ ] Trace wartime veteran memory and 2189 postwar generations without controlling a PC background
+- [ ] Explore refugees, unregistered residents, movement papers and synthetic registration loopholes
+- [ ] Write ordinary family/social scenes for every port and outside community
+
+**Exit gate:** Deliverable: demographic and family-life bible with sane capacity estimates and noncombatant profiles.
+
+## Phase 15 — Industry, extraction, agriculture, food, energy and material economy
+**Workstream:** World systems · **Status:** BASE
+
+Explain not just who sells goods, but what physically produces them.
+
+- [x] Eight industrial specializations and mutual dependence are established
+- [ ] Trace raw inputs: metals, polymer feedstocks, minerals, fuels, nutrients, catalysts, coolant, electronics
+- [ ] Quantify representative supplies and bottlenecks with transparent assumptions, not false precision
+- [ ] Model food growing, processing, cold chain, transport, waste and local fallback
+- [ ] Model desalination, membrane supply, treatment testing, pumping and potable access
+- [ ] Show energy generation versus energy equipment, fuel logistics, grid interdependence and heat
+- [ ] Detail body/chassis production, rare memory/processor components and distributed repair
+- [ ] Show labor markets, household budgets, rent, debt, taxation, insurance and corporate rebates
+- [ ] Provide examples of local cooperatives and profitable alternatives with actual material costs
+
+**Exit gate:** Deliverable: interport material-flow reference and a credible household/warehouse economic example.
+
+## Phase 16 — Technology, cybernetics, medicine and manufacturing limits
+**Workstream:** World systems · **Status:** BASE
+
+Deepen hard SF constraints while respecting established 3d6 and equipment stats.
+
+- [x] Hardware/transport/energy limits and prewar/postwar synthetic generations are documented
+- [ ] Develop medical technology timeline, pricing, risks, access and implant rehabilitation
+- [ ] Classify cyborg modifications, sensory aids, artificial organs and human-machine interfaces
+- [ ] Clarify synth generations, model components, maintenance, vulnerabilities and cognition constraints
+- [ ] Set communication/software security limits, privacy and practical hacking methods
+- [ ] Describe personal vehicles, drones, boats, VTOLs, weapons, armor and forensic technology consistently
+- [ ] Explain cybernetic memory records, backups, repair identity and consciousness uncertainty
+- [ ] Cross-check every added device against existing 3d6 rules and 400-item shop before game use
+
+**Exit gate:** Deliverable: technology atlas plus clear manufacturer/part/failure/support tags for gameplay.
+
+## Phase 17 — Culture: language, faith, leisure, art, food and public memory
+**Workstream:** People · **Status:** BASE
+
+Make life worth preserving, not only dystopian suffering.
+
+- [x] Eight-port festivals, vernacular, clothes, civic memories and ordinary roles exist as foundations
+- [ ] Establish language/dialect history and how interport crews translate without a universal translator
+- [ ] Detail food, domestic rituals, games, sport, music, theater, literature, architecture and public art
+- [ ] Create faith/secular ethics and multiple disagreements about synthetic personhood within communities
+- [ ] Explore class-coded leisure, media, school propaganda, graffiti and counterculture
+- [ ] Detail memorials, holidays, funeral customs and how archives select what is remembered
+- [ ] Make humor, friendship, small kindness, hobbies and everyday joy common in scene design
+- [ ] Create atmospheric but usable day-in-the-life vignettes for each port/district
+
+**Exit gate:** Deliverable: player-facing culture atlas and Keeper cultural conflict cues.
+
+
+# BOOK III — POWER, SECRETS AND THE PEOPLE WHO LIVE THERE
+
+## Phase 18 — Government, civic law, courts and international relations
+**Workstream:** Power · **Status:** BASE
+
+Give every institution authority, limits, appeal routes and real opponents.
+
+- [x] Eight local governments, Eightfold Board, 2174 treaty, separate 2172 Meridian law exist
+- [ ] Define councils, oversight offices, elections, disenfranchisement and actual public budgets
+- [ ] Specify administrative policing, permitting, housing rights, property, labor/medical/tort law
+- [ ] Develop jurisdiction and conflicts over interport synthetic status and cross-border warrants
+- [ ] Detail trials, evidence admissibility, civil injunctions, corruption investigations and appeals
+- [ ] Show laws evolving 2106–2189 and why citizens sometimes support severe measures
+- [ ] Map eight-port diplomacy, embargoes, relief obligations and credible military limitations
+- [ ] Write playable legal documents, petitions and hearings in plain language
+
+**Exit gate:** Deliverable: law and authority table with who can do what, what can stop them, and evidence standards.
+
+## Phase 19 — Corporations, capital, monopolies and faction ecosystem
+**Workstream:** Power · **Status:** BASE
+
+Make power granular and fallible rather than one omnipotent evil network.
+
+- [x] Meridian F01–F16 and seven additional global concession houses are documented
+- [ ] Define each major firm's founding, services, workforce, holdings, rivals, debt and geographic footprint
+- [ ] Develop departments, dissenters, shareholders, subsidiaries, contractors and competing incentives
+- [ ] Audit control chain: concessions, 2141 Annex Zero, 2175 Chain Schedule, insurer, utility and Salt Ledger distinctions
+- [ ] Create faction relationship maps with finite knowledge, assets, response times and costs
+- [ ] Include civic charities, unions, gangs, syndicates, media, faith groups and technical cooperatives
+- [ ] Develop crossport corporate negotiations, litigation, espionage and supply coercion
+- [ ] Build 2–3 grounded fronts per relevant case rather than advancing every faction every turn
+
+**Exit gate:** Deliverable: multi-level corporate/faction handbook with actor goal/resource/knowledge profiles.
+
+## Phase 20 — Law enforcement, defense, PMCs, Phenoms and conflict
+**Workstream:** Power · **Status:** BASE
+
+Describe security institutions without making every patrol a faceless combat encounter.
+
+- [x] Halberd defense industry, Meridian MCP/Seraph roles, Phenoms' special political insulation and outside killing are canon
+- [ ] Define municipal police stations, investigative responsibilities, patrol schedules and resources
+- [ ] Differentiate legitimate retrieval, corporate asset recovery, military convoy escort and illegal operations
+- [ ] Build ports' border walls, surveillance gaps, medical rescue and emergency services
+- [ ] Detail PMCs' recruiting, contracts, training, logistics, legal justifications and rivalries
+- [ ] Preserve uncertainty about Phenoms' ultimate patrons and any particular raid sponsor
+- [ ] Develop use-of-force norms, evidence, civilian accountability, injuries and post-combat consequences
+- [ ] Give retreat, negotiation, defection and humanitarian refusal credible real options
+- [ ] Audit combat scene geography, cover, armor, wounds and ammo against rules
+
+**Exit gate:** Deliverable: differentiated security playbook with operational limits and ethical/legal stakes.
+
+## Phase 21 — The First Ghosts, 2107 founding and Long Memory
+**Workstream:** Secrets · **Status:** BASE
+
+Make the Ghost lineage a lived history with preserved but fallible testimony.
+
+- [x] 2107 civilian founding, progressive augmentation and later Long Memory mind archive are fixed
+- [ ] Build stage-by-stage movement from civic protection to international survival organization
+- [ ] Preserve the original founders' unknown identities and upload dates unless explicitly decided
+- [ ] Detail actual surgery/repair economics, memory capture, archive cooling, server custody and physical backups
+- [ ] Distinguish archived First Voices' incomplete memories from current Ghost leaders' observations
+- [ ] Define field initiation, general Long Memory access, secret compartment rules and challenges
+- [ ] Establish competing schools of thought inside Ghost without undermining its sincere survival mission
+- [ ] Write a public rumor trail and three independent evidence routes to the organization's historic existence
+
+**Exit gate:** Deliverable: multi-generational Ghost institution/history dossier with source-safe First Voice interactions.
+
+## Phase 22 — T.A.S. settlement: civics, resources, rights and governance
+**Workstream:** Secrets · **Status:** BASE
+
+Make the underground home genuinely habitable, self-sustaining within real limits and politically alive.
+
+- [x] T.A.S. is an inhabited sanctuary, not solely military confinement; exactly three governors include Iris
+- [ ] Establish population mix, domestic neighborhoods, maintenance labor, power/air/water/waste and repair limitations
+- [ ] Detail civic charter, grievance processes, residents' representation and status of arrivals
+- [ ] Decide consent, departure, personal autonomy and Glass Cradle ethics explicitly rather than assuming
+- [ ] Develop education, memory care, markets, leisure, families, funerals, disability and cultural memory
+- [ ] Define how hunter training, defense, rescue and civilian roles interact
+- [ ] Model funding, procurement, concealed transport, VTOL logistics and emergency backup
+- [ ] Keep two governors' identities and precise geography secret/undecided until Keeper chooses
+- [ ] Establish playable local conflicts without turning all residents into soldiers or Ghost puppets
+
+**Exit gate:** Deliverable: full Keeper-only sanctuary civic guide, with decisions flagged for human Keeper approval.
+
+## Phase 23 — Beyond-wall societies, geography and competing futures
+**Workstream:** Secrets · **Status:** BASE
+
+Ensure the world beyond official borders is varied, functional and not simply empty/hostile.
+
+- [x] Eight independent example enclaves, mixed human/synthetic coexistence and lethal outside suppression are documented
+- [ ] Add regional ecology, small settlement networks, trade links, water/power/medicine limitations and dangers
+- [ ] Describe governance, family life, conflict resolution, festivals, economics and varied ideologies
+- [ ] Build independent cooperative successes and genuine destructive factions without species stereotypes
+- [ ] Develop exile/refugee history, broken roads, salvage, radio, unregistered maritime commerce and dangerous journeys
+- [ ] Write how outsiders perceive the eight ports, Ghosts, Phenoms and wartime memory differently
+- [ ] Ground each outside massacre or raid in case-specific actors, evidence and logistics
+- [ ] Keep alliance or discovery of T.A.S. earned, not preassigned by geography
+
+**Exit gate:** Deliverable: outside-world survival sourcebook with meaningful alternative societies and finite dangers.
+
+## Phase 24 — Awakening, memory, Concordance and moral philosophy
+**Workstream:** Secrets · **Status:** BASE
+
+Support human/synth personhood dilemmas without reducing them to a software switch.
+
+- [x] The Rising is emergent and real, not a magical universal event or soul-positive scanner
+- [ ] Describe diverse cognitive/selfhood developments and how upbringing, trauma and bonds shape individuals
+- [ ] Separate behavior, legal evidence, clinical distress, owner narratives and genuine private intention
+- [ ] Establish memory copy/continuity and medical consent limits, especially loss or suppression
+- [ ] Deepen Concordance technical/legal/industrial prerequisites and ways to resist it
+- [ ] Write conflicting views among clinicians, synthetics, engineers, families, religious groups and veterans
+- [ ] Preserve uncertainty around the Long Memory founders' subjective continuity
+- [ ] Design individual ethical cases with multiple defensible responses and no forced moral verdict
+
+**Exit gate:** Deliverable: nuanced personhood sourcebook and a set of evidence-driven case studies.
+
+## Phase 25 — Named cast, relationships, organizations and generational lives
+**Workstream:** People · **Status:** BASE
+
+Build people who can make their own decisions, remain offscreen and grow.
+
+- [x] Port recurring cast, concessions and outside community spokespeople have initial profiles
+- [ ] Audit existing Meridian NPC roster for redundancy and secret knowledge breaches
+- [ ] For each significant NPC add age cohort, occupation, household, motive, fear, limits and known facts
+- [ ] Define meaningful family, rivalry, mentorship, labor and crossport links, not forced romances
+- [ ] Add non-elite workers, children, retired synthetics, elders, unregistered residents and independent medics
+- [ ] Create personal clocks with actual triggers, events and reasonable movement/communication timelines
+- [ ] Write believable disagreements inside organizations and the consequences of an NPC's loss or promotion
+- [ ] Build NPC quick cards and relationship web, keyed to public/secret knowledge
+
+**Exit gate:** Deliverable: living cast directory with distinct voice, history, options and actor/resource clocks.
+
+
+# BOOK IV — A LIVING CAMPAIGN AND ITS TOOLS
+
+## Phase 26 — Living-world operations and simulation
+**Workstream:** Living play · **Status:** BASE
+
+Make the world react to players without punishing them for each message or pretending everything happens at once.
+
+- [x] Existing Keeper operations restrict active offscreen fronts and action-based clocks
+- [ ] Define civic day/week/season, industrial maintenance windows, political calendars and travel clock scales
+- [ ] Give each active faction an asset budget, objective, information limit and next trigger
+- [ ] Track supply shortages, closures, construction, deaths, public trust and long-term district change
+- [ ] Record consequences at appropriate city/case/party scales without simulating all eight cities every session
+- [ ] Add weather, traffic, clinic queues, strike/hearing/ration/convoy schedule generators as optional tools
+- [ ] Define offscreen cause-and-effect, when actors move, and how players can change or ignore a front
+- [ ] Introduce after-session chronicle procedure with separate table continuity, no global forced campaign state
+
+**Exit gate:** Deliverable: practical city/faction engine small enough for a human Keeper to run.
+
+## Phase 27 — Investigation, cases, rumors, journalism and archaeology
+**Workstream:** Living play · **Status:** BASE
+
+Create mysteries with real source trails and endings that can change the setting.
+
+- [x] 50 modular dossiers, 20 world case seeds and three independent clue-route doctrine exist
+- [ ] Audit all existing cases for usable context, witnesses, custody, source facts and alternatives
+- [ ] Ensure every central revelation has physical, witness and records approaches
+- [ ] Link cases to local services, material stakes, ordinary lives and actual time windows
+- [ ] Build modular crime types: missing persons, corporate fraud, murder, historical revision, environmental harm, labor dispute
+- [ ] Establish consequences for declining, delaying, solving partially, exposing or compromising a case
+- [ ] Add public rumor boards that allow exploration without a fixed obligatory first hook
+- [ ] Implement a case closure protocol so mysteries can actually finish without explaining every world secret
+- [ ] Build player-safe evidence handouts and Keeper-only source cards
+
+**Exit gate:** Deliverable: robust case engine and playable modular dossier collection.
+
+## Phase 28 — 3d6 rules, combat, equipment, hacking and subsystems
+**Workstream:** Living play · **Status:** BASE
+
+Make lore play correctly under the actual mechanical rules rather than becoming narrative-only flavor.
+
+- [x] 3d6 core/fastflow and 400-item Johns' catalog exist
+- [ ] Audit rules terminology and roll ownership for tabletop groups versus old solo assumptions
+- [ ] Cross-check weapons, armor, implants, legal status, price, availability and repair needs
+- [ ] Audit categories of physically nonsensical items and provide playable, bounded alternatives
+- [ ] Ensure zone adjacency, LOS, cover, movement, wound, ammo, strain and stress are consistent
+- [ ] Integrate social, stealth, chases, environmental hazards, investigation and consequences
+- [ ] Balance synthetic/human backgrounds without forcing personhood or mortality assumptions
+- [ ] Validate NPC templates and combat encounters with actual turn budget and 3d6 probabilities
+- [ ] Write reference cards and examples of successful peaceful resolutions as well as combat
+
+**Exit gate:** Deliverable: consistent 3d6 system/gear appendix and independently tested encounter examples.
+
+## Phase 29 — Keeper terminal, generators, website, map and information security
+**Workstream:** Publishing · **Status:** BASE
+
+Unify useful lore with the Rainwright HTML without forcing new maps or leaking secrets.
+
+- [x] A standalone HTML Rainwright terminal/map and Keeper generator are separately being developed
+- [ ] Confirm most-current HTML build and compare with repository canon before integrating new world data
+- [ ] Make public world encyclopedia searchable by port, district, period, faction, people and topic
+- [ ] Design Keeper-first creation flow: goal → context → credible situation → scenes → clues → threats → consequences → session export
+- [ ] Add optional location and battle-map generation only where physically/structurally useful
+- [ ] Make the city-map label/ID toggles readable and preserve existing geometry/88 locations
+- [ ] Add phase roadmap progress, source links and canonical decision ledger only if UI workflow benefits
+- [ ] Keep Keeper secrets outside player-distributed plaintext; use truly separate content/access layers
+- [ ] Audit desktop/mobile accessibility, legibility, contrast, performance, validation and offline handling
+- [ ] Test imports/exports, generated adventures, passwords, buttons, modals and character tools with real interactions
+
+**Exit gate:** Deliverable: reliable easy-to-use Keeper and player interfaces; no extra seven-port maps unless later requested.
+
+## Phase 30 — Public sourcebooks, player knowledge and reveal discipline
+**Workstream:** Publishing · **Status:** BASE
+
+Publish useful world information without ruining the setting's discoveries.
+
+- [x] Public eight-port primer and gazetteer exist
+- [ ] Create a concise player-facing history by era and port with disputed accounts labeled honestly
+- [ ] Add public district handouts, local documents, posters, ship announcements and law summaries
+- [ ] Create source-stamped newspaper archives and rumors that don't overexpose Keeper truths
+- [ ] Develop legal/personal documents for characters' backgrounds without authoring their beliefs
+- [ ] Track what particular PCs and NPCs actually observed, learned, corroborated or misconstrued
+- [ ] Ensure dedicated Keeper guides never enter public HTML or unencrypted player files
+- [ ] Create a newcomer guide and Keeper-only full sourcebook index with stable links and spoiler flags
+
+**Exit gate:** Deliverable: coherent set of safe handouts, public encyclopedia and a private Keeper truth ledger.
+
+## Phase 31 — Playtesting, editorial quality and continuity audit
+**Workstream:** Publishing · **Status:** STARTED
+
+Prove that the world is comprehensible, consistent and playable, not just voluminous.
+
+- [x] Core source hierarchy and cross-links are established and partial GitHub checks have been run
+- [ ] Run automated audits for chronology, title/key duplicates, broken relative links and missing files
+- [ ] Review every number and supply chain for plausibility, plus district and ship travel geometry
+- [ ] Examine historical language, cultural sensitivity, living Indigenous continuity and stereotypes
+- [ ] Test every new port with one social scene, one investigation and one nonviolent/violent danger option
+- [ ] Run a simulated supply crisis without omnipotent corporations or invisible supply
+- [ ] Verify Keeper-only secrecy and player-facing text, including client HTML source inspection
+- [ ] Collect table feedback, revisions and explicit rulings without retroactively changing unrelated canon
+- [ ] Mark each phase complete only after its deliverables and review gates pass
+
+**Exit gate:** Deliverable: written QA report per phase, regression checks and verified canon references.
+
+## Phase 32 — Publication cadence, maintenance and future expansion
+**Workstream:** Publishing · **Status:** PLANNED
+
+Keep the world living after its first set of books are written.
+
+- [ ] Establish a rolling release log with date, file, phase, editorial decision and affected crosslinks
+- [ ] Maintain a backlog of proposals separate from confirmed canon and current game events
+- [ ] Create an optional monthly civic news cycle based on actual table time and actor behavior
+- [ ] Establish future thematic supplements: historical one-shots, outside-settlement stories, medical/legal dramas and regional trade
+- [ ] Periodically revisit faction motives, industry dependencies, social and environmental consequences
+- [ ] Refresh player-safe and Keeper references together whenever relevant canon changes
+- [ ] Audit HTML, item catalog, rules and case dossiers when lore changes affect them
+- [ ] Preserve old source versions, separate game logs and avoid unapproved cross-table story contamination
+
+**Exit gate:** Deliverable: evergreen maintainable world sourcebooks with versioned expansion and no setting drift.
+
+## Practical sequencing and dependencies
+- **First chronological pass:** 01 → 02 → 03 → 04 → 05 → 06 → 07 → 08. We audit existing chapters before expanding them and keep the 2169 ignition deliberately unresolved.
+- **Then living systems:** 09 → 10 → 11 → 12 → 13 → 14 → 15 → 16 → 17. Human daily life and real infrastructure precede high-level secret conspiracy detail.
+- **Then power/meaning:** 18 → 19 → 20 → 21 → 22 → 23 → 24 → 25. This avoids making Ghosts or corporations omnipotent before defining logistics.
+- **Then tabletop readiness:** 26 → 27 → 28 → 29 → 30 → 31 → 32. The city only becomes a living game when its people, resources and information boundaries can be run consistently.
+- **Iterate without derailment:** A later issue may need a targeted earlier-source correction; record the correction and resume the active phase rather than silently skipping the checklist.
+- **Milestone gates:** History locked enough for a chronology audit after 08; global survival and cities after 17; faction/secret separation after 25; tabletop/publication integrity after 32.
+
+## One-phase work packet template
+```md
+PHASE ID / TITLE:
+Existing source(s):
+Fixed facts carried forward:
+Missing causality / ordinary-life questions:
+Researched systems (with sources):
+New canon proposed vs already approved:
+Keeper-only truths / rumors / undecided:
+Usable 2189 sites, people and evidence (3 independent paths):
+Physical, social, economic and political consequences:
+Repo files changed and GitHub verification:
+Tests/links/public leak check:
+Checklist items now [x]:
+Outstanding items and next phase:
+```
+
+## Foundation inventory (source routes)
+- `AGENTS.md`; `00_START_HERE/KEEPER_FAST_INDEX.md`; `02_WORLD/WORLD_LORE_MASTER_INDEX_2189.md`.
+- `02_WORLD/history/00_CHRONOLOGICAL_HISTORY_INDEX.md` and five chapter files in `02_WORLD/history/`.
+- `02_WORLD/CITY_BIBLE.md`, `02_WORLD/EIGHT_PORT_CITIES_WORLD_ATLAS_2189.md`, `02_WORLD/global/`, `02_WORLD/other_ports/`.
+- `06_FACTIONS/FACTION_BIBLE.md`, `08_KEEPER/` Ghost/T.A.S., hidden outside-world and case-operation sources.
+- `03_PLAYER/THE_EIGHT_PORTS_PUBLIC_GAZETTEER_2189.md`, rules `01_RULES/`, Johns' shop `04_EQUIPMENT/`, case sources `07_CASES/`.
+- Rainwright HTML is a **separate editable artifact**; latest version must be verified before modifying. Do not claim website behavior checked from this roadmap alone.
+
+## Outside craft references (methods only, not imported lore)
+- [UN-Habitat — Our City Plans](https://unhabitat.org/knowledge/publications/our-city-plans-an-incremental-and-participatory-toolbox-for-urban-planning): incremental urban planning, cross-sector governance, place-specific services and participation.
+- [UN-Habitat — International Guidelines on Urban and Territorial Planning](https://unhabitat.org/knowledge/publications/international-guidelines-on-urban-and-territorial-planning): integrated infrastructure, services and inequality questions.
+- [Sine Nomine — Cities Without Number](https://sinenominepublishing.com/products/cities-without-number-offset-print-edition): sandbox city/faction/mission preparation and cyberpunk operational tools.
+- [The Alexandrian — Node-Based Scenario Design](https://www.thealexandrian.net/creations/misc/node-design/node-design.html): avoid linear forced plots and give players multiple routes.
+- [Blades in the Dark — Progress Clocks](https://bladesinthedark.com/index.php/progress-clocks): tie clocks to actual obstacles, faction actions and circumstances rather than tick per answer.
+- [Worldbuilding Magazine — 2020 Worldbuilder’s Checklist](https://www.worldbuildingmagazine.com/2020/02/worldbuilders-checklist2/): a broad coverage model spanning mundane life, culture, history and practical built-environment details.
+
+**Original setting and rules remain Port Meridian's own.** Use these only to inform the editorial questions and operational standards.
+
+## Editorial scope safety
+This roadmap is meant to be extensive but bounded. A phase is not finished when all possible fictional facts have been named; it is finished when the topic has consistent causes, live social consequences, playable choices, properly separated truth levels and reviewed source material. Every new document should make Port Meridian more believable and more usable, not simply larger.
