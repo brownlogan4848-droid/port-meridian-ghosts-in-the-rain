@@ -1,6 +1,6 @@
 # PHASE 02 — COMPLETION & CONTINUITY AUDIT
 ## 1748–2020: The harbor centuries
-**Review date:** 2026-12-07 • **Status:** phase-level source audit complete; update live checklist to DONE in the same editorial pass. Does not advance any game or alter player character canon.
+**Review date:** 2026-12-07 • **Status:** **DONE**; checklist and source indexes synchronized and verified on `main`. Does not advance any game or alter player character canon.
 
 ## 1. Delivered package
 - **[Phase 02A — Harbor Centuries Source Audit](02A_HARBOR_CENTURIES_SOURCE_AUDIT_AND_HISTORICAL_DESIGN.md):** canon safeguards and externally grounded methods for maritime labor, industry, containerization and environmental history.
@@ -118,6 +118,6 @@ The story deliberately avoids importing real 1956 ship names, actual strikes, le
 These are **protected unknowns, not omissions that block the phase**. A phase can be complete when the social/economic/physical history is coherent and usable without fabricating exact things a later map or actual investigation must determine.
 
 ## 10. Closure recommendation
-**Phase 02:** ready for **DONE**, conditional on synced canonical indexes and final verification of revised files. **Next chronological phase 03:** 2020–2105 climate, flood protection, financing, Saltwater Week, Blue Line Survey and the failed steps toward the 2106 Holds.
+**Phase 02:** **DONE**, with audit, chronology, public secrecy and link checks recorded. Phase 03 is the next deepening. **Next chronological phase 03:** 2020–2105 climate, flood protection, financing, Saltwater Week, Blue Line Survey and the failed steps toward the 2106 Holds.
 
 The historical arc is now evident: **a trusted tide reading becomes a navigational ledger; a landing becomes a lease; a powered incline becomes a tariff; a repair shop becomes an industrial supply network; a worker's injury becomes a compensation category; a container becomes a new kind of harbor; a digital record becomes something a modern family must fight to correct.** No single historical actor engineered the whole chain. The eventual concession order inherited it and chose how to exploit it.
