@@ -1,6 +1,6 @@
 # PHASE 04 — INDIVIDUAL COMPLETION & CONTINUITY AUDIT
 ## 2106–2141: The Holds, civilian First Ghosts, six houses and Charter
-**Review date:** 2026-12-07 • **Editorial release state:** source package built and individually checked; record phase DONE once index/checklist writes and final source readback succeed. **R02 paired review of Phase 03 + 04 must run before Phase 05.**
+**Review date:** 2026-12-07 • **Status: PHASE 04 DONE, synchronized on GitHub main.** Mandatory [R02 paired review of 03+04](../../00_START_HERE/REVIEWS/REVIEW_03_04_WORLD_QUALITY_GATE.md) **PASSED WITH DEFERRED DESIGN DEPENDENCIES**, Phase 05 cleared.
 
 ## 1. Delivered package and source levels
 | Source | Main purpose | Audience |
@@ -67,6 +67,6 @@ No 2189 player character is declared related to a 2107 founder or coerced into a
 Founder identities/count/first hidden place; exact life-extension and mind-upload chronology; objectively who initiated the 2169 war; two other T.A.S. governors; modern Phenom sponsorship; whether any given case's present-date documents survive; the ownership of a specific unsettled 2189 parcel. These are separately subject to later dedicated canon design, actual player evidence or the relevant user-approved phase, not arbitrary filler in 2106 history.
 
 ## 9. Phase closure and paired review schedule
-When the sourcebooks, public guide, original Chapter II, canon register, master indexes and checklist are synchronized and checked, **Phase 04 is DONE**. Immediately run [Permanent Two-Phase Review Protocol](../../00_START_HERE/BI_PHASE_WORLD_REVIEW_PROTOCOL.md) **R02 for 03+04**, make correction commits, publish the report and mark it REVIEWED before declaring Phase 05 next.
+**Phase 04 is DONE**. The sourcebooks, public guide, original Chapter II, canon register, master indexes and checklist are synchronized and checked. The [mandatory R02 review](../../00_START_HERE/REVIEWS/REVIEW_03_04_WORLD_QUALITY_GATE.md) examined Phase 03 and 04 cumulatively, committed two minor usability/documentation repairs and passed with explicitly deferred map and later-lore dependencies. **Phase 05 next.**
 
 **Quality target:** more living cause-and-effect than generic corporate villainy, actual public agency alongside real exploitation, playable independent investigations, a larger world that can branch and end, and no unearned collapse of unrelated sealed mysteries.
