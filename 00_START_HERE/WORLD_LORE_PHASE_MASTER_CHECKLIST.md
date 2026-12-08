@@ -1,5 +1,5 @@
 # PORT MERIDIAN — WORLD DEVELOPMENT MASTER PHASE CHECKLIST
-**Version:** 1.7 · 2026-12-08 · Repository worldbuilding plan, **not a simulated session or current campaign state**.
+**Version:** 1.8 · 2026-12-08 · Repository worldbuilding plan, **not a simulated session or current campaign state**.
 
 **Purpose:** A complete, actionable, beginning-to-end expansion plan that takes *Port Meridian: Ghosts in the Rain* from its earliest history to an independently functioning 2189 eight-port world and a human-Keeper-ready tabletop system. The human Keeper makes canon decisions; the assistant researches, proposes, writes, audits and saves source files phase by phase.
 
@@ -41,7 +41,8 @@ The previous setting was far too narrow when framed as just a few simple campaig
 - **Phase 05 — DONE (2026-12-07).** Detailed 2142–2168 city/industrial chronology; 2159 First Synthetic Freight Accord and actual Tidehook rescue; machine safety, memory and testimony; thirteen human/machine lives; eight prewar coast regions; fourteen fully structured independent arcs and a public history. [Individual QA](../02_WORLD/history/05I_PHASE_05_COMPLETION_AND_CONTINUITY_AUDIT.md).
 - **Phase 06 — DONE (2026-12-08).** Comprehensive 2169–2172 global war history, ten strategic campaigns, eight regional theaters, ten autonomous war coalitions, 18 diverse historic voices, 18 independent cases, human/machine medical/rail/ship lifelines, 2172 local Synthetic Utilization Compact, public handout and [individual QA](../02_WORLD/history/06K_PHASE_06_COMPLETION_AND_CONTINUITY_AUDIT.md).
 - **R03 (Phases 05+06) — REVIEWED, PASS WITH CORRECTED CONTINUITY ISSUE AND DEFERRED IMPLEMENTATION DEPENDENCIES (2026-12-08).** [Full A–K cumulative review](REVIEWS/REVIEW_05_06_WORLD_QUALITY_GATE.md): corrected 2172 Compact wording, protected 2173–75 Phase 07 scope and verified 32 independent evidence-based arcs.
-- **Next phase: 07 — Eightfold Reconstruction and Engineered Dependency (2173–2175).** **R04** cumulative review of 07+08 follows **Phase 08**, before Phase 09.
+- **Phase 07 — DONE (2026-12-08).** 2173 Conference, public 2174 twelve-article Accord, restricted 2175 eight-lever Chain Schedule, 8 city cultures, 16 historic people, 16 documentary source cards, 18 independent mystery arcs, player-safe history and [individual Phase 07 audit](../02_WORLD/history/07J_PHASE_07_COMPLETION_AND_CONTINUITY_AUDIT.md).
+- **Next phase: 08 — Postwar Institutions, Catastrophes and the Rising (2176–2189).** Mandatory **R04 (07+08) WAITING FOR PHASE 08**; perform full cumulative A–K review after completing 08 and before Phase 09.
 - **Protected uncertainties:** exact fictional national geography, individual Indigenous nation/language/treaty, historic street alignment, document survival and specific case culprits. These are deliberate, not secretly decided.
 - **No play effect:** changing this checklist does not advance time, resolve a case or assign character backstory.
 
@@ -56,7 +57,7 @@ The previous setting was far too narrow when framed as just a few simple campaig
 | R01 | 01–02 | Phase 03 | **[x] REVIEWED — PASS WITH DEFERRED DECISIONS, 2026-12-07** | [R01 actual audit](REVIEWS/REVIEW_01_02_WORLD_QUALITY_GATE.md) |
 | R02 | 03–04 | Phase 05 | **[x] REVIEWED — PASS WITH DEFERRED DESIGN DEPENDENCIES, 2026-12-07** | [Actual R02 QA](REVIEWS/REVIEW_03_04_WORLD_QUALITY_GATE.md) |
 | R03 | 05–06 | Phase 07 | **[x] REVIEWED — PASS WITH CORRECTED CONTINUITY ISSUE AND DEFERRED IMPLEMENTATION DEPENDENCIES, 2026-12-08** | [Actual R03 report](REVIEWS/REVIEW_05_06_WORLD_QUALITY_GATE.md) |
-| R04 | 07–08 | Phase 09 | [ ] PENDING | Create `REVIEWS/REVIEW_07_08_WORLD_QUALITY_GATE.md` when due |
+| R04 | 07–08 | Phase 09 | [ ] WAITING FOR PHASE 08 (07 DONE) | Perform full paired quality audit after Phase 08, before 09; report to `REVIEWS/REVIEW_07_08_WORLD_QUALITY_GATE.md` |
 | R05 | 09–10 | Phase 11 | [ ] PENDING | Create `REVIEWS/REVIEW_09_10_WORLD_QUALITY_GATE.md` when due |
 | R06 | 11–12 | Phase 13 | [ ] PENDING | Create `REVIEWS/REVIEW_11_12_WORLD_QUALITY_GATE.md` when due |
 | R07 | 13–14 | Phase 15 | [ ] PENDING | Create `REVIEWS/REVIEW_13_14_WORLD_QUALITY_GATE.md` when due |
@@ -227,20 +228,22 @@ Deepen regional wartime history while protecting the unknown ignition, moral com
 **Phase division:** This phase ends in **2172** with no universal fixed war-end date. **Phase 07** is 2173–2175 Eightfold reconstruction: 2173 Conference, 2174 Accord and secret 2175 Chain Schedule.
 
 ## Phase 07 — Eightfold Reconstruction and engineered dependency (2173–2175)
-**Workstream:** History · **Status:** BASE
+**Workstream:** History · **Status:** DONE (2026-12-08)
 
 Show how rescue infrastructure became the corporations' chosen world order.
 
 - [x] Preserve 2173 Harbor Survival Conference, 2174 Eightfold Continuity Accord and secret 2175 Chain Schedule
 - [x] Preserve exactly eight major fortified port cities and smaller outside settlements
-- [ ] Define credible delegates, public arguments, relief triage and local ratification disputes
-- [ ] Detail each port's original industrial advantage and why similar inland centers were excluded
-- [ ] Show how licensing, bond default, insurance, freight corridors and maintenance become durable dependencies
-- [ ] Separate legitimate technical standards from deliberately exclusionary certification
-- [ ] Write early whistleblowers, opponents, public benefits and unintended consequences
-- [ ] Audit that eightfold economic design does not prove any named actor started the Machine War
+- [x] Define credible delegates, public arguments, relief triage and local ratification disputes
+- [x] Detail each port's original industrial advantage and why similar inland centers were excluded
+- [x] Show how licensing, bond default, insurance, freight corridors and maintenance become durable dependencies
+- [x] Separate legitimate technical standards from deliberately exclusionary certification
+- [x] Write early whistleblowers, opponents, public benefits and unintended consequences
+- [x] Audit that eightfold economic design does not prove any named actor started the Machine War
 
-**Exit gate:** Deliverable: treaty-era operating history and competing treaty/contract versions with provenance.
+**Individual exit gate: PASSED.** Actual [07J individual audit](../02_WORLD/history/07J_PHASE_07_COMPLETION_AND_CONTINUITY_AUDIT.md) and fully updated canon. Public 2174 treaty and restricted 2175 design are separate, with 2173 staggered Conference/8 delegates, 6 relief cases, 12 public treaty article functions/8 ratifications, 8 restricted contract dependency levers, 8 distinct port political societies, real maritime/credit/service examples, 16 historical humans/synthetics, 18 independent three-route Keeper arcs and 16 document/provenance cards. The 2169 first aggressor remains unresolved. **R04 is WAITING FOR PHASE 08, not reviewed yet.**
+
+**Phase 07 canonical sources:** [07A scope/research](../02_WORLD/history/07A_EIGHTFOLD_RECONSTRUCTION_CANON_AND_RESEARCH_AUDIT_2173_2175.md) · [07B 2173 Conference](../02_WORLD/history/07B_THE_2173_HARBOR_SURVIVAL_CONFERENCE_AND_THE_EIGHT_DELEGATIONS.md) · [07C 2174 public Accord](../02_WORLD/history/07C_THE_PUBLIC_2174_EIGHTFOLD_CONTINUITY_ACCORD.md) · [07D restricted 2175 Chain Schedule](../02_WORLD/history/07D_THE_CLASSIFIED_2175_CHAIN_SCHEDULE_AND_EIGHT_DEPENDENCY_LEVERS_KEEPER.md) · [07E eight port politics and other places](../02_WORLD/history/07E_EIGHT_PORT_RATIFICATIONS_AND_THE_PLACES_LEFT_OFF_THE_CHART.md) · [07F trade/finance/technical systems](../02_WORLD/history/07F_EIGHTFOLD_TRADE_CREDIT_CERTIFICATION_AND_REAL_ALTERNATIVES.md) · [07G sixteen lives](../02_WORLD/history/07G_SIXTEEN_RECONSTRUCTION_LIVES_FAMILIES_AND_REFORMERS.md) · [07H eighteen Keeper case arcs](../02_WORLD/history/07H_EIGHTEEN_INDEPENDENT_EIGHTFOLD_RECONSTRUCTION_MYSTERY_ARCS_KEEPER.md) · [07I treaty/contract provenance](../02_WORLD/history/07I_RECONSTRUCTION_PUBLIC_TREATY_SECRET_CONTRACTS_AND_PROVENANCE_CARDS.md) · [07J QA](../02_WORLD/history/07J_PHASE_07_COMPLETION_AND_CONTINUITY_AUDIT.md) · [public player history](../03_PLAYER/THE_EIGHTFOLD_RECONSTRUCTION_PUBLIC_HISTORY_2173_2175.md).
 
 ## Phase 08 — Postwar institutions, catastrophes and Rising (2176–2189)
 **Workstream:** History · **Status:** BASE
