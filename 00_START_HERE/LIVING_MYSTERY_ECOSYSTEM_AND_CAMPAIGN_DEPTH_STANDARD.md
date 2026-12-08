@@ -42,6 +42,8 @@ A phase must add or deepen:
 - **Original tone:** rain and memory, industrial dependency, synthetic/human relationships, limited technology, labor and moral tension; no reskinned Blade Runner or Detroit storyline.
 - **Table utility:** cue, inciting incident, relevant actor, immediate action, three independent clue paths, possible consequences and authentic stopping points.
 
+**Follow the harm down to a household.** For substantial phases, use the project's darker foundations where the subject calls for them. Trace at least one credible chain from a corporate, civic or infrastructural decision, through a contract, shift, service or safety procedure, to an ordinary person's constrained choices. Show who benefited, who performed the work, who had the right to refuse and what refusal cost. Let sincere care and material coercion coexist. The darkness should do something at the table besides signal mood: an investigation can change a real outcome, and a victory need not repair the whole city. Vary the machinery of harm; not every case is the same conspiracy, every kind act a trick, or every genre beat an excuse for bigger violence. [Example: the Phase 09 Keeper companion](../02_WORLD/global/09G_WHAT_THE_COAST_COLLECTS_KEEPER.md).
+
 **Quality over quotas:** numbers below are targets for substantial phases, never excuses for shallow filler. A good phase may introduce several fully worked situations rather than dozens of blank names.
 
 ## 5. Durable mystery format (minimum)

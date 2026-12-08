@@ -21,4 +21,6 @@
  
 **Verification:** 541/541 relative Markdown link destinations resolved across 37 Phase 09 and neighboring source files using the untruncated GitHub tree plus new paths. All 18 referenced terrain site IDs matched the 88-location catalog. Eight coastal situations had physical, witness and record entries and outcomes; zero tested restricted terms or case IDs appeared in the new public handout. Ran both repository structural and 3d6 smoke tests against the complete textual source snapshot with Phase 09 changes; both passed. The 88-site catalog, 50 numbered cases, 400-item baseline catalog and combat rules remain unchanged. No standalone HTML, survey geometry or separate table save tested or modified.
  
+**Creative depth follow-up:** [What the Coast Collects](09G_WHAT_THE_COAST_COLLECTS_KEEPER.md) deliberately connects the eight optional cases to contrasting civic and household pressures. Three worked treatments show separate coverage, labor and care mechanisms. This is Keeper material, not a public handout or a new phase. The [living-mystery design standard](../../00_START_HERE/LIVING_MYSTERY_ECOSYSTEM_AND_CAMPAIGN_DEPTH_STANDARD.md) carries the thematic test into future phases.
+
 **Next:** Phase 10, maritime network, migration, travel and communications, then the cumulative R05 review of 09+10 before Phase 11.
