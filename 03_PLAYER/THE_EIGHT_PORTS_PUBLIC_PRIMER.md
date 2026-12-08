@@ -1,8 +1,8 @@
 # THE EIGHT PORTS — PUBLIC WORLD PRIMER (2189)
 **Player-facing setting reference.** This is what an ordinary educated person in Port Meridian could reasonably learn from schools, trade labels, news, transport notices and public historical accounts. It is not a secret truth file and does not dictate what a specific character believes. The Keeper should use separately earned evidence before revealing classified claims.
 
-## The last great harbors
-In 2189 the civilized maritime trade network recognizes **eight major fortified port cities**. They exchange food, medicine, equipment, fuel, skilled personnel and essential services. The ports are distant, travel is costly, and most ordinary residents will never visit another one.
+## The maritime trade network
+In 2189, Port Meridian's published maritime trade information names seven major overseas trading counterparts. They exchange food, medicine, equipment, fuel, skilled personnel and essential services. The ports are distant, travel is costly, and most ordinary residents will never visit another one.
 
 After the devastating Machine War, the eight harbors were rebuilt with different industrial strengths. Each city can produce some basic essentials locally, but its largest specialized facilities serve the wider network.
 
@@ -39,7 +39,7 @@ These are not single-purpose factories. Each is a full city with homes, schools,
 ## Travel, trade and the frontier
 Travel between ports requires authorized shipping or aircraft arrangements, money, documentation, medical/quarantine clearance and enough time. Journeys across oceans can take weeks or months. Most people see other harbors through food labels, crew stories or occasional broadcasts.
 
-Outside protected city perimeters lie ruined roads, hazardous sites, scattered war remnants and areas few ordinary people have the money or authorization to reach. Rumors about what survives there contradict one another. The public does not have access to reliable comprehensive maps.
+Official warnings describe ruined roads, hazardous sites and war remnants inland. Ordinary passenger travel abroad is arranged through licensed harbor services. Reliable independent maps of distant regions are not generally available.
 
 The ports sometimes disagree over trade. A price change in one city can mean a delayed repair, a smaller food ration or an interrupted medicine shipment somewhere else. Equally, crews from different ports regularly save lives by sharing their expertise.
 

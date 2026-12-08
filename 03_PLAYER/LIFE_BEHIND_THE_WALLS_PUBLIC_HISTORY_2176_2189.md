@@ -2,7 +2,7 @@
 ## A Port Meridian public history reader • 2176–2189
 *Compiled for new residents and trade-school classes. Public accounts often disagree. A record of a dispute is not proof of its conclusion.*
 
-**2176–77: When timetables came back.** Some harbors could guarantee the next scheduled delivery. That did not mean everyone could guarantee the next meal. The eight trading ports relied on different industries and none of their city councils could pass a law for all the others. In Meridian, the old seawall checked the tide. The newer inland perimeter controlled the routes out. On a bad night those were two different alarms.
+**2176–77: When timetables came back.** Some harbors could guarantee the next scheduled delivery. That did not mean everyone could guarantee the next meal. The eight trading ports relied on different industries and none of their city councils could pass a law for all the others. In Meridian, the old seawall checked the tide. Other restricted industrial and security works closed local roads and service approaches. Official passenger travel abroad departed from the harbor.
 
 **2178: The Breakwater Breach.** The flood killed thousands. The official inquiry emphasized tide and overloaded equipment; residents asked who had been protected when the system reached its limits. Families still hold the Uncounted Minute. Some read names. Others don't. A blank on the official roll does not tell you why someone was missing.
 

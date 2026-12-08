@@ -1,5 +1,5 @@
 # PORT MERIDIAN — WORLD DEVELOPMENT MASTER PHASE CHECKLIST
-**Version:** 2.1 · 2026-12-08 · Repository worldbuilding plan, **not a simulated session or current campaign state**.
+**Version:** 2.2 · 2026-12-08 · Repository worldbuilding plan, **not a simulated session or current campaign state**.
 
 **Purpose:** A complete, actionable, beginning-to-end expansion plan that takes *Port Meridian: Ghosts in the Rain* from its earliest history to an independently functioning 2189 eight-port world and a human-Keeper-ready tabletop system. The human Keeper makes canon decisions; the assistant researches, proposes, writes, audits and saves source files phase by phase.
 
@@ -12,8 +12,11 @@ The previous setting was far too narrow when framed as just a few simple campaig
 ## Compendium-first correction (2026-12-08)
 [Compendium structure and depth](WORLD_COMPENDIUM_STRUCTURE_AND_DEPTH_STANDARD.md) and [foundation review 01–09](REVIEWS/EDITORIAL_FOUNDATION_REVIEW_01_09.md) govern continuation. Preserve the existing extensive lore. Build history, systems and institutions before cases; emphasize corporate reclamation and power, synthetic love, survival, memory and choice, and Ghost/Hunter institutional history. Avoid mundane routine quotas. Deep cases are optional applications, not substitutes for worldbuilding.
 
+## Meridian-first scope (Keeper directive, 2026-12-08)
+Port Meridian is the primary campaign city. The seven other ports are distant supporting references, not seven additional equal-depth settings. All future phases prioritize Meridian's eight districts, six corporate lineages, local institutions, residents, Hunters, Ghosts, T.A.S., Phenoms and nearby independent survivors. Keep earlier eight-port lore as canon and use it only where it illuminates Meridian. [11A](../02_WORLD/11A_THE_CITY_THAT_CANNOT_BE_LEFT_KEEPER.md) fixes the sealed mile-high military enclosure of all eight ports, sole ordinary port exit, lethal unauthorized approach policy and independent human–synthetic coexistence as a threat to corporate control. Public sources must not reveal the last-eight reality, full enclosure, outside survivors or lethal policy by default. Phase 12 next; R06 immediately afterward.
+
 ## How to use this checklist
-1. **Follow the current checkpoint.** Phases 01–10 are complete; R01–R05 reviewed; Phase 11 next; Phase 00 provides the ongoing editorial baseline. Historical phases proceed in order; later specialized topics are addressed after that foundation unless a current game requires one sooner.
+1. **Follow the current checkpoint.** Phases 01–11 are complete; R01–R05 reviewed; Phase 12 next; Phase 00 provides the ongoing editorial baseline. Historical phases proceed in order; later specialized topics are addressed after that foundation unless a current game requires one sooner.
 2. Every phase includes **source audit → creative deepening → world causality → present-day consequences → public/secret separation → usable table content → continuity check**. A chapter existing in the repository means only **BASE**; it does **not** count as a complete phase.
 3. **[x]** means a specific item was already verified in established canon; **[ ]** means actual work remains. Completion is never inferred from the phase title or a broad prior summary. Keep these checkboxes current by editing this file on `main`.
 4. Phase statuses: **STARTED** editorial baseline; **ACTIVE** current deep-dive; **BASE** prior lore exists but full depth/validation incomplete; **PLANNED** no substantial work done; **DONE** all checked + gate reviewed.
@@ -48,7 +51,7 @@ The previous setting was far too narrow when framed as just a few simple campaig
 - **Phase 08 — DONE (2026-12-08).** Seven dated dossiers across five connected sources, plus public reader and [individual QA](../02_WORLD/history/08F_PHASE_08_COMPLETION_AND_CONTINUITY_AUDIT.md).
 - **R04 (Phases 07+08) — REVIEWED, PASS WITH DEFERRED DECISIONS.** [Full A–K audit](REVIEWS/REVIEW_07_08_WORLD_QUALITY_GATE.md).
 - **Phase 09 — DONE (2026-12-08).** Eight living coasts, five corridor families, four hazard bands, recovery and extraction, Meridian terrain audit, eight optional investigations and [individual QA](../02_WORLD/global/09F_PHASE_09_SOURCE_AND_CONTINUITY_AUDIT.md).
-- **Phase 10 — DONE (2026-12-08).** Maritime system, freight/reserve planning, border and custody, Harborline and logistics workbook. **R05 REVIEWED — PASS WITH DEFERRED DECISIONS. Phase 11 next.** [Paired review](REVIEWS/REVIEW_09_10_WORLD_QUALITY_GATE.md).
+- **Phase 10 — DONE (2026-12-08).** Maritime system, freight/reserve planning, border and custody, Harborline and logistics workbook. **R05 REVIEWED — PASS WITH DEFERRED DECISIONS. Phase 11 subsequently completed.** [Paired review](REVIEWS/REVIEW_09_10_WORLD_QUALITY_GATE.md).
 - **Protected uncertainties:** exact fictional national geography, individual Indigenous nation/language/treaty, historic street alignment, document survival and specific case culprits. These are deliberate, not secretly decided.
 - **No play effect:** changing this checklist does not advance time, resolve a case or assign character backstory.
 
@@ -65,7 +68,7 @@ The previous setting was far too narrow when framed as just a few simple campaig
 | R03 | 05–06 | Phase 07 | **[x] REVIEWED — PASS WITH CORRECTED CONTINUITY ISSUE AND DEFERRED IMPLEMENTATION DEPENDENCIES, 2026-12-08** | [Actual R03 report](REVIEWS/REVIEW_05_06_WORLD_QUALITY_GATE.md) |
 | R04 | 07–08 | Phase 09 | **[x] REVIEWED — PASS WITH DEFERRED DECISIONS, 2026-12-08** | [R04 report](REVIEWS/REVIEW_07_08_WORLD_QUALITY_GATE.md) |
 | R05 | 09–10 | Phase 11 | **[x] REVIEWED — PASS WITH DEFERRED DECISIONS (2026-12-08)** | [Actual R05 audit](REVIEWS/REVIEW_09_10_WORLD_QUALITY_GATE.md) |
-| R06 | 11–12 | Phase 13 | [ ] PENDING | Create `REVIEWS/REVIEW_11_12_WORLD_QUALITY_GATE.md` when due |
+| R06 | 11–12 | Phase 13 | [ ] WAITING FOR PHASE 12 (11 DONE) | Create `REVIEWS/REVIEW_11_12_WORLD_QUALITY_GATE.md` when due |
 | R07 | 13–14 | Phase 15 | [ ] PENDING | Create `REVIEWS/REVIEW_13_14_WORLD_QUALITY_GATE.md` when due |
 | R08 | 15–16 | Phase 17 | [ ] PENDING | Create `REVIEWS/REVIEW_15_16_WORLD_QUALITY_GATE.md` when due |
 | R09 | 17–18 | Phase 19 | [ ] PENDING | Create `REVIEWS/REVIEW_17_18_WORLD_QUALITY_GATE.md` when due |
@@ -300,23 +303,22 @@ Turn interport distance, transit and information into actual logistical obstacle
 - [x] Build travel cost/timing bands without arbitrary exact distances or instantaneous deliveries
 - [x] Create crisis templates where no route or solution is automatic
 
-**Exit gate: PASSED (individual audit).** [Maritime system](../02_WORLD/global/10A_THE_SEA_BETWEEN_THE_CITIES.md) · [Freight](../02_WORLD/global/10B_FREIGHT_RESERVES_AND_THE_PRICE_OF_CONTINUITY.md) · [Passage](../02_WORLD/global/10C_PASSAGE_CUSTODY_AND_THE_RIGHT_TO_LEAVE.md) · [Harborline](../02_WORLD/global/10D_HARBORLINE_THE_FRAGMENTED_WORLD_OF_SIGNALS.md) · [Keeper worksheet](../02_WORLD/global/10E_LOGISTICS_AND_DISRUPTION_KEEPER_WORKBOOK.md) · [Public travel](../03_PLAYER/THE_EIGHT_PORTS_PUBLIC_TRAVEL_GUIDE_2189.md) · [Individual QA](../02_WORLD/global/10F_PHASE_10_SOURCE_AND_CONTINUITY_AUDIT.md). R05 reviewed; Phase 11 cleared.
+**Exit gate: PASSED (individual audit).** [Maritime system](../02_WORLD/global/10A_THE_SEA_BETWEEN_THE_CITIES.md) · [Freight](../02_WORLD/global/10B_FREIGHT_RESERVES_AND_THE_PRICE_OF_CONTINUITY.md) · [Passage](../02_WORLD/global/10C_PASSAGE_CUSTODY_AND_THE_RIGHT_TO_LEAVE.md) · [Harborline](../02_WORLD/global/10D_HARBORLINE_THE_FRAGMENTED_WORLD_OF_SIGNALS.md) · [Keeper worksheet](../02_WORLD/global/10E_LOGISTICS_AND_DISRUPTION_KEEPER_WORKBOOK.md) · [Public travel](../03_PLAYER/THE_EIGHT_PORTS_PUBLIC_TRAVEL_GUIDE_2189.md) · [Individual QA](../02_WORLD/global/10F_PHASE_10_SOURCE_AND_CONTINUITY_AUDIT.md). R05 reviewed; Phase 11 subsequently completed.
 
-## Phase 11 — Seven other ports as full urban societies
-**Workstream:** Cities · **Status:** BASE
+## Phase 11 — Meridian's sealed horizon and distant maritime partners
+**Workstream:** Cities / Secrets · **Status:** DONE (2026-12-08)
 
-Deepen seven port dossiers without drawing unnecessary maps.
+**Re-scoped by explicit human Keeper direction:** the seven existing foreign city dossiers remain supporting lore; Port Meridian is the primary campaign setting. No seven-city deep-dive quota or required foreign playtests. Build the city-facing implications of the wider world, its secrecy and outside alternative instead.
 
-- [x] Seven city identities, industrial specialties, five quarters and five keyed locations each are documented
-- [ ] Specify class housing, nonindustrial neighborhoods, civic services and demographic diversity per city
-- [ ] Deepen local electoral institutions, competing labor unions and informal power networks
-- [ ] Make each port's laws, art, markets, schools, faith and major public memory distinct
-- [ ] Give each city local crises not reducible to one corporate villain or its signature product
-- [ ] Add at least six key civic institutions and a robust interdependent NPC network per port
-- [ ] Make port entry, hospital access, public documents, transport and emergency routes playable
-- [ ] Run a one-session travel/medical/labor mystery test in every city without a drawn map
+- [x] Preserve seven existing counterpart identities, specialties and dossiers; connect each to actual Meridian-facing trade, institutions and evidence
+- [x] Establish mile-high enclosing military walls for all eight cities, sole ordinary civilian departure through the port, and lethal exclusion of unauthorized wall approaches
+- [x] Separate flood defense, internal movement, sealed security/service operations and maritime admission
+- [x] Establish public ignorance of complete enclosure, true outside survival, last-eight reality and lethal policy; reconcile primary sources and public primers
+- [x] Deepen why independent human–synthetic cooperation threatens corporations; preserve distinct Ghost/Hunter/Phenom roles and Silt Commons
+- [x] Maintain independent evidence routes, no compulsory revelation, no map or rules changes; reserve structural detail for 12–13/20 and nearby exterior society expansion for 23
+- [x] Complete individual audit and verify saved canon
 
-**Exit gate:** Deliverable: seven detailed lived-in city books with quick-reference scene cards.
+**Exit gate: PASSED (individual audit).** [11A — The City That Cannot Be Left (sealed)](../02_WORLD/11A_THE_CITY_THAT_CANNOT_BE_LEFT_KEEPER.md) · [11B — Seven Distant Names](../02_WORLD/11B_SEVEN_DISTANT_NAMES_AND_MERIDIANS_HORIZON.md) · [11C — Scope and continuity audit](../02_WORLD/11C_PHASE_11_SCOPE_AND_CONTINUITY_AUDIT.md). R06 waits for Phase 12; Phase 12 is next.
 
 ## Phase 12 — Port Meridian eight districts, blocks and urban connectivity
 **Workstream:** Cities · **Status:** BASE
@@ -327,7 +329,7 @@ Preserve the interactive map and make its eight neighborhoods feel continuous an
 - [ ] Audit every district's contiguous streets, ferries, rails, alleys, service roads and transit constraints
 - [ ] Establish district/subdistrict identities, sight lines, crowd density, indoor-public space and night/day rhythms
 - [ ] Add ordinary amenities, schools, housing, clinics, shops and shared recreational locations
-- [ ] Connect flood gates, inland military wall, old town strata and functional service tunnels
+- [ ] Connect flood defenses, restricted approaches, old town strata and functional service tunnels without inventing a public land exit; preserve sealed mile-high enclosure and knowledge firewall from 11A
 - [ ] Give each keyed location a civic use, inhabitants, service schedule, access and plausible connections
 - [ ] Audit district social class diversity and avoid all-poor/all-rich mono-neighborhoods
 - [ ] Check physical routes and labeled locations against existing HTML map, without changing map geometry by accident
@@ -357,12 +359,12 @@ Ensure the world contains families, children, elders, refugees and noncombatants
 
 - [x] Meridian source figures and provisional eight-port demographics exist
 - [ ] Validate census, registration, synthetic inventory, migration assumptions and density against infrastructure
-- [ ] Establish class, profession and household distributions across neighborhoods and ports
+- [ ] Establish class, profession and household distributions across Meridian neighborhoods; foreign context only as relevant
 - [ ] Detail education, childcare, elder care, disability, medical debt and intergenerational labor
 - [ ] Describe marriages, chosen families, guardianship, inheritance, grief and domestic conflict
 - [ ] Trace wartime veteran memory and 2189 postwar generations without controlling a PC background
 - [ ] Explore refugees, unregistered residents, movement papers and synthetic registration loopholes
-- [ ] Establish consequential family/social stakes across ports and outside communities; illustrative scenes only where they illuminate lore
+- [ ] Establish consequential family/social stakes in Meridian; outside communities and foreign influences only as needed, with protected knowledge
 
 **Exit gate:** Deliverable: demographic and family-life bible with sane capacity estimates and noncombatant profiles.
 
@@ -405,7 +407,7 @@ Deepen hard SF constraints while respecting established 3d6 and equipment stats.
 Make life worth preserving, not only dystopian suffering.
 
 - [x] Eight-port festivals, vernacular, clothes, civic memories and ordinary roles exist as foundations
-- [ ] Establish language/dialect history and how interport crews translate without a universal translator
+- [ ] Establish Meridian language/dialect history and limited foreign influences through actual crews, media and trade
 - [ ] Detail food, domestic rituals, games, sport, music, theater, literature, architecture and public art
 - [ ] Create faith/secular ethics and multiple disagreements about synthetic personhood within communities
 - [ ] Explore class-coded leisure, media, school propaganda, graffiti and counterculture
@@ -440,7 +442,7 @@ Give every institution authority, limits, appeal routes and real opponents.
 Make power granular and fallible rather than one omnipotent evil network.
 
 - [x] Meridian F01–F16 and seven additional global concession houses are documented
-- [ ] Integrate full histories of all six founding Meridian corporate lineages from actual reclamation entry through 2189, and the seven international concession houses: leadership generations, acquisitions, inventions, subsidiaries, labor, assets, finances, rivals, political influence, genuine achievements, hidden wrongdoing, dissent and limits; trace corporate influence in earlier sector phases too
+- [ ] Integrate full histories of all six founding Meridian corporate lineages from actual reclamation entry through 2189, in full, with seven international concession houses only as Meridian-facing dependencies and counterparties: leadership generations, acquisitions, inventions, subsidiaries, labor, assets, finances, rivals, political influence, genuine achievements, hidden wrongdoing, dissent and limits; trace corporate influence in earlier sector phases too
 - [ ] Develop departments, dissenters, shareholders, subsidiaries, contractors and competing incentives
 - [ ] Audit control chain: concessions, 2141 Annex Zero, 2175 Chain Schedule, insurer, utility and Salt Ledger distinctions
 - [ ] Create faction relationship maps with finite knowledge, assets, response times and costs
@@ -458,7 +460,7 @@ Describe security institutions without making every patrol a faceless combat enc
 - [x] Halberd defense industry, Meridian MCP/Seraph roles, Phenoms' special political insulation and outside killing are canon
 - [ ] Define municipal police stations, investigative responsibilities, patrol schedules and resources
 - [ ] Differentiate public-facing Synthetic Hunters, corporate asset recovery, lawful retrieval, military escort, Phenoms and illegal operations; keep majority Ghost origin restricted
-- [ ] Build ports' border walls, surveillance gaps, medical rescue and emergency services
+- [ ] Deepen Meridian's sealed military enclosure, lethal exclusion and institutional accountability; other ports remain contextual; no automatic public land route or protected reveal
 - [ ] Detail PMCs' recruiting, contracts, training, logistics, legal justifications and rivalries
 - [ ] Preserve uncertainty about Phenoms' ultimate patrons and any particular raid sponsor
 - [ ] Develop use-of-force norms, evidence, civilian accountability, injuries and post-combat consequences
@@ -507,11 +509,11 @@ Make the underground home genuinely habitable, self-sustaining within real limit
 Ensure the world beyond official borders is varied, functional and not simply empty/hostile.
 
 - [x] Eight independent example enclaves, mixed human/synthetic coexistence and lethal outside suppression are documented
-- [ ] Add regional ecology, small settlement networks, trade links, water/power/medicine limitations and dangers
+- [ ] Prioritize the mainland beyond Meridian and established Silt Commons; develop ecology, small settlement networks, water/power/medicine limitations and dangers; foreign enclaves remain supporting lore
 - [ ] Describe governance, family life, conflict resolution, festivals, economics and varied ideologies
 - [ ] Build independent cooperative successes and genuine destructive factions without species stereotypes
 - [ ] Develop exile/refugee history, broken roads, salvage, radio, unregistered maritime commerce and dangerous journeys
-- [ ] Write how outsiders perceive the eight ports, Ghosts, Phenoms and wartime memory differently
+- [ ] Write how independent outsiders near Meridian perceive the city, Ghosts, Phenoms and wartime memory differently, without assuming they know protected organizations
 - [ ] Ground each outside massacre or raid in case-specific actors, evidence and logistics
 - [ ] Keep alliance or discovery of T.A.S. earned, not preassigned by geography
 
@@ -626,7 +628,7 @@ Unify useful lore with the Rainwright HTML without forcing new maps or leaking s
 Publish useful world information without ruining the setting's discoveries.
 
 - [x] Public eight-port primer and gazetteer exist
-- [ ] Create a concise player-facing history by era and port with disputed accounts labeled honestly
+- [ ] Create a concise player-facing Meridian history by era with limited foreign trade references and disputed accounts labeled honestly
 - [ ] Add public district handouts, local documents, posters, ship announcements and law summaries
 - [ ] Create source-stamped newspaper archives and rumors that don't overexpose Keeper truths
 - [ ] Develop legal/personal documents for characters' backgrounds without authoring their beliefs

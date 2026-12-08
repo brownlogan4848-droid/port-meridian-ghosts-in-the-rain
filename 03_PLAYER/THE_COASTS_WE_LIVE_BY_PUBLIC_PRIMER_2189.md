@@ -16,8 +16,8 @@
 
 **What the notices mean.** A harvest closure isn't automatically a harbor closure. A sunny ramp can still be closed; a staffed shelter can still be far away by the safe route. A verified notice says who issued it and what it covers, not that circumstances have stayed the same.
 
-**In Meridian:** The seaward barriers and the landward perimeter do different work. The **Meridian Reach Bridge** is the road crossing between the Halo Stack lower service approach and Saint Coil civic island. Check current conditions before going. The old Ashborough high ground, the Tidehook working shore and the terraces don't give residents the same trip, cost or way out.
+**In Meridian:** Storm defenses, restricted service infrastructure and ordinary roads have different access rules. The **Meridian Reach Bridge** is the road crossing between the Halo Stack lower service approach and Saint Coil civic island. Check current conditions before going. The old Ashborough high ground, the Tidehook working shore and the terraces don't give residents the same trip, cost or way out.
 
 There are living shores as well as spoiled ones: marsh edges, shorebirds, working fisheries, nursery waters and protected farms. Don't assume every bright shore is healthy or every stained harbor is beyond repair. Ask the people who read the tide for work, as well as the people who print the chart.
 
-See also [The Eight Last Harbors public gazetteer](THE_EIGHT_PORTS_PUBLIC_GAZETTEER_2189.md) and [Life Behind the Walls](LIFE_BEHIND_THE_WALLS_PUBLIC_HISTORY_2176_2189.md).
+See also [Meridian and Its Maritime Partners public gazetteer](THE_EIGHT_PORTS_PUBLIC_GAZETTEER_2189.md) and [Life Behind the Walls](LIFE_BEHIND_THE_WALLS_PUBLIC_HISTORY_2176_2189.md).

@@ -1,5 +1,5 @@
-# THE EIGHT LAST HARBORS
-## An ordinary citizen's guide to the surviving world, 2189
+# MERIDIAN AND ITS MARITIME PARTNERS
+## An ordinary citizen's guide to advertised trading partners, 2189
 **PUBLIC GAZETTEER.** Suitable for in-world school education, trade brochures, a shipboard passenger pamphlet or a character handout. It presents what an ordinary citizen could reasonably learn from public history, civic offices and maritime trade.
 
 > "We are eight harbors that trade what the others need. When the sea closes, every city counts the missing ships."
@@ -8,7 +8,7 @@
 **Companion:** [The Coasts We Live By](THE_COASTS_WE_LIVE_BY_PUBLIC_PRIMER_2189.md) covers everyday weather, landscapes, fisheries and port work from a public vantage.
 
 ## Welcome to a world rebuilt by sea
-The Global Machine War, which began in Ashborough in 2169, brought devastation across the world. Protected coastal harbors became centers for rebuilding. Today the surviving interport community recognizes **eight major fortified port cities**. They are separated by difficult ocean routes and linked by cargo, crews, communication and shared technical needs.
+The Machine War began in Ashborough in 2169. Public reconstruction histories describe major damage to trade and infrastructure. Meridian's trade publications name seven distant harbor partners, linked by cargo, crews and communications. These listings are not a comprehensive survey of the world.
 
 Every city has its own government, culture and commercial disputes. Each specializes in one critical industry. All maintain local hospitals, households, power, water, food and emergency repairs, though a major failure can require help from the other ports.
 
@@ -119,7 +119,7 @@ A memory is not automatically proof of guilt. A service log may tell only part o
 - **2159:** The First Synthetic Freight Accord becomes a major harbor labor milestone.
 - **2169:** Global Machine War breaks out in Ashborough and spreads, devastating the wider world.
 - **2172:** Meridian adopts new legal restrictions on synthetic bodies and cognition.
-- **2174:** The Eightfold Continuity Accord organizes the surviving port network.
+- **2174:** The Eightfold Continuity Accord organizes maritime supply among its signatories.
 - **2178:** Breakwater Breach in Meridian kills thousands.
 - **2184:** The Quiet Winter strains Meridian's power and communities.
 - **2189:** Reports of unusual synthetic refusals and disappearances feed public debate over the Rising.

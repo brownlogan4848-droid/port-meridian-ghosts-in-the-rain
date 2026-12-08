@@ -5,13 +5,16 @@
 > "The world is smaller than the charts remember, but a life is no smaller for being lived at its edges."
 
 ## Mandatory cumulative quality gates
-Every **two content phases**, perform an actual source-by-source and cumulative review before the next phase: [World Review Protocol](../00_START_HERE/BI_PHASE_WORLD_REVIEW_PROTOCOL.md), [16-gate checklist](../00_START_HERE/WORLD_LORE_PHASE_MASTER_CHECKLIST.md), [R01 completed review of Phases 01–02](../00_START_HERE/REVIEWS/REVIEW_01_02_WORLD_QUALITY_GATE.md). **Phases 01–10 complete; [R05 (09+10)](../00_START_HERE/REVIEWS/REVIEW_09_10_WORLD_QUALITY_GATE.md) reviewed. Phase 11 next.** Protect user-approved canon and do not demand answers for optional unknowns.
+Every **two content phases**, perform an actual source-by-source and cumulative review before the next phase: [World Review Protocol](../00_START_HERE/BI_PHASE_WORLD_REVIEW_PROTOCOL.md), [16-gate checklist](../00_START_HERE/WORLD_LORE_PHASE_MASTER_CHECKLIST.md), [R01 completed review of Phases 01–02](../00_START_HERE/REVIEWS/REVIEW_01_02_WORLD_QUALITY_GATE.md). **Phases 01–11 complete; [R05 (09+10)](../00_START_HERE/REVIEWS/REVIEW_09_10_WORLD_QUALITY_GATE.md) reviewed. Phase 12 next; R06 afterward.** Protect user-approved canon and do not demand answers for optional unknowns.
 
 ## Compendium reading order
 [Eight thematic volumes and depth standard](../00_START_HERE/WORLD_COMPENDIUM_STRUCTURE_AND_DEPTH_STANDARD.md) routes existing extensive lore by topic, with separate restricted sources. [Foundation review](../00_START_HERE/REVIEWS/EDITORIAL_FOUNDATION_REVIEW_01_09.md). Primary sources retain authority; no file relocation.
 
 ## Phase 10 • The physical network
-[Maritime network](global/10A_THE_SEA_BETWEEN_THE_CITIES.md) · [Freight and reserves](global/10B_FREIGHT_RESERVES_AND_THE_PRICE_OF_CONTINUITY.md) · [Migration and custody](global/10C_PASSAGE_CUSTODY_AND_THE_RIGHT_TO_LEAVE.md) · [Harborline](global/10D_HARBORLINE_THE_FRAGMENTED_WORLD_OF_SIGNALS.md) · [Keeper worksheet](global/10E_LOGISTICS_AND_DISRUPTION_KEEPER_WORKBOOK.md) · [Individual QA](global/10F_PHASE_10_SOURCE_AND_CONTINUITY_AUDIT.md) · [Public travel guide](../03_PLAYER/THE_EIGHT_PORTS_PUBLIC_TRAVEL_GUIDE_2189.md). Phase 10 individual gate and R05 paired review complete; Phase 11 next.
+[Maritime network](global/10A_THE_SEA_BETWEEN_THE_CITIES.md) · [Freight and reserves](global/10B_FREIGHT_RESERVES_AND_THE_PRICE_OF_CONTINUITY.md) · [Migration and custody](global/10C_PASSAGE_CUSTODY_AND_THE_RIGHT_TO_LEAVE.md) · [Harborline](global/10D_HARBORLINE_THE_FRAGMENTED_WORLD_OF_SIGNALS.md) · [Keeper worksheet](global/10E_LOGISTICS_AND_DISRUPTION_KEEPER_WORKBOOK.md) · [Individual QA](global/10F_PHASE_10_SOURCE_AND_CONTINUITY_AUDIT.md) · [Public travel guide](../03_PLAYER/THE_EIGHT_PORTS_PUBLIC_TRAVEL_GUIDE_2189.md). Phase 10 individual gate and R05 paired review complete; Phase 12 next; R06 afterward.
+
+## Phase 11 • Meridian first
+The human Keeper's city is the primary setting. [11A — The City That Cannot Be Left (sealed)](11A_THE_CITY_THAT_CANNOT_BE_LEFT_KEEPER.md) controls wall/exterior truths. [11B — Seven Distant Names](11B_SEVEN_DISTANT_NAMES_AND_MERIDIANS_HORIZON.md) preserves other ports as supporting references. [11C audit](11C_PHASE_11_SCOPE_AND_CONTINUITY_AUDIT.md). Phase 12 deepens Meridian districts; R06 follows. 
 
 ## Ongoing chronological world expansion
 **[33-phase World Development Master Checklist](../00_START_HERE/WORLD_LORE_PHASE_MASTER_CHECKLIST.md)** tracks the complete beginning-to-end work program, phase status and individual tasks. **[Canon Decision & Conflict Register](../00_START_HERE/WORLD_CANON_DECISIONS_AND_OPEN_QUESTIONS.md)** protects fixed facts and undecided mysteries.

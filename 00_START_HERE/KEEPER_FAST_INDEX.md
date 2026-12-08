@@ -9,6 +9,7 @@ No active campaign or designated player character is stored in this setting repo
 | **World trade, governance, law, tech and culture** | `02_WORLD/global/` — government, Lifeline ships/supplies, personhood laws, cultural life, technologies, demographics and oceans |
 | **35 keyed non-Meridian locations** | `02_WORLD/other_ports/SEVEN_PORTS_35_PLAYABLE_SITES_AND_LOCAL_SCENES.md` — no new city maps |
 | **World cast, concessions and case playbook** | `08_KEEPER/EIGHT_PORT_RECURRING_CAST_AND_RELATIONSHIP_WEB.md`; `08_KEEPER/THE_CONCESSION_HOUSES_AND_THE_CHAIN_SCHEDULE.md`; `08_KEEPER/EIGHT_PORT_WORLD_PLAYBOOK_CASE_SEEDS_NPCS_AND_CONSEQUENCES.md` |
+| **Phase 11 — Meridian's sealed horizon (KEEPER ONLY)** | `02_WORLD/11A_THE_CITY_THAT_CANNOT_BE_LEFT_KEEPER.md`; `02_WORLD/11B_SEVEN_DISTANT_NAMES_AND_MERIDIANS_HORIZON.md`; `02_WORLD/11C_PHASE_11_SCOPE_AND_CONTINUITY_AUDIT.md` |
 | **Outside enclaves and revealed truths (sealed)** | `08_KEEPER/BEYOND_THE_EIGHT_WALLS_SURVIVOR_ENCLAVES_AND_SECURITY_WAR.md`; `08_KEEPER/EIGHT_PORT_SECRETS_EVIDENCE_AND_REVEAL_LADDER.md`; `08_KEEPER/GHOST_NETWORK_TAS_CIVIC_LIFE_AND_EIGHT_PORT_REACH.md` |
 | **Player-safe eight-port gazetteer** | `03_PLAYER/THE_EIGHT_PORTS_PUBLIC_GAZETTEER_2189.md` (do not share the Keeper-only atlas as-is) |
 | **Permanent Blade Runner / Detroit inspiration and research standard** | `00_START_HERE/PORT_MERIDIAN_CREATIVE_INSPIRATION_AND_RESEARCH_BIBLE.md` (all future phases) |
@@ -37,7 +38,7 @@ No active campaign or designated player character is stored in this setting repo
 | **R03 completed audit: Phases 05 + 06** | `00_START_HERE/REVIEWS/REVIEW_05_06_WORLD_QUALITY_GATE.md`: passed after correcting 2172 law phrasing; 32 independent arcs; Phase 07 (2173–75) cleared |
 | **R02 completed audit: Phases 03 + 04** | `00_START_HERE/REVIEWS/REVIEW_03_04_WORLD_QUALITY_GATE.md`: pass with deferred design dependencies, documented corrections, Phase 05 cleared |
 | **R01 completed audit: Phases 01 + 02** | `00_START_HERE/REVIEWS/REVIEW_01_02_WORLD_QUALITY_GATE.md`: pass with deferred decisions, 0 approvals needed now; Phase 03 cleared |
-| **33-phase worldbuilding checklist (Phases 01–10 DONE; R01–R05 reviewed; Phase 11 next)** | `00_START_HERE/WORLD_LORE_PHASE_MASTER_CHECKLIST.md` |
+| **33-phase worldbuilding checklist (Phases 01–11 DONE; Phase 12 next; R06 afterward)** | `00_START_HERE/WORLD_LORE_PHASE_MASTER_CHECKLIST.md` |
 | **Phase 08: 2176–2189; R04 paired review** | `02_WORLD/history/05_LIFE_BEHIND_THE_WALLS_AND_THE_RISING.md`, `00_START_HERE/REVIEWS/REVIEW_07_08_WORLD_QUALITY_GATE.md` |
 | **Phase 10 maritime, freight, travel and communications** | `02_WORLD/global/10A_THE_SEA_BETWEEN_THE_CITIES.md` through `02_WORLD/global/10F_PHASE_10_SOURCE_AND_CONTINUITY_AUDIT.md` (audit routes full suite); `03_PLAYER/THE_EIGHT_PORTS_PUBLIC_TRAVEL_GUIDE_2189.md` |
 | **R05 paired review (09–10)** | `00_START_HERE/REVIEWS/REVIEW_09_10_WORLD_QUALITY_GATE.md` |
@@ -49,7 +50,7 @@ No active campaign or designated player character is stored in this setting repo
 | What is Port Meridian? | `02_WORLD/CITY_BIBLE.md`; `02_WORLD/HISTORY_AND_POWER.md` |
 | Eight districts, travel, streets | `02_WORLD/districts/`; `02_WORLD/MUNICIPAL_STREET_ATLAS_2189.md`; `02_WORLD/locations.json` |
 | **Eight global port cities, their specializations and trade** | `02_WORLD/EIGHT_PORT_CITIES_WORLD_ATLAS_2189.md`; `02_WORLD/EIGHT_PORT_SYSTEM_KEEPER_SECRETS.md` (restricted); `03_PLAYER/THE_EIGHT_PORTS_PUBLIC_PRIMER.md` (public) |
-| **Other seven port cities' individual playable settings** | `02_WORLD/other_ports/P02_PORT_VEYRA_THE_FORGE.md` through `P08_PORT_LATTICE_THE_LAST_SIGNAL.md`; see links in `02_WORLD/EIGHT_PORT_CITIES_WORLD_ATLAS_2189.md` |
+| **Other seven port cities' supporting references** | `02_WORLD/other_ports/P02_PORT_VEYRA_THE_FORGE.md` through `P08_PORT_LATTICE_THE_LAST_SIGNAL.md`; see links in `02_WORLD/EIGHT_PORT_CITIES_WORLD_ATLAS_2189.md` |
 | **Five-chapter world history** | `02_WORLD/history/00_CHRONOLOGICAL_HISTORY_INDEX.md`; `02_WORLD/history/03_THE_CORPORATE_HARBOR_AND_SYNTHETIC_AGE.md`; `02_WORLD/history/04_THE_GLOBAL_MACHINE_WAR_AND_THE_PORT_COMPACT.md`; `02_WORLD/history/05_LIFE_BEHIND_THE_WALLS_AND_THE_RISING.md` |
 | The Awakened Soul and machine war | `02_WORLD/TAS_AND_2169_MACHINE_WAR_KEEPER.md`; `02_WORLD/GLOBAL_MACHINE_WAR_AND_BEYOND_WALL_KEEPER.md` |
 | Rising, synthetic personhood, class | `02_WORLD/EMERGENT_PERSONHOOD.md`; `02_WORLD/CULTURE_AND_EVERYDAY_LIFE.md` |

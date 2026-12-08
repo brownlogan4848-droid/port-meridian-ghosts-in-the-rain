@@ -244,7 +244,18 @@
 | C119 | ESTABLISHED KEEPER | Three separate dormant applications and illustrative multiport disruption, not live case outcomes. [10E](../02_WORLD/global/10E_LOGISTICS_AND_DISRUPTION_KEEPER_WORKBOOK.md) |
 | C120 | ESTABLISHED METHOD | Vessel, fuel, stock, price and timing ranges are explicitly conditional fictional planning envelopes; exact fleets, geography, rates and global balance remain undecided. [10F](../02_WORLD/global/10F_PHASE_10_SOURCE_AND_CONTINUITY_AUDIT.md) |
 
-Phase 10 and [R05](REVIEWS/REVIEW_09_10_WORLD_QUALITY_GATE.md) complete; Phase 11 next. No change to rules, protected truths or table state. R05 corrected dimensional language in 10A, clarified reserve-floor timing in 10E, and updated navigation. No new approvals needed.
+Phase 10 and [R05](REVIEWS/REVIEW_09_10_WORLD_QUALITY_GATE.md) complete; Phase 11 subsequently completed. No change to rules, protected truths or table state. R05 corrected dimensional language in 10A, clarified reserve-floor timing in 10E, and updated navigation. No new approvals needed.
+
+## Phase 11 decisions — Meridian-first and the sealed horizon (2026-12-08)
+| ID | Status | Decision |
+|---|---|---|
+| C121 | LOCKED EDITORIAL | Port Meridian is the campaign center. Seven other port dossiers remain side-reference canon; no equal-depth foreign development mandate. [11B](../02_WORLD/11B_SEVEN_DISTANT_NAMES_AND_MERIDIANS_HORIZON.md) |
+| C122 | LOCKED KEEPER-ONLY | All eight ports have mile-high enclosing landward military walls, with the working harbor the sole ordinary civilian exit. No public through roads, trains, gates or routine civilian aircraft exits. Exact construction and footprint open. [11A](../02_WORLD/11A_THE_CITY_THAT_CANNOT_BE_LEFT_KEEPER.md) |
+| C123 | LOCKED KEEPER-ONLY | Unauthorized people approaching or attempting entry at the walls are shot, including peaceful humans and synthetics. Actual detection/individual outcomes and specific sponsors not guaranteed. |
+| C124 | LOCKED KEEPER-ONLY | Ordinary residents do not know the complete military enclosure, true scale of global collapse, last-eight reality, surviving cooperative outside communities or lethal policy by default. Observable local structures and approved maritime trade names are not the complete truth. |
+| C125 | LOCKED + EXPANDED KEEPER | Independent human/synthetic coexistence genuinely threatens corporate economic, legal and political control. Preserve independent Silt Commons and other established enclaves; no automatic T.A.S. alliance. |
+
+Phase 11 individual audit [11C](../02_WORLD/11C_PHASE_11_SCOPE_AND_CONTINUITY_AUDIT.md) complete. Phase 12 next, R06 after 12. Latest explicit user clarification supersedes inconsistent older wall/public wording. Engineering design and specific command chains remain open.
 
 ## Current editorial conflicts/risks to watch
 **R01 • High • New physical detail versus interactive map.** The earliest estuary may have buried streams, old landings and marsh gradients, but all exact modern placements must be compared with existing Meridian streets, 88 locations and travel connectivity. **Status:** Phase 09 reconciled comparative terrain and MR-25 with the source atlas and 88 keyed sites ([09D](../02_WORLD/global/09D_CAPE_MERIDIAN_TERRAIN_AND_LIVING_CONNECTIONS.md)); exact elevations, drainage geometry and interactive map verification are still deferred.
