@@ -47,6 +47,21 @@
 
 **Open matters remain open:** specific early people/nations' languages, Indigenous treaties, location of any burial area, the full contents of a hypothetical lost chart, and current legal outcomes in historical use claims. The next phase covers documented harbor settlement generations (1748–2020), not invented certainty about those unknowns.
 
+## Phase 02 canon and protected questions (2026-12-07)
+**Phase 02: DONE**. Historical audit [02H](../02_WORLD/history/02H_PHASE_02_COMPLETION_AND_CONTINUITY_AUDIT.md) lists 32 bounded original local milestones (1759–2018), 12 distinct historical humans and ten three-route evidence dossiers. The [public player-safe history](../03_PLAYER/CAPE_MERIDIAN_THE_HARBOR_CENTURIES_PUBLIC_HISTORY.md) was checked for major classified terms.
+
+| ID | Status | Canon | Primary source / caution |
+|---|---|---|---|
+| C024 | ESTABLISHED | 1759 Common Soundings, 1783 Two-Landing Agreement, 1794 Fire-Watch, 1816 Hill Carry Petition, 1826 Mixed Ledger Protests, 1837 Wet Slope Quarrel | `02_WORLD/history/02B_THE_NEGOTIATED_HARBOR_1748_TO_1839.md`; no universal charter or complete original surviving document fixed |
+| C025 | ESTABLISHED | Gradual nineteenth-century industrialization through 1847 incline, 1854 foundry freight, 1869 rope safety, 1876 water petition, 1885 separated receipts, 1892 infirmary, 1899 hiring and 1907 inspections | `02_WORLD/history/02C_THE_INDUSTRIAL_TIDE_1840_TO_1918.md`; local practices, not all-city laws |
+| C026 | ESTABLISHED | 1919–2020 harbor industrial transition: worker schools, competing hiring halls, shipping containers, reused waterfront, physical sediment/pollution and digital archive conversion | `02_WORLD/history/02D_THE_CONTAINER_COAST_1919_TO_2020.md`; relevant new local milestones, not actual real-world dates |
+| C027 | ESTABLISHED | 12 fictional historic people and 10 institution types give the harbor an inhabited, divided civic past without predetermining 2189 families | `02_WORLD/history/02E_PEOPLE_INSTITUTIONS_CULTURE_AND_EIGHT_QUARTERS_1748_TO_2020.md` |
+| C028 | ESTABLISHED | 10 bounded historical evidence routes HBR-01–10, each physical/social/documentary, not ten canonically solved crimes | `02_WORLD/history/02F_THE_HARBORS_SURVIVING_EVIDENCE_AND_MODERN_CASES.md` |
+| C029 | LOCKED CONTINUITY | Cape Meridian's separate harbor jurisdictions persist in 2020; voluntary Reach Agreement 2098, Quoin/modern corporate precursors start 2109+, city charter 2141 | `02_WORLD/history/01_THE_REACH_BEFORE_THE_WALLS.md`; `02_WORLD/history/02_THE_HOLDS_AND_THE_CHARTER.md` |
+| C030 | UNDECIDED | exact historical modern-archaeology alignments, which source artifacts physically survived later catastrophes, particular ethnic/national and Indigenous details, specific legal culpability | Must be locally researched/established before a player case or map placement |
+
+**Practical safeguards:** Period historical people from 1748–2020 are not automatically current PC ancestors, First Ghosts, Phenom sponsors or future corporate controllers. One verified deed or invoice does not prove its author's interpretation or erase other kinds of evidence. The later 2058 disaster and 2074 survey remain future events for this phase.
+
 ## Current editorial conflicts/risks to watch
 **R01 • High • New physical detail versus interactive map.** The earliest estuary may have buried streams, old landings and marsh gradients, but all exact modern placements must be compared with existing Meridian streets, 88 locations and travel connectivity. **Status:** pending map-linked review, no objective contradiction claimed.
 
