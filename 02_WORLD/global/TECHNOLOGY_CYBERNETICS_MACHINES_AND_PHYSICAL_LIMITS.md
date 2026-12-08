@@ -108,7 +108,7 @@ Hospitals, schools, ration offices, waste crews, air systems, courts, waterworks
 A catastrophic incident should have a physical cause: pressure, power, structure, fire, corrosion, injury, contamination, human decision or synthetic action. "The whole building fails because the story needs a crisis" is not acceptable engineering.
 
 ## 15. Information and medical consent
-No interface reads a person's private thoughts without the necessary instrument, connection, access and explicit limits. A recorded memory snapshot may portray a lived event faithfully but remain vulnerable to context loss, selective presentation, actual encoding damage or deception. **Mica's shared memories are significant evidence**, not a reason to treat every future memory playback as conclusive.
+No interface reads a person's private thoughts without the necessary instrument, connection, access and explicit limits. A recorded memory snapshot may portray a lived event faithfully but remain vulnerable to context loss, selective presentation, actual encoding damage or deception. **If Mica shares memories in a particular table's actual events**, they may be significant evidence with appropriate corroboration; no past memory-sharing encounter is universal setting history or proof of every future playback.
 
 Care requires consent where persons are recognized, but the law often denies synthetics the same choice. This is a conflict within the world, not a permission slip for the Keeper to dictate a player's morality.
 

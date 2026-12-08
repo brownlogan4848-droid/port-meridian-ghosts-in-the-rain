@@ -16,4 +16,4 @@ For any existing catalog item discussed in lore, record exact source/version and
 - Public and Keeper separation: public primer contains local history and bounded technology only. Three dormant independent applications (L16-A/B/C) use separate material, witness and record routes with real alternatives. No active campaign, secret forced reveal or PC background assignment.
 
 ### New decisions
-Continuity brief (optional care practice), three continuities (analytical method) and artifact provenance/support distinction (Keeper method) are compatible additions; all prior protected truths remain intact. R08 follows.
+Continuity brief (optional care practice), three continuities (analytical method) and artifact provenance/support distinction (Keeper method) are compatible additions; all prior protected truths remain intact. [R08](../00_START_HERE/REVIEWS/REVIEW_15_16_WORLD_QUALITY_GATE.md) subsequently completed with the explicit current-catalog and visual-map dependencies retained.
