@@ -5,6 +5,7 @@
 **Period:** From the oldest inhabited estuary through 2105.  
 **Audience:** General Keeper worldbuilding. This chapter does not reveal the Machine War's sealed causes, identify T.A.S. or determine any player character's past.  
 **Following chapter:** [Chapter II — The Holds and the Charter](02_THE_HOLDS_AND_THE_CHARTER.md) (2106–2141).
+**Phase 01 deepening:** [The Living Reach Before the Chart](01B_THE_LIVING_REACH_BEFORE_THE_CHART.md) expands the ecology, inhabited continuity, material memory and limits of the 1748 chart. [Origins source audit](01A_ORIGIN_ECOLOGY_PEOPLE_AND_MEMORY_AUDIT.md) tracks open questions without inventing named Indigenous histories or map geometry.
 
 > "Before there were walls, there were lines on charts. Then the lines began to decide who got to live above the water."
 >
