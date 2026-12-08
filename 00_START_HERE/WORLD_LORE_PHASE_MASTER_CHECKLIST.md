@@ -25,9 +25,9 @@
 ## Current checkpoint
 - **Current active lore phase: 01 — first inhabitants, estuary and long memory before 1748.**
 - **Editorial Phase 00:** baseline performed, several permanent documentation/validation subitems still unchecked.
-- **Phase 01 source:** `02_WORLD/history/01_THE_REACH_BEFORE_THE_WALLS.md`; first depth audit: `02_WORLD/history/01A_ORIGIN_ECOLOGY_PEOPLE_AND_MEMORY_AUDIT.md`.
+- **Phase 01 source:** `02_WORLD/history/01_THE_REACH_BEFORE_THE_WALLS.md`; completed first audit: `02_WORLD/history/01A_ORIGIN_ECOLOGY_PEOPLE_AND_MEMORY_AUDIT.md`; first canon deepening: `02_WORLD/history/01B_THE_LIVING_REACH_BEFORE_THE_CHART.md`.
 - **Do not treat future phases as incomplete canon:** their existing source facts remain fixed while depth work is pending.
-- **Immediate next deliverable:** concrete Phase 01 lived-history addendum, vetted environment/social continuity, 2189 evidence hooks and a clear approval ledger for any unresolved sensitive names or geographic facts.
+- **Immediate next deliverable:** Continue Phase 01 with historical inhabitants' lived social detail, a physically checked watershed/2189 map overlay, more grounded evidence examples and a public/secret review; first estuary addendum and canon question ledger are now saved.
 
 ## Completion definition for EVERY phase
 - [ ] Read the primary canonical sources and identify contradictions before drafting new facts.
@@ -50,8 +50,8 @@ Build the rules for expanding lore without contradictory or leaked canon.
 - [x] Confirm the live setting repository on `main` is a reusable human-Keeper sourcebook, not an active campaign
 - [x] Establish the five canonical historical chapters, eight major port cities, eight Meridian districts and 2107/2169/2174/2175/2189 anchors
 - [x] Define separate status labels: Fixed / Derived / Proposed / Keeper-only / Public rumor / Undecided
-- [ ] Create and maintain a dated canon decision/change ledger with source paths, explicit approvals and reversals
-- [ ] Create a contradiction/dependency log and check old examples before each substantive update
+- [x] Initialize a dated [canon decision and conflict ledger](WORLD_CANON_DECISIONS_AND_OPEN_QUESTIONS.md) with source paths, approvals, reversals and protected unknowns; keep updating it each phase
+- [x] Initialize an [inter-source contradiction/dependency watchlist](WORLD_CANON_DECISIONS_AND_OPEN_QUESTIONS.md); keep checking old examples before each substantive update
 - [ ] Assign an authoritative home, public/secret audience and navigation links to every new lore topic
 - [ ] Establish release/version stamps for public gazetteer, Keeper book, website data and generated adventures
 - [ ] Add automated checks for broken links, duplicate names, date errors, accidental secret words and incompatible files
@@ -62,6 +62,8 @@ Build the rules for expanding lore without contradictory or leaked canon.
 **Workstream:** Origins · **Status:** ACTIVE
 
 Begin at the actual beginning: land, people, continuity and colonial record limits, without inventing real Indigenous nations.
+
+**Work completed so far:** verified Chapter I against the 2107/2141 history, recorded early-era open decisions in the canon register, added the first physical/social canon supplement `02_WORLD/history/01B_THE_LIVING_REACH_BEFORE_THE_CHART.md`. Detailed cultural names and exact modern hydrology remain unfinished.
 
 - [x] Reuse the established fictional North Atlantic Cape Meridian estuary, Meridian Reach and Hollow Sound
 - [x] Preserve that Indigenous communities predate the 1748 chart and their descendants/claims continue into 2189
