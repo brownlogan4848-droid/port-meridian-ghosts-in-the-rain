@@ -37,7 +37,7 @@
 ## 4. Historic people and civic plurality
 Ten new ordinary people in 04G, plus existing Chapter II negotiation figures, have specific lives and limited duties. Six corporate lineages have genuine achievements, critics, rivalries and distinct ambitions, with no one uniform evil board. Public reform groups remain independent; the first secret civilian circle is not responsible for every petition. Several definite wrongdoing incidents involve **separate local actors**, not all leading to the same black project.
 
-**Four new bounded Keeper conclusions:**
+**Six bounded Keeper conclusions (one from the pre-existing Chapter II expanded by Phase 04):**
 - **2110:** a procurement supervisor forwarded an outdated tender map after a field engineer raised a mismatched address; not necessarily criminal intent to dispossess.
 - **2116:** Verran Kosh falsified one emergency response-time field, while the mechanical test itself succeeded; sanctioned.
 - **2128:** Beren Sehl ignored an electrical isolation warning contributing to a warehouse fire; sanctioned, not secret arson.
