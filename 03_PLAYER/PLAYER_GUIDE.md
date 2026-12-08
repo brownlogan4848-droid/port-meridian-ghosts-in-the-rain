@@ -6,7 +6,7 @@
 
 Your character may be a specialist hunter, investigator, contractor or another role permitted by your Keeper's table, operating in a city of missing people, disputed identities and contested synthetic rights. You can take or refuse recovery contracts, investigate rumors, bargain for terms, protect witnesses, confront armed threats, defend fugitives, hand a subject over or expose powerful people. **No moral conversion is required.** Your character's actions, identity and beliefs are yours.
 
-**The wider world:** Port Meridian's published trade materials mention seven overseas partners with advertised specialties. For the limited information available to residents, see [Meridian and Its Maritime Partners](THE_EIGHT_PORTS_PUBLIC_GAZETTEER_2189.md). These names are not a reliable census of the outside world. Ordinary travel abroad uses licensed harbor services. Port Meridian's eight districts are the campaign focus.
+**The wider world:** Some sailors, traders and other civilians know of distant ports; others know only rumors. Ask your Keeper what your character has actually learned. Ordinary travel abroad uses licensed harbor services. Port Meridian's eight districts are the campaign focus.
 
 **Public history of Cape Meridian:** [Before the City, the Reach and the Water](CAPE_MERIDIAN_BEFORE_THE_CITY_PUBLIC_HISTORY.md) covers the inhabited estuary before its first surviving 1748 civic chart. [The Harbor That Became a City](CAPE_MERIDIAN_THE_HARBOR_CENTURIES_PUBLIC_HISTORY.md) covers 1748–2020 commerce, industry, migration, workers and changing infrastructure. These are **background materials, not required conclusions for your character**.
 

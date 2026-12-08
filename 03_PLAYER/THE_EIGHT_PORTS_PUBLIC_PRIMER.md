@@ -1,5 +1,5 @@
 # THE EIGHT PORTS — PUBLIC WORLD PRIMER (2189)
-**Player-facing setting reference.** This is what an ordinary educated person in Port Meridian could reasonably learn from schools, trade labels, news, transport notices and public historical accounts. It is not a secret truth file and does not dictate what a specific character believes. The Keeper should use separately earned evidence before revealing classified claims.
+**Optional player handout, distributed by the Keeper when appropriate.** This collects obtainable information from trade labels, news, transport notices and historical accounts. Some civilians know other ports; others do not. It is not a default character knowledge package. It is not a secret truth file and does not dictate what a specific character believes. The Keeper should use separately earned evidence before revealing classified claims.
 
 ## The maritime trade network
 In 2189, Port Meridian's published maritime trade information names seven major overseas trading counterparts. They exchange food, medicine, equipment, fuel, skilled personnel and essential services. The ports are distant, travel is costly, and most ordinary residents will never visit another one.
@@ -37,7 +37,7 @@ A Veyra child might know how a joint actuator is assembled before learning to sw
 These are not single-purpose factories. Each is a full city with homes, schools, markets, celebrations, political factions, music, relationships and ordinary arguments.
 
 ## Travel, trade and the frontier
-Travel between ports requires authorized shipping or aircraft arrangements, money, documentation, medical/quarantine clearance and enough time. Journeys across oceans can take weeks or months. Most people see other harbors through food labels, crew stories or occasional broadcasts.
+Ordinary civilian travel between ports requires authorized shipping arrangements, money, documentation, medical/quarantine clearance and enough time. Journeys across oceans can take weeks or months. Most people see other harbors through food labels, crew stories or occasional broadcasts.
 
 Official warnings describe ruined roads, hazardous sites and war remnants inland. Ordinary passenger travel abroad is arranged through licensed harbor services. Reliable independent maps of distant regions are not generally available.
 

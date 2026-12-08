@@ -1,5 +1,6 @@
 # MERIDIAN AND ITS MARITIME PARTNERS
-## An ordinary citizen's guide to advertised trading partners, 2189
+## Advertised trading partners, 2189
+**Optional reference for Keeper-selected distribution after relevant discovery.** Not every civilian knows these ports exist; this list is not default character knowledge.
 **PUBLIC GAZETTEER.** Suitable for in-world school education, trade brochures, a shipboard passenger pamphlet or a character handout. It presents what an ordinary citizen could reasonably learn from public history, civic offices and maritime trade.
 
 > "We are eight harbors that trade what the others need. When the sea closes, every city counts the missing ships."

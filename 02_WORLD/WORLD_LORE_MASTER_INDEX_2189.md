@@ -14,6 +14,7 @@ Every **two content phases**, perform an actual source-by-source and cumulative 
 [Maritime network](global/10A_THE_SEA_BETWEEN_THE_CITIES.md) · [Freight and reserves](global/10B_FREIGHT_RESERVES_AND_THE_PRICE_OF_CONTINUITY.md) · [Migration and custody](global/10C_PASSAGE_CUSTODY_AND_THE_RIGHT_TO_LEAVE.md) · [Harborline](global/10D_HARBORLINE_THE_FRAGMENTED_WORLD_OF_SIGNALS.md) · [Keeper worksheet](global/10E_LOGISTICS_AND_DISRUPTION_KEEPER_WORKBOOK.md) · [Individual QA](global/10F_PHASE_10_SOURCE_AND_CONTINUITY_AUDIT.md) · [Public travel guide](../03_PLAYER/THE_EIGHT_PORTS_PUBLIC_TRAVEL_GUIDE_2189.md). Phase 10 individual gate and R05 paired review complete; Phase 12 next; R06 afterward.
 
 ## Phase 11 • Meridian first
+[11D — The Cracks in the Official World (sealed)](11D_THE_CRACKS_IN_THE_OFFICIAL_WORLD_KEEPER.md) controls unequal civilian knowledge, deliberate corporate planning, fear of genuine awakening and T.A.S. rumors. Foreign-port primers are optional staged handouts.
 The human Keeper's city is the primary setting. [11A — The City That Cannot Be Left (sealed)](11A_THE_CITY_THAT_CANNOT_BE_LEFT_KEEPER.md) controls wall/exterior truths. [11B — Seven Distant Names](11B_SEVEN_DISTANT_NAMES_AND_MERIDIANS_HORIZON.md) preserves other ports as supporting references. [11C audit](11C_PHASE_11_SCOPE_AND_CONTINUITY_AUDIT.md). Phase 12 deepens Meridian districts; R06 follows. 
 
 ## Ongoing chronological world expansion

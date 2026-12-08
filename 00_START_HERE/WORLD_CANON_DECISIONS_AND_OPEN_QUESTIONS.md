@@ -257,6 +257,15 @@ Phase 10 and [R05](REVIEWS/REVIEW_09_10_WORLD_QUALITY_GATE.md) complete; Phase 1
 
 Phase 11 individual audit [11C](../02_WORLD/11C_PHASE_11_SCOPE_AND_CONTINUITY_AUDIT.md) complete. Phase 12 next, R06 after 12. Latest explicit user clarification supersedes inconsistent older wall/public wording. Engineering design and specific command chains remain open.
 
+## Phase 11 follow-up — uneven knowledge and awakening (2026-12-08)
+| ID | Status | Decision |
+|---|---|---|
+| C126 | LOCKED | Some civilians actually know other ports; others do not. Publicly obtainable is not universal starting knowledge. Gradual independent discovery; no compulsory reveal order. |
+| C127 | LOCKED KEEPER | Only eight major port cities remain after near-global destruction. Small independent societies survive; no other major civilization. The corporate elite deliberately planned the enclosed interdependent order; original war causation/foreknowledge remain unresolved. |
+| C128 | LOCKED KEEPER | Genuine synthetic awakening itself threatens corporate ownership and control. T.A.S. initials and refuge rumors circulate among some humans and synthetics; sanctuary reality/location and leadership remain sealed. |
+
+[Controlling 11D source](../02_WORLD/11D_THE_CRACKS_IN_THE_OFFICIAL_WORLD_KEEPER.md). Phase 12 remains next; no new content phase completed.
+
 ## Current editorial conflicts/risks to watch
 **R01 • High • New physical detail versus interactive map.** The earliest estuary may have buried streams, old landings and marsh gradients, but all exact modern placements must be compared with existing Meridian streets, 88 locations and travel connectivity. **Status:** Phase 09 reconciled comparative terrain and MR-25 with the source atlas and 88 keyed sites ([09D](../02_WORLD/global/09D_CAPE_MERIDIAN_TERRAIN_AND_LIVING_CONNECTIONS.md)); exact elevations, drainage geometry and interactive map verification are still deferred.
 

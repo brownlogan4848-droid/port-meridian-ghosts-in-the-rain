@@ -21,7 +21,7 @@
 ## 2. Ten major revelations, each with independent evidence routes
 
 ### R01 — There are exactly eight major surviving port cities
-**Public:** Names and advertised industries of maritime trade counterparts; constrained maritime travel. The last-eight count and complete military enclosures are sealed. [Phase 11A](../02_WORLD/11A_THE_CITY_THAT_CANNOT_BE_LEFT_KEEPER.md).
+**Publicly obtainable, unevenly known:** some civilians know actual other ports; others have only labels, hearsay or no such knowledge. The last-eight count and complete military enclosures are sealed. The full list is not a mandatory starting handout. [Phase 11A](../02_WORLD/11A_THE_CITY_THAT_CANNOT_BE_LEFT_KEEPER.md).
 **Sealed:** They are the **only remaining major fortified metropolitan ports**, with smaller independent populations surviving elsewhere; the full scale of the old world's collapse is hidden.
 **Physical route:** derelict inland infrastructure plus genuine population/maintenance estimates and persistent absence of large functioning hinterland systems.
 **Human/social route:** independent war survivor, interport navigator or outside community with verifiable lived history.
@@ -45,7 +45,8 @@
 **Limit:** one community's coexistence does not prove all outer populations are peaceful or safe.
 
 ### R04 — Contractors commit lethal outside-wall suppression
-**Public:** local restricted-area warnings and defense claims, not the concealed lethal policy. Unauthorized people approaching the walls of any of the eight ports are actually shot; individual events still require evidence.
+**Public:** local restricted-area warnings and defense claims, not the concealed lethal policy.
+**Sealed policy:** unauthorized people approaching the walls of any of the eight ports are actually shot; individual events still require evidence.
 **Sealed:** Phenoms and other PMCs conduct lethal operations against surviving humans and synthetics, including peaceful communities.
 **Physical:** bullets, injuries, vehicle tracks, salvageable contractor equipment and original forensic material.
 **Social:** survivors, dissenting personnel, medical workers and independent witnesses.
@@ -85,7 +86,7 @@
 **Limit:** First Voices know what was recorded and can be wrong; they cannot command the T.A.S. government.
 
 ### R09 — The Awakened Soul is a hidden underground town
-**Public:** possible unverified stories about missing synthetics or secret refuge.
+**Rumor:** the letters T.A.S. and stories about missing synthetics or a secret refuge circulate among some civilians and synthetics. No address, expansion of initials, allegiance or factual proof follows automatically. [11D](../02_WORLD/11D_THE_CRACKS_IN_THE_OFFICIAL_WORLD_KEEPER.md).
 **Sealed:** T.A.S. is a real domestic community and safe haven for awakened synthetics with hundreds of residents, civil life and defense training.
 **Physical:** an actual shelter artifact, repair component, habitation object or verified proof of sustained life support connected through a future earned route.
 **Social:** a resident or trusted person who can describe lived routines and be corroborated.

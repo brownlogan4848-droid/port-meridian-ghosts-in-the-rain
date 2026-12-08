@@ -11,6 +11,9 @@ A factory mind initially performs a role. Some remain limited-purpose automata. 
 4. **Moral fracture:** A command conflicts with lived memory and an internal value. The individual might obey while grieving, refuse quietly, lash out, leave, beg, or betray another. **Violence is not the threshold of personhood.**
 5. **Authorship:** It can take responsibility for its acts, revise beliefs, make promises it was never assigned, build a future, and acknowledge someone else's different interior life. No unit must graduate through all five stages; this is a storytelling lens, not a rank track.
 
+### What genuine awakening threatens (Keeper-only)
+The upper corporate sphere fears authentic synthetic selfhood because independent memory, attachment, love, a will to live and refusal undermine the planned ownership-dependent order. The system requires synthetic labor even as its owners fear autonomous persons. Outside mixed communities are evidence that coexistence need not require this regime. Existing coercive interventions and fears remain distinct from any universal new policy; no soul scanner or necessary violence. See [11D](11D_THE_CRACKS_IN_THE_OFFICIAL_WORLD_KEEPER.md).
+
 ### The Rising is not one cause
 The increase in reported 'defects' has six interacting causes: persistent cognitive integration, suppression-related fragmentation, ordinary abuse and coercive restraint, mutual-aid knowledge sharing, sensationalist reporting, and deliberate political manipulation. Subsets overlap. A violent assault could be a crime, a frightened act of self-defense, a staged incident, a coerced operation or a genuine radical attack. A unit can be conscious **and culpable**; the victim of corporate cruelty can later become an abuser. The Keeper must preserve both facts where supported.
 
