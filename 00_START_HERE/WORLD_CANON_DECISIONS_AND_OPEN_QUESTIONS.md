@@ -30,6 +30,16 @@
 | C015 | LOCKED | Cape Meridian was inhabited before later charts; living Indigenous descendants/claims continue | `02_WORLD/history/01_THE_REACH_BEFORE_THE_WALLS.md` | Don't manufacture real nations/names/treaties |
 | C016 | ESTABLISHED | The 1748 civic chart is an official nautical reference, not a complete census or first human claim | `02_WORLD/history/01B_THE_LIVING_REACH_BEFORE_THE_CHART.md` | Exact cartographer and missing contents remain open |
 
+## New Phase 01 established details and inspiration rules (2026-12-07)
+| ID | Status | Description | Source | Scope |
+|---|---|---|---|---|
+| C017 | ESTABLISHED | Pre-chart shore: deeper Meridian Reach, shallow Hollow Sound, marsh/freshwater mixing, higher north/east banks, windward exposure; no new mapped street coordinates | `02_WORLD/history/01B_THE_LIVING_REACH_BEFORE_THE_CHART.md`, `01C_THE_FIRST_WORKING_SHORES_LIVES_CROSSINGS_AND_MEMORY.md` | Broad qualitative ecology/transport; NOT exact map |
+| C018 | ESTABLISHED | Three modest early-harbor people active in 1730s–1740s: Edda Fenner, Tomas Wrenley, Mairen Kells. Details of their surviving original documents are UNDECIDED | `02_WORLD/history/01C_THE_FIRST_WORKING_SHORES_LIVES_CROSSINGS_AND_MEMORY.md` | Fictional early European/migrant harbor history; NOT a defined Indigenous nation or present PC lineage |
+| C019 | ESTABLISHED | Six independent early-history source-card categories with material/witness/record routes; no evidence magically appears or settles a specific title without an actual case | `02_WORLD/history/01D_EARLY_REACH_SOURCE_CARDS_AND_THREE_ROUTE_MYSTERIES.md` | Keeper preparation, no active case |
+| C020 | ESTABLISHED | Player-safe Cape Meridian pre-1748 public account exists | `03_PLAYER/CAPE_MERIDIAN_BEFORE_THE_CITY_PUBLIC_HISTORY.md` | Handout; no Ghost/corporate secret disclosure |
+| C021 | LOCKED EDITORIAL | Human Keeper requests Blade Runner (novel, films and faithful licensed adaptations) and Detroit: Become Human as primary inspirations across **all 33 phases**, plus fit-for-purpose secondary media and real-world research | `00_START_HERE/PORT_MERIDIAN_CREATIVE_INSPIRATION_AND_RESEARCH_BIBLE.md` | Technique/tone, never borrowed characters/plot/mechanics |
+| C022 | ESTABLISHED | Exact modern and historic hydrological geometry intentionally stays undecided pending compatibility with the existing Meridian city map and named streets | `02_WORLD/MUNICIPAL_STREET_ATLAS_2189.md` and 01B/01C | Prevent speculative location retcons |
+
 ## Current editorial conflicts/risks to watch
 **R01 • High • New physical detail versus interactive map.** The earliest estuary may have buried streams, old landings and marsh gradients, but all exact modern placements must be compared with existing Meridian streets, 88 locations and travel connectivity. **Status:** pending map-linked review, no objective contradiction claimed.
 
