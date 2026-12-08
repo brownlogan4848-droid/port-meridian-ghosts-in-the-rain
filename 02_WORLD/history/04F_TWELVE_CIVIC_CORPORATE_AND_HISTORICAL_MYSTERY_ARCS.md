@@ -20,8 +20,8 @@
 **Actors:** family caregiver (wants to stay near clinic), bonded survey manager (wants safe corridor and clear title), independent tenants' advocate (needs authenticated proof), city engineer (concerned about structural access). All can disagree internally.
 **Keeper-fixed historic core:** the 2110 Writ Room Appeal established that some official map keys were mismatched and that an engineer reported the issue. **This family's exact title outcome remains case-specific**, not predetermined fraud.
 **Routes:** (A) independently inspect old grade, door locations and actual evacuation clearance; (B) hear separate tenant, rescue and former contractor accounts; (C) reconcile original title entry, construction writ and current registered service easement under independent custody.
-**Autonomous next action:** survey manager files an access permit when a real scheduled works window arrives.
-**Meaningful endings:** annotated shared passage that preserves the home; compensation and negotiated replacement housing; lawful clearance if geometry truly prevents safe use; public legal challenge after the family refuses a settlement. No automatic Annex Zero exposure.
+**Next action:** survey manager files an access permit when a real scheduled works window arrives.
+**Endings:** annotated shared passage that preserves the home; compensation and negotiated replacement housing; lawful clearance if geometry truly prevents safe use; public legal challenge after the family refuses a settlement. No automatic Annex Zero exposure.
 **Possible cross-link:** ARC-06 only if the **same certified map edition** is physically documented; not because both involve deeds.
 
 ## ARC-02 — THE FALSE THIRTY MINUTES
