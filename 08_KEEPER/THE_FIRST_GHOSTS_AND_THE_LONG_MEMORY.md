@@ -6,6 +6,8 @@
 >
 > — Later Ghost oral tradition, unattributed; not a verified verbatim founder statement.
 
+**Early civilian history expansion, Phase 04:** [The First Circle, 2107–2141](../02_WORLD/history/04C_THE_FIRST_CIRCLE_CIVILIAN_RESISTANCE_2107_2141_KEEPER.md) gives the actual kinds of witness support, duplicates, early mistakes, movement disputes and archive ethics that preceded the Long Memory. It does not establish founder surnames/count or assert that advanced neuroarchives were present in 2107. Public civic reform had independent organizers and victories.
+
 ## I. 2107: The first circle
 **Fixed date:** In **2107**, during the early Holds and rising private reclamation pressures, a **core group of ordinary civilians from the settlements of Cape Meridian** formally bound themselves to a secret mutual-protection cause. This is **the founding of the organization that would evolve into the Ghost Program**. At the time, the unified political city of Port Meridian did **not** yet exist: its Charter of Reclamation comes in **2141**. "Port Meridian's founding Ghosts" is a later name for people from the harbor communities that would become the city.
 
