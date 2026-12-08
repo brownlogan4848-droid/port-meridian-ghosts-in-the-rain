@@ -56,7 +56,7 @@ By **2168**, humans and increasingly adaptive machines worked throughout manufac
 There were friendships, disagreements, genuine rescues, negligence, inventions, new art and new conflicts. There were also warnings about safety, private ownership, unfair labor practices and machines whose decisions were difficult to predict.
 
 ## The world was still large
-Before the global catastrophe, Port Meridian was not one of only eight surviving cities. Trade moved among many ports and inland centers. The industrial regions later associated with Veyra, Thessa, Aqualis, Halberd, Serein, Cindervale and Lattice were active, but their eventual walled city-states and specialized survival economies had not yet taken their later form.
+Before the Machine War, Cape Meridian traded among many coastal and inland centers. Industrial regions developed different specialties, but later reconstruction changed the geography of trade. Historical records do not by themselves establish which distant communities remain in 2189.
 
 People traveled for work, mailed gifts to relatives overseas, studied at distant laboratories and traded food, parts, energy systems and medicine.
 

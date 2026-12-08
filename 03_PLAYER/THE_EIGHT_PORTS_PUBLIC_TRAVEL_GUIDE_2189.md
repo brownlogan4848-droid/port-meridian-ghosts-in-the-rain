@@ -1,5 +1,6 @@
 # Passage Between the Harbors
-## Public travel reference • 2189
+## Optional travel reference • 2189
+Keeper-selected handout after relevant discoveries. The named trade routes are not default character knowledge or a comprehensive census of civilization.
 The Eight-Port Lifeline connects Meridian, Veyra, Thessa, Aqualis, Halberd, Serein, Cindervale and Lattice through ocean cargo routes, regional feeders and local passenger boats. Most interport travel is expensive, infrequent and subject to weather, capacity and admission. There is no guarantee of a direct service between two ports.
 
 | Where ships tend to go | What often moves |

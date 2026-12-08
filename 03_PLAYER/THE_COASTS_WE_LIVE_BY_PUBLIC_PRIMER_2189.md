@@ -1,5 +1,6 @@
 # The Coasts We Live By
-## A public field reader for apprentices, passengers and the newly arrived
+## Optional field reader for apprentices, passengers and the newly arrived
+Keeper-selected excerpts only: knowledge of other coasts and ports varies; the complete document is not a starting handout.
 
 **“The pier is open”** can mean you can walk to the end of it. It doesn't mean a cargo ship fits, a patient can get down its ramp, or a cup dipped beside it is safe to drink. Ask which activity, for whom, and when the notice was last checked.
 

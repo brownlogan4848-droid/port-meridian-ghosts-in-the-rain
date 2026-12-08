@@ -26,7 +26,7 @@ Cognitive fabrication, advanced cybernetics, grid logistics, patents and experim
 Vertical shafts, sealed cleanrooms, magnetic maintenance lifts, cooling systems and sensor choke points. Tactical victories may mean acquiring a live sample or getting a whistleblower to a lift. Change visibility, movement, cover and collateral hazards based on site conditions. Give antagonists an objective beyond zeroing HP. Always provide a plausible route for withdrawing, surrender or bargaining, even if the enemy refuses it.
 
 ## Current public pressure
-The Concordance rollout has triggered disappearances among quality-assurance staff.
+Contested Concordance preparation or local trials may expose quality-assurance staff to coercion or disappearance when the Keeper activates that pressure. No citywide rollout or disappearance is assumed in every table.
 
 ## Persistent places
 - **HS-01 Aster Vale Cognition Campus** (Cognitive architecture headquarters). White cleanrooms contain notes describing personhood as a maintenance risk **Pressure:** A whistleblower has code showing how memories are intentionally suppressed. **Fight geometry:** Cleanroom doors, sterile corridors and server vault.

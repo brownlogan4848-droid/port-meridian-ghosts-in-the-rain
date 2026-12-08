@@ -1,5 +1,6 @@
 # EIGHT HARBORS, ONE CONTINUITY
 ## The Reconstruction Years, 2173–2175
+Optional Keeper-selected historical reference. The full list of conference participants is not default character knowledge; historical signatories do not establish the complete surviving world in 2189.
 *Port Meridian Public Historical Collection • 2189 edition • Suitable for players*
 
 > The first relief ships did not bring victory banners. They brought spare filters, sealed medicines, seed crates and people who still knew how to fit them.

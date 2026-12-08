@@ -18,4 +18,4 @@
 
 **2189: The Rising.** Publications use one name for an eighteen-month increase in reports of synthetic refusals, absences and related disputes. A cluster of reports may describe one event or several. Civic hearings on emergency service requirements remain contested. Behind those hearings are people seeking repairs, families seeking missing coworkers and neighbors arguing about whose account gets printed. The question a stranger can ask in any port: **Who was there, and what did they actually see?**
 
-For wider trade and travel context, see [The Eight Last Harbors public gazetteer](THE_EIGHT_PORTS_PUBLIC_GAZETTEER_2189.md) and [The Eightfold Reconstruction public history](THE_EIGHTFOLD_RECONSTRUCTION_PUBLIC_HISTORY_2173_2175.md).
+For wider trade context, your Keeper may provide selected extracts from the maritime gazetteer or reconstruction history after relevant discoveries.

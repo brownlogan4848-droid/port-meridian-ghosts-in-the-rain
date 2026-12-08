@@ -19,11 +19,11 @@ Your character may be a specialist hunter, investigator, contractor or another r
 
 **Public Machine War history:** [The War Years (2169–2172)](THE_WAR_YEARS_PUBLIC_HISTORY_2169_2172.md) explains Ashborough's 2169 fighting, civilian survival, the global wartime crisis, and Meridian's 2172 Synthetic Utilization Compact without classified current outside-world or Ghost information. It does not assign any PC a war memory, injury or allegiance.
 
-**Public Reconstruction history:** [Eight Harbors, One Continuity (2173–2175)](THE_EIGHTFOLD_RECONSTRUCTION_PUBLIC_HISTORY_2173_2175.md) explains the 2173 Conference, the genuinely lifesaving 2174 Eightfold Accord, eight different city industries and public controversies over 2175 service costs, without revealing restricted contractual architecture, corporate intentionality or hidden outside communities.
+**Reconstruction history:** Your Keeper may provide selected public records about maritime recovery, relief and service costs when relevant to what your character has learned.
 
 **Postwar public history:** [Life Behind the Walls (2176–2189)](LIFE_BEHIND_THE_WALLS_PUBLIC_HISTORY_2176_2189.md) follows the Breakwater Breach, Quiet Winter, Saint Coil fire and the public debate around the Rising.
 
-**Public coastal field reader:** [The Coasts We Live By](THE_COASTS_WE_LIVE_BY_PUBLIC_PRIMER_2189.md) explains what a weather, harbor or harvest notice actually means for different people, with a look at all eight coasts.
+**City navigation:** [Meridian's district field guide](MERIDIAN_DISTRICTS_PUBLIC_FIELD_GUIDE_2189.md) describes local institutions and access. The Keeper may provide selected coastal information as your character learns it.
 
 ## Eight neighborhoods, eight kinds of trouble
 
