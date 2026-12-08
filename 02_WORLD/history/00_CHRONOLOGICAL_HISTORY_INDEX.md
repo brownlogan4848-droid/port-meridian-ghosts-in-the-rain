@@ -9,6 +9,10 @@
 
 **Phase 01 completion:** [Seasonal life, kinship and memorials](01E_SEASONS_KINSHIP_MOURNING_AND_SURVIVING_CLAIMS.md) · [Phase 01 review](01F_PHASE_01_COMPLETION_AND_CONTINUITY_AUDIT.md). Phase 01 **DONE** 2026-12-07. Next chronological depth phase: **02, harbor settlements 1748–2020**.
 
+**Phase 02 completed (2026-12-07):** [Research audit](02A_HARBOR_CENTURIES_SOURCE_AUDIT_AND_HISTORICAL_DESIGN.md) · [1748–1839, Negotiated Harbor](02B_THE_NEGOTIATED_HARBOR_1748_TO_1839.md) · [1840–1918, Industrial Tide](02C_THE_INDUSTRIAL_TIDE_1840_TO_1918.md) · [1919–2020, Container Coast](02D_THE_CONTAINER_COAST_1919_TO_2020.md) · [12 historical lives and institutions](02E_PEOPLE_INSTITUTIONS_CULTURE_AND_EIGHT_QUARTERS_1748_TO_2020.md) · [ten independent historical evidence dossiers](02F_THE_HARBORS_SURVIVING_EVIDENCE_AND_MODERN_CASES.md) · [public history](../../03_PLAYER/CAPE_MERIDIAN_THE_HARBOR_CENTURIES_PUBLIC_HISTORY.md) · [Phase 02 QA](02H_PHASE_02_COMPLETION_AND_CONTINUITY_AUDIT.md).
+
+**Next chronological depth pass:** Phase 03 (2020–2105) flood and finance crisis. Existing Chapter I dates remain unchanged.
+
 ## The five established historical chapters
 | Chapter | Period | Canonical source | Principal event |
 |---|---|---|---|
