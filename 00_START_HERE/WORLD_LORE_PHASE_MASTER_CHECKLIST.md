@@ -17,6 +17,7 @@
 8. **Campaigns are separate.** Lore editing does not simulate a scene, advance a clock, spend a resource, reveal PC secrets or change an actual group's log.
 9. No seven-port maps in scope. Real detailed city-map work focuses on existing Port Meridian; other ports need operational sites and believable travel links, not unnecessary cartography.
 10. For each delivered phase, report **files edited, checks completed, open canon decisions, continuity risks, and the next phase**. Save and verify the GitHub changes instead of only describing them in chat.
+11. **MANDATORY TWO-PHASE QUALITY GATE:** after every pair `01–02, 03–04, … 31–32`, perform the independent, cumulative [World Review Protocol](BI_PHASE_WORLD_REVIEW_PROTOCOL.md) before beginning the next phase. Its report is a separate document, not merely two individual phase audits. The human Keeper's routine **"continue with the next phase"** triggers the next unfinished phase OR a due gate automatically, with no additional prompt required. Record approvals, corrections, testing limitations and unresolved mystery choices, but do not infer consent for protected truths.
 
 ## What already exists, and what the checklist still demands
 **Established backbone:** Five historical chapters; eight-port atlas; seven city dossiers and 35 new sites; transport, law, culture, technology and population reference books; 50 modular cases and 20 additional seeds; Ghost/T.A.S. histories; outside communities; basic factions, 3d6 rules, Johns' Shop and an evolving Rainwright HTML terminal.
@@ -30,9 +31,42 @@
 - **Phase 02 — DONE (2026-12-07).** Three chronological new harbor histories (1748–1839 / 1840–1918 / 1919–2020), 12 historical people, 10 institutional types, 10 three-route evidence dossiers, player-safe harbor history, source and geography audit.
 - **Editorial Phase 00:** continuing documentation/validation work; it is not a substitute for phase-specific reviews.
 - **Phase 02 source suite:** `02_WORLD/history/02A_HARBOR_CENTURIES_SOURCE_AUDIT_AND_HISTORICAL_DESIGN.md` through `02H_PHASE_02_COMPLETION_AND_CONTINUITY_AUDIT.md`; public edition: `03_PLAYER/CAPE_MERIDIAN_THE_HARBOR_CENTURIES_PUBLIC_HISTORY.md`.
+- **R01 (Phases 01–02) — REVIEWED: PASS WITH DEFERRED DECISIONS (2026-12-07).** [Actual retrospective quality report](REVIEWS/REVIEW_01_02_WORLD_QUALITY_GATE.md) • 11 audit standards, 3 documentation repairs, 3 deferred high-impact questions, **0 approvals needed now**.
 - **Next planned phase: 03 — 2020–2105 flooding, climate, finance and rescue.** Its original canon anchors remain established, but the deepening and physical source audit have not begun.
 - **Protected uncertainties:** exact fictional national geography, individual Indigenous nation/language/treaty, historic street alignment, document survival and specific case culprits. These are deliberate, not secretly decided.
 - **No play effect:** changing this checklist does not advance time, resolve a case or assign character backstory.
+
+## Mandatory paired reviews — 16 recurring quality gates
+**[Permanent two-phase review protocol](BI_PHASE_WORLD_REVIEW_PROTOCOL.md)** controls the entire schedule. **The first two individual phases are already complete and their joint R01 review has been performed.** The pair review is *additional to*, never a substitute for, the individual phase audits.
+
+**Default workflow on "continue with the next phase":** read status → perform any due unreviewed even-phase gate before new authoring → otherwise complete the next phase → if it is even-numbered, run the full 11-dimension pair-plus-cumulative audit immediately → fix material flaws → save the report and approval queue → verify commits and links → state only next phase. Never require the user to remember a second command or answer optional decisions before safe work continues.
+
+### Review schedule and verification state
+| Review | Pair | Gate before | Status | Written report |
+|---|---|---|---|---|
+| R01 | 01–02 | Phase 03 | **[x] REVIEWED — PASS WITH DEFERRED DECISIONS, 2026-12-07** | [R01 actual audit](REVIEWS/REVIEW_01_02_WORLD_QUALITY_GATE.md) |
+| R02 | 03–04 | Phase 05 | [ ] PENDING | Create `REVIEWS/REVIEW_03_04_WORLD_QUALITY_GATE.md` when due |
+| R03 | 05–06 | Phase 07 | [ ] PENDING | Create `REVIEWS/REVIEW_05_06_WORLD_QUALITY_GATE.md` when due |
+| R04 | 07–08 | Phase 09 | [ ] PENDING | Create `REVIEWS/REVIEW_07_08_WORLD_QUALITY_GATE.md` when due |
+| R05 | 09–10 | Phase 11 | [ ] PENDING | Create `REVIEWS/REVIEW_09_10_WORLD_QUALITY_GATE.md` when due |
+| R06 | 11–12 | Phase 13 | [ ] PENDING | Create `REVIEWS/REVIEW_11_12_WORLD_QUALITY_GATE.md` when due |
+| R07 | 13–14 | Phase 15 | [ ] PENDING | Create `REVIEWS/REVIEW_13_14_WORLD_QUALITY_GATE.md` when due |
+| R08 | 15–16 | Phase 17 | [ ] PENDING | Create `REVIEWS/REVIEW_15_16_WORLD_QUALITY_GATE.md` when due |
+| R09 | 17–18 | Phase 19 | [ ] PENDING | Create `REVIEWS/REVIEW_17_18_WORLD_QUALITY_GATE.md` when due |
+| R10 | 19–20 | Phase 21 | [ ] PENDING | Create `REVIEWS/REVIEW_19_20_WORLD_QUALITY_GATE.md` when due |
+| R11 | 21–22 | Phase 23 | [ ] PENDING | Create `REVIEWS/REVIEW_21_22_WORLD_QUALITY_GATE.md` when due |
+| R12 | 23–24 | Phase 25 | [ ] PENDING | Create `REVIEWS/REVIEW_23_24_WORLD_QUALITY_GATE.md` when due |
+| R13 | 25–26 | Phase 27 | [ ] PENDING | Create `REVIEWS/REVIEW_25_26_WORLD_QUALITY_GATE.md` when due |
+| R14 | 27–28 | Phase 29 | [ ] PENDING | Create `REVIEWS/REVIEW_27_28_WORLD_QUALITY_GATE.md` when due |
+| R15 | 29–30 | Phase 31 | [ ] PENDING | Create `REVIEWS/REVIEW_29_30_WORLD_QUALITY_GATE.md` when due |
+| R16 | 31–32 | Final publication/release | [ ] PENDING | Create `REVIEWS/REVIEW_31_32_WORLD_QUALITY_GATE.md` when due |
+
+**Gate pass criteria:** actual source review of both phases and affected previous canon; A–K scorecard (chronology, geography, representation, lived life, institutions, originality, agency, secrets, playability, player safety, repository); concrete remediation commits; limited high-impact approval list; explicit PASS / PASS WITH DEFERRED DECISIONS / BLOCKED. A report without source evidence and verified commits is not a pass.
+
+**Approval handling:** `AUTO-SAFE` compatible additions can be made without interrupting; `RECOMMENDED, DEFERRED` proposals remain uncanonized but do not block; `EXPLICIT KEEPER DECISION NEEDED` stays open until actually decided; genuine conflicts block only dependent work. Show at most the top 3 meaningful choices after a gate; **no approval form or routine clarification demanded**. The [Canon Register](WORLD_CANON_DECISIONS_AND_OPEN_QUESTIONS.md) holds the long queue.
+
+### First review result
+**[R01: Phases 01+02, actual independent audit](REVIEWS/REVIEW_01_02_WORLD_QUALITY_GATE.md) — PASSED WITH DEFERRED DECISIONS.** Three stale documentary references repaired, 27/27 links valid in the 14 reviewed core source files, no critical/major defect found in scope. Specific location of Cape Meridian, responsibly researched original communities and exact ancient map placements remain undecided. **Phase 03 is cleared to start when requested.**
 
 ## Completion definition for EVERY phase
 - [ ] Read the primary canonical sources and identify contradictions before drafting new facts.
@@ -100,7 +134,9 @@ Turn the old Cape Meridian into lived generations, not a prelude that only exist
 - [x] Plant discoverable buildings, old road beds, deeds, graves, ship records, cargo markers and flood lines
 - [x] Distinguish recoverable public history from contested claims; avoid inventing a single secret all-powerful founder
 
-**Exit gate: PASSED.** Century-by-century civic and industrial history, original cast and institutions, 2189 traces, ten three-route cases, public secrecy and source checks. Exact local maps and specific historical Indigenous identities remain reserved for appropriate future source decisions.
+**Exit gate: PASSED; R01 paired audit also REVIEWED.** Century-by-century civic and industrial history, original cast and institutions, 2189 traces, ten three-route cases, public secrecy and source checks. Exact local maps and specific historical Indigenous identities remain reserved for appropriate future source decisions.
+
+**Paired independent quality review:** [R01 completed (01+02)](REVIEWS/REVIEW_01_02_WORLD_QUALITY_GATE.md), with 11 standards and deferred options clearly separated from actual errors.
 
 ## Phase 03 — Flooding, climate, finance and rescue (2020–2105)
 **Workstream:** Origins · **Status:** BASE
@@ -601,6 +637,8 @@ Keep the world living after its first set of books are written.
 **Exit gate:** Deliverable: evergreen maintainable world sourcebooks with versioned expansion and no setting drift.
 
 ## Practical sequencing and dependencies
+**Automatic pause after each even phase:** 02→R01→03, 04→R02→05, 06→R03→07, and so on through 32→R16→final publication. A new phase is not started if its preceding required review is DUE or BLOCKED. "Continue with the next phase" is enough to trigger the review or the next phase in correct order.
+
 - **First chronological pass:** 01 → 02 → 03 → 04 → 05 → 06 → 07 → 08. We audit existing chapters before expanding them and keep the 2169 ignition deliberately unresolved.
 - **Then living systems:** 09 → 10 → 11 → 12 → 13 → 14 → 15 → 16 → 17. Human daily life and real infrastructure precede high-level secret conspiracy detail.
 - **Then power/meaning:** 18 → 19 → 20 → 21 → 22 → 23 → 24 → 25. This avoids making Ghosts or corporations omnipotent before defining logistics.
@@ -623,6 +661,8 @@ Repo files changed and GitHub verification:
 Tests/links/public leak check:
 Checklist items now [x]:
 Outstanding items and next phase:
+Paired review status (PENDING / DUE / REVIEWED / BLOCKED):
+Approval queue status and nonblocking recommendations:
 ```
 
 ## Foundation inventory (source routes)
