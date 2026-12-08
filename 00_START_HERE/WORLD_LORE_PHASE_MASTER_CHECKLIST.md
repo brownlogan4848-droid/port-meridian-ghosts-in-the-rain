@@ -7,7 +7,7 @@
 **[PORT MERIDIAN — CREATIVE INSPIRATION & RESEARCH BIBLE](PORT_MERIDIAN_CREATIVE_INSPIRATION_AND_RESEARCH_BIBLE.md)** is mandatory for every phase. **Primary:** *Blade Runner* across its book/film/faithful licensed forms and *Detroit: Become Human*. **Selective secondary:** *Citizen Sleeper*, *Disco Elysium*, *Ghost in the Shell*, *The Expanse* and *Andor*. Pair fiction craft with verified real-world history, hydrology, social systems and technology. Preserve an independent Port Meridian voice and do not copy protected characters, iconic settings, plots, dialogue or game mechanics. Each future phase report must describe which inspirations informed the work and the distinct Port Meridian transformation.
 
 ## How to use this checklist
-1. **Start with Phase 01.** Phase 00 provides the editorial baseline. Historical phases proceed in order; later specialized topics are addressed after that foundation unless a current game requires one sooner.
+1. **Follow the current checkpoint.** Phases 01 and 02 are complete; Phase 00 provides the ongoing editorial baseline. Historical phases proceed in order; later specialized topics are addressed after that foundation unless a current game requires one sooner.
 2. Every phase includes **source audit → creative deepening → world causality → present-day consequences → public/secret separation → usable table content → continuity check**. A chapter existing in the repository means only **BASE**; it does **not** count as a complete phase.
 3. **[x]** means a specific item was already verified in established canon; **[ ]** means actual work remains. Completion is never inferred from the phase title or a broad prior summary. Keep these checkboxes current by editing this file on `main`.
 4. Phase statuses: **STARTED** editorial baseline; **ACTIVE** current deep-dive; **BASE** prior lore exists but full depth/validation incomplete; **PLANNED** no substantial work done; **DONE** all checked + gate reviewed.
@@ -26,11 +26,13 @@
 **Research methods used, not canon:** Real urban resilience planning focuses on governance, basic services, infrastructure, economy and risk; sandbox cyberpunk tools focus on useful places, faction incentives and missions; node-based mysteries emphasize multiple independent routes; progress clocks work best when tied to actual fictional circumstances. The links are in the Methods section below.
 
 ## Current checkpoint
-- **Phase 01 — DONE (2026-12-07).** The full pre-1748 history, lived shoreline, memorial ethics, six source-card investigations, public handout and continuity QA are saved.
-- **Editorial Phase 00:** baseline performed, several permanent documentation/validation subitems still unchecked.
-- **Completed source suite:** `02_WORLD/history/01_THE_REACH_BEFORE_THE_WALLS.md` and `01A_` through `01F_` Phase 01 supplements; player history at `03_PLAYER/CAPE_MERIDIAN_BEFORE_THE_CITY_PUBLIC_HISTORY.md`.
-- **Do not treat future phases as incomplete canon:** their existing source facts remain fixed while depth work is pending.
-- **Next planned phase: 02 — harbor settlements, navigation, industry and migration (1748–2020).** Existing Chapter I provides its backbone; the deepening pass has not begun. No need to map other port cities.
+- **Phase 01 — DONE (2026-12-07).** Pre-1748 estuary and inhabited shore history, six source cards, public handout, heritage and map-respect QA.
+- **Phase 02 — DONE (2026-12-07).** Three chronological new harbor histories (1748–1839 / 1840–1918 / 1919–2020), 12 historical people, 10 institutional types, 10 three-route evidence dossiers, player-safe harbor history, source and geography audit.
+- **Editorial Phase 00:** continuing documentation/validation work; it is not a substitute for phase-specific reviews.
+- **Phase 02 source suite:** `02_WORLD/history/02A_HARBOR_CENTURIES_SOURCE_AUDIT_AND_HISTORICAL_DESIGN.md` through `02H_PHASE_02_COMPLETION_AND_CONTINUITY_AUDIT.md`; public edition: `03_PLAYER/CAPE_MERIDIAN_THE_HARBOR_CENTURIES_PUBLIC_HISTORY.md`.
+- **Next planned phase: 03 — 2020–2105 flooding, climate, finance and rescue.** Its original canon anchors remain established, but the deepening and physical source audit have not begun.
+- **Protected uncertainties:** exact fictional national geography, individual Indigenous nation/language/treaty, historic street alignment, document survival and specific case culprits. These are deliberate, not secretly decided.
+- **No play effect:** changing this checklist does not advance time, resolve a case or assign character backstory.
 
 ## Completion definition for EVERY phase
 - [ ] Read the primary canonical sources and identify contradictions before drafting new facts.
@@ -82,21 +84,23 @@ Begin at the actual beginning: land, people, continuity and colonial record limi
 **Exit gate:** Deliverable: Chapter I origins addendum, evidence ledger, present-day remnants, public/secret splits.
 
 ## Phase 02 — Harbor settlements, navigation, industry and migration (1748–2020)
-**Workstream:** Origins · **Status:** BASE
+**Workstream:** Origins · **Status:** DONE (2026-12-07)
 
 Turn the old Cape Meridian into lived generations, not a prelude that only exists for future corporations.
 
+**Completed sourcebooks:** [Phase 02 research audit](../02_WORLD/history/02A_HARBOR_CENTURIES_SOURCE_AUDIT_AND_HISTORICAL_DESIGN.md), [The Negotiated Harbor](../02_WORLD/history/02B_THE_NEGOTIATED_HARBOR_1748_TO_1839.md), [The Industrial Tide](../02_WORLD/history/02C_THE_INDUSTRIAL_TIDE_1840_TO_1918.md), [The Container Coast](../02_WORLD/history/02D_THE_CONTAINER_COAST_1919_TO_2020.md), [People and Institutions](../02_WORLD/history/02E_PEOPLE_INSTITUTIONS_CULTURE_AND_EIGHT_QUARTERS_1748_TO_2020.md), [Ten Evidence Dossiers](../02_WORLD/history/02F_THE_HARBORS_SURVIVING_EVIDENCE_AND_MODERN_CASES.md), [public history](../03_PLAYER/CAPE_MERIDIAN_THE_HARBOR_CENTURIES_PUBLIC_HISTORY.md), and [Phase 02 QA](../02_WORLD/history/02H_PHASE_02_COMPLETION_AND_CONTINUITY_AUDIT.md).
+
 - [x] Preserve 1748 as earliest surviving *civic chart* using Cape Meridian, not first human settlement
 - [x] Preserve eight predecessor communities and their later district footprints
-- [ ] Date successive waves of shipbuilding, wharves, foundries, trade, fishing, health services, land claims and migration
-- [ ] Develop work practices, labor organization, local government, mutual aid, civic rivalries and transport links
-- [ ] Trace how private waterfront ownership and flood exposure shaped family wealth over generations
-- [ ] Write 6–10 ordinary historical people, families or institutions with bounded, sourceable influence
-- [ ] Establish foodways, dialect mixtures, religion/secular traditions, festivals and public memorials without stereotypes
-- [ ] Plant discoverable buildings, old road beds, deeds, graves, ship records, cargo markers and flood lines
-- [ ] Distinguish recoverable public history from contested claims; avoid inventing a single secret all-powerful founder
+- [x] Date successive waves of shipbuilding, wharves, foundries, trade, fishing, health services, land claims and migration
+- [x] Develop work practices, labor organization, local government, mutual aid, civic rivalries and transport links
+- [x] Trace how private waterfront ownership and flood exposure shaped family wealth over generations
+- [x] Write 6–10 ordinary historical people, families or institutions with bounded, sourceable influence
+- [x] Establish foodways, dialect mixtures, religion/secular traditions, festivals and public memorials without stereotypes
+- [x] Plant discoverable buildings, old road beds, deeds, graves, ship records, cargo markers and flood lines
+- [x] Distinguish recoverable public history from contested claims; avoid inventing a single secret all-powerful founder
 
-**Exit gate:** Deliverable: century-by-century Cape Meridian civic and industrial history with persistent 2189 artifacts.
+**Exit gate: PASSED.** Century-by-century civic and industrial history, original cast and institutions, 2189 traces, ten three-route cases, public secrecy and source checks. Exact local maps and specific historical Indigenous identities remain reserved for appropriate future source decisions.
 
 ## Phase 03 — Flooding, climate, finance and rescue (2020–2105)
 **Workstream:** Origins · **Status:** BASE
