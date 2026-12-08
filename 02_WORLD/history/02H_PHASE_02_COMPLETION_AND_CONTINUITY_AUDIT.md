@@ -105,7 +105,7 @@ The story deliberately avoids importing real 1956 ship names, actual strikes, le
 - The GitHub full repository tree was retrieved **untruncated**; all seven files were present.
 - Five relative Markdown links found in those files resolved to actual repository paths. External citations are links to published research, not internal canon references.
 - The public handout was scanned for **Ghost Program, T.A.S., Long Memory, Chain Schedule, Phenoms, First Voices, Iris and 2107 Ghost** and returned no classified terms.
-- The current phase checklist, source indexes, README, player guide and canon register must be synced and verified after final closure. The completion status must reflect that final verification, not this document's intention.
+- Final closure verification was performed after the index and register updates; the sourcebook checklist and relevant navigation pages were fetched from `main` and Phase 02 was confirmed DONE. This audit remains a historical record and is additionally covered by the mandatory retrospective R01 paired review.
 
 ## 9. Deliberately open facts and real limits
 - Cape Meridian's precise real coast, national legal history, original Indigenous nation(s), languages, rituals and treaties.
