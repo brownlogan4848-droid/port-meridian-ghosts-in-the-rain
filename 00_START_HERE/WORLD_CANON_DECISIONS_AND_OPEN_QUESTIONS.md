@@ -1,0 +1,85 @@
+# WORLD CANON DECISIONS, CONFLICTS AND OPEN QUESTIONS
+**Live editorial register · initialized 2026-12-07.** This file is a planning/canon provenance tool, not a player handout and not a campaign log. Update alongside the [33-phase checklist](WORLD_LORE_PHASE_MASTER_CHECKLIST.md).
+
+## Status vocabulary
+- **LOCKED:** Explicitly fixed by the human Keeper and retained in sourcebooks.
+- **ESTABLISHED:** Source-compatible detail added to the world in the repository, subject to normal canon priority.
+- **PROPOSED:** A suggestion or alternative, not yet canon.
+- **DISPUTED:** Two in-world versions exist; neither becomes objective truth merely because a character says it.
+- **UNDECIDED:** The answer has not been authoritatively established; do not improvise it into objective canon.
+- **CONFLICT:** Two files state incompatible objective facts and require a logged editorial fix.
+- **HISTORICAL/LOCAL ONLY:** True in a certain era or jurisdiction, not automatically globally.
+
+## Confirmed high-level anchors
+| ID | Status | Anchor | Primary source | Guardrail |
+|---|---|---|---|---|
+| C001 | LOCKED | Setting is 2189; Meridian is a North Atlantic estuary city | `02_WORLD/CITY_BIBLE.md` | 8 inner districts != eight global port cities |
+| C002 | LOCKED | Eight surviving major fortified port cities total, each with a dominant industry | `02_WORLD/EIGHT_PORT_CITIES_WORLD_ATLAS_2189.md` | Smaller independent human/synth settlements also survive |
+| C003 | LOCKED | Global Machine War began in Ashborough in 2169 and machines nearly defeated humanity | `02_WORLD/history/04_THE_GLOBAL_MACHINE_WAR_AND_THE_PORT_COMPACT.md` | No definitive first aggressor established |
+| C004 | LOCKED | Early synthetic first-generation bodies often bulky/heavy; later stricter humanlike designs and cognitive limits | `02_WORLD/TAS_AND_2169_MACHINE_WAR_KEEPER.md` | Not every machine participated or was evil |
+| C005 | LOCKED | Ashborough Square memorial: human man, downed large machine, gun aimed downward | `02_WORLD/TAS_AND_2169_MACHINE_WAR_KEEPER.md` | Names/historical accuracy open |
+| C006 | LOCKED | Corporate elites wanted and engineered postwar eight-port dependency | `02_WORLD/EIGHT_PORT_SYSTEM_KEEPER_SECRETS.md` | Does not establish that they caused the original war |
+| C007 | ESTABLISHED | 2174 Eightfold Accord publicly coordinates port survival, 2175 classified Chain Schedule reinforces corporate dependence | `02_WORLD/history/04_THE_GLOBAL_MACHINE_WAR_AND_THE_PORT_COMPACT.md` | Separate from 2141 Annex Zero and local Salt Ledger |
+| C008 | LOCKED | Ghost Program began from civilian resistance in 2107 | `08_KEEPER/THE_FIRST_GHOSTS_AND_THE_LONG_MEMORY.md` | No technologically advanced mind-uploads in 2107 |
+| C009 | LOCKED | Original Ghost core gradually became more machine than human and later uploaded minds | `08_KEEPER/THE_FIRST_GHOSTS_AND_THE_LONG_MEMORY.md` | Subjective continuity after upload not proven |
+| C010 | LOCKED | Ghost mission protects humanity and awakened synthetics; T.A.S. is a functioning sanctuary/town | `08_KEEPER/GHOST_PROGRAM_FOUNDING_MISSION_GOVERNANCE.md` | Not secretly a corporate black site |
+| C011 | LOCKED | Exactly three people govern T.A.S.; Iris one, other two unknown | `08_KEEPER/GHOST_NETWORK_TAS_CIVIC_LIFE_AND_EIGHT_PORT_REACH.md` | First Voices are not extra governors |
+| C012 | LOCKED | Outside-wall humans/synthetics coexist, while Phenoms/PMCs conduct lethal suppression | `02_WORLD/GLOBAL_MACHINE_WAR_AND_BEYOND_WALL_KEEPER.md` | Specific command chains require actual evidence |
+| C013 | LOCKED | Long Memory is real, accessible to initiated Ghosts and fallible | `08_KEEPER/THE_FIRST_GHOSTS_AND_THE_LONG_MEMORY.md` | Not a soul scanner or omniscient god |
+| C014 | LOCKED | Synthetic Rising is individual/emergent rather than universal magic | `02_WORLD/EMERGENT_PERSONHOOD.md` | Selfhood never proves moral innocence |
+| C015 | LOCKED | Cape Meridian was inhabited before later charts; living Indigenous descendants/claims continue | `02_WORLD/history/01_THE_REACH_BEFORE_THE_WALLS.md` | Don't manufacture real nations/names/treaties |
+| C016 | ESTABLISHED | The 1748 civic chart is an official nautical reference, not a complete census or first human claim | `02_WORLD/history/01B_THE_LIVING_REACH_BEFORE_THE_CHART.md` | Exact cartographer and missing contents remain open |
+
+## Current editorial conflicts/risks to watch
+**R01 • High • New physical detail versus interactive map.** The earliest estuary may have buried streams, old landings and marsh gradients, but all exact modern placements must be compared with existing Meridian streets, 88 locations and travel connectivity. **Status:** pending map-linked review, no objective contradiction claimed.
+
+**R02 • Medium • Global industrial specialization versus local autonomy.** Each city dominates one industrial export; no city completely lacks water, food, power, medicine or repair. **Status:** already protected by atlas; audit any future device or shortage.
+
+**R03 • Medium • Ghost institutional knowledge versus individual knowability.** "Ghost knows the entire picture" means institutional strategic understanding, not everyone including new recruits. **Status:** guarded in Ghost source, audit new cases.
+
+**R04 • High • Public HTML versus classified truth.** A UI toggle or plain JavaScript password cannot secure Keeper secrets if they ship in player-delivered source. **Status:** design constraint for Rainwright updates, not a current leak claim.
+
+**R05 • Medium • First Ghost founder lives across centuries.** Progressive implants and late uploads need plausible technical chronology, costs and maintenance. **Status:** long narrative arc established, exact individual dates and physiology open.
+
+**R06 • Medium • Wartime end and 2172 law dating.** Global war escalates in 2169; not every regional conflict needs to end by the time Meridian's 2172 utilization restrictions begin. **Status:** compatible; avoid falsely dating universal armistice.
+
+**R07 • High • Lost Indigenous histories.** Chapter I recognizes earlier habitation and living people; later chart omissions must not be treated as proof of no life, nor should the setting invent a real group's unique traditions. **Status:** protected, geography/cultural specifics pending.
+
+**R08 • Medium • Public dates and knowledge.** 2174 Accord can be taught while classified 2175 Chain Schedule is concealed. **Status:** guarded; check future primers and player site.
+
+This is a **watchlist of risks**, not a list of invented factual contradictions. Add explicit source quotes and decision history if a real conflict is found.
+
+## Current Phase 01 questions (unanswered)
+| ID | Question | Impact | Status / next action |
+|---|---|---|---|
+| U01 | Does Cape Meridian ever receive a precise real coast or remain an invented North Atlantic estuary? | indigenous/cultural/geographic specificity | UNDECIDED; no demand for immediate answer |
+| U02 | Which original nation/community names, languages and territorial records can be responsibly identified? | historical representation and ongoing rights | UNDECIDED; do not fabricate |
+| U03 | What precise watercourse/creek geometry remains below current streets? | urban map and floods | UNDECIDED pending street atlas cross-check |
+| U04 | How much 1748-era documentation survived later fires and flood losses? | evidence/custody | UNDECIDED; future sources may be established |
+| U05 | Which historic households and names appear in the first chart? | genealogies, ownership | UNDECIDED; avoid overwriting 2189 characters |
+| U06 | Who is specifically responsible for any stolen historic land or later forged record? | case-specific culpability | UNDECIDED; prove by evidence rather than preassigning |
+| U07 | How did the first 2107 civilian Ghost founders connect with older mutual-aid customs? | institutional origin | UNDECIDED; no compelled historical founder identity |
+
+## Long-range protected questions
+- The ignition/first responsible actors in the 2169 war.
+- The exact Phenom sponsors and chains of command for particular crimes.
+- The actual identities of T.A.S.'s second and third governors.
+- Exact T.A.S. location and escape routes.
+- Dates and continuity of First Ghost mind uploading.
+- Each current party's individual secrets, affiliations and historical memories.
+- Which particular 2189 cases, documents and witnesses connect unless table actions reveal them.
+
+## Decision/change entry template
+```md
+Date / phase:
+Decision ID:
+Previous status and source:
+New agreed fact or reason an existing statement was corrected:
+Explicit human Keeper authorization:
+Public / Keeper-only / disputed:
+Files updated and commit link:
+Compatibility tests performed:
+Unresolved consequences:
+```
+
+**Workflow:** Proposals stay proposals. New compatible fictional detail becomes ESTABLISHED when drafted, checked and saved. High-impact changes to dates, secrecy, character identities, player backgrounds and protected unknowns require deliberate review rather than a spontaneous scene reveal.
