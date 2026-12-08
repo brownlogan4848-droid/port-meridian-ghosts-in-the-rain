@@ -17,6 +17,10 @@
 
 **Upcoming work:** Phase 04 (2106–2141 Holds, Ghost founders and Charter); then **R02 mandatory paired review of 03+04** before Phase 05.
 
+**Phase 04 complete, 2106–2141 (2026-12-07):** [Research and canon](04A_RECLAMATION_ERA_CANON_RESEARCH_AND_DESIGN_AUDIT.md) · [Holds & First Spine](04B_HOLDS_HOUSEHOLDS_FIRST_SPINE_AND_COLLATERAL_2106_2124.md) · [First Circle, Keeper-only](04C_THE_FIRST_CIRCLE_CIVILIAN_RESISTANCE_2107_2141_KEEPER.md) · [Interlock, six Houses, Petition](04D_INTERLOCK_PETITION_SIX_HOUSES_AND_THE_CHARTER_DEBATES_2125_2140.md) · [Charter & Annex](04E_2141_CHARTER_PUBLIC_RIGHTS_SECRET_ANNEX_AND_MODERN_LEGAL_FAULTLINES.md) · [twelve independent Keeper arcs](04F_TWELVE_CIVIC_CORPORATE_AND_HISTORICAL_MYSTERY_ARCS.md) · [social history](04G_RECLAMATION_GENERATIONS_PEOPLE_CULTURE_AND_EIGHT_HARBORS.md) · [Phase 04 QA](04H_PHASE_04_COMPLETION_AND_CONTINUITY_AUDIT.md) · [public edition](../../03_PLAYER/CAPE_MERIDIAN_THE_HOLDS_AND_CHARTER_PUBLIC_HISTORY.md).
+
+**Permanent expansion beyond three mystery plots:** [Living Mystery Ecosystem and Campaign Depth](../../00_START_HERE/LIVING_MYSTERY_ECOSYSTEM_AND_CAMPAIGN_DEPTH_STANDARD.md). **R02** mandatory review of 03–04 must be completed before Phase 05.
+
 ## The five established historical chapters
 | Chapter | Period | Canonical source | Principal event |
 |---|---|---|---|
