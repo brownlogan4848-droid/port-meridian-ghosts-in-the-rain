@@ -82,6 +82,10 @@ After the war's end, **a memorial was erected in the middle of Ashborough Square
 
 **The image is fixed canon.** The depicted man's identity, the defeated machine's identity, the sculptor, inscription and historical accuracy remain intentionally undecided. A veteran may see deliverance; a synthetic may see execution; another witness may remember an event different from the sculpture. No player is required to share the official interpretation.
 
+**Phase 07 AUTHORITATIVE DEEP EXPANSION (2026-12-08):** [07A research/chronology](07A_EIGHTFOLD_RECONSTRUCTION_CANON_AND_RESEARCH_AUDIT_2173_2175.md) · [07B eight 2173 conference delegates and six relief decisions](07B_THE_2173_HARBOR_SURVIVAL_CONFERENCE_AND_THE_EIGHT_DELEGATIONS.md) · [07C twelve public articles of the 2174 Accord and eight local ratifications](07C_THE_PUBLIC_2174_EIGHTFOLD_CONTINUITY_ACCORD.md) · [07D restricted 2175 Chain Schedule and eight interlocking contractual levers](07D_THE_CLASSIFIED_2175_CHAIN_SCHEDULE_AND_EIGHT_DEPENDENCY_LEVERS_KEEPER.md) · [07E distinct port politics and noncore societies](07E_EIGHT_PORT_RATIFICATIONS_AND_THE_PLACES_LEFT_OFF_THE_CHART.md) · [07F operational trade/credit/certification models](07F_EIGHTFOLD_TRADE_CREDIT_CERTIFICATION_AND_REAL_ALTERNATIVES.md) · [07G sixteen reconstruction lives](07G_SIXTEEN_RECONSTRUCTION_LIVES_FAMILIES_AND_REFORMERS.md) · [07H eighteen independent Keeper mystery arcs](07H_EIGHTEEN_INDEPENDENT_EIGHTFOLD_RECONSTRUCTION_MYSTERY_ARCS_KEEPER.md) · [07I treaty/contract provenance and sixteen source cards](07I_RECONSTRUCTION_PUBLIC_TREATY_SECRET_CONTRACTS_AND_PROVENANCE_CARDS.md) · [07J individual QA](07J_PHASE_07_COMPLETION_AND_CONTINUITY_AUDIT.md). [Player-safe 2173–75 reconstruction history](../../03_PLAYER/THE_EIGHTFOLD_RECONSTRUCTION_PUBLIC_HISTORY_2173_2175.md) keeps the Chain Schedule and larger hidden inhabited world undisclosed. **All bounded additions are canon**, not optional examples.
+
+**Historian's firewall:** 2173 Conference delegates did not sign the 2174 treaty as binding law; 2174 public Accord genuinely preserved lifesaving supplies and allowed legal appeals; **2175 private contracts deliberately intensified interport dependence** without proving anyone engineered the **2169 war's first attack**. The 2141 Annex Zero and 2189 Salt Ledger remain distinct instruments. The eight major cities are not all inhabited places, and the Eightfold Board has no universal army or global sovereign power.
+
 ## 6. The ports become a deliberate project | 2173
 With war-torn territories competing for food, fuel and replacement parts, the surviving maritime authorities organized a **2173 Harbor Survival Conference**. It was held across secured maritime channels and staggered delegations rather than through a flawless world government that suddenly reconvened.
 
@@ -90,6 +94,8 @@ Public representatives argued that concentrating heavy industry and scarce techn
 A handful of ports were already more viable than most other large cities because of their naval access, storm defenses and complementary industries. Corporate coalitions increasingly **chose** these hubs and denied comparable investment to others.
 
 No one ship carried enough food to save all the old cities. But the selection process was not purely neutral: criteria favored insurable assets, existing patents, defensible trade corridors and political authorities willing to sign contracts. Some settlements without political leverage survived on their own without becoming a major port.
+
+**Formal public-law detail:** [Phase 07C](07C_THE_PUBLIC_2174_EIGHTFOLD_CONTINUITY_ACCORD.md) establishes twelve **functional** articles, eight local ratification disputes, genuine shared-service benefits, public emergency exceptions and an interport Board with limited authority. It does not supersede each port's own synthetic personhood law.
 
 ## 7. The Eightfold Continuity Accord | 2174
 In **2174**, the eight major fortified maritime authorities and their principal concession interests adopted the **Eightfold Continuity Accord**.
@@ -106,6 +112,8 @@ Its genuine achievement was rebuilding **reliable trade at a scale no isolated c
 **The eight cities did not become one sovereign state**. Local laws, elected councils, private concessions, unions and civil institutions remained distinct. The Accord established shared obligations and a mechanism for coordinating them, not one emperor of the seas.
 
 The agreement was public in outline and opaque in many contractual schedules. Ordinary citizens might learn that Halberd protects convoys or Thessa ships food; they would not automatically know the full scale of outside collapse or how the ports' industrial limits were being manipulated.
+
+**Restricted source and provenance:** [Phase 07D](07D_THE_CLASSIFIED_2175_CHAIN_SCHEDULE_AND_EIGHT_DEPENDENCY_LEVERS_KEEPER.md) establishes eight concrete private-contract leverage points, deliberate but **not universal** outside exclusion, financial architects with separate motives, actual independent victories and the crucial distinction between public treaty rights and costly private-service terms. [Phase 07I](07I_RECONSTRUCTION_PUBLIC_TREATY_SECRET_CONTRACTS_AND_PROVENANCE_CARDS.md) lists separately held documentary copies and fair evidence routes. **Do not show these to players as automatic knowledge.**
 
 ## 8. The Chain Schedule | 2175 [KEEPER ONLY]
 In **2175**, corporate contracting circles formalized a restricted interlocking dependency architecture remembered internally as **the Chain Schedule**.
