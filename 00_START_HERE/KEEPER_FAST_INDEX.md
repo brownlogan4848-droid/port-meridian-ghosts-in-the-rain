@@ -23,8 +23,9 @@ No active campaign or designated player character is stored in this setting repo
 | **Player-safe 1748–2020 public history** | `03_PLAYER/CAPE_MERIDIAN_THE_HARBOR_CENTURIES_PUBLIC_HISTORY.md` |
 | **Player-safe earliest Cape Meridian history** | `03_PLAYER/CAPE_MERIDIAN_BEFORE_THE_CITY_PUBLIC_HISTORY.md` |
 | **MANDATORY two-phase review protocol / auto continuation** | `00_START_HERE/BI_PHASE_WORLD_REVIEW_PROTOCOL.md`: every 2 phases run 11 standards, repairs, decisions and verification; routine user command is **continue with the next phase** |
+| **R02 completed audit: Phases 03 + 04** | `00_START_HERE/REVIEWS/REVIEW_03_04_WORLD_QUALITY_GATE.md`: pass with deferred design dependencies, documented corrections, Phase 05 cleared |
 | **R01 completed audit: Phases 01 + 02** | `00_START_HERE/REVIEWS/REVIEW_01_02_WORLD_QUALITY_GATE.md`: pass with deferred decisions, 0 approvals needed now; Phase 03 cleared |
-| **33-phase worldbuilding checklist (Phases 01–04 DONE; R02 paired review due before Phase 05)** | `00_START_HERE/WORLD_LORE_PHASE_MASTER_CHECKLIST.md` |
+| **33-phase worldbuilding checklist (Phases 01–04 DONE; R02 REVIEWED, Phase 05 next)** | `00_START_HERE/WORLD_LORE_PHASE_MASTER_CHECKLIST.md` |
 | **Fixed canon decisions, open questions and contradictions** | `00_START_HERE/WORLD_CANON_DECISIONS_AND_OPEN_QUESTIONS.md` |
 | **Earliest history depth and ecology** | `02_WORLD/history/01A_ORIGIN_ECOLOGY_PEOPLE_AND_MEMORY_AUDIT.md`; `02_WORLD/history/01B_THE_LIVING_REACH_BEFORE_THE_CHART.md` |
 | Historical chapters and city origins | `02_WORLD/history/00_CHRONOLOGICAL_HISTORY_INDEX.md`; `02_WORLD/history/01_THE_REACH_BEFORE_THE_WALLS.md`; `02_WORLD/history/02_THE_HOLDS_AND_THE_CHARTER.md` |
