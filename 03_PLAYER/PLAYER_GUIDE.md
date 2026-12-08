@@ -18,6 +18,8 @@ Your character may be a specialist hunter, investigator, contractor or another r
 
 **The Machine Years (2142–2168):** [Public Synthetic Age History](THE_MACHINE_YEARS_PORT_MERIDIAN_PUBLIC_HISTORY_2142_2168.md) explains the chartered city's industrial growth, the 2159 First Synthetic Freight Accord, memory and workplace legal disputes, and the prewar world's diversity. It does not disclose Keeper-only Ghost files, the Annex or a forced interpretation of any character's beliefs.
 
+**Public Machine War history:** [The War Years (2169–2172)](THE_WAR_YEARS_PUBLIC_HISTORY_2169_2172.md) explains Ashborough's 2169 fighting, civilian survival, the global wartime crisis, and Meridian's 2172 Synthetic Utilization Compact without classified current outside-world or Ghost information. It does not assign any PC a war memory, injury or allegiance.
+
 ## Eight neighborhoods, eight kinds of trouble
 
 - **Crownline:** vertical wealth, private clinics, household synths, contract law and polished violence.
