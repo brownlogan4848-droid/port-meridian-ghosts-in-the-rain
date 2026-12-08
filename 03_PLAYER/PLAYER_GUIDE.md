@@ -20,6 +20,8 @@ Your character may be a specialist hunter, investigator, contractor or another r
 
 **Public Machine War history:** [The War Years (2169–2172)](THE_WAR_YEARS_PUBLIC_HISTORY_2169_2172.md) explains Ashborough's 2169 fighting, civilian survival, the global wartime crisis, and Meridian's 2172 Synthetic Utilization Compact without classified current outside-world or Ghost information. It does not assign any PC a war memory, injury or allegiance.
 
+**Public Reconstruction history:** [Eight Harbors, One Continuity (2173–2175)](THE_EIGHTFOLD_RECONSTRUCTION_PUBLIC_HISTORY_2173_2175.md) explains the 2173 Conference, the genuinely lifesaving 2174 Eightfold Accord, eight different city industries and public controversies over 2175 service costs, without revealing restricted contractual architecture, corporate intentionality or hidden outside communities.
+
 ## Eight neighborhoods, eight kinds of trouble
 
 - **Crownline:** vertical wealth, private clinics, household synths, contract law and polished violence.
