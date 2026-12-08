@@ -13,7 +13,7 @@ Never fetch a former campaign handoff as if it were live. The historical pre-reb
 
 ## Permanent creative reference compass
 **User-approved foundational inspirations:** *Blade Runner* (Philip K. Dick's original novel, 1982/2049 films, faithful licensed adaptations) and *Detroit: Become Human*. Supplement with **Citizen Sleeper, Disco Elysium, Ghost in the Shell, The Expanse, Andor** and credible real-world ecological, social, legal and technical research as appropriate. **Always read** `00_START_HERE/PORT_MERIDIAN_CREATIVE_INSPIRATION_AND_RESEARCH_BIBLE.md` before a substantial new world-lore phase; use techniques for atmosphere, memory, personhood, consequences, ordinary lives and institutions, never copy copyrighted plots/names/dialogue/mechanics/assets.
-**Worldbuilding workflow:** follow `00_START_HERE/WORLD_LORE_PHASE_MASTER_CHECKLIST.md` one phase at a time, keep `00_START_HERE/WORLD_CANON_DECISIONS_AND_OPEN_QUESTIONS.md` updated and verify actual repository saves. **Currently Phase 01 (before 1748) is active**; each phase's completion gates are authoritative and later canon remains intact.
+**Worldbuilding workflow:** follow `00_START_HERE/WORLD_LORE_PHASE_MASTER_CHECKLIST.md` one phase at a time, keep `00_START_HERE/WORLD_CANON_DECISIONS_AND_OPEN_QUESTIONS.md` updated and verify actual repository saves. **Phases 01 and 02 are DONE (2026-12-07), next planned Phase 03 (2020–2105)**; each phase's completion gates are authoritative and later canon remains intact.
 
 ## Permanent craft standards
 - **Keeper agency:** the human decides revelations, NPC deployment, scenarios, table rulings and when to play. Players control their own characters and contracts.
