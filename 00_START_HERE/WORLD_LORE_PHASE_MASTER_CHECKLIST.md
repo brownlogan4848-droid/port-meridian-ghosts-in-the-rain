@@ -1,5 +1,5 @@
 # PORT MERIDIAN — WORLD DEVELOPMENT MASTER PHASE CHECKLIST
-**Version:** 1.1 · 2026-12-07 · Repository worldbuilding plan, **not a simulated session or current campaign state**.
+**Version:** 1.2 · 2026-12-07 · Repository worldbuilding plan, **not a simulated session or current campaign state**.
 
 **Purpose:** A complete, actionable, beginning-to-end expansion plan that takes *Port Meridian: Ghosts in the Rain* from its earliest history to an independently functioning 2189 eight-port world and a human-Keeper-ready tabletop system. The human Keeper makes canon decisions; the assistant researches, proposes, writes, audits and saves source files phase by phase.
 
@@ -32,7 +32,8 @@
 - **Editorial Phase 00:** continuing documentation/validation work; it is not a substitute for phase-specific reviews.
 - **Phase 02 source suite:** `02_WORLD/history/02A_HARBOR_CENTURIES_SOURCE_AUDIT_AND_HISTORICAL_DESIGN.md` through `02H_PHASE_02_COMPLETION_AND_CONTINUITY_AUDIT.md`; public edition: `03_PLAYER/CAPE_MERIDIAN_THE_HARBOR_CENTURIES_PUBLIC_HISTORY.md`.
 - **R01 (Phases 01–02) — REVIEWED: PASS WITH DEFERRED DECISIONS (2026-12-07).** [Actual retrospective quality report](REVIEWS/REVIEW_01_02_WORLD_QUALITY_GATE.md) • 11 audit standards, 3 documentation repairs, 3 deferred high-impact questions, **0 approvals needed now**.
-- **Next planned phase: 03 — 2020–2105 flooding, climate, finance and rescue.** Its original canon anchors remain established, but the deepening and physical source audit have not begun.
+- **Phase 03 — DONE (2026-12-07):** flood science and lived history, 2058 Saltwater Week, 2074 Blue Line, 2098 Reach Agreement, eight evidence dossiers and [individual QA](../02_WORLD/history/03H_PHASE_03_COMPLETION_AND_CONTINUITY_AUDIT.md).
+- **Next phase: 04 — 2106 Holds, 2107 Ghost civilian founding and the 2141 Charter.** **R02 (03+04) is WAITING FOR PHASE 04**, and will run before Phase 05.
 - **Protected uncertainties:** exact fictional national geography, individual Indigenous nation/language/treaty, historic street alignment, document survival and specific case culprits. These are deliberate, not secretly decided.
 - **No play effect:** changing this checklist does not advance time, resolve a case or assign character backstory.
 
@@ -45,7 +46,7 @@
 | Review | Pair | Gate before | Status | Written report |
 |---|---|---|---|---|
 | R01 | 01–02 | Phase 03 | **[x] REVIEWED — PASS WITH DEFERRED DECISIONS, 2026-12-07** | [R01 actual audit](REVIEWS/REVIEW_01_02_WORLD_QUALITY_GATE.md) |
-| R02 | 03–04 | Phase 05 | [ ] PENDING | Create `REVIEWS/REVIEW_03_04_WORLD_QUALITY_GATE.md` when due |
+| R02 | 03–04 | Phase 05 | [ ] WAITING FOR PHASE 04 (03 DONE) | Create `REVIEWS/REVIEW_03_04_WORLD_QUALITY_GATE.md` when due |
 | R03 | 05–06 | Phase 07 | [ ] PENDING | Create `REVIEWS/REVIEW_05_06_WORLD_QUALITY_GATE.md` when due |
 | R04 | 07–08 | Phase 09 | [ ] PENDING | Create `REVIEWS/REVIEW_07_08_WORLD_QUALITY_GATE.md` when due |
 | R05 | 09–10 | Phase 11 | [ ] PENDING | Create `REVIEWS/REVIEW_09_10_WORLD_QUALITY_GATE.md` when due |
@@ -141,20 +142,22 @@ Turn the old Cape Meridian into lived generations, not a prelude that only exist
 **Paired independent quality review:** [R01 completed (01+02)](REVIEWS/REVIEW_01_02_WORLD_QUALITY_GATE.md), with 11 standards and deferred options clearly separated from actual errors.
 
 ## Phase 03 — Flooding, climate, finance and rescue (2020–2105)
-**Workstream:** Origins · **Status:** BASE
+**Workstream:** Origins · **Status:** DONE (2026-12-07)
 
 Show how the coast became vulnerable and why normal people agreed to dangerous bargains.
 
 - [x] Retain six-day 2058 Saltwater Week, 2074 Blue Line Survey and 2098 Reach Agreement
-- [ ] Specify storm/water mechanisms, flood frequency bands, salt infiltration and actual infrastructure damages
-- [ ] Develop insurance, relief funding, housing relocation, informal shelters and contested benefit maps
-- [ ] Show environmental consequences for fishing, wetlands, drinking water, roads and disease
-- [ ] Build family/social histories of rescue successes and omissions, including varied corporate ancestors
-- [ ] Document regional political compromises and the 2101–2105 failed barrier negotiations
-- [ ] Tie the physical remains of destroyed streets to today's connected municipal geography
-- [ ] Write three independent document/witness/physical routes to one historic flood or land-claim dispute
+- [x] Specify storm/water mechanisms, flood frequency bands, salt infiltration and actual infrastructure damages
+- [x] Develop insurance, relief funding, housing relocation, informal shelters and contested benefit maps
+- [x] Show environmental consequences for fishing, wetlands, drinking water, roads and disease
+- [x] Build family/social histories of rescue successes and omissions, including varied corporate ancestors
+- [x] Document regional political compromises and the 2101–2105 failed barrier negotiations
+- [x] Tie the physical remains of destroyed streets to today's connected municipal geography
+- [x] Write three independent document/witness/physical routes to one historic flood or land-claim dispute
 
-**Exit gate:** Deliverable: practical pre-2106 hazard and human response dossier with maps only where existing Meridian map needs fidelity.
+**Exit gate: PASSED.** Pre-2106 flood, finance, rescue and physical evidence sourcebook; exact coordinates remain map-dependent. **R02 paired review waits for Phase 04.**
+
+**Completed source suite:** [research audit](../02_WORLD/history/03A_FLOOD_CENTURY_CANON_AND_RESEARCH_AUDIT_2020_2105.md), [2020–2057 rising water](../02_WORLD/history/03B_RISING_WATER_AND_UNEQUAL_PROTECTION_2020_2057.md), [2058 six-day disaster](../02_WORLD/history/03C_SALTWATER_WEEK_SIX_DAYS_2058.md), [2059–2089 Blue Line](../02_WORLD/history/03D_BLUE_LINE_AND_THE_PRICE_OF_SAFETY_2059_2089.md), [2090–2105 separate years](../02_WORLD/history/03E_LAST_SEPARATE_YEARS_2090_2105.md), [historic people and civic groups](../02_WORLD/history/03F_FAMILIES_RESCUERS_AND_CIVIC_INSTITUTIONS_2020_2105.md), [eight three-route evidence dossiers](../02_WORLD/history/03G_PRE_2106_FLOOD_SYSTEMS_AND_EVIDENCE_PLAYBOOK.md), [public history](../03_PLAYER/CAPE_MERIDIAN_THE_FLOOD_CENTURY_PUBLIC_HISTORY.md), and [Phase 03 audit](../02_WORLD/history/03H_PHASE_03_COMPLETION_AND_CONTINUITY_AUDIT.md).
 
 ## Phase 04 — The Holds, the 2107 Ghost founders and the 2141 Charter
 **Workstream:** Origins · **Status:** BASE
