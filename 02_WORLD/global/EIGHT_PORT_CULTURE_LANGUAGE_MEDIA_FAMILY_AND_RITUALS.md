@@ -1,10 +1,10 @@
 # THE DAILY WORLD — CULTURE, LANGUAGE, FAMILY AND MEMORY IN THE EIGHT PORTS
-**2189 culture sourcebook.** Publicly observable life unless a passage is labeled Keeper-only. This book adds texture without making one industry the entire personality of a city.
+**2189 mixed-sensitivity Keeper culture sourcebook.** Ordinary local culture is publicly observable; foreign excerpts are staged and restricted truths are not player handouts. [Phase 17A](../17A_THE_SOUL_OF_THE_CITY.md) controls Meridian-first depth. This book adds texture without making one industry the entire personality of a city.
 
 ## The world is not a set of themed prisons
 Each port specializes industrially; each still has night markets, poor neighborhoods, wealthy enclaves, hospitals, schools, work crews, birthdays, faith communities, lovers, grief, jokes and politics. One can spend a lifetime in Halberd without joining the military or live in Thessa while never working in a greenhouse. Human and synthetic families inhabit the same streets but are treated differently by legal and financial systems.
 
-The war wounded generations. Most 2189 adults born after 2169 know it through elders, school ceremonies, propaganda and damaged buildings rather than direct combat. Older humans and long-serving synths remember specific moments differently. People argue about memory because most have lost someone or something.
+The war wounded generations. Younger residents born after the 2169 outbreak generally know it through elders, school ceremonies, propaganda and damaged buildings rather than direct combat; some wartime-born people have reached adulthood, others have not. Older humans and long-serving synths remember specific moments differently. People argue about memory because most have lost someone or something.
 
 ## I. An ordinary week across eight ports
 
@@ -71,7 +71,7 @@ Employment status is decisive. Corporate staff enjoy regulated climate, reliable
 Trade specialization does not abolish these jobs in any port.
 
 ## IV. Education and the memory of war
-Primary schools in all eight ports teach the basic facts that a catastrophic Machine War devastated society and led to strengthened maritime cities. The lesson differs by city:
+Keeper comparative reference: schools teach local versions of the catastrophic Machine War and maritime reconstruction. This does not mean pupils learn the complete surviving world, number of ports or military enclosure. The lesson differs by city:
 - Meridian teaches chartered survival and correct cargo records.
 - Veyra teaches robust design and the danger of unbounded industrial autonomy.
 - Thessa teaches seed resilience and agricultural continuity.
@@ -81,7 +81,7 @@ Primary schools in all eight ports teach the basic facts that a catastrophic Mac
 - Cindervale teaches power grid duty.
 - Lattice teaches truthful records and communications survival.
 
-**Public curriculum is incomplete, not universally fabricated.** Some teachers contest official omissions; their school boards have limited budgets and active legal constraints. Elite corporations and the Ghost Program hold the complete concealed global picture. Ordinary citizens can discover real pieces without being born ignorant or magically unable to remember firsthand war.
+**Public curriculum is incomplete, not universally fabricated.** Some teachers contest official omissions; their school boards have limited budgets and active legal constraints. **Keeper-only:** elite corporations and the Ghost Program hold the comprehensive concealed global picture; individual knowledge remains compartmentalized. Ordinary citizens can discover real pieces without being born ignorant or magically unable to remember firsthand war.
 
 ### The Ashborough memorial
 A human figure stands over a bulky downed machine, gun aimed at it, in the middle of **Ashborough Square**. It commemorates the end of the Machine War. A person may treat the statue as victory, tragedy, warning, propaganda or a place to mourn. Names and historical accuracy of the depicted figures remain purposely undefined.
@@ -91,7 +91,7 @@ The old world left many traditions. Faith communities and secular ethical societ
 
 **The Rising** does not create a supernatural power or globally detectable soul. "Awakened" and "soul" are words people use to describe inner life, self-authorship, persistent memory, choice, love, grief and responsibility. Different characters can sincerely disagree, and no technology resolves the debate.
 
-Some mourn a copied or erased mind as a lost person; others regard a restored cognitive pattern as continuation; still others withhold judgment. The Ghost First Voices of the **Long Memory** are a powerful case of preserved patterns without scientific proof of uninterrupted subjective consciousness.
+Some mourn a copied or erased mind as a lost person; others regard a restored cognitive pattern as continuation; still others withhold judgment. **Keeper-only:** the Ghost First Voices of the Long Memory are genuine preserved patterns without scientific proof of uninterrupted subjective consciousness; not a public cultural example.
 
 ## VI. Clothing, art and architecture
 **Meridian:** rainproof duster coats, freight harnesses, layered glass/steel facades, salvaged old harbor masonry; upscale neon and corporate smartglass coexist with painted emergency arrows.
@@ -128,7 +128,7 @@ The elite can control major broadcast licenses, interport authenticated channels
 
 **Meridian Velvet Wire** is an established independent media faction; it should not automatically possess a branch in every other port. **Lattice Free Witness Press** and local independent reporters can collaborate on specific verified exchanges. Media can be compassionate, opportunistic, brave, careless, commercial and correct in different combinations.
 
-**Propaganda is effective because it contains true elements:** the Machine War almost destroyed humanity; the ports preserved millions; hazardous independent machines existed; outside regions remain dangerous. The concealed addition is that cooperative outside civilizations survive and powerful interests actively suppress alternatives.
+**Propaganda is effective because it contains true elements:** the Machine War almost destroyed humanity; the ports preserved millions; hazardous independent machines existed; outside regions remain dangerous. **Keeper-only:** smaller independent cooperative human-synthetic societies survive and powerful interests actively suppress alternatives. No other major civilization or default public knowledge is implied.
 
 ## IX. Eight civic ceremonies
 | City | Commemoration | Social disagreement |
@@ -172,4 +172,4 @@ For any scene in a new port, show:
 
 Do not put all four into every paragraph or turn the port into an endlessly miserable theme park. Quiet joys, friendships and mundane disagreements are part of a living civilization.
 
-**Knowledge firewall:** Everyone can observe ordinary food, leisure, art, work and legal inequality. The deliberately constructed Chain Schedule, full global collapse, outside killings and secret T.A.S. arrangements are not public cultural facts.
+**Knowledge firewall:** Ordinary local culture is publicly observable within actual access; not everyone has seen every port or practice. The deliberately constructed Chain Schedule, full global collapse, outside killings and secret T.A.S. arrangements are not public cultural facts.

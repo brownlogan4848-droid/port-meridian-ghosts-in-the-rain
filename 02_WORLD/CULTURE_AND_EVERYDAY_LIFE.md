@@ -1,7 +1,9 @@
 # Everyday Port Meridian — physical, social and cultural texture
 
+[Phase 17A](17A_THE_SOUL_OF_THE_CITY.md) and [17B Keeper](17B_WHO_OWNS_THE_STORY_KEEPER.md) develop significant culture, belief, memory and media. [Public atlas](../03_PLAYER/THE_SOUL_OF_MERIDIAN_PUBLIC_CULTURE_ATLAS.md) is optional.
+
 ## Weather and navigation
-Roads have names and grades; do not magically fast-travel between scenes. Cross-district travel normally takes 15–50 minutes in unobstructed transit and 45–120 minutes during lockouts. Street-grid routing changes after storm surges. Elevated rail is cheaper than private cars but may not carry licensed firearms. Cameras cover corporate choke points, not every backstreet. Tunnels exist where the reclamation projects filled old streets. Tidehook/Breakwater flood closures interrupt schedules, change cover geometry and force detours.
+Roads have names and grades; do not magically fast-travel between scenes. Illustrative cross-district journeys may take 15–50 minutes in favorable conditions or 45–120 minutes during lockouts, but actual route, mode, access and waits govern; no fixed citywide commute. See [12B](12B_STREETS_TRANSFERS_AND_THE_RIGHT_TO_ARRIVE.md). Street-grid routing changes after storm surges. Elevated rail is cheaper than private cars but may not carry licensed firearms. Cameras cover corporate choke points, not every backstreet. Tunnels exist where the reclamation projects filled old streets. Tidehook/Breakwater flood closures interrupt schedules, change cover geometry and force detours.
 
 ## Technology by means, not ornament
 - A Crownline apartment has invisible microphones, authentication glass and an air recycler serviced by workers never seen by guests.

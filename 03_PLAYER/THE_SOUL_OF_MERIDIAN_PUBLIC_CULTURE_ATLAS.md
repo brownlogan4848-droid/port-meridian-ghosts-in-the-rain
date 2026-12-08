@@ -1,0 +1,11 @@
+# THE SOUL OF MERIDIAN
+## Optional public culture atlas • 2189
+Meridian grew from coastal communities that valued competent work and neighbors who kept their promises. Corporate reconstruction changed the meaning of security; the Machine War, beginning in Ashborough in 2169, changed how people remember machines and one another. Ashborough is the origin of most local surviving war families, many now dispersed across other districts.
+
+The city speaks in different registers: official service terminology, practical harbor and repair expressions, family speech, and the language of art and independent news. "Dead-clear" means approved on paper but impossible in practice. "Third copy" refers to an independently retained account. "Quiet" means untracked, not necessarily criminal. A "ghost file" is a record of someone erased from a registry. None of these phrases proves anyone's allegiance.
+
+Faith communities and secular people disagree about souls, memory, responsibility and whether a machine can become a person. Saint Coil Chapel welcomes memorial and civic gatherings; its clergy do not all agree about synthetic funerals. Some Ashborough families keep a private second name alongside an official entry. Some remembrance gatherings leave an unclaimed silence for people whose names or fate are uncertain. Participation is voluntary; memorials are not proof of death.
+
+Lantern Mile's theater, film and music, Ashborough's memorials, Tidehook's oral accounts and the Graft's repair craft contribute to the city's culture. Breakline matches, story nights and harbor competitions exist, subject to venue, safety and access. Some independent artists use an unfinished caption or blank space to express uncertainty rather than assert a person's story for them. It is not a universal symbol or secret code.
+
+Official broadcasts and independent media can both be accurate, mistaken or selective. A valid recording may still lack context. People can disagree with family, employers, teachers or religious communities without belonging to any secret movement. A person's body, name, beliefs and relationships do not determine their choices. Your Keeper determines what your character has encountered; no ancestry, belief or allegiance is prescribed.

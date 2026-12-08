@@ -325,6 +325,16 @@ Phases 15–16 and R08 subsequently complete.
 
 Phase 16 written lore complete; [R08](REVIEWS/REVIEW_15_16_WORLD_QUALITY_GATE.md) reviewed. Phase 17 next. Corrected employer versus registered-owner liability, table-specific Mica memory reference and message timestamp example. Catalog and visual verification deferred.
 
+## Phase 17 decisions (2026-12-08)
+| ID | Status | Decision |
+|---|---|---|
+| C152 | ESTABLISHED | Meridian common speech is a descriptive shared practical register arising from local history, work, schooling and migration; no official language or compulsory ancestry. [17A](../02_WORLD/17A_THE_SOUL_OF_THE_CITY.md) |
+| C153 | ESTABLISHED | Unclaimed silence is an optional local remembrance practice for unknown/private/uncertain names; no official dates, compulsory rites or proof of death. |
+| C154 | ESTABLISHED | Unfinished caption is a contextual independent artistic practice expressing uncertainty; not a faction, code or sanctuary signal. [17B](../02_WORLD/17B_WHO_OWNS_THE_STORY_KEEPER.md) |
+| C155 | ESTABLISHED METHOD | Four overlapping faith/secular lenses, distinct event/record/publication and autonomous audience; genuine awakened personhood protected, no metaphysical verdict or mandatory belief. |
+
+Phase 17 complete; Phase 18 next; R09 waits for 18. [Individual audit](../02_WORLD/17C_CULTURAL_CONTINUITY_AUDIT.md). Existing public knowledge restrictions and Ashborough origins preserved.
+
 ## Current editorial conflicts/risks to watch
 **R01 • High • New physical detail versus interactive map.** The earliest estuary may have buried streams, old landings and marsh gradients, but all exact modern placements must be compared with existing Meridian streets, 88 locations and travel connectivity. **Status:** Phase 09 reconciled comparative terrain and MR-25 with the source atlas and 88 keyed sites ([09D](../02_WORLD/global/09D_CAPE_MERIDIAN_TERRAIN_AND_LIVING_CONNECTIONS.md)); exact elevations, drainage geometry and interactive map verification are still deferred.
 

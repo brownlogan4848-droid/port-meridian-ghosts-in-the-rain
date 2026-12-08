@@ -9,6 +9,7 @@ No active campaign or designated player character is stored in this setting repo
 | **World trade, governance, law, tech and culture** | `02_WORLD/global/` — government, Lifeline ships/supplies, personhood laws, cultural life, technologies, demographics and oceans |
 | **35 keyed non-Meridian locations** | `02_WORLD/other_ports/SEVEN_PORTS_35_PLAYABLE_SITES_AND_LOCAL_SCENES.md` — no new city maps |
 | **World cast, concessions and case playbook** | `08_KEEPER/EIGHT_PORT_RECURRING_CAST_AND_RELATIONSHIP_WEB.md`; `08_KEEPER/THE_CONCESSION_HOUSES_AND_THE_CHAIN_SCHEDULE.md`; `08_KEEPER/EIGHT_PORT_WORLD_PLAYBOOK_CASE_SEEDS_NPCS_AND_CONSEQUENCES.md` |
+| **Phase 17 — culture, belief and public consciousness** | `02_WORLD/17A_THE_SOUL_OF_THE_CITY.md`; `02_WORLD/17B_WHO_OWNS_THE_STORY_KEEPER.md`; `02_WORLD/17C_CULTURAL_CONTINUITY_AUDIT.md` |
 | **Phase 16 — bodies, war heritage and memory** | `02_WORLD/16A_THE_BODIES_WE_INHERITED.md`; `02_WORLD/16B_THE_WAR_THAT_STILL_HAS_PARTS_KEEPER.md`; `02_WORLD/16C_MEMORY_AND_THE_LIMITS_OF_CONTROL_KEEPER.md`; `02_WORLD/16D_TECHNOLOGY_REFERENCE_AND_CONTINUITY_AUDIT.md` |
 | **R08 paired review** | `00_START_HERE/REVIEWS/REVIEW_15_16_WORLD_QUALITY_GATE.md` |
 | **Phase 15 — ownership economy** | `02_WORLD/15A_THE_ECONOMY_OF_OWNERSHIP.md`; `02_WORLD/15B_THE_PRICE_OF_INDEPENDENCE_KEEPER.md`; `02_WORLD/15C_MATERIAL_BALANCE_AND_CONTINUITY_AUDIT.md` |
@@ -46,7 +47,7 @@ No active campaign or designated player character is stored in this setting repo
 | **R03 completed audit: Phases 05 + 06** | `00_START_HERE/REVIEWS/REVIEW_05_06_WORLD_QUALITY_GATE.md`: passed after correcting 2172 law phrasing; 32 independent arcs; Phase 07 (2173–75) cleared |
 | **R02 completed audit: Phases 03 + 04** | `00_START_HERE/REVIEWS/REVIEW_03_04_WORLD_QUALITY_GATE.md`: pass with deferred design dependencies, documented corrections, Phase 05 cleared |
 | **R01 completed audit: Phases 01 + 02** | `00_START_HERE/REVIEWS/REVIEW_01_02_WORLD_QUALITY_GATE.md`: pass with deferred decisions, 0 approvals needed now; Phase 03 cleared |
-| **33-phase worldbuilding checklist (Phases 01–16 written lore DONE; R01–R08 reviewed; Phase 17 next)** | `00_START_HERE/WORLD_LORE_PHASE_MASTER_CHECKLIST.md` |
+| **33-phase worldbuilding checklist (Phases 01–17 written lore DONE; R01–R08 reviewed; Phase 18 next; R09 after 18)** | `00_START_HERE/WORLD_LORE_PHASE_MASTER_CHECKLIST.md` |
 | **Phase 08: 2176–2189; R04 paired review** | `02_WORLD/history/05_LIFE_BEHIND_THE_WALLS_AND_THE_RISING.md`, `00_START_HERE/REVIEWS/REVIEW_07_08_WORLD_QUALITY_GATE.md` |
 | **Phase 10 maritime, freight, travel and communications** | `02_WORLD/global/10A_THE_SEA_BETWEEN_THE_CITIES.md` through `02_WORLD/global/10F_PHASE_10_SOURCE_AND_CONTINUITY_AUDIT.md` (audit routes full suite); `03_PLAYER/THE_EIGHT_PORTS_PUBLIC_TRAVEL_GUIDE_2189.md` |
 | **R05 paired review (09–10)** | `00_START_HERE/REVIEWS/REVIEW_09_10_WORLD_QUALITY_GATE.md` |

@@ -25,8 +25,8 @@ Performance, personalized media, unlicensed therapy, restaurants, identity styli
 ## Tactical identity
 Neon occlusion, packed dance floors, sound masking, narrow catwalks, backstage rigging and crowds who must not be treated as targets. Change visibility, movement, cover and collateral hazards based on site conditions. Give antagonists an objective beyond zeroing HP. Always provide a plausible route for withdrawing, surrender or bargaining, even if the enemy refuses it.
 
-## Current public pressure
-A footage broker is threatening synthetic performers with exposure unless they stage violent incidents.
+## Optional public pressure (dormant unless activated at the table)
+A footage broker may threaten synthetic performers with exposure unless they stage violent incidents. [17A](../17A_THE_SOUL_OF_THE_CITY.md) and [17B](../17B_WHO_OWNS_THE_STORY_KEEPER.md) develop the district's broader cultural identity; no incident is presumed active.
 
 ## Persistent places
 - **LM-01 Lowlight Opera** (Hybrid theater and nightclub). A voice chorus changes identity every performance while the audience buys anonymity **Pressure:** A synthetic singer has testimony hidden in pitch variations. **Fight geometry:** Stage rigging, orchestra pit and catwalks.

@@ -5,7 +5,7 @@
 > "The world is smaller than the charts remember, but a life is no smaller for being lived at its edges."
 
 ## Mandatory cumulative quality gates
-Every **two content phases**, perform an actual source-by-source and cumulative review before the next phase: [World Review Protocol](../00_START_HERE/BI_PHASE_WORLD_REVIEW_PROTOCOL.md), [16-gate checklist](../00_START_HERE/WORLD_LORE_PHASE_MASTER_CHECKLIST.md), [R01 completed review of Phases 01–02](../00_START_HERE/REVIEWS/REVIEW_01_02_WORLD_QUALITY_GATE.md). **Phases 01–16 written lore complete; [R08 (15+16)](../00_START_HERE/REVIEWS/REVIEW_15_16_WORLD_QUALITY_GATE.md) reviewed. Phase 17 next; active map and current catalog verification deferred.** Protect user-approved canon and do not demand answers for optional unknowns.
+Every **two content phases**, perform an actual source-by-source and cumulative review before the next phase: [World Review Protocol](../00_START_HERE/BI_PHASE_WORLD_REVIEW_PROTOCOL.md), [16-gate checklist](../00_START_HERE/WORLD_LORE_PHASE_MASTER_CHECKLIST.md), [R01 completed review of Phases 01–02](../00_START_HERE/REVIEWS/REVIEW_01_02_WORLD_QUALITY_GATE.md). **Phases 01–17 written lore complete; [R08 (15+16)](../00_START_HERE/REVIEWS/REVIEW_15_16_WORLD_QUALITY_GATE.md) reviewed. Phase 18 next; R09 after 18; active map and current catalog verification deferred.** Protect user-approved canon and do not demand answers for optional unknowns.
 
 ## Compendium reading order
 [Eight thematic volumes and depth standard](../00_START_HERE/WORLD_COMPENDIUM_STRUCTURE_AND_DEPTH_STANDARD.md) routes existing extensive lore by topic, with separate restricted sources. [Foundation review](../00_START_HERE/REVIEWS/EDITORIAL_FOUNDATION_REVIEW_01_09.md). Primary sources retain authority; no file relocation.
@@ -31,6 +31,9 @@ The human Keeper's city is the primary setting. [11A — The City That Cannot Be
 
 ## Phase 16 • Bodies, lost technology and memory
 [16A](16A_THE_BODIES_WE_INHERITED.md) · [16B Keeper](16B_THE_WAR_THAT_STILL_HAS_PARTS_KEEPER.md) · [16C Keeper](16C_MEMORY_AND_THE_LIMITS_OF_CONTROL_KEEPER.md) · [16D audit](16D_TECHNOLOGY_REFERENCE_AND_CONTINUITY_AUDIT.md) · [public primer](../03_PLAYER/TECHNOLOGY_AND_BODY_PUBLIC_PRIMER_2189.md). Written lore complete; catalog verification deferred; R08 reviewed; Phase 17 next.
+
+## Phase 17 • The soul of the city
+[17A culture and belief](17A_THE_SOUL_OF_THE_CITY.md) · [17B public consciousness (Keeper)](17B_WHO_OWNS_THE_STORY_KEEPER.md) · [17C audit](17C_CULTURAL_CONTINUITY_AUDIT.md) · [optional public atlas](../03_PLAYER/THE_SOUL_OF_MERIDIAN_PUBLIC_CULTURE_ATLAS.md). Phase 18 next; R09 waits for 18.
 
 ## Ongoing chronological world expansion
 **[33-phase World Development Master Checklist](../00_START_HERE/WORLD_LORE_PHASE_MASTER_CHECKLIST.md)** tracks the complete beginning-to-end work program, phase status and individual tasks. **[Canon Decision & Conflict Register](../00_START_HERE/WORLD_CANON_DECISIONS_AND_OPEN_QUESTIONS.md)** protects fixed facts and undecided mysteries.
