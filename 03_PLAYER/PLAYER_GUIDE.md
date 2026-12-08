@@ -16,6 +16,8 @@ Your character may be a specialist hunter, investigator, contractor or another r
 
 **Public 2106–2141 history:** [The Years They Built the Wall](CAPE_MERIDIAN_THE_HOLDS_AND_CHARTER_PUBLIC_HISTORY.md) covers the Holds, First Spine, 2134 Open Shore Petition and the 2141 founding Charter. It explains public history without Keeper-only Ghost identities, restricted Annex texts or mandatory PC beliefs.
 
+**The Machine Years (2142–2168):** [Public Synthetic Age History](THE_MACHINE_YEARS_PORT_MERIDIAN_PUBLIC_HISTORY_2142_2168.md) explains the chartered city's industrial growth, the 2159 First Synthetic Freight Accord, memory and workplace legal disputes, and the prewar world's diversity. It does not disclose Keeper-only Ghost files, the Annex or a forced interpretation of any character's beliefs.
+
 ## Eight neighborhoods, eight kinds of trouble
 
 - **Crownline:** vertical wealth, private clinics, household synths, contract law and polished violence.
