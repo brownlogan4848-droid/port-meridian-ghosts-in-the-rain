@@ -4,7 +4,7 @@
 
 > An original wasn't always the first copy. Sometimes it was simply the copy whose owner survived long enough to be believed.
 
-## I. Four different kinds of authority
+## I. Five different kinds of authority and evidence
 **1. A 2173 Conference memorandum:** proves what an identified delegate or recording clerk **said, submitted or conditionally approved**. It does **not** enact the later treaty or bind a city absent ratification.
 
 **2. A 2174 published Eightfold Accord article:** proves a public obligation among the eight signatory authorities. It can be **interpreted, challenged or violated**; it does not automatically make every private contract legal or operate a ship in a storm.
