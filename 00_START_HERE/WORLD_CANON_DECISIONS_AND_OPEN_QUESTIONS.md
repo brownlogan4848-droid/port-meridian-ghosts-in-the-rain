@@ -62,6 +62,22 @@
 
 **Practical safeguards:** Period historical people from 1748–2020 are not automatically current PC ancestors, First Ghosts, Phenom sponsors or future corporate controllers. One verified deed or invoice does not prove its author's interpretation or erase other kinds of evidence. The later 2058 disaster and 2074 survey remain future events for this phase.
 
+## Permanent two-phase review and approval queue
+**Human Keeper directive (2026-12-07):** the [Permanent Two-Phase Review Protocol](BI_PHASE_WORLD_REVIEW_PROTOCOL.md) applies after **01–02, 03–04, ... 31–32**. The assistant must run the due review automatically as part of ordinary **"continue with the next phase"** authoring and record actual corrections, verified tests and meaningful pending choices. This list is not a demand for a response before the next phase.
+
+**[R01 completed audit: Phase 01 + Phase 02](REVIEWS/REVIEW_01_02_WORLD_QUALITY_GATE.md) — PASS WITH DEFERRED DECISIONS (2026-12-07).** No critical/major defects found in reviewed scope; three stale editorial links/status phrases repaired; **0 approvals required to begin Phase 03**.
+
+### Active approvals, ranked and nonblocking
+| Approval ID | Review | Status | Question | Editorial recommendation | Needed by / affected source |
+|---|---|---|---|---|---|
+| APR-001 | R01 | RECOMMENDED, DEFERRED | Anchor fictional Cape Meridian to a real national/regional geography, or leave it wholly fictional? | **Keep a fictional North Atlantic estuary for now**, and use verified general ecology/port logistics instead of fabricated geographic claims | Only when detailed nation, cultural or law research requires place-specific truth (Phases 14/17/18 or a chosen case) |
+| APR-002 | R01 | EXPLICIT KEEPER DECISION NEEDED **LATER**, not now | Which actual or responsibly designed Indigenous polities/languages/treaties belong in the cape's history? | **Do not assign fake nations, legal treaties, sacred sites or rites.** Preserve living presence and claims; make specific choices after location/research | Depends on APR-001 and a historically responsible research plan |
+| APR-003 | R01 | RECOMMENDED, DEFERRED | Exact modern map sites of historic wharves, inclines, buried creeks, memorial/burial places | **Preserve broad terrain and 88 fixed modern keyed locations.** Place ancient alignments only when the actual map is available and checked | Phase 12, 29, or a specifically selected current case |
+
+**Approval rules:** `AUTO-SAFE` source-compatible lore and clear documentation fixes do not require the human to supervise every small change. `EXPLICIT KEEPER DECISION NEEDED` never means an unapproved protected answer may be invented later to keep the schedule moving. A deferred approval remains undecided. A genuine authority conflict blocks only the work depending upon it; continue compatible phases.
+
+**Following review:** R02 (Phases 03+04) **PENDING**, to be performed at the end of Phase 04 and before Phase 05. The review must test whether historical flood mechanisms, financial risk, the Blue Line Survey and 2106 Holds form a physically and politically coherent progression.
+
 ## Current editorial conflicts/risks to watch
 **R01 • High • New physical detail versus interactive map.** The earliest estuary may have buried streams, old landings and marsh gradients, but all exact modern placements must be compared with existing Meridian streets, 88 locations and travel connectivity. **Status:** pending map-linked review, no objective contradiction claimed.
 
