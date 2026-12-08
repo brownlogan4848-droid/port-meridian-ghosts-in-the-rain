@@ -3,6 +3,9 @@
 
 **Status: Setting and rules development, not a live campaign.** This repository belongs to the human Keeper and provides a reusable world, game system, cases, characters, equipment and tools for any tabletop group. No player character or scene is assumed to exist.
 
+## World expansion: work in progress
+**[Complete 33-Phase World-Lore Checklist](00_START_HERE/WORLD_LORE_PHASE_MASTER_CHECKLIST.md)** is the living task list for expanding the setting from first habitation through 2189 and tabletop/publication systems. The current phase is **01: origins before the 1748 chart**. See the [canon decision and open-question register](00_START_HERE/WORLD_CANON_DECISIONS_AND_OPEN_QUESTIONS.md), the [source audit](02_WORLD/history/01A_ORIGIN_ECOLOGY_PEOPLE_AND_MEMORY_AUDIT.md) and the [new early-history addendum](02_WORLD/history/01B_THE_LIVING_REACH_BEFORE_THE_CHART.md). Existing chapter foundations do not imply the depth passes are complete.
+
 ## Start here
 1. [Keeper quick start](00_START_HERE/KEEPER_BOOTSTRAP.md): how to build and run your own game.
 2. [Source index](00_START_HERE/KEEPER_FAST_INDEX.md): where each kind of canon lives.
