@@ -40,6 +40,13 @@
 | C021 | LOCKED EDITORIAL | Human Keeper requests Blade Runner (novel, films and faithful licensed adaptations) and Detroit: Become Human as primary inspirations across **all 33 phases**, plus fit-for-purpose secondary media and real-world research | `00_START_HERE/PORT_MERIDIAN_CREATIVE_INSPIRATION_AND_RESEARCH_BIBLE.md` | Technique/tone, never borrowed characters/plot/mechanics |
 | C022 | ESTABLISHED | Exact modern and historic hydrological geometry intentionally stays undecided pending compatibility with the existing Meridian city map and named streets | `02_WORLD/MUNICIPAL_STREET_ATLAS_2189.md` and 01B/01C | Prevent speculative location retcons |
 
+## Phase 01 release note (2026-12-07)
+**Status: DONE** after source audit, early ecology, working-shore history, six three-route evidence cards, seasonal/memorial social history, public handout and QA. Full closure record: `02_WORLD/history/01F_PHASE_01_COMPLETION_AND_CONTINUITY_AUDIT.md`.
+
+**C023 • ESTABLISHED:** Daily seasonal activity, overlapping working shoreline groups, family responsibility and diverse remembered places belong to Cape Meridian's pre-1748 history. **No named real Indigenous tribe, invented ritual, sacred site or exact historic grave coordinates were established.** Source: `02_WORLD/history/01E_SEASONS_KINSHIP_MOURNING_AND_SURVIVING_CLAIMS.md`.
+
+**Open matters remain open:** specific early people/nations' languages, Indigenous treaties, location of any burial area, the full contents of a hypothetical lost chart, and current legal outcomes in historical use claims. The next phase covers documented harbor settlement generations (1748–2020), not invented certainty about those unknowns.
+
 ## Current editorial conflicts/risks to watch
 **R01 • High • New physical detail versus interactive map.** The earliest estuary may have buried streams, old landings and marsh gradients, but all exact modern placements must be compared with existing Meridian streets, 88 locations and travel connectivity. **Status:** pending map-linked review, no objective contradiction claimed.
 
