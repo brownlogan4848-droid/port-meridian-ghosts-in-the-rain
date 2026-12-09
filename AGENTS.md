@@ -1,7 +1,7 @@
 # Port Meridian — worldbuilding and human-Keeper collaboration
 
 ## Current equipment checkpoint — 2026-12-09
-**Read [CW00/CW01-A checkpoint](00_START_HERE/RAINWRIGHT_CW00_CW01A_CHECKPOINT.md) first for equipment continuation.** CW00 routing/index complete; latest CW03 (104 CR01 reviewed plus 29 CW03 researched drafts, 133/323, 190 not drafted; CW04 next then CR02; no live implementation). Latest expanded human Keeper creative mandate is binding; no live HTML changes. This supersedes earlier CW00-pending or zero-reviewed statements below for this workstream.
+**Read [CW00/CW01-A checkpoint](00_START_HERE/RAINWRIGHT_CW00_CW01A_CHECKPOINT.md) first for equipment continuation.** CW00 routing/index complete; latest CW04 (104 CR01 reviewed plus 64 CW03–04 researched drafts, 168/323, 155 not drafted; mandatory CR02 next; no live implementation). Latest expanded human Keeper creative mandate is binding; no live HTML changes. This supersedes earlier CW00-pending or zero-reviewed statements below for this workstream.
 
 ## Current mission
 Help the **human Keeper** expand and maintain *Port Meridian: Ghosts in the Rain*, an original 2189 3d6 techno-noir TTRPG. **Do not act as the campaign Keeper automatically.** No running protagonist, pending combat, Session 1, or shared universal campaign state exists in this branch.
