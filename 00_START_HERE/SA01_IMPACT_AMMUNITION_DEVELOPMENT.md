@@ -1,0 +1,23 @@
+# SA01 — Impact, materials and multi-contact ammunition
+**INDIVIDUAL DEVELOPMENT COMPLETE; SAR01 PENDING · 2026-12-09**
+9/9 SA01 existing v68 ammunition items individually researched, developed and compared (5 REWORK, 4 REFINE). Cumulative 9/70 original ammunition items; 61 remaining. Seven original-item proposed exceptions and one new provisional concept; no new inventory IDs, approved stat/price/pack/host changes or live HTML edits.
+
+| ID | Disposition | Creative identity / separate proposal |
+|---|---|---|
+| M33 Armor-Piercing Batch | REWORK | Fictional reactive protection interaction and visible contact signature; future per-unit multi-discharge review. |
+| M35 Shatterglass Rounds | REFINE | Preserve existing glass-fracture spectacle and Bleed; distinctive visible residue. Safety payload category label flagged, not changed. |
+| M39 Breach Slugs | REFINE | Direct industrial breakable-object impact; retain accessible uncomplicated tool. |
+| M40 Ceramic Shockcore Rounds | REFINE | Visible rigid-composite response and transferred-impact instability; proposed compatible sensor readout. |
+| JM029 Sealbreaker Slugs | REWORK | Proposed temporary release of compatible programmable material closure, preserving recoverable components; distinct from ordinary Breach. |
+| RWA014 Chimera Micro-Shotshell Pack | REWORK | Proposed separate fictional contacts from one specialty unit/discharge; RWGM001 auxiliary chamber preserved. |
+| RWA021 Ripsaw Bounce Slugs | REFINE | Adaptive contact, visible rebound telemetry; proposed compatible independent receiver; RWGM005 preserved. No indirect shots. |
+| RWA029 Wallglass Penetrator Sabots | REWORK | Proposed readable transient state image of affected exposed material; RWGM042 preserved, no through-wall vision or bonus duplication. |
+| RWA031 Voltgate Breacher Short-Shells | REWORK | Proposed temporary local support field on physically eligible affected scenery; RWGM045 auxiliary chamber preserved. |
+| SA01-P01 Bellburst Pulse Rounds | PROVISIONAL | Fictional red-gold local energy release and distinct environmental scene effect. No purchase, new live ID, assigned price or mechanical implementation. |
+
+## Verification and continuity
+Exact v68 master and SA00 input checksums verified; original v68 decoded catalog matches the checkpoint. All 1,573 original rows reversible exactly after stripping only editorial `rules.saDesignDraft`; 1,564 untouched rows, including all 323 corrected cyberware, unchanged. 10 researched source entries, 24 specific item applications; full-page or indexed-excerpt access recorded individually. Full approved creative library regrounded; no claims of consuming entire media works. Apex Legacy direct page and Mass Effect wiki access limitations retained. 51 directed manually named comparisons (actual IDs and effects), 15,721 non-self candidate scores, 600 departmental candidates, four existing host links reviewed. Candidate retrieval is not exhaustive manual semantic verification. All prior 221 CR07 external dependencies preserved; no actual new fit confirmed. RWA029 overlapping host/lot integrity, M35 classification, multi-contact accounting, cross-department field and optical dependencies deferred. Final prose must replace primary descriptions at release, with legacy mechanical fields separated (v68 correction). Public loader paths statically examined; no runtime, native Keeper login, save migration, balance or playtest certification. No world advancement.
+
+**Saved verified continuation:** Rainwright_SA01_impact_ammunition_checkpoint.zip · Library libfile_624d1779d9288191aa5a9e6865539877 · backing file_00000000befc81f5912d1c6d2892dd49 · 1,267,672 bytes · SHA-256 82cbcb2479b20204438432a741c9637a2965460a2fd2546029bc95dddf87506d. Saved Library bytes retrieved and checksum matched; 32 internal hashes and ZIP integrity checked. Includes SA00 source baseline, SA01 cumulative working draft, nine individual reviews, full designs, source register, comparison and dependency registers, seven proposed exceptions, one provisional concept, actual host review, coverage manifest, phase routes, release dependencies, verification and updated phase checklist.
+
+**Next:** SA02, six existing thermal/cryogenic/energetic records (P9M067, RWA005, RWA006, RWA007, RWA022, RWA025) and justified gaps; SAR01 mandatory paired and cumulative corrective review immediately afterward, before SA03. Preserve v68 primary cyberware descriptions, all approved mechanics and independent equipment value.
