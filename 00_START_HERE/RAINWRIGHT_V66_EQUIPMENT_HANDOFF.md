@@ -1,5 +1,9 @@
 # RAINWRIGHT V66 — EQUIPMENT DEVELOPMENT HANDOFF
 
+## ACTIVE EQUIPMENT WORKSTREAM — SA00 complete; SA01 next (2026-12-09)
+Human Keeper has selected Special Ammunition after cyberware. Read [Special Ammunition phase checklist](SPECIAL_AMMUNITION_PHASE_CHECKLIST.md) for all eight phases, SAR01–04 and release gate. **Current master remains v68** (not v67/v66). SA00 verified 1,573 current rows, 323 CR07 primary descriptions, 1,250 unchanged noncyberware records, all 70 ammunition IDs assigned exactly once, 30 explicit host links and 4,200 candidate neighbors. 0/70 individually developed, no proposed mechanics/new items/live changes. Next SA01: nine actual impact/material/multi-contact items and justified gap exploration. Payload effect first, weapon-independent fictional families with actual delivery fit, guns/mods chiefly determine raw performance, no arbitrary cooldowns, primary prose replacement, no real-world weapon construction. Keep approved mechanics and host links unchanged until authorized; record exceptions separately. Full approved creative library, individual research and paired corrective reviews binding. SA00 package: Library libfile_f2e45e81e48c819182f6270288b9aa2e, backing file_00000000f09c81f5847d15e8916a86ce, 643,177 bytes, SHA256 e1e81eec61f887b84bf15c89aef51b4dbeecfa7224a40c9738d6b8fa999d191a. No world advancement.
+
+
 ## v68 correction — primary cyberware descriptions (2026-12-09)
 
 **Active master supersedes v67.** Keeper clarified that all newly developed cyberware prose must replace the old primary descriptions, not supplement them. `Port_Meridian_Rainwright_v68_Cyberware_Master.html` · Library libfile_e7ac1ecd75a48191b4468c70222a75cc · backing file_000000003fc081f5a2f728bdb8b80b09 · 35,206,691 bytes · SHA-256 8fb3e8db1b99cb19bb96ebc7c632108ef25b59d0def753fe1be94d658d25dc27. Saved Library copy rematerialized and checksum matched.
