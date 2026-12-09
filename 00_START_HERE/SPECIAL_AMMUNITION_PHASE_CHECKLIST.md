@@ -1,6 +1,6 @@
 # PORT MERIDIAN — Special Ammunition Creation, Expansion & Individual Rework
 **SA00–SA08 + SAR01–04 · 2026-12-09 · Human Keeper authorized**
-**Active status: SAR01 editorial pass with deferred dependencies; SA03 next. 15/70 developed and paired reviewed; 55 remaining; three provisional concepts and 13 unimplemented proposals.**
+**Active status: SA03 complete; SA04 next; SAR02 pending. 17/70 developed, 53 remaining; seven provisional concepts and 15 unimplemented proposals.**
 
 ## 0. Source of truth and inherited standards
 Use the verified `Port_Meridian_Rainwright_v68_Cyberware_Master.html`, SHA-256 `8fb3e8db1b99cb19bb96ebc7c632108ef25b59d0def753fe1be94d658d25dc27` (35,206,691 bytes; Library `libfile_e7ac1ecd75a48191b4468c70222a75cc`, backing `file_000000003fc081f5a2f728bdb8b80b09`). CR07 archive `libfile_2341b7f5c35c81919df50513589e8fc7`, backing `file_00000000abf481f5ab590ae0944775e4`, SHA-256 `1cc9e5dd202cd291aa29891c60862c5c2792cd1b6dd5745c6037d8de5113f4d6` remains canonical cyberware editorial source. Do not substitute v66/v67, legacy 400/1,338 catalogues or old shop summaries. All 323 cyberware primary descriptions match CR07 and all 1,250 noncyberware rows match v66; 235 CR07 internal checksums verified. No native encrypted Keeper vault access. Preserve maps, saves, character system, existing cyberware and all unrelated systems.
@@ -74,9 +74,9 @@ Before release, verify actual original master fingerprint, reversible protected 
 | SA01 | COMPLETE — 9/9 developed; 5 rework / 4 refine; 1 provisional concept; SAR01 pending |
 | SA02 | COMPLETE — 6/6 developed; 3 rework / 3 refine; 2 provisional concepts; SAR01 pending |
 | SAR01 | EDITORIAL PASS WITH DEFERRED DEPENDENCIES — 15 originals and 3 concepts reviewed |
-| SA03 | NEXT — two originals plus justified gaps |
-| SA04 | PENDING |
-| SAR02 | WAITING for SA03–04 |
+| SA03 | COMPLETE — 2/2 originals; 4 provisional concepts; SAR02 pending |
+| SA04 | NEXT — nine originals plus justified gaps |
+| SAR02 | WAITING for SA04; mandatory review before SA05 |
 | SA05 | PENDING |
 | SA06 | PENDING |
 | SAR03 | WAITING for SA05–06 |
@@ -84,9 +84,9 @@ Before release, verify actual original master fingerprint, reversible protected 
 | SA08 | PENDING |
 | SAR04 | WAITING for SA07–08 |
 | SA-RELEASE | PENDING |
-| Original item development | 15/70; 55 remaining; 13 original-item proposals, 3 provisional concepts; no new inventory IDs |
+| Original item development | 17/70; 53 remaining; 15 original-item proposals, 7 provisional concepts; no new inventory IDs |
 
-**Next actionable step:** SA03, two exact original electrical/electronic payloads and justified gaps; then SA04 and SAR02. Continue only on user message. No gameplay or world advancement.
+**Next actionable step:** SA04, nine exact restraint/force transfer/displacement originals plus justified gaps, then SAR02 mandatory paired and cumulative review before SA05.
 
 ## Persistent SA00 checkpoint
 `Rainwright_SA00_ammunition_checkpoint.zip` · Library `libfile_f2e45e81e48c819182f6270288b9aa2e` · backing `file_00000000f09c81f5847d15e8916a86ce` · 643,177 bytes · SHA-256 `e1e81eec61f887b84bf15c89aef51b4dbeecfa7224a40c9738d6b8fa999d191a`. Internal archive checksums verified. Use v68 master, this roadmap and SA00 package for continuation; SA01 next. Original master unchanged.
@@ -102,3 +102,7 @@ Before release, verify actual original master fingerprint, reversible protected 
 
 ## ACTIVE EQUIPMENT WORKSTREAM — SAR01 editorial pass; SA03 next (2026-12-09)
 [SAR01 corrective review](SAR01_IMPACT_THERMAL_CORRECTIVE_REVIEW.md). All 15 SA01–02 originals and 3 provisional concepts individually rechecked; 11 primary descriptions corrected, 4 retained, 3 concepts refined, 8 exceptions clarified; 13 proposed exceptions and 3 provisional concepts remain unimplemented. 15/70 original ammunition items developed and paired reviewed; 55 remain. Four exact host outcome conflicts tracked, including RWGM025 limb restriction vs RWA025 free-move loss; all six exact host links preserved. Shared object-integrity and thermal riders remain current-rule overlaps pending Keeper decisions. 110 named comparison records, 11 cross-phase entries, 1,080 candidate neighbors; 22 inherited source entries plus nine source recheck/access entries. Verified archive Rainwright_SAR01_reviewed_checkpoint.zip · Library libfile_29e88766923081918300d161b1693cee · backing file_00000000b4cc81f59b0f7950e7965351 · 2,485,853 bytes · SHA-256 b4f645026a2d24796e537a6ab704d72e912ef46f88b993e01600f8db45c59e6f. Saved bytes and 67 internal checksums verified. All 1,573 original v68 rows recover exactly; 323 corrected cyberware unchanged; no live HTML changes. **Next SA03: two original electrical/electronic/projected-field items and justified gaps; then SA04 and SAR02.** Creative expansions retained as descriptive proposals; primary prose replacement at release, approved mechanics separated. No world advancement.
+
+
+## ACTIVE EQUIPMENT WORKSTREAM — SA03 complete; SA04 next (2026-12-09)
+[SA03 development report](SA03_ELECTRICAL_AMMUNITION_DEVELOPMENT.md). Two originals developed (M36 REFINE, XAM001 REWORK); 17/70 cumulative, 53 remaining. Four new provisional concepts (7 cumulative), two new original-item exceptions (15 cumulative), none implemented. Eight source entries across eight approved franchise families, 20 specific applications, 51 new named comparisons (161 cumulative), 9,436 candidate scores and 360 departmental candidates. XGM008 exact host preserved; Nullwash temporarily suppresses rather than ends field. Static Crown overlap with Chainlock explicitly recorded. Verified archive Rainwright_SA03_electrical_ammunition_checkpoint.zip · Library libfile_68d7974cd5d88191bc22ed1985bf56d1 · backing file_00000000c2e881f5a735c13a497b3168 · 3,234,833 bytes · SHA256 dbfffaa1117958928a631e8d63acc6ded9779ea17dbc6b284acc27bd51c9efaf. Saved copy byte-compared; 86 internal checksums verified. All 1,573 original v68 rows recover exactly, 15 prior ammunition drafts and 323 cyberware unchanged. **Next SA04: nine original restraint/force transfer/displacement items and justified gaps, followed by mandatory SAR02 before SA05.** No live changes or world advancement.
