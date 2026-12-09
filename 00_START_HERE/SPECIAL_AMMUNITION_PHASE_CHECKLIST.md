@@ -4,7 +4,7 @@
 The Keeper authorizes quality-led editorial retirement, consolidation and off-category backlog transfers under the [controlling scope correction](SPECIAL_AMMUNITION_SCOPE_AND_SCHEDULE_CORRECTION.md). No minimum final ammunition count or mandatory expansion quota. Every original ID must receive individual review and an accountable disposition; preserve strong practical designs and meaningful affordable variants, not redundant entries. Routine editorial retirement decisions are delegated; actual live removal occurs only at release after host/inventory/reference/save dependency checks and safe legacy resolution or deferred migration. Preserve historical records and baseline; all 1,503 non-ammunition rows remain unchanged. No new mechanical implementation, automatic stock loss or unauthorized price/stat/fit changes. SA05 is complete (40/70 originals developed, 30 remaining, nine provisional concepts and 38 unimplemented proposals); combined SA06–07 is next, then SAR03 reviews all 44 SA05–07 originals and earlier scope/overlap candidates. SAR04 validates final roster and migration register before release. This directive supersedes conflicting older preservation/approval language and historical archive schedules.
 
 **SA00–SA08 + SAR01–04 · 2026-12-09 · Human Keeper authorized**
-**Active status: SA05 complete; combined SA06–07 next; SAR03 pending. 40/70 developed; 30 remain. Nine provisional concepts and 38 unimplemented proposals, subject to category-scope review.**
+**Active status: combined SA06–07 complete; SAR03 next. All 70 original IDs individually reviewed, 13 staged roster changes, nine provisional concepts and 52 unimplemented exception/disposition records. Final active count undecided.**
 
 ## Controlling Keeper scope and schedule correction
 [Read the binding scope and schedule correction](SPECIAL_AMMUNITION_SCOPE_AND_SCHEDULE_CORRECTION.md). Ammunition must remain ammunition; prioritize distinctive discharge/payload effects. No forced rescue, medical or engineering equipment expansion. SA05 plus combined SA06–07 constitute two development blocks before SAR03. Review previous category-drift candidates; preserve historical work; stage quality-led retirement, consolidation and transfers under the controlling directive. The latest directive overrides conflicting historical roadmap entries and archive schedules.
@@ -85,15 +85,15 @@ Before release, verify actual original master fingerprint, exact baseline recove
 | SA04 | COMPLETE — 9/9 originals; one provisional concept |
 | SAR02 | EDITORIAL PASS WITH DEFERRED DEPENDENCIES — 11 originals and 5 concepts reviewed |
 | SA05 | COMPLETE — 14/14 originals, one new provisional concept; SAR03 pending |
-| SA06 | NEXT — combined with SA07, 16 originals |
-| SA07 | NEXT — combined with SA06, 14 originals; specialist payload scope |
-| SAR03 | WAITING for combined SA06–07; review all 44 SA05–07 originals and earlier scope candidates |
+| SA06 | COMPLETE — 16/16 originals, combined SA06–07 |
+| SA07 | COMPLETE — 14/14 originals, combined SA06–07 |
+| SAR03 | NEXT — review all 44 SA05–07 originals, prior scope and all nine concepts |
 | SA08 | PENDING |
 | SAR04 | WAITING for SA08 and final cumulative reconciliation |
 | SA-RELEASE | PENDING |
-| Original item development | 40/70; 30 remaining; 38 original-item proposals, 9 provisional concepts; no new live IDs |
+| Original item development | 70/70 original IDs; 13 staged roster changes, 52 unimplemented exception/disposition records, nine concepts; no new live IDs |
 
-**Next actionable step:** combined SA06–07 (30 originals), then SAR03 (44 originals plus earlier scope candidates); SA08, SAR04 and SA-RELEASE afterward. No forced rescue expansion.
+**Next actionable step:** SAR03: actual individual corrective review of all 44 SA05–07 originals, scope screen of prior 26 and all nine concepts, and staged roster/migration decisions. Then SA08, SAR04, SA-RELEASE.
 
 ## Persistent SA00 checkpoint
 `Rainwright_SA00_ammunition_checkpoint.zip` · Library `libfile_f2e45e81e48c819182f6270288b9aa2e` · backing `file_00000000f09c81f5847d15e8916a86ce` · 643,177 bytes · SHA-256 `e1e81eec61f887b84bf15c89aef51b4dbeecfa7224a40c9738d6b8fa999d191a`. Internal archive checksums verified. Use v68 master, this roadmap and SA00 package for continuation; SA01 next. Original master unchanged.
@@ -125,3 +125,7 @@ Before release, verify actual original master fingerprint, exact baseline recove
 
 ## ACTIVE EQUIPMENT WORKSTREAM — SA05 complete; combined SA06–07 next (2026-12-09)
 [SA05 development report](SA05_SIGNATURE_AMMUNITION_DEVELOPMENT.md). Fourteen originals individually developed (8 refine, 6 rework), 40/70 cumulative, 30 remain; 26 previously paired reviewed. 14 new proposed exceptions (38 cumulative), one provisional Eclipse Ink concept (9 cumulative), all unimplemented. Eleven source entries, 36 individual applications; 62 new named comparisons (312 cumulative), 23,581 candidate scores and 900 departmental candidates. Six new exact host links (17 cumulative) preserved. Quiet-Load/Quiet-Match and Obscura/Whiteout overlaps, Knell host-label mismatch and Low-Flash/Nerveblur rename proposals tracked; no actual fit, price or mechanics changes. Verified archive Rainwright_SA05_signature_ammunition_checkpoint.zip · Library libfile_ad9543da1d008191b56e24fb6279b888 · backing file_000000000b3c81f5b15400e5bbf250ad · 5,487,917 bytes · SHA256 82527f3ec3b1798f698453961ffb819a758c2775511c39c6bec82ac4a78bb478. Saved copy retrieved and byte-compared; 145 internal hashes verified. All 1,573 original v68 rows recover exactly; 26 prior drafts and 323 cyberware unchanged. **Next combined SA06 + SA07 (16+14 originals), then SAR03 (44 originals, new concepts, prior scope candidates), SA08, SAR04, SA-RELEASE.** Controlling scope correction binding: ammunition remains ammunition; no forced rescue/medical/power/engineering expansion; retain existing useful consumables, propose category transfers/consolidation separately. No live changes or world advancement.
+
+
+## ACTIVE EQUIPMENT WORKSTREAM — combined SA06–07 complete; SAR03 next (2026-12-09)
+[Combined SA06–07 development report](SA0607_MARKING_UTILITY_DEVELOPMENT.md). All 30 remaining originals individually reviewed: 17 refine, 3 consolidate, 8 transfer, 2 retire. All 70 original ammunition IDs accounted for, not a final active count. 13 staged roster decisions, no new concepts, nine prior concepts pending scope review; 14 new exception/disposition records, 52 cumulative, unimplemented. 90 named comparisons (402 cumulative), 47,160 candidate scores, 1,800 departmental candidates; nine source entries and 60 individual applications. 13 new exact host links (30 cumulative) preserved. Verified archive Rainwright_SA0607_combined_checkpoint.zip · Library libfile_b3ed7af154d08191923034c22fb69ccc · backing file_000000008a2881f5a12b61ee46c90565 · 6,349,986 bytes · SHA256 3199058476dbfc141f8bbd4efbd9cbd664f7275932bb9ff0cd466275434b5bb4. Saved Library copy byte-compared and 166 internal hashes verified. All 1,573 original v68 rows recover exactly; 40 previous drafts and 1,503 non-ammunition rows including 323 cyberware unchanged. **Next SAR03: review all 44 SA05–07 originals, prior 26 scope candidates and all nine provisional concepts; validate consolidation/transfer/retirement decisions and legacy supply dependencies.** Then SA08, SAR04 and release. No fixed final stock count; no live changes, new rules or world advancement.
