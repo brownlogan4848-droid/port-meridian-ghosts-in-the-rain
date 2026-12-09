@@ -1,6 +1,6 @@
 # PORT MERIDIAN — CYBERWARE CREATION, EXPANSION & INDIVIDUAL REWORK
 **v1.0 · 2026-12-09 · Human Keeper approved cyberware-first planning.**
-**Status:** CW00 complete; CW01–06 CR01–03 editorial passes with deferrals; CW07 13/13 researched drafts with static checks. 236/323 cumulative, 87 not drafted. CW08 next then CR04. [Latest checkpoint](RAINWRIGHT_CW00_CW01A_CHECKPOINT.md).
+**Status:** CW00 complete; CW01–06 CR01–03 editorial passes with deferrals; CW07 13/13 and CW08 29/29 researched drafts with static checks. 265/323 cumulative, 58 not drafted. Mandatory CR04 next. [Latest checkpoint](RAINWRIGHT_CW00_CW01A_CHECKPOINT.md).
 [Individual item standard](EQUIPMENT_CREATION_AND_INDIVIDUAL_ITEM_REWORK_STANDARD.md) · [Expanded Creative Bible](PORT_MERIDIAN_CREATIVE_INSPIRATION_AND_RESEARCH_BIBLE.md) · [Current catalog router](../04_EQUIPMENT/JOHNS_SHOP.md) · [World technology](../02_WORLD/global/TECHNOLOGY_CYBERNETICS_MACHINES_AND_PHYSICAL_LIMITS.md) · [Body and medicine](../02_WORLD/16A_THE_BODIES_WE_INHERITED.md) · [Memory and control](../02_WORLD/16C_MEMORY_AND_THE_LIMITS_OF_CONTROL_KEEPER.md).
 
 **Research correction:** CR01 22 implants corrected, 16 description edits, 9 newly recorded and 2 clarified exception proposals; 75 cumulative. 29 future-neighbor dependencies; economy and live mechanics deferred.
@@ -95,12 +95,14 @@ At every phase report actual reviewed/remaining counts and ID manifest, notewort
 | CW05 | 13/13 individually reviewed; CR03 editorial pass with deferred dependencies |
 | CW06 | 42/42 individually reviewed; CR03 editorial pass with deferred dependencies |
 | CW07 | 13/13 researched drafts and static checks; CR04 pending |
-| CW08–CW14 | NOT STARTED; CW08 next |
+| CW08 | 29/29 researched drafts and static checks; CR04 pending |
+| CW09–CW14 | NOT STARTED; CW09 after CR04 |
 | CR01 | EDITORIAL PASS WITH DEFERRED DECISIONS — [report](CR01_SENSORY_NEURAL_CORRECTIVE_REVIEW.md) |
 | CR02 | EDITORIAL PASS WITH DEFERRED DEPENDENCIES — [report](CR02_UPPER_BODY_MOBILITY_CORRECTIVE_REVIEW.md) |
 | CR03 | EDITORIAL PASS WITH DEFERRED DEPENDENCIES — [report](CR03_DEFENSIVE_BIOLOGICAL_CORRECTIVE_REVIEW.md) |
-| CR04–CR07 | PENDING |
-| Reviewed current cyberware | 236/323 researched or editorial reviewed; 87 not drafted |
-| New/revised items | 0 new; 236 drafts (79 refine / 157 rework), 176 proposed exceptions; no live changes |
+| CR04 | NEXT — mandatory 42-item corrective review |
+| CR05–CR07 | PENDING |
+| Reviewed current cyberware | 265/323 researched or editorial reviewed; 58 not drafted |
+| New/revised items | 0 new; 265 drafts (87 refine / 178 rework), 197 proposed exceptions; no live changes |
 | World phases | 01–17 DONE; 18 next; R09 waiting |
-**Next actionable step:** CW08 29 routed electronics/interface implants, then mandatory CR04 42-item corrective review. Carry prior dependencies and CW07 compatibility watchlist; regeneration gap CW11/CW14.
+**Next actionable step:** mandatory CR04 42-item corrective review of CW07–08; then CW09. Carry prior deferrals and regeneration gap CW11/CW14.
