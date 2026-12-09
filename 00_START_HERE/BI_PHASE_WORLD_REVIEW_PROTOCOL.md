@@ -83,6 +83,9 @@ The human Keeper has expressly authorized **creative decisions for the entire wo
 ## 3B. Compendium depth (2026-12-08)
 Apply the [compendium standard](WORLD_COMPENDIUM_STRUCTURE_AND_DEPTH_STANDARD.md) in every A–K review: system/history first, corporate causality, synthetic interiority and Hunter doctrine where relevant, consequential stakes rather than routine quotas; cases must be intricate independent applications, not a proxy for completed world lore. Assess actual depth, not file/arc counts. Preserve previous paired cadence.
 
+## 3C. Mandatory equipment-specific review (2026-12-08)
+The human Keeper approved the expanded creative library and [individual item creation/rework standard](EQUIPMENT_CREATION_AND_INDIVIDUAL_ITEM_REWORK_STANDARD.md). In authorized equipment work, apply the actual ten-step process to EVERY record (including retained items); count and track stable IDs individually. After every two equipment phases re-read and correct all touched records, check adjacent alternatives, compatibility, creative quality, readability and preserved approved mechanics. Report coverage, actual changes, remaining IDs and deferred tests. No sample-based pass, arbitrary restrictions, automatic stat changes or claiming latest catalog integration without the actual file. World A–K gates remain unchanged; in world reviews involving equipment, apply this standard to the actual affected items, not an invented catalog. Saving this directive does not activate work.
+
 ## 4. Explicit approval system, without making the Keeper manage us
 Each review produces an **Approval Register** containing only consequential choices. Categorize each as:
 - **AUTO-SAFE:** additional compatible detail within the user's approved scope. May be authored and verified, with an audit trail, without interrupting the user.

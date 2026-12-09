@@ -335,6 +335,15 @@ Phase 16 written lore complete; [R08](REVIEWS/REVIEW_15_16_WORLD_QUALITY_GATE.md
 
 Phase 17 complete; Phase 18 next; R09 waits for 18. [Individual audit](../02_WORLD/17C_CULTURAL_CONTINUITY_AUDIT.md). Existing public knowledge restrictions and Ashborough origins preserved.
 
+## Permanent equipment creation decisions (2026-12-08)
+| ID | Status | Decision |
+|---|---|---|
+| C156 | LOCKED EDITORIAL | Both expanded inspiration prompts are mandatory; retain Blade Runner and Detroit thematic primacy, Predator major equipment inspiration, all additional titles and relevant item-specific source use. [Creative Bible](PORT_MERIDIAN_CREATIVE_INSPIRATION_AND_RESEARCH_BIBLE.md). |
+| C157 | LOCKED EDITORIAL | Every individual item (including retained records) receives the complete ten-step actual review; no category-level or sampling substitute. Item ID coverage, verified saves and corrective review every two equipment phases. [Item standard](EQUIPMENT_CREATION_AND_INDIVIDUAL_ITEM_REWORK_STANDARD.md). |
+| C158 | LOCKED EDITORIAL | Description/function before mechanics, preserve outstanding gear and approved stats, no arbitrary encounter limits or automatic rule changes. Human Keeper determines final mechanics. |
+| C159 | LOCKED CREATIVE DIRECTION | Rare corporate phase technology, nanotech, biosuits and other advanced speculative concepts permitted for coherent fictional design; not supernatural, unrestricted teleportation, universal access or automatic implementation. Specific devices and stats not established by this instruction. |
+| C160 | LOCKED WORKFLOW | Save guidelines only; equipment audit and revisions paused until Keeper directs work. Actual latest catalog remains required for full coverage. No world phase or campaign advancement. |
+
 ## Current editorial conflicts/risks to watch
 **R01 • High • New physical detail versus interactive map.** The earliest estuary may have buried streams, old landings and marsh gradients, but all exact modern placements must be compared with existing Meridian streets, 88 locations and travel connectivity. **Status:** Phase 09 reconciled comparative terrain and MR-25 with the source atlas and 88 keyed sites ([09D](../02_WORLD/global/09D_CAPE_MERIDIAN_TERRAIN_AND_LIVING_CONNECTIONS.md)); exact elevations, drainage geometry and interactive map verification are still deferred.
 

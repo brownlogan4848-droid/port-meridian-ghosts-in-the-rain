@@ -1,6 +1,6 @@
 # PORT MERIDIAN — CREATIVE INSPIRATION & RESEARCH BIBLE
 ## Permanent reference for all 33 worldbuilding phases, 2189
-**Status:** ACTIVE WORLD-DESIGN STANDARD, established 2026-12-07 at the human Keeper's request.
+**Status:** ACTIVE WORLD-DESIGN AND EQUIPMENT STANDARD, established 2026-12-07; expanded and approved 2026-12-08. For EVERY item, read [Equipment Creation & Individual Item Rework](EQUIPMENT_CREATION_AND_INDIVIDUAL_ITEM_REWORK_STANDARD.md).
 **Purpose:** The user explicitly selected **Blade Runner** (original book, movies and faithful adaptations) and **Detroit: Become Human** as foundational inspirational touchstones. This guide adds carefully chosen secondary references, honest real-world research, a distinctive Port Meridian creative compass and practical tests for every future sourcebook.
 **Important:** Inspiration is about **technique, atmosphere, ethical tension, materials, institutions and decisions**. Port Meridian is an independent original fictional world with its own 2107 Ghost Program, global 2169 Machine War, eight fortified specialized ports, 3d6 mechanics and characters. Do not transplant protected characters, dialogue, music, logos, plot reveals, distinctive props, corporation names, tests or fictional historical events from any reference.
 
@@ -65,11 +65,88 @@ Treat the different works as **inspirational approaches**, not one canon that we
 
 **Andor** (Lucasfilm): rebellion and bureaucracy built through workers, communities, complicity, personal tradeoffs and opaque institutions rather than an all-powerful secret rebel network. Useful for the 2107 Ghost civilian foundation and competing corporate departments. **No Empire/Rebellion faction transplant or preordained overthrow.** [Lucasfilm production overview](https://www.lucasfilm.com/productions/andor/).
 
+## 3A. Keeper-approved expanded creative library (2026-12-08)
+**Controlling addition:** The two user-approved prompts (expanded master library and Predator expansion) are now permanent. Use [the mandatory individual item standard](EQUIPMENT_CREATION_AND_INDIVIDUAL_ITEM_REWORK_STANDARD.md) for EVERY item, including retained entries. Existing primary sources and originality rules remain in force. These references are creative sources, not claims that all media have been rewatched or every device fact verified. Verify specific source details when using them; do not fabricate research. The list is comprehensive as a creative library, not mandatory consumption of every work for every item.
+
+### Essential technical and equipment references
+| Reference / scope | Creative application (transform into original Meridian technology) |
+|---|---|
+| Cyberpunk 2020, Cyberpunk RED, Cyberpunk 2077, Phantom Liberty, Edgerunners | Cyberware, smart weapons, ammunition and modifications, underground markets, military/corporate technology, combat augmentation. |
+| Deus Ex, Invisible War, Human Revolution, Mankind Divided | Integrated augmentations, optics and camouflage, neural interfaces, experimental devices, corporate conspiracy and discrimination. |
+| Call of Duty: Advanced Warfare (including Atlas Corporation) | Powered exoskeletons and bio-integrated suits, advanced weapons/optics, ammunition, deployables, drones, directed-energy concepts and corporate military technology. |
+| Call of Duty: Black Ops III | Neural interfaces, cybernetic soldiers, adaptive camouflage, prosthetics and integrated combat equipment. |
+| Call of Duty: Infinite Warfare | Futuristic arms, armor, robotics, energy technology, modular gear; no space setting. |
+| Crysis, Warhead, Crysis 2 and 3 | Nanosuits, adaptive armor, artificial muscles, optical concealment, nanomaterial reinforcement, bio-integration, energy and environmental adaptation; no alien storyline. |
+| Titanfall and Titanfall 2 | Advanced mobility, mechanical bodies, phase devices, holographic decoys, grappling, optics and distinctive equipment; scale to Meridian. |
+| Marvel (selectively; Iron Man, Black Panther, Vision, Ghost, Ant-Man, Winter Soldier, Falcon) | Nanotech deployment, integrated armor and weapons, kinetic management, adaptive materials, matter phasing/density manipulation and unconventional material/containment concepts, advanced prostheses and mobility. Technology only, no supernatural/cosmic powers or superhero setting. |
+| Predator franchise (MAJOR technical inspiration; expanded below) | Integrated hunting platforms, exceptional weapons, sensory systems, optical camouflage, compact survival and medical technology. |
+
+### Predator — full major reference expansion
+Use Predator (1987), Predator 2 (1990), Predators (2010), The Predator (2018), Prey (2022), Alien vs. Predator franchise, Predator: Concrete Jungle, Predator: Hunting Grounds and relevant licensed comics/games/expansions. The list is a starting corpus, not a restriction against other relevant franchise material. Translate the technological identity, appearance, deployment, sound and effect into original Meridian engineering.
+
+- Weapons: shoulder-mounted plasma-inspired equipment, integrated cybernetic weapons, retractable blades, collapsible mechanical weapons, smart-disc-inspired functions, energy melee concepts, guided/projectile technology, containment devices, special fictional ammunition, dense power and adaptive materials.
+- Armor: optical camouflage, adaptive environmental concealment, specialized lightweight reinforced protection, life support, thermal management, reactive/nanotech armor and adaptive suits.
+- Sensors/electronics: multispectral, thermal and electromagnetic imaging, integrated helmet/mask concepts, targeting, tracking, biological/environmental scanners, holographic mapping, augmented perception, threat identification, wrist interfaces and voice recording/reproduction.
+- Medical/survival: portable medicine, fictional synthetic tissue and wound repair, nanomedicine, cybernetic repair, compact survival and diagnostic tools.
+- Application: Synthetic Hunters, Ghost Program, Phenoms, elite corporate/military and independent specialists, classified research and historically appropriate Machine War remnants. Null Guard is a proposed table-specific/new faction until separately canonized; source inspiration does not establish it or any operator's loadout. Integration of weapons, protection, sensing and cybernetics into one coherent purpose-built platform is the design lesson.
+- No extraterrestrial species, alien civilization, interstellar mythology or copied named franchise gear; human/synthetic innovation, corporate research or established legacy history are the possible Meridian sources. Creative design, not new gameplay rules.
+
+### Covert operations and electronics
+| Reference / scope | Creative application |
+|---|---|
+| Watch Dogs, Watch Dogs 2, Watch Dogs: Legion | Fictional networked city, electronic interaction, surveillance, smart infrastructure, drones, portable investigation and espionage equipment, underground tech movements. No real exploit instructions or omnipotent access. |
+| Splinter Cell, Pandora Tomorrow, Chaos Theory, Double Agent, Conviction, Blacklist | Advanced optics, stealth clothing, specialized electronics, elite operator identity, surveillance devices, covert organizations and cinematic espionage. |
+| Metal Gear, Metal Gear 2: Solid Snake, Metal Gear Solid, MGS2: Sons of Liberty, MGS3: Snake Eater, MGS4: Guns of the Patriots, Peace Walker, MGS V, Metal Gear Rising: Revengeance | Solid Snake, Big Boss and Raiden as reference approaches, not transplanted characters. Covert gear, advanced soldiers, nanomachines, camouflage, integrated systems, powered suits, cybernetic melee, institutional intrigue and cinematic combat. |
+| Syndicate (2012) | Corporate agents, neural implants, augmented perception, fictional integrated interfaces, weapons and corporate warfare. |
+
+### Mind, identity and experimental research
+| Reference / scope | Creative application |
+|---|---|
+| **Total Recall (1990, Arnold Schwarzenegger) AND Total Recall (2012, Colin Farrell)** | ESSENTIAL both films: manufactured memories, false identity, advanced neural technology, futuristic vehicles/architecture, communication, biometric electronics, robotics, weapons and corporate manipulation. |
+| SOMA | Human-derived architecture, copied memories, consciousness continuity and existential horror. |
+| Westworld | Artificial personalities, conditioning, memory, corporate experimentation and emerging autonomy. |
+| Altered Carbon | Artificial bodies, identity transfer, corporate immortality, wealth inequality and investigations; no guaranteed common transfer. |
+| Remember Me | Memory engineering, personal experiences as corporate property, neurological interfaces and urban technology. |
+| NieR: Automata | Machine consciousness, purpose, forgotten warfare, emotions and relationships. |
+| Psycho-Pass | Technological governance, classification, enforcement and institutional misuse of measurements of human worth. |
+
+### Additional specialized sources
+| Reference | Creative application |
+|---|---|
+| Akira | Secret experimentation, military research, rebellion, political instability and technological ambition. |
+| Battle Angel Alita / Gunnm | Cybernetic reconstruction, mechanical combat, lost technology, class and identity. |
+| System Shock | Secret labs, AI, technological horror and experimentation. |
+| Prey (2017 game) | Interconnected research facilities, neurological modification, environmental storytelling and corporate horror. |
+| F.E.A.R. | Classified research, corporate military forces, psychological horror and cinematic encounters; no supernatural import. |
+| Half-Life 2 | Occupied cities, authoritarian power, resistance and environmental storytelling; no alien premise. |
+| Dishonored | Connected environments, multiple approaches, political intrigue and meaningful mission consequences; no supernatural powers. |
+| Mass Effect | Distinct organizations, advanced equipment, synthetic personhood and relationships; no interstellar setting. |
+| 86 — Eighty-Six | Military exploitation, propaganda, autonomous weapons and personal costs of war. |
+| RoboCop (especially 1987) | Privatized enforcement, corporate ownership, reconstructed bodies and integrated equipment. |
+| Elysium | Restricted medicine, elite security, exoskeletons and inequality. |
+| District 9 | Institutional exploitation, militarized corporations, unusual fictional technology and disturbing research; no aliens. |
+| Dredd (2012) | Vertical urban settings, enclosed multilevel encounters, unusual weapons/ammunition and institutional power. |
+| The Raid | Close-quarters action, multilevel scenes, physical consequences and pacing. |
+| Ghost Recon: Future Soldier | Optical camouflage, tactical displays, optics, drones and specialist gear. |
+| Tom Clancy's The Division | Electronics, autonomous assistance, deployables and integrated interfaces. |
+| Apex Legends (Titanfall setting) | Selective phase, holographic, mechanical, shielding and deployable technology concepts, not competitive mechanics or character-bound limits. |
+| Vanquish | Reactive armor, powered mobility and integrated cinematic combat equipment. |
+| Killzone | Futuristic military aesthetics, industrial weaponry, protective systems and political power. |
+| Resistance franchise | Unconventional fictional weapon effects and ammunition concepts; no alien world. |
+| Minority Report | Interfaces, biometrics, surveillance, prediction and institutional power. |
+| Upgrade (2018) | Neural control, integrated AI, mechanical movement and bodily autonomy. |
+| Edge of Tomorrow | Powered military exoskeletons, integrated heavy equipment, mobility; no time loop or aliens. |
+
+**Expanded scope of existing primary/secondary references:** Keep Blade Runner across all previously listed and relevant official book, film, shorts, games, comics and tabletop forms; include The Final Cut explicitly. Detroit remains co-primary. Ghost in the Shell also includes Innocence and Stand Alone Complex, in addition to original manga and 1995 film. Preserve Citizen Sleeper, Disco Elysium, Andor and The Expanse novels/TV. These foundational lenses are never displaced by equipment spectacle.
+
+### Research disciplines and extraordinary fictional technology
+Use verified real-world robotics/AI, neuroscience, cognitive architecture, psychology, prosthetics/cybernetics, medicine/biotechnology, materials, nanotechnology, manufacturing, metamaterials, optics, electromagnetism, energy storage, smart materials, exoskeletons, human-machine interfaces, military/political/corporate history, architecture, urban design, criminology, investigative methods, maritime/coastal engineering, environment/disaster recovery and philosophy/ethics when relevant. Distinguish current science, plausible extrapolation and explicitly fictional breakthrough. No unsupported real-world capability claims. Novel technology remains a proposal until its actual design is reviewed and integrated. **Rare phase and nanotech concepts are expressly authorized creative directions**, not default existing devices; see the item standard for the detailed boundaries, access tiers and descriptions-first process.
+
 ### A deliberate hierarchy
 1. **Port Meridian's existing canon and the Keeper's decisions** are binding.
 2. **Blade Runner + Detroit: Become Human** are persistent high-priority tone and storytelling lenses.
-3. **The chosen supporting works** inform specific subjects when useful.
-4. **Real-world science, history, law and human geography** discipline the plausibility of everything.
+3. **The approved expanded technical and supporting library** informs individual designs and relevant lore. Predator is a major equipment reference; both Total Recall films, Watch Dogs, Splinter Cell, Metal Gear/Solid Snake, Advanced Warfare, Crysis, selective Marvel and the full library above are included.
+4. **Real-world science, history, law and human geography** ground credible details; speculative breakthroughs may exceed current engineering if internally coherent and clearly fictional. Grounded tone is not a ban on extraordinary technology.
 5. New inspiration can be added to the library with a source, intended use and originality check; it is not secretly added to canon.
 
 No reference overrides a player character's agency or forces a specific arc.
@@ -145,7 +222,7 @@ Before adopting an inspired idea, ask:
 **Use influences with boldness and restraint.** A compelling aesthetic is not copying a street scene. A profound question about synthetic life is not importing a chosen-character arc. A working city with its own history has more to offer than imitation.
 
 ## 9. Editorial workflow: always consult this guide
-Every new worldbuilding phase packet should include:
+For authorized equipment work, consult the full item standard and log all ten individual checks for each actual ID, not just a phase summary. Every new worldbuilding phase packet should include:
 ```md
 Primary Blade Runner / Detroit technique:
 Other inspiration used and why:

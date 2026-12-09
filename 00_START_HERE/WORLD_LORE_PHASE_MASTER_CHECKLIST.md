@@ -1,7 +1,10 @@
 # PORT MERIDIAN — WORLD DEVELOPMENT MASTER PHASE CHECKLIST
-**Version:** 3.1 · 2026-12-08 · Repository worldbuilding plan, **not a simulated session or current campaign state**.
+**Version:** 3.2 · 2026-12-08 · Repository worldbuilding plan, **not a simulated session or current campaign state**.
 
 **Purpose:** A complete, actionable, beginning-to-end expansion plan that takes *Port Meridian: Ghosts in the Rain* from its earliest history to an independently functioning 2189 eight-port world and a human-Keeper-ready tabletop system. The human Keeper makes canon decisions; the assistant researches, proposes, writes, audits and saves source files phase by phase.
+
+## Permanent every-item equipment creation protocol (Keeper directive, 2026-12-08)
+The [expanded inspiration library](PORT_MERIDIAN_CREATIVE_INSPIRATION_AND_RESEARCH_BIBLE.md) and [every-item rework standard](EQUIPMENT_CREATION_AND_INDIVIDUAL_ITEM_REWORK_STANDARD.md) are mandatory for ALL authorized item creation/revisions. Apply ten individual steps to each ID; preserve good gear, description/function before new mechanics, actual current export required, no arbitrary once-per-fight restrictions. Predator is major; rare phasing/nanotech are permitted speculative design directions, not automatic current equipment. Review every two equipment phases separately and correct actual items. Equipment audit is PAUSED until directed; world phases 01–17 remain complete, R01–R08 reviewed, Phase 18 next. No phase advanced by this editorial update.
 
 ## Permanent living-mystery depth protocol (Keeper directive, 2026-12-07)
 The previous setting was far too narrow when framed as just a few simple campaign mysteries and one ultimate secret. The human Keeper has expressly delegated **substantive canon creation, reworking and expansion**. [Living Mystery Ecosystem and Campaign Depth](LIVING_MYSTERY_ECOSYSTEM_AND_CAMPAIGN_DEPTH_STANDARD.md) is mandatory for **every future phase and paired review**: eight story scales, independent causes, actual historical truths, bounded open secrets, three independent clues per important mystery, autonomous NPCs with finite resources, multiple endings, and no forced all-cases-to-one-conspiracy. Existing lore is **foundation and continuity**, never a creative size limit. Correct stale/basic material and record repairs; don't blindly preserve contradictions or retcon explicit user rulings.
@@ -588,10 +591,11 @@ Create mysteries with real source trails and endings that can change the setting
 
 Make lore play correctly under the actual mechanical rules rather than becoming narrative-only flavor.
 
-- [x] 3d6 core/fastflow and 400-item Johns' catalog exist
+- [x] 3d6 core/fastflow and historical Johns' catalog exist; 400-item source is not the current inventory. Verify actual latest approved Rainwright export before item audit.
+- [ ] Apply the [every-item standard](EQUIPMENT_CREATION_AND_INDIVIDUAL_ITEM_REWORK_STANDARD.md) to each affected actual item ID, with full coverage ledger and separate paired equipment reviews. No automatic new rules; current catalog required.
 - [ ] Audit rules terminology and roll ownership for tabletop groups versus old solo assumptions
 - [ ] Cross-check weapons, armor, implants, legal status, price, availability and repair needs
-- [ ] Audit categories of physically nonsensical items and provide playable, bounded alternatives
+- [ ] Review each individual item's function, description, distinctiveness and compatibility; rework weak designs creatively, including internally coherent speculative corporate technologies, and preserve Keeper-approved mechanical fields. Category-level review does not count.
 - [ ] Ensure zone adjacency, LOS, cover, movement, wound, ammo, strain and stress are consistent
 - [ ] Integrate social, stealth, chases, environmental hazards, investigation and consequences
 - [ ] Balance synthetic/human backgrounds without forcing personhood or mortality assumptions
