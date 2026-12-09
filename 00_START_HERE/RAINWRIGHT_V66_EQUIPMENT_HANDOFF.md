@@ -3,7 +3,7 @@
 The human Keeper supplied `Port_Meridian_Rainwright_v66_Master_Gun_Mod_Refit.html` as the actual master file, and requested preparation for a new chat, not immediate item edits. This document supersedes earlier missing-export notices for this workstream. The current equipment baseline has been inspected and extracted without changing the source. Start here in a fresh equipment development chat.
 
 ## Active continuation override — 2026-12-09
-[CW00/CW01-A verified checkpoint](RAINWRIGHT_CW00_CW01A_CHECKPOINT.md) supersedes earlier routing-pending and zero-reviewed statements in this original intake record. CW00 preparation complete; latest CR05 312/323 individually editorial reviewed, 11 not drafted. CW11 next. CR01–05 pass with deferrals; expanded action/reaction/multishot creative direction, targeted refresh CW14/CR07, independent field gear. Mechanics/economy/runtime remain deferred.
+[CW00/CW01-A verified checkpoint](RAINWRIGHT_CW00_CW01A_CHECKPOINT.md) supersedes earlier routing-pending and zero-reviewed statements in this original intake record. CW00 preparation complete; latest CW11 315/323 researched or reviewed (312 CR01–05 editorial reviewed + 3 CW11 drafts); 8 not drafted. Three separate provisional technology concepts. CW12 next, then CR06. Full-library foundation, independent field gear, expanded action economy and targeted refresh remain binding. Mechanics/economy/runtime deferred.
 
 ## 1. Exact source and persistent files
 | Artifact | Personal Library filename / identifier | Size (bytes) | SHA-256 |
