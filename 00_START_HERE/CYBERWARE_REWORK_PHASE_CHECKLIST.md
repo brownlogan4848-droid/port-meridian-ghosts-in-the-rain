@@ -1,11 +1,13 @@
 # PORT MERIDIAN — CYBERWARE CREATION, EXPANSION & INDIVIDUAL REWORK
 **v1.0 · 2026-12-09 · Human Keeper approved cyberware-first planning.**
-**Status:** CW00 complete; CW01–08 CR01–04 editorial passes with deferrals; CW09 19/19 researched drafts with static checks. 284/323 cumulative, 39 not drafted. CW10 next then CR05. [Latest checkpoint](RAINWRIGHT_CW00_CW01A_CHECKPOINT.md).
+**Status:** CW00 complete; CW01–08 CR01–04 editorial passes with deferrals; CW09 19/19 and CW10 28/28 researched drafts with static checks. 312/323 cumulative, 11 not drafted. Mandatory CR05 next. [Latest checkpoint](RAINWRIGHT_CW00_CW01A_CHECKPOINT.md).
 [Individual item standard](EQUIPMENT_CREATION_AND_INDIVIDUAL_ITEM_REWORK_STANDARD.md) · [Expanded Creative Bible](PORT_MERIDIAN_CREATIVE_INSPIRATION_AND_RESEARCH_BIBLE.md) · [Current catalog router](../04_EQUIPMENT/JOHNS_SHOP.md) · [World technology](../02_WORLD/global/TECHNOLOGY_CYBERNETICS_MACHINES_AND_PHYSICAL_LIMITS.md) · [Body and medicine](../02_WORLD/16A_THE_BODIES_WE_INHERITED.md) · [Memory and control](../02_WORLD/16C_MEMORY_AND_THE_LIMITS_OF_CONTROL_KEEPER.md).
 
 **Research correction:** CR01 22 implants corrected, 16 description edits, 9 newly recorded and 2 clarified exception proposals; 75 cumulative. 29 future-neighbor dependencies; economy and live mechanics deferred.
 
 ## 0. Objective and creative mandate
+**Keeper clarification (2026-12-09):** Preserve the excellent cyberware already developed. At CW14/CR07 perform a targeted creative refresh of earlier designs under the full-library foundation, retaining strong items and refining only genuinely weak, generic, redundant or overly constrained concepts; no wholesale restart. Field gear must have meaningful independent capabilities (transferability, independent deployment, shared access, replaceable components, larger capacity, stand-off sensing, environmental manipulation, portable supplies), not be inferior implants. Assess actual items individually, do not artificially weaken cyberware to differentiate gear. Keep all approved mechanics and prices until authorized implementation.
+
 **Controlling equipment inspiration directive (2026-12-09):** The complete approved creative and technical library collectively forms the foundation of **all equipment design**. No two franchises, including Blade Runner and Detroit: Become Human, have automatic priority over the others for gear. Choose the strongest relevant concepts from the entire library for each actual item, consult source evidence and synthesize boldly into original Port Meridian technology. Do not require every title in each record, or mechanically name-drop sources. Setting canon remains binding; earlier world-lore emphasis is not a gear hierarchy. Replaces any older equipment wording that treats Blade Runner/Detroit as the principal foundation or everything else as supplementary.
 
 Cyberware is first. Design every individual implant, augmentation, integrated system and relevant variant to deserve its place. Strong identity and cinematic effects outweigh forced compatibility with today's 3d6 mechanics. The Keeper explicitly authorizes concepts that can break the existing system, including exceptional action, perception, mobility, defensive, offensive or other effects, and speculative corporate phase/nanotech. Design them boldly; a novel mechanic can be written as a clearly tagged **proposed device-specific exception**, with the functional intent, interaction/conflict with current rules and possible consequences recorded, not watered down to a +1 or arbitrary per-fight limitation. No need for routine creative permission. Actual global rules, published item stats/price, PC builds and live site do not change by implication: the Keeper decides implementation. Ordinary useful implants need not become superweapons. No magical/alien cosmology, unlimited omnipotence, unsupported real science claims or real-world weapon construction instructions. The existing every-item ten-step standard remains binding; its creative/mechanical boundary is updated by this latest instruction.
@@ -99,13 +101,15 @@ At every phase report actual reviewed/remaining counts and ID manifest, notewort
 | CW07 | 13/13 individually reviewed; CR04 editorial pass with deferred dependencies |
 | CW08 | 29/29 individually reviewed; CR04 editorial pass with deferred dependencies |
 | CW09 | 19/19 researched drafts and static checks; CR05 pending |
-| CW10–CW14 | NOT STARTED; CW10 next |
+| CW10 | 28/28 researched drafts and static checks; CR05 pending |
+| CW11–CW14 | NOT STARTED; CW11 after CR05 |
 | CR01 | EDITORIAL PASS WITH DEFERRED DECISIONS — [report](CR01_SENSORY_NEURAL_CORRECTIVE_REVIEW.md) |
 | CR02 | EDITORIAL PASS WITH DEFERRED DEPENDENCIES — [report](CR02_UPPER_BODY_MOBILITY_CORRECTIVE_REVIEW.md) |
 | CR03 | EDITORIAL PASS WITH DEFERRED DEPENDENCIES — [report](CR03_DEFENSIVE_BIOLOGICAL_CORRECTIVE_REVIEW.md) |
 | CR04 | EDITORIAL PASS WITH DEFERRED DEPENDENCIES — [report](CR04_CONCEALMENT_ELECTRONICS_CORRECTIVE_REVIEW.md) |
-| CR05–CR07 | PENDING |
-| Reviewed current cyberware | 284/323 researched or editorial reviewed; 39 not drafted |
-| New/revised items | 0 new; 284 drafts (90 refine / 194 rework), 215 proposed exceptions; no live changes |
+| CR05 | NEXT — mandatory 47-item corrective review |
+| CR06–CR07 | PENDING |
+| Reviewed current cyberware | 312/323 researched or editorial reviewed; 11 not drafted |
+| New/revised items | 0 new; 312 drafts (100 refine / 212 rework), 237 proposed exceptions; no live changes |
 | World phases | 01–17 DONE; 18 next; R09 waiting |
-**Next actionable step:** CW10 28 integrated weapon/combat implants, then mandatory CR05 47-item corrective review. Full approved inspiration library is equipment foundation; carry prior dependencies and regeneration gap CW11/CW14.
+**Next actionable step:** CR05 47-item review, then CW11/CW12. CW14/CR07 targeted creative refresh; future field gear must have independent value.
