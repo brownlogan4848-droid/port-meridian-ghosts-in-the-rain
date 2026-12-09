@@ -1,0 +1,67 @@
+# RAINWRIGHT V66 — EQUIPMENT DEVELOPMENT HANDOFF
+**2026-12-09 · ACTIVE SOURCE ROUTER · human Keeper collaboration, not gameplay.**
+The human Keeper supplied `Port_Meridian_Rainwright_v66_Master_Gun_Mod_Refit.html` as the actual master file, and requested preparation for a new chat, not immediate item edits. This document supersedes earlier missing-export notices for this workstream. The current equipment baseline has been inspected and extracted without changing the source. Start here in a fresh equipment development chat.
+
+## 1. Exact source and persistent files
+| Artifact | Personal Library filename / identifier | Size (bytes) | SHA-256 |
+|---|---|---:|---|
+| Original HTML, unchanged | Port_Meridian_Rainwright_v66_Master_Gun_Mod_Refit(1).html · libfile_46bd6e25d23c8191afb389d8710f7a66 · backing file_00000000d42081f5968f83c58b7cd9a3 | 34653754 | 3457349f0a8c4aed306ae628ae52e84fe6d4611d73fbcb5f9dccbfcbedd5084b |
+| Exact decoded player DATA array, no item changes | Rainwright_v66_catalog_baseline.json · libfile_2066dd24ba688191b860d2a2d8201352 · backing file_00000000de7081f582d4c79eda5198ca | 4385005 | 5f3b379cda3585d8b7ab27ad89ed7e9caec9af4c58fc0d1f2ac464ed363294a7 |
+| Initial all-department coverage manifest (CSV) | Rainwright_v66_item_coverage_manifest.csv · libfile_1361fe12e228819198a3ae18140ab22c · backing file_000000003cf081f5bdc57030a17b258a | 130969 | d3a8f70408ba9790bd557b69acfbf791df99f9a16035a9235de7cf29804d5060 |
+
+All three copies were successfully saved to the user's personal Library. The Library assigned the HTML a duplicate-safe (1) suffix because the original filename already existed. The original upload's exact bytes were read and hashed, and the extracted JSON was parsed again and compared to the source array. The 34.65 MB standalone HTML and 4.39 MB data payload are **not stored as Git blobs**; this repository records the authoritative source metadata and workflow, and the user should attach the original HTML or locate the exact Library copy in the next chat. Never choose a similarly named file merely by its title. Revalidate hashes when resuming baseline work. Later user-approved versions supersede this baseline only with an explicit version/change manifest. Do not publish, expose, decrypt or remove the encrypted Keeper vault; preserve the entire standalone file including non-equipment features and hidden content.
+
+## 2. Observed baseline, not review completion
+Static extraction of the HTML's JSON-string `const PLAYER_DOC`, then the embedded player terminal's `const DATA` JSON array, yielded **1,573 records / 1,573 unique IDs**, all 12 fields, all with object metadata in position 11. `KEYS` is exactly `["id","name","department","tier","price","effect","tradeoff","stats","compatibility","style","modular","rules"]`. Preserve positional schema, Unicode, IDs and every metadata field, including nested balance/signature, existing refits and unknown future fields. Outer title says v63, player title v64, gun-mod records say v66. The user-supplied filename and byte fingerprint identify this baseline; stale display labels alone are not evidence of version or item loss. No browser runtime test, decrypted Keeper-catalog comparison or item review was performed. The counts are for the actual embedded public/player DATA array; do not claim that encrypted content or locally saved custom items were inventoried.
+
+| Department | Count |
+|---|---:|
+| Field gear | 436 |
+| Cyberware | 323 |
+| Gun mods | 217 |
+| Melee mods | 142 |
+| Firearms | 129 |
+| Melee | 86 |
+| Special Ammunition | 70 |
+| Armor | 70 |
+| Vehicle mods | 68 |
+| Services & Vouchers | 32 |
+| **Total** | **1573** |
+
+All-department tier counts ST 563, RA 530, EX 259, LQ 221. Cyberware tier counts RA 120, ST 99, EX 57, LQ 47. Existing cyberware disciplines are:
+| Discipline | Count |
+|---|---:|
+| Cyberlimbs | 75 |
+| Neuralware | 68 |
+| Internal | 64 |
+| External | 33 |
+| Cyberoptics | 31 |
+| Cyberaudio | 27 |
+| Implant upgrades | 18 |
+| Fashionware | 4 |
+| Borgware | 3 |
+| **Total** | **323** |
+
+The manifest includes every ID, name, department, tier, price and available cyberware discipline/region/lineage/family. All 323 cyberware records are UNREVIEWED under the new standard; 1,250 non-cyberware records are CROSS_REFERENCE_ONLY. Primary phase, secondary tags, comparison IDs, disposition and exception status are deliberately unfilled. Prior v62/v64/etc metadata is historical work to preserve/evaluate, not proof that the new ten-step review is complete. The 18 upgrades may span functional phases; give them explicit host compatibility review and coverage. Fashionware and Borgware each receive substantive review despite small counts.
+
+## 3. Read these in order in a new chat
+1. [AGENTS.md](../AGENTS.md) (human Keeper, not an active campaign).
+2. This handoff, including file fingerprints and scope.
+3. [Every-item creation/rework standard](EQUIPMENT_CREATION_AND_INDIVIDUAL_ITEM_REWORK_STANDARD.md).
+4. [Complete expanded inspiration library](PORT_MERIDIAN_CREATIVE_INSPIRATION_AND_RESEARCH_BIBLE.md).
+5. [CW00–14 and CR01–07 phase checklist](CYBERWARE_REWORK_PHASE_CHECKLIST.md).
+6. [Review protocol](BI_PHASE_WORLD_REVIEW_PROTOCOL.md) and [shop source router](../04_EQUIPMENT/JOHNS_SHOP.md).
+Read actual current relevant catalog records as needed; the historic 400-item repository inventory is NOT the master. Do not fetch old campaign state or start a roleplay session.
+
+## 4. Next action
+CW00 planning, source acquisition, exact static extraction, unique-ID/schema/count baseline and initial manifest DONE. Remaining CW00: materialize/verify actual master and JSON; route each of the 323 cyberware IDs to one functional work package using actual descriptions (plus secondary tags), reconcile nine actual disciplines, check 18 upgrades and their hosts, seed full 1,573-record functional fingerprint index and flag actual potential cross-department overlaps. Compare actual interfaces and family fields, not only names. Keep earlier gun-mod work and all other departments unchanged while cyberware is the active workstream. No arbitrary quotas; every actual record must eventually receive its own ten-step review when its department is active. All 10 departments will ultimately need the same creative direction, individual quality process and cross-catalog comparisons; plan each later department using actual baseline and completed dependencies, rather than inventing an approval/order for them now. Complete CW00 then start CW01 when directed; after every two phases perform real CR corrective review. Do not skip ahead, declare missing current inventory again when the verified file is supplied, or claim unperformed runtime tests.
+
+**Creative freedom:** apply all approved sources, including Predator, Marvel selectively, Watch Dogs, Splinter Cell, both Total Recalls, Metal Gear/Solid Snake, Advanced Warfare, Crysis, Titanfall, Deus Ex, Cyberpunk and the full library. Blade Runner and Detroit remain thematic primary. Existing rules need not limit creative concepts. Design rare nanotech, phasing, bio-integrated and extraordinary cyberware where genuinely useful; record proposed device-specific mechanical exceptions, not automatic global rule changes. Descriptions/function first, no arbitrary once-per-fight restrictions. Preserve excellent items; rework weak ones; compare real practical utility across the entire catalog. No copying protected expression; no real-world dangerous construction instructions.
+
+## 5. Safe extraction and future integration
+Use Python in a working container. Parse HTML as text, not executed JavaScript; do not run the uploaded code just to extract the data. Find the outer PLAYER_DOC assignment, use json.JSONDecoder.raw_decode on the full string with the position after the assignment (returned end index is ABSOLUTE), then find the inner DATA assignment and parse it identically. Validate KEYS and count/ID set. Decode only the public player document, not the encrypted vault. For future authorized HTML edits, preserve unchanged records, metadata, all unrelated UI, atlas, character rules, encrypted Keeper payload and adventure functions; do not rebuild from scratch or blindly replace a globally matching substring. Preserve safe JavaScript string serialization/escaping of embedded HTML and script closers. Inspect actual dynamic overlays and public/Keeper shop synchronization before claiming integrated edits; static array checks alone do not certify live behavior. Keep a baseline backup, exact ID change manifest, new output version, checksums and a downloadable file. Never overwrite the immutable v66 reference.
+
+## 6. Fresh-chat prompt (copy with original file)
+Connect to GitHub brownlogan4848-droid/port-meridian-ghosts-in-the-rain on main. I am the human Keeper. This is equipment development, not gameplay. Read AGENTS.md, 00_START_HERE/RAINWRIGHT_V66_EQUIPMENT_HANDOFF.md, 00_START_HERE/EQUIPMENT_CREATION_AND_INDIVIDUAL_ITEM_REWORK_STANDARD.md, 00_START_HERE/PORT_MERIDIAN_CREATIVE_INSPIRATION_AND_RESEARCH_BIBLE.md and 00_START_HERE/CYBERWARE_REWORK_PHASE_CHECKLIST.md. Use my attached v66 Master Gun Mod Refit HTML (or the exact verified Library copy) as source of truth, not old GitHub catalogs. We have 1,573 embedded items including 323 cyberware, with every item still unreviewed under our NEW standard. Finish CW00 functional routing and whole-catalog cross-reference index, then follow the cyberware checklist. Give every category its fair share. Apply the ten-step process to each item, no sampling. Use all relevant inspirations boldly and allow concepts that break existing mechanics; focus on what the item actually does and its cinematic identity. Preserve excellent designs and prior gun-mod work; cross-reference every device against functional alternatives, avoid redundant useless items, and record proposed mechanical changes separately. After every two phases, actually re-read and correct every touched item. Save and verify real checkpoint progress; preserve HTML UI, map, character data and private Keeper content. Do not advance world lore, change unrelated categories or start a campaign. Only claim tests actually performed. Start by completing CW00.
+ 
+**Checkpoint:** source handoff only, no cyberware revisions, no new items, 0/14 development phases, 0/7 reviews. World lore 17 complete, 18 next, R09 pending. 
