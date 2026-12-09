@@ -1,6 +1,6 @@
 # PORT MERIDIAN — Special Ammunition Creation, Expansion & Individual Rework
 **SA00–SA08 + SAR01–04 · 2026-12-09 · Human Keeper authorized**
-**Active status: SA01 complete; SA02 next; SAR01 pending. 9/70 individually developed, 61 remaining; one separate provisional concept; no new inventory IDs or live changes.**
+**Active status: SA02 complete; SAR01 next. 15/70 individually developed, 55 remaining; three separate provisional concepts, 13 proposed exceptions; no new inventory IDs or live changes.**
 
 ## 0. Source of truth and inherited standards
 Use the verified `Port_Meridian_Rainwright_v68_Cyberware_Master.html`, SHA-256 `8fb3e8db1b99cb19bb96ebc7c632108ef25b59d0def753fe1be94d658d25dc27` (35,206,691 bytes; Library `libfile_e7ac1ecd75a48191b4468c70222a75cc`, backing `file_000000003fc081f5a2f728bdb8b80b09`). CR07 archive `libfile_2341b7f5c35c81919df50513589e8fc7`, backing `file_00000000abf481f5ab590ae0944775e4`, SHA-256 `1cc9e5dd202cd291aa29891c60862c5c2792cd1b6dd5745c6037d8de5113f4d6` remains canonical cyberware editorial source. Do not substitute v66/v67, legacy 400/1,338 catalogues or old shop summaries. All 323 cyberware primary descriptions match CR07 and all 1,250 noncyberware rows match v66; 235 CR07 internal checksums verified. No native encrypted Keeper vault access. Preserve maps, saves, character system, existing cyberware and all unrelated systems.
@@ -72,8 +72,8 @@ Before release, verify actual original master fingerprint, reversible protected 
 |---|---|
 | SA00 | DONE — exact 70 routes and current full catalog extraction, source seeds, 30 host links, 4,200 candidate neighbors; no individual item development |
 | SA01 | COMPLETE — 9/9 developed; 5 rework / 4 refine; 1 provisional concept; SAR01 pending |
-| SA02 | NEXT — six actual items and justified gaps |
-| SAR01 | WAITING for SA02; review SA01–02 before SA03 |
+| SA02 | COMPLETE — 6/6 developed; 3 rework / 3 refine; 2 provisional concepts; SAR01 pending |
+| SAR01 | NEXT — mandatory paired/cumulative review of 15 originals and 3 provisional concepts |
 | SA03 | PENDING |
 | SA04 | PENDING |
 | SAR02 | WAITING for SA03–04 |
@@ -84,9 +84,9 @@ Before release, verify actual original master fingerprint, reversible protected 
 | SA08 | PENDING |
 | SAR04 | WAITING for SA07–08 |
 | SA-RELEASE | PENDING |
-| Original item development | 9/70; 61 remaining; 7 original-item proposals, 1 provisional concept; no new inventory IDs |
+| Original item development | 15/70; 55 remaining; 13 original-item proposals, 3 provisional concepts; no new inventory IDs |
 
-**Next actionable step:** SA02, all six exact IDs in manifest; then SAR01 paired corrective review. Continue only on user message. No gameplay or world movement. The Keeper can simply request the next phase. This roadmap does not approve a new rule or deploy a new HTML.
+**Next actionable step:** SAR01, all 15 developed original records and 3 provisional concepts; complete the paired and cumulative corrective review before SA03. Continue only on user message. No gameplay or world movement. The Keeper can simply request the next phase. This roadmap does not approve a new rule or deploy a new HTML.
 
 ## Persistent SA00 checkpoint
 `Rainwright_SA00_ammunition_checkpoint.zip` · Library `libfile_f2e45e81e48c819182f6270288b9aa2e` · backing `file_00000000f09c81f5847d15e8916a86ce` · 643,177 bytes · SHA-256 `e1e81eec61f887b84bf15c89aef51b4dbeecfa7224a40c9738d6b8fa999d191a`. Internal archive checksums verified. Use v68 master, this roadmap and SA00 package for continuation; SA01 next. Original master unchanged.
@@ -94,3 +94,7 @@ Before release, verify actual original master fingerprint, reversible protected 
 
 ## ACTIVE EQUIPMENT WORKSTREAM — SA01 complete; SA02 next (2026-12-09)
 [SA01 development report](SA01_IMPACT_AMMUNITION_DEVELOPMENT.md). 9/70 original ammunition records individually developed (5 rework, 4 refine); 61 remain. Seven original-item proposals and one provisional Bellburst Pulse Rounds concept, none implemented. 51 named comparisons, 24 individual source applications, four existing named-host links retained. Verified archive Rainwright_SA01_impact_ammunition_checkpoint.zip · Library libfile_624d1779d9288191aa5a9e6865539877 · backing file_00000000befc81f5912d1c6d2892dd49 · 1,267,672 bytes · SHA-256 82cbcb2479b20204438432a741c9637a2965460a2fd2546029bc95dddf87506d; saved bytes and 32 internal checksums verified. Original v68 master unchanged; all 1,573 original rows preserved, including 323 corrected cyberware. Next SA02 (six thermal/cryogenic/energetic items plus justified gaps), then SAR01 mandatory actual paired review before SA03. No approved mechanical or live HTML changes. All previous directives remain binding.
+
+
+## ACTIVE EQUIPMENT WORKSTREAM — SA02 complete; SAR01 next (2026-12-09)
+[SA02 development report](SA02_THERMAL_AMMUNITION_DEVELOPMENT.md). Six original items individually developed (3 rework, 3 refine), 15/70 cumulative, 55 remaining; 13 original-item proposals and 3 separate provisional concepts, none implemented. 12 researched source entries, 31 individual applications across 10 franchise families, 48 named comparisons, six prior relationships rechecked. RWGM015 and RWGM025 host/lot overlapping thermal riders flagged; exact links preserved. Verified archive Rainwright_SA02_thermal_ammunition_checkpoint.zip · Library libfile_b8b757bcdff481919654ff4c420fa4d3 · backing file_00000000cb5c81f5829405026ca87969 · 1,878,283 bytes · SHA-256 7eb7035ab5dc3e52b31b78eeb66a1f950db501e783701441dc5b72443fb03a13. Saved bytes and 50 internal checksums verified. All original v68 rows recover exactly; 323 cyberware and nine SA01 drafts unchanged. **Next SAR01: actual comprehensive paired and cumulative review of all 15 original items and three provisional concepts before SA03.** No live HTML or approved mechanical changes. Full creative foundation, independent equipment value, primary prose replacement and individual research remain binding.
