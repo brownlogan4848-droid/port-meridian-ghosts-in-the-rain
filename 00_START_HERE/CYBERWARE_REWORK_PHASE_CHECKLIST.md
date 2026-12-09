@@ -1,6 +1,6 @@
 # PORT MERIDIAN — CYBERWARE CREATION, EXPANSION & INDIVIDUAL REWORK
 **v1.0 · 2026-12-09 · Human Keeper approved cyberware-first planning.**
-**Status:** CW14 complete with integration deferrals; CR07 next. 323/323 individual drafts; 13 selective refreshes, 310 unchanged; 250 proposed exceptions.
+**Status:** CR07 editorial pass with deferred dependencies; 323/323 descriptive profiles integrated into v67 master. 250 proposed exceptions remain unimplemented.
 [Individual item standard](EQUIPMENT_CREATION_AND_INDIVIDUAL_ITEM_REWORK_STANDARD.md) · [Expanded Creative Bible](PORT_MERIDIAN_CREATIVE_INSPIRATION_AND_RESEARCH_BIBLE.md) · [Current catalog router](../04_EQUIPMENT/JOHNS_SHOP.md) · [World technology](../02_WORLD/global/TECHNOLOGY_CYBERNETICS_MACHINES_AND_PHYSICAL_LIMITS.md) · [Body and medicine](../02_WORLD/16A_THE_BODIES_WE_INHERITED.md) · [Memory and control](../02_WORLD/16C_MEMORY_AND_THE_LIMITS_OF_CONTROL_KEEPER.md).
 
 **Research correction:** CR01 22 implants corrected, 16 description edits, 9 newly recorded and 2 clarified exception proposals; 75 cumulative. 29 future-neighbor dependencies; economy and live mechanics deferred.
@@ -114,8 +114,8 @@ At every phase report actual reviewed/remaining counts and ID manifest, notewort
 | CR04 | EDITORIAL PASS WITH DEFERRED DEPENDENCIES — [report](CR04_CONCEALMENT_ELECTRONICS_CORRECTIVE_REVIEW.md) |
 | CR05 | EDITORIAL PASS WITH DEFERRED DEPENDENCIES — [report](CR05_UTILITY_COMBAT_CORRECTIVE_REVIEW.md) |
 | CR06 | EDITORIAL PASS WITH DEFERRED DEPENDENCIES — [report](CR06_WHOLE_BODY_EXPERIMENTAL_CORRECTIVE_REVIEW.md) |
-| CR07 | NEXT — mandatory final paired and cumulative corrective review |
-| Reviewed current cyberware | 323/323 individually drafted; 13 CW14 refreshes; CR07 final cumulative review pending |
-| New/revised items | 0 new inventory IDs; 323 drafts (104 refine / 219 rework), 250 proposed exceptions; 5 earlier future concepts + 13 provisional concepts; no live changes |
+| CR07 | EDITORIAL PASS WITH DEFERRED DEPENDENCIES — [report](CR07_FINAL_CYBERWARE_CORRECTIVE_REVIEW.md); v67 master released |
+| Reviewed current cyberware | 323/323 editorial designs; CR07 corrected 21 paired items and reconciled cumulative coverage |
+| New/revised items | 0 new inventory IDs; 323 drafts (104 refine / 219 rework), 250 proposed exceptions; 5 earlier future concepts + 13 provisional concepts; v67 descriptive integration only; no approved mechanics changed |
 | World phases | 01–17 DONE; 18 next; R09 waiting |
-**Next actionable step:** CR07 final paired and cumulative corrective review. Inspect CW13 and CW14 touched records, new concept, and all 323-item coverage; confirm internal dependencies and carry external deferrals. See [CW14 report](CW14_RECONCILIATION_DEVELOPMENT.md).
+**Next actionable step:** Keeper-directed next equipment department and its roadmap. Carry 221 external dependencies; preserve v67 and original v66, independent field gear, full-library foundation and proposed-only mechanics.
