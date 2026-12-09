@@ -3,7 +3,7 @@
 The human Keeper supplied `Port_Meridian_Rainwright_v66_Master_Gun_Mod_Refit.html` as the actual master file, and requested preparation for a new chat, not immediate item edits. This document supersedes earlier missing-export notices for this workstream. The current equipment baseline has been inspected and extracted without changing the source. Start here in a fresh equipment development chat.
 
 ## Active continuation override — 2026-12-09
-[CW00/CW01-A verified checkpoint](RAINWRIGHT_CW00_CW01A_CHECKPOINT.md) supersedes earlier routing-pending and zero-reviewed statements in this original intake record. CW00 preparation complete; latest CW14 323/323 implants individually drafted, 13 targeted refreshes and 310 preserved; 250 proposed exceptions. Thirteen separate provisional concepts and five earlier future concepts. CR07 next: final paired and cumulative corrective review. See [CW14 report](CW14_RECONCILIATION_DEVELOPMENT.md). Full-library foundation, independent field gear, expanded action economy and selective refresh remain binding. Mechanics/economy/runtime deferred.
+[CW00/CW01-A verified checkpoint](RAINWRIGHT_CW00_CW01A_CHECKPOINT.md) supersedes earlier routing-pending and zero-reviewed statements in this original intake record. CW00 preparation complete; latest CR07 editorial pass with deferrals. v67 descriptive master released with all 323 cyberware profiles, 250 unimplemented exceptions and 18 read-only research concepts. Exact original v66 remains immutable. Use [CR07 report and verified Library pointers](CR07_FINAL_CYBERWARE_CORRECTIVE_REVIEW.md); next department requires Keeper direction.
 
 ## 1. Exact source and persistent files
 | Artifact | Personal Library filename / identifier | Size (bytes) | SHA-256 |
