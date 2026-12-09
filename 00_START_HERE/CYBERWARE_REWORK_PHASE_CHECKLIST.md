@@ -1,9 +1,9 @@
 # PORT MERIDIAN — CYBERWARE CREATION, EXPANSION & INDIVIDUAL REWORK
 **v1.0 · 2026-12-09 · Human Keeper approved cyberware-first planning.**
-**Status:** CW00 complete; CW01 48/48 and CW02 56/56 researched drafts, 104/323 cumulative, 219 not drafted. Residual comparison/QC and CR01 mandatory review OPEN; no final certification. [Latest checkpoint](RAINWRIGHT_CW00_CW01A_CHECKPOINT.md).
+**Status:** CW00 complete; CW01 48/48 and CW02 56/56 individually reviewed, CR01 editorial PASS WITH DEFERRED DECISIONS. 104/323 reviewed; 219 not drafted. CW03 next. [CR01 report](CR01_SENSORY_NEURAL_CORRECTIVE_REVIEW.md) · [Latest checkpoint](RAINWRIGHT_CW00_CW01A_CHECKPOINT.md).
 [Individual item standard](EQUIPMENT_CREATION_AND_INDIVIDUAL_ITEM_REWORK_STANDARD.md) · [Expanded Creative Bible](PORT_MERIDIAN_CREATIVE_INSPIRATION_AND_RESEARCH_BIBLE.md) · [Current catalog router](../04_EQUIPMENT/JOHNS_SHOP.md) · [World technology](../02_WORLD/global/TECHNOLOGY_CYBERNETICS_MACHINES_AND_PHYSICAL_LIMITS.md) · [Body and medicine](../02_WORLD/16A_THE_BODIES_WE_INHERITED.md) · [Memory and control](../02_WORLD/16C_MEMORY_AND_THE_LIMITS_OF_CONTROL_KEEPER.md).
 
-**Research correction:** CW02-B all remaining 33 researched drafts, 23 rework/10 refine, 128 named comparison entries including reciprocal links. Sensory Equalizer reference corrected; 66 cumulative proposed exceptions. No live changes.
+**Research correction:** CR01 22 implants corrected, 16 description edits, 9 newly recorded and 2 clarified exception proposals; 75 cumulative. 29 future-neighbor dependencies; economy and live mechanics deferred.
 
 ## 0. Objective and creative mandate
 Cyberware is first. Design every individual implant, augmentation, integrated system and relevant variant to deserve its place. Strong identity and cinematic effects outweigh forced compatibility with today's 3d6 mechanics. The Keeper explicitly authorizes concepts that can break the existing system, including exceptional action, perception, mobility, defensive, offensive or other effects, and speculative corporate phase/nanotech. Design them boldly; a novel mechanic can be written as a clearly tagged **proposed device-specific exception**, with the functional intent, interaction/conflict with current rules and possible consequences recorded, not watered down to a +1 or arbitrary per-fight limitation. No need for routine creative permission. Actual global rules, published item stats/price, PC builds and live site do not change by implication: the Keeper decides implementation. Ordinary useful implants need not become superweapons. No magical/alien cosmology, unlimited omnipotence, unsupported real science claims or real-world weapon construction instructions. The existing every-item ten-step standard remains binding; its creative/mechanical boundary is updated by this latest instruction.
@@ -88,10 +88,12 @@ At every phase report actual reviewed/remaining counts and ID manifest, notewort
 | CW00 plan | DONE |
 | CW00 source acquisition and static baseline | DONE — v66, 1,573 / 323 cyberware; Library copies + hashes in handoff |
 | CW00 functional routing and fingerprint index | DONE — 1,573 records, all 323 routed; candidate retrieval, not final adjudication |
-| CW01 | 48/48 researched drafts; residual comparison/QC closure pending |
-| CW02–CW14 | NOT STARTED |
-| CR01–CR07 | PENDING |
-| Reviewed current cyberware | 104/323 researched drafts; 219 not drafted |
-| New/revised items | 0 new; 104 drafts (41 refine / 63 rework), 66 proposed exceptions; no live changes |
+| CW01 | 48/48 individually reviewed; CR01 editorial pass with deferred decisions |
+| CW02 | 56/56 individually reviewed; CR01 editorial pass with deferred decisions |
+| CW03–CW14 | NOT STARTED; CW03 next |
+| CR01 | EDITORIAL PASS WITH DEFERRED DECISIONS — [report](CR01_SENSORY_NEURAL_CORRECTIVE_REVIEW.md) |
+| CR02–CR07 | PENDING |
+| Reviewed current cyberware | 104/323 editorial reviewed; 219 not drafted |
+| New/revised items | 0 new; 104 drafts (41 refine / 63 rework), 75 proposed exceptions; no live changes |
 | World phases | 01–17 DONE; 18 next; R09 waiting |
-**Next actionable step:** mandatory CR01 full 104-item actual corrective review; close residual checks before CW03.
+**Next actionable step:** CW03 29 routed arms/hands/strength/precision IDs; then CW04 and mandatory CR02. Carry forward CR01 deferred decisions.
