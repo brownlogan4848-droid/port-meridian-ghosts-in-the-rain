@@ -1,6 +1,9 @@
 # PORT MERIDIAN — Special Ammunition Creation, Expansion & Individual Rework
 **SA00–SA08 + SAR01–04 · 2026-12-09 · Human Keeper authorized**
-**Active status: SAR02 editorial pass with deferred dependencies; SA05 next. 26/70 developed and paired reviewed; 44 remain; eight provisional concepts and 24 unimplemented proposals.**
+**Active status: SAR02 editorial pass with deferred dependencies; SA05 next, then combined SA06–07, then SAR03. 26/70 developed; 44 remain. Eight provisional concepts and 24 unimplemented proposals, subject to category-scope review.**
+
+## Controlling Keeper scope and schedule correction
+[Read the binding scope and schedule correction](SPECIAL_AMMUNITION_SCOPE_AND_SCHEDULE_CORRECTION.md). Ammunition must remain ammunition; prioritize distinctive discharge/payload effects. No forced rescue, medical or engineering equipment expansion. SA05 plus combined SA06–07 constitute two development blocks before SAR03. Review previous category-drift candidates; preserve existing items and historical work pending explicit transfer decisions. The latest directive overrides conflicting historical roadmap entries and archive schedules.
 
 ## 0. Source of truth and inherited standards
 Use the verified `Port_Meridian_Rainwright_v68_Cyberware_Master.html`, SHA-256 `8fb3e8db1b99cb19bb96ebc7c632108ef25b59d0def753fe1be94d658d25dc27` (35,206,691 bytes; Library `libfile_e7ac1ecd75a48191b4468c70222a75cc`, backing `file_000000003fc081f5a2f728bdb8b80b09`). CR07 archive `libfile_2341b7f5c35c81919df50513589e8fc7`, backing `file_00000000abf481f5ab590ae0944775e4`, SHA-256 `1cc9e5dd202cd291aa29891c60862c5c2792cd1b6dd5745c6037d8de5113f4d6` remains canonical cyberware editorial source. Do not substitute v66/v67, legacy 400/1,338 catalogues or old shop summaries. All 323 cyberware primary descriptions match CR07 and all 1,250 noncyberware rows match v66; 235 CR07 internal checksums verified. No native encrypted Keeper vault access. Preserve maps, saves, character system, existing cyberware and all unrelated systems.
@@ -26,11 +29,11 @@ Read the live checkpoint, `EQUIPMENT_CREATION_AND_INDIVIDUAL_ITEM_REWORK_STANDAR
 | SA04 | 9 | Restraint, force transfer & displacement. Capture materials, barriers, momentum manipulation, non-damaging contact, specialized restraint and utility applications. Compare field restraints, powered mods and cyberware. |
 | SAR02 | — | Mandatory paired/cumulative review SA03–04; recheck overlaps with SA01–02. |
 | SA05 | 14 | Light, sound, signatures & decoys. Illumination, acoustic cues, visual/thermal projections, concealment and material/sensor interaction; distinguish light from cover, observation from proof. |
-| SA06 | 16 | Marking, sensing, navigation & deployable intelligence. Tags, trail markers, local optical/audio devices, scout cameras, drones, evidence support. Keep actual sensing, authorization, signal reach and evidence provenance separate from certainty. |
-| SAR03 | — | Mandatory paired/cumulative review SA05–06, earlier signature and system dependencies. |
-| SA07 | 14 | Rescue, access, engineering & support. Lines, relief supplies, emergency supports, repair materials, evacuation aids, transient shielding and environmental equipment; independent field alternatives must remain useful. |
+| SA06 | 16 | Marking, sensing, navigation & deployable intelligence (combined with SA07). Tags, trail markers, local optical/audio devices, scout cameras, drones, evidence support. Keep actual sensing, authorization, signal reach and evidence provenance separate from certainty. |
+| SA07 | 14 | Specialist utility ammunition (combined with SA06). Review all original payloads and dedicated launcher consumables; retain useful cartridge effects, propose transfers/consolidation for off-category designs. No rescue-tool expansion. |
+| SAR03 | — | Mandatory review of all 44 SA05–07 originals, new concepts, earlier scope candidates and cumulative dependencies. |
 | SA08 | 0 additional baseline | Experimental gaps, combinations & integration reconciliation. Fictional phase/material reconfiguration, adaptive and cooperative payload concepts, rare legacy/corporate designs; assess useful gaps without quotas, reconcile all 70 originals and any new concepts, compatibility and actual UI/rule paths. |
-| SAR04 | — | Mandatory final paired + cumulative corrective review SA07–08 and all 70 records plus proposals. Resolve outstanding editorial issues; distinguish runtime/fit/approval deferrals. |
+| SAR04 | — | Mandatory final cumulative corrective review after SA08 of all 70 records plus remaining proposals. Resolve outstanding editorial issues; distinguish runtime/fit/approval deferrals. |
 | SA-RELEASE | — | After SAR04, generate new standalone master from v68, primary descriptions replaced, approved mechanics separately preserved; validate all 70, protected 1,503 other records, actual UI, save/version boundaries and checksum. Keeper-requested download. No auto-activation of proposed effects. |
 
 Every existing ID belongs to exactly one primary phase. Secondary tags are links not extra coverage. All 70 are assigned in `SA00_phase_routes.json` and `SA00_coverage_manifest.csv`. This order is an editorial planning decision, not a classification change to inventory. SA03 and SA08 have small/zero existing counts because the actual stock has gaps; their workload is gap exploration. Larger phases may be split into checkpointed batches without advancing phase number or bypassing the next SAR gate. SA00 is preparation, not one of the two development phases. A pending SAR is always the next task before the next development phase.
@@ -78,15 +81,15 @@ Before release, verify actual original master fingerprint, reversible protected 
 | SA04 | COMPLETE — 9/9 originals; one provisional concept |
 | SAR02 | EDITORIAL PASS WITH DEFERRED DEPENDENCIES — 11 originals and 5 concepts reviewed |
 | SA05 | NEXT — fourteen originals plus justified gaps |
-| SA06 | PENDING |
-| SAR03 | WAITING for SA05–06 |
-| SA07 | PENDING |
+| SA06 | PENDING — combined with SA07 |
+| SA07 | PENDING — combined with SA06, specialist payload scope |
+| SAR03 | WAITING for SA05 and combined SA06–07 |
 | SA08 | PENDING |
-| SAR04 | WAITING for SA07–08 |
+| SAR04 | WAITING for SA08 and final cumulative reconciliation |
 | SA-RELEASE | PENDING |
 | Original item development | 26/70; 44 remaining; 24 original-item proposals, 8 provisional concepts; no new inventory IDs |
 
-**Next actionable step:** SA05, fourteen light/sound/signature/concealment/decoy original items plus justified gaps; then SA06 and mandatory SAR03.
+**Next actionable step:** SA05, fourteen originals, then combined SA06–07 (30 originals), then SAR03 (44 originals plus earlier scope candidates); SA08, SAR04 and SA-RELEASE afterward.
 
 ## Persistent SA00 checkpoint
 `Rainwright_SA00_ammunition_checkpoint.zip` · Library `libfile_f2e45e81e48c819182f6270288b9aa2e` · backing `file_00000000f09c81f5847d15e8916a86ce` · 643,177 bytes · SHA-256 `e1e81eec61f887b84bf15c89aef51b4dbeecfa7224a40c9738d6b8fa999d191a`. Internal archive checksums verified. Use v68 master, this roadmap and SA00 package for continuation; SA01 next. Original master unchanged.
