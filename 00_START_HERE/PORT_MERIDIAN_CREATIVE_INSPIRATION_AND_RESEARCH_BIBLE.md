@@ -7,7 +7,10 @@
 ## Latest Keeper reaffirmation — 2026-12-09
 [Expanded controlling equipment mandate and named corpus](RAINWRIGHT_CW00_CW01A_CHECKPOINT.md) is mandatory on every record. In addition to the existing tables, explicitly include Apex Legends, RoboCop, Elysium, District 9, Upgrade (2018), Vanquish, Killzone, Resistance, Edge of Tomorrow, Ghost Recon: Future Soldier, The Division, Dishonored, Minority Report, Dredd, The Raid, F.E.A.R., Half-Life 2, Mass Effect and 86 — Eighty-Six wherever relevant. These are design sources, not imported canon; verify specific facts where needed. Predator remains major; selective Marvel tech includes material reconfiguration, kinetic absorption, phasing, density, compact deployment, extraordinary prostheses and adaptive armor. Use actual concepts per item, never simply list sources. 
 
-## 1. Primary pillar: BLADE RUNNER across its meaningful forms
+## Actual source research requirement — 2026-12-09
+For every item consult relevant actual source materials and record concrete findings, source location and design transformation. No reliance on genre familiarity or source-name decoration. Technology may serve many occupations and use cases; do not artificially restrict its capabilities to distinguish it from alternatives. See [current checkpoint](RAINWRIGHT_CW00_CW01A_CHECKPOINT.md).
+
+## 1. Primary pillar:  BLADE RUNNER across its meaningful forms
 Treat the different works as **inspirational approaches**, not one canon that we must import. Philip K. Dick's novel and the film continuity differ; multiple screen/game/comic continuities can coexist as adaptations without being equally authoritative for the same fictional event. Our world uses none of those events literally.
 
 ### Philip K. Dick, *Do Androids Dream of Electric Sheep?* (1968)
