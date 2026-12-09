@@ -1,6 +1,6 @@
 # PORT MERIDIAN — CYBERWARE CREATION, EXPANSION & INDIVIDUAL REWORK
 **v1.0 · 2026-12-09 · Human Keeper approved cyberware-first planning.**
-**Status:** CW00 complete; CW01–02 CR01 editorial pass with deferrals; CW03 29/29 and CW04 35/35 researched drafts with static checks. 168/323 cumulative, 155 not drafted. Mandatory CR02 next. [Latest checkpoint](RAINWRIGHT_CW00_CW01A_CHECKPOINT.md).
+**Status:** CW00 complete; CW01–02 CR01 and CW03–04 CR02 editorial passes with deferred decisions/dependencies. 168/323 individually reviewed, 155 not drafted. CW05 next. [Latest checkpoint](RAINWRIGHT_CW00_CW01A_CHECKPOINT.md) · [CR02 report](CR02_UPPER_BODY_MOBILITY_CORRECTIVE_REVIEW.md).
 [Individual item standard](EQUIPMENT_CREATION_AND_INDIVIDUAL_ITEM_REWORK_STANDARD.md) · [Expanded Creative Bible](PORT_MERIDIAN_CREATIVE_INSPIRATION_AND_RESEARCH_BIBLE.md) · [Current catalog router](../04_EQUIPMENT/JOHNS_SHOP.md) · [World technology](../02_WORLD/global/TECHNOLOGY_CYBERNETICS_MACHINES_AND_PHYSICAL_LIMITS.md) · [Body and medicine](../02_WORLD/16A_THE_BODIES_WE_INHERITED.md) · [Memory and control](../02_WORLD/16C_MEMORY_AND_THE_LIMITS_OF_CONTROL_KEEPER.md).
 
 **Research correction:** CR01 22 implants corrected, 16 description edits, 9 newly recorded and 2 clarified exception proposals; 75 cumulative. 29 future-neighbor dependencies; economy and live mechanics deferred.
@@ -90,13 +90,13 @@ At every phase report actual reviewed/remaining counts and ID manifest, notewort
 | CW00 functional routing and fingerprint index | DONE — 1,573 records, all 323 routed; candidate retrieval, not final adjudication |
 | CW01 | 48/48 individually reviewed; CR01 editorial pass with deferred decisions |
 | CW02 | 56/56 individually reviewed; CR01 editorial pass with deferred decisions |
-| CW03 | 29/29 researched drafts and static checks; CR02 pending |
-| CW04 | 35/35 researched drafts and static checks; CR02 pending |
-| CW05–CW14 | NOT STARTED; CW05 after CR02 |
+| CW03 | 29/29 individually reviewed; CR02 editorial pass with deferred dependencies |
+| CW04 | 35/35 individually reviewed; CR02 editorial pass with deferred dependencies |
+| CW05–CW14 | NOT STARTED; CW05 next |
 | CR01 | EDITORIAL PASS WITH DEFERRED DECISIONS — [report](CR01_SENSORY_NEURAL_CORRECTIVE_REVIEW.md) |
-| CR02 | NEXT — mandatory 64-item corrective review |
+| CR02 | EDITORIAL PASS WITH DEFERRED DEPENDENCIES — [report](CR02_UPPER_BODY_MOBILITY_CORRECTIVE_REVIEW.md) |
 | CR03–CR07 | PENDING |
-| Reviewed current cyberware | 168/323 researched or reviewed; 155 not drafted |
-| New/revised items | 0 new; 168 drafts (54 refine / 114 rework), 127 proposed exceptions; no live changes |
+| Reviewed current cyberware | 168/323 individually editorial reviewed; 155 not drafted |
+| New/revised items | 0 new; 168 drafts (54 refine / 114 rework), 129 proposed exceptions; no live changes |
 | World phases | 01–17 DONE; 18 next; R09 waiting |
-**Next actionable step:** CR02 full 64-item corrective review of CW03–04; then CW05. Carry forward CR01 deferrals.
+**Next actionable step:** CW05 13 defensive augmentation IDs, then CW06 42 medical/organ IDs and mandatory CR03. Carry CR01/02 deferrals; especially NRCY063 Brace Feedback in CW05.
