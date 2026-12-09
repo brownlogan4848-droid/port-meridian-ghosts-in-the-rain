@@ -4,13 +4,15 @@
 **Purpose:** The user explicitly selected **Blade Runner** (original book, movies and faithful adaptations) and **Detroit: Become Human** as foundational inspirational touchstones. This guide adds carefully chosen secondary references, honest real-world research, a distinctive Port Meridian creative compass and practical tests for every future sourcebook.
 **Important:** Inspiration is about **technique, atmosphere, ethical tension, materials, institutions and decisions**. Port Meridian is an independent original fictional world with its own 2107 Ghost Program, global 2169 Machine War, eight fortified specialized ports, 3d6 mechanics and characters. Do not transplant protected characters, dialogue, music, logos, plot reveals, distinctive props, corporation names, tests or fictional historical events from any reference.
 
+**Controlling equipment inspiration directive (2026-12-09):** The complete approved creative and technical library collectively forms the foundation of **all equipment design**. No two franchises, including Blade Runner and Detroit: Become Human, have automatic priority over the others for gear. Choose the strongest relevant concepts from the entire library for each actual item, consult source evidence and synthesize boldly into original Port Meridian technology. Do not require every title in each record, or mechanically name-drop sources. Setting canon remains binding; earlier world-lore emphasis is not a gear hierarchy. Replaces any older equipment wording that treats Blade Runner/Detroit as the principal foundation or everything else as supplementary.
+
 ## Latest Keeper reaffirmation — 2026-12-09
 [Expanded controlling equipment mandate and named corpus](RAINWRIGHT_CW00_CW01A_CHECKPOINT.md) is mandatory on every record. In addition to the existing tables, explicitly include Apex Legends, RoboCop, Elysium, District 9, Upgrade (2018), Vanquish, Killzone, Resistance, Edge of Tomorrow, Ghost Recon: Future Soldier, The Division, Dishonored, Minority Report, Dredd, The Raid, F.E.A.R., Half-Life 2, Mass Effect and 86 — Eighty-Six wherever relevant. These are design sources, not imported canon; verify specific facts where needed. Predator remains major; selective Marvel tech includes material reconfiguration, kinetic absorption, phasing, density, compact deployment, extraordinary prostheses and adaptive armor. Use actual concepts per item, never simply list sources. 
 
 ## Actual source research requirement — 2026-12-09
 For every item consult relevant actual source materials and record concrete findings, source location and design transformation. No reliance on genre familiarity or source-name decoration. Technology may serve many occupations and use cases; do not artificially restrict its capabilities to distinguish it from alternatives. See [current checkpoint](RAINWRIGHT_CW00_CW01A_CHECKPOINT.md).
 
-## 1. Primary pillar:  BLADE RUNNER across its meaningful forms
+## 1. Reference family: BLADE RUNNER across its meaningful forms
 Treat the different works as **inspirational approaches**, not one canon that we must import. Philip K. Dick's novel and the film continuity differ; multiple screen/game/comic continuities can coexist as adaptations without being equally authoritative for the same fictional event. Our world uses none of those events literally.
 
 ### Philip K. Dick, *Do Androids Dream of Electric Sheep?* (1968)
@@ -53,7 +55,7 @@ Treat the different works as **inspirational approaches**, not one canon that we
 **Do not import:** individual licensed adventure/case plots, exact test systems, mechanics, characters, art assets or game text. Our 3d6 rules and our 50 core cases remain our own.
 **Sources:** [GOG's 1997 game page](https://www.gog.com/en/game/blade_runner), [Free League licensed RPG](https://freeleaguepublishing.com/games/blade-runner-rpg/), [Case File resource philosophy](https://freeleaguepublishing.com/shop/blade-runner-rpg/asset-pack/).
 
-## 2. Primary pillar: DETROIT: BECOME HUMAN (2018)
+## 2. Reference family: DETROIT: BECOME HUMAN (2018)
 **Learn from:** android personhood made intimate through ordinary domestic life; distinct viewpoints; human violence and human care; the experience of being assigned a useful role and then making a personal choice; forks that actually change relationships and future circumstances.
 **Port Meridian translation:** an awakened synth may want to keep teaching a child, refuse a memory wipe, stay with a human coworker, remain politically neutral, become a soldier, hide from both factions or harm someone out of fear. Human allies and opponents act according to genuine relationships, livelihood and memory. Multiple lines of investigation and different feasible resolutions; consequences carry into later scenes.
 **Do not import:** Connor/Kara/Markus, CyberLife, Jericho, the blue-triangle visual marker, red-wall protest sequences, deviant status as a single binary switch, scripted mass revolution, or a test that declares metaphysical personhood. Our Ghost Program, T.A.S. and Rising remain wholly original and more ambiguous.
@@ -143,15 +145,15 @@ Use Predator (1987), Predator 2 (1990), Predators (2010), The Predator (2018), P
 | Upgrade (2018) | Neural control, integrated AI, mechanical movement and bodily autonomy. |
 | Edge of Tomorrow | Powered military exoskeletons, integrated heavy equipment, mobility; no time loop or aliens. |
 
-**Expanded scope of existing primary/secondary references:** Keep Blade Runner across all previously listed and relevant official book, film, shorts, games, comics and tabletop forms; include The Final Cut explicitly. Detroit remains co-primary. Ghost in the Shell also includes Innocence and Stand Alone Complex, in addition to original manga and 1995 film. Preserve Citizen Sleeper, Disco Elysium, Andor and The Expanse novels/TV. These foundational lenses are never displaced by equipment spectacle.
+**Expanded scope of existing primary/secondary references:** Keep Blade Runner across all previously listed and relevant official book, film, shorts, games, comics and tabletop forms; include The Final Cut explicitly. Detroit remains a full member of the shared inspiration library, with no special equipment-design priority. Ghost in the Shell also includes Innocence and Stand Alone Complex, in addition to original manga and 1995 film. Preserve Citizen Sleeper, Disco Elysium, Andor and The Expanse novels/TV. All of these are available alongside every other approved source; no privileged equipment foundation.
 
 ### Research disciplines and extraordinary fictional technology
 Use verified real-world robotics/AI, neuroscience, cognitive architecture, psychology, prosthetics/cybernetics, medicine/biotechnology, materials, nanotechnology, manufacturing, metamaterials, optics, electromagnetism, energy storage, smart materials, exoskeletons, human-machine interfaces, military/political/corporate history, architecture, urban design, criminology, investigative methods, maritime/coastal engineering, environment/disaster recovery and philosophy/ethics when relevant. Distinguish current science, plausible extrapolation and explicitly fictional breakthrough. No unsupported real-world capability claims. Novel technology remains a proposal until its actual design is reviewed and integrated. **Rare phase and nanotech concepts are expressly authorized creative directions**, not default existing devices; see the item standard for the detailed boundaries, access tiers and descriptions-first process.
 
 ### A deliberate hierarchy
 1. **Port Meridian's existing canon and the Keeper's decisions** are binding.
-2. **Blade Runner + Detroit: Become Human** are persistent high-priority tone and storytelling lenses.
-3. **The approved expanded technical and supporting library** informs individual designs and relevant lore. Predator is a major equipment reference; both Total Recall films, Watch Dogs, Splinter Cell, Metal Gear/Solid Snake, Advanced Warfare, Crysis, selective Marvel and the full library above are included.
+2. **For gear, the entire approved creative and technical library is the shared foundation.** Select sources according to the individual device; no franchise automatically outranks another. For world-lore work the established earlier thematic guidance remains available.
+3. **Individual designs** use verified relevant concepts from any of the approved sources. Predator is a major equipment reference; both Total Recall films, Watch Dogs, Splinter Cell, Metal Gear/Solid Snake, Advanced Warfare, Crysis, selective Marvel and the full library above are included.
 4. **Real-world science, history, law and human geography** ground credible details; speculative breakthroughs may exceed current engineering if internally coherent and clearly fictional. Grounded tone is not a ban on extraordinary technology.
 5. New inspiration can be added to the library with a source, intended use and originality check; it is not secretly added to canon.
 
@@ -230,7 +232,7 @@ Before adopting an inspired idea, ask:
 ## 9. Editorial workflow: always consult this guide
 For authorized equipment work, consult the full item standard and log all ten individual checks for each actual ID, not just a phase summary. Every new worldbuilding phase packet should include:
 ```md
-Primary Blade Runner / Detroit technique:
+Relevant creative sources and techniques (choose across the full library):
 Other inspiration used and why:
 Real-world technical/historical sources:
 Port Meridian-specific transformation:
