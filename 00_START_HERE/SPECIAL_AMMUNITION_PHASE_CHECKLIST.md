@@ -1,6 +1,6 @@
 # PORT MERIDIAN — Special Ammunition Creation, Expansion & Individual Rework
 **SA00–SA08 + SAR01–04 · 2026-12-09 · Human Keeper authorized**
-**Active status: SA04 complete; SAR02 next. 26/70 developed, 44 remaining; eight provisional concepts and 24 unimplemented proposals.**
+**Active status: SAR02 editorial pass with deferred dependencies; SA05 next. 26/70 developed and paired reviewed; 44 remain; eight provisional concepts and 24 unimplemented proposals.**
 
 ## 0. Source of truth and inherited standards
 Use the verified `Port_Meridian_Rainwright_v68_Cyberware_Master.html`, SHA-256 `8fb3e8db1b99cb19bb96ebc7c632108ef25b59d0def753fe1be94d658d25dc27` (35,206,691 bytes; Library `libfile_e7ac1ecd75a48191b4468c70222a75cc`, backing `file_000000003fc081f5a2f728bdb8b80b09`). CR07 archive `libfile_2341b7f5c35c81919df50513589e8fc7`, backing `file_00000000abf481f5ab590ae0944775e4`, SHA-256 `1cc9e5dd202cd291aa29891c60862c5c2792cd1b6dd5745c6037d8de5113f4d6` remains canonical cyberware editorial source. Do not substitute v66/v67, legacy 400/1,338 catalogues or old shop summaries. All 323 cyberware primary descriptions match CR07 and all 1,250 noncyberware rows match v66; 235 CR07 internal checksums verified. No native encrypted Keeper vault access. Preserve maps, saves, character system, existing cyberware and all unrelated systems.
@@ -76,8 +76,8 @@ Before release, verify actual original master fingerprint, reversible protected 
 | SAR01 | EDITORIAL PASS WITH DEFERRED DEPENDENCIES — 15 originals and 3 concepts reviewed |
 | SA03 | COMPLETE — 2/2 originals; 4 provisional concepts; SAR02 pending |
 | SA04 | COMPLETE — 9/9 originals; one provisional concept |
-| SAR02 | NEXT — actual paired/cumulative review of SA03–04 |
-| SA05 | PENDING |
+| SAR02 | EDITORIAL PASS WITH DEFERRED DEPENDENCIES — 11 originals and 5 concepts reviewed |
+| SA05 | NEXT — fourteen originals plus justified gaps |
 | SA06 | PENDING |
 | SAR03 | WAITING for SA05–06 |
 | SA07 | PENDING |
@@ -86,7 +86,7 @@ Before release, verify actual original master fingerprint, reversible protected 
 | SA-RELEASE | PENDING |
 | Original item development | 26/70; 44 remaining; 24 original-item proposals, 8 provisional concepts; no new inventory IDs |
 
-**Next actionable step:** SAR02, actual paired/cumulative review of eleven SA03–04 original items and five new provisional concepts; recheck earlier dependencies before SA05.
+**Next actionable step:** SA05, fourteen light/sound/signature/concealment/decoy original items plus justified gaps; then SA06 and mandatory SAR03.
 
 ## Persistent SA00 checkpoint
 `Rainwright_SA00_ammunition_checkpoint.zip` · Library `libfile_f2e45e81e48c819182f6270288b9aa2e` · backing `file_00000000f09c81f5847d15e8916a86ce` · 643,177 bytes · SHA-256 `e1e81eec61f887b84bf15c89aef51b4dbeecfa7224a40c9738d6b8fa999d191a`. Internal archive checksums verified. Use v68 master, this roadmap and SA00 package for continuation; SA01 next. Original master unchanged.
@@ -110,3 +110,7 @@ Before release, verify actual original master fingerprint, reversible protected 
 
 ## ACTIVE EQUIPMENT WORKSTREAM — SA04 complete; SAR02 next (2026-12-09)
 [SA04 development report](SA04_RESTRAINT_AMMUNITION_DEVELOPMENT.md). Clean restart from verified SA03; nine original records developed (4 refine, 5 rework), 26/70 cumulative, 44 remaining. One provisional concept (8 cumulative), nine proposed exceptions (24 cumulative). Eight source entries/29 individual applications; 53 new named comparisons (214 cumulative), 15,721 candidate scores/600 departmental candidates. Four new exact host links preserved; Vector Mercy legacy frequency discrepancy, Mercy-12 and other duplicated outcome relationships, Held-family overlap deferred. Verified archive Rainwright_SA04_restraint_checkpoint.zip · Library libfile_5ee22e2024d48191ab183827f51025f2 · backing file_000000004bb481f592080a5dd677d114 · 3,857,942 bytes · SHA256 5e37def3b0363f1c2fed35171ac96ca618afc7910d2e9496c0b0ffac445f0d5f. Saved copy retrieved and byte-compared; 105 internal hashes verified. All 1,573 baseline rows recover exactly; 17 previous drafts and 323 cyberware unchanged. **Next SAR02: mandatory actual paired/cumulative review of eleven SA03–04 originals and five new concepts before SA05.** All previous directives retained; no live changes or world advancement.
+
+
+## ACTIVE EQUIPMENT WORKSTREAM — SAR02 editorial pass; SA05 next (2026-12-09)
+[SAR02 corrective review](SAR02_ELECTRICAL_RESTRAINT_CORRECTIVE_REVIEW.md). All 11 SA03–04 originals and five new concepts reviewed individually; eight descriptions corrected, three retained, five concepts refined, eleven proposals clarified. 26/70 developed and paired reviewed; 44 remain. 24 original-item proposals and eight provisional concepts unimplemented. Twelve missing comparison source-item identifiers repaired using unique matches to individual records; 36 rechecked/new relationships, 250 cumulative. Eleven exact host links rechecked; no fit changes. Six fresh source entries, sixteen applications, all inherited source keys resolve. Verified archive Rainwright_SAR02_reviewed_checkpoint.zip · Library libfile_645351bc51ac81918c8c4dc041856407 · backing file_00000000a40881f592fb5121032e3b23 · 4,703,621 bytes · SHA256 80e0f2f245141c0c99abe9dff6679196b8b4a002eb7672f151aee334b8b60799. Saved copy byte-compared; 125 internal hashes verified. All 1,573 original v68 rows recover exactly; 15 earlier SAR01 drafts and 323 cyberware unchanged. **Next SA05: fourteen light/sound/signature/concealment/decoy originals and justified gaps, then SA06 and mandatory SAR03.** Primary prose replacement at release, approved mechanics separate; no live changes or world advancement.
