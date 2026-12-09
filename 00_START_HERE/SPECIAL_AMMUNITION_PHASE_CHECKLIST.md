@@ -1,6 +1,6 @@
 # PORT MERIDIAN — Special Ammunition Creation, Expansion & Individual Rework
 **SA00–SA08 + SAR01–04 · 2026-12-09 · Human Keeper authorized**
-**Active status: SAR02 editorial pass with deferred dependencies; SA05 next, then combined SA06–07, then SAR03. 26/70 developed; 44 remain. Eight provisional concepts and 24 unimplemented proposals, subject to category-scope review.**
+**Active status: SA05 complete; combined SA06–07 next; SAR03 pending. 40/70 developed; 30 remain. Nine provisional concepts and 38 unimplemented proposals, subject to category-scope review.**
 
 ## Controlling Keeper scope and schedule correction
 [Read the binding scope and schedule correction](SPECIAL_AMMUNITION_SCOPE_AND_SCHEDULE_CORRECTION.md). Ammunition must remain ammunition; prioritize distinctive discharge/payload effects. No forced rescue, medical or engineering equipment expansion. SA05 plus combined SA06–07 constitute two development blocks before SAR03. Review previous category-drift candidates; preserve existing items and historical work pending explicit transfer decisions. The latest directive overrides conflicting historical roadmap entries and archive schedules.
@@ -80,16 +80,16 @@ Before release, verify actual original master fingerprint, reversible protected 
 | SA03 | COMPLETE — 2/2 originals; 4 provisional concepts; SAR02 pending |
 | SA04 | COMPLETE — 9/9 originals; one provisional concept |
 | SAR02 | EDITORIAL PASS WITH DEFERRED DEPENDENCIES — 11 originals and 5 concepts reviewed |
-| SA05 | NEXT — fourteen originals plus justified gaps |
-| SA06 | PENDING — combined with SA07 |
-| SA07 | PENDING — combined with SA06, specialist payload scope |
-| SAR03 | WAITING for SA05 and combined SA06–07 |
+| SA05 | COMPLETE — 14/14 originals, one new provisional concept; SAR03 pending |
+| SA06 | NEXT — combined with SA07, 16 originals |
+| SA07 | NEXT — combined with SA06, 14 originals; specialist payload scope |
+| SAR03 | WAITING for combined SA06–07; review all 44 SA05–07 originals and earlier scope candidates |
 | SA08 | PENDING |
 | SAR04 | WAITING for SA08 and final cumulative reconciliation |
 | SA-RELEASE | PENDING |
-| Original item development | 26/70; 44 remaining; 24 original-item proposals, 8 provisional concepts; no new inventory IDs |
+| Original item development | 40/70; 30 remaining; 38 original-item proposals, 9 provisional concepts; no new live IDs |
 
-**Next actionable step:** SA05, fourteen originals, then combined SA06–07 (30 originals), then SAR03 (44 originals plus earlier scope candidates); SA08, SAR04 and SA-RELEASE afterward.
+**Next actionable step:** combined SA06–07 (30 originals), then SAR03 (44 originals plus earlier scope candidates); SA08, SAR04 and SA-RELEASE afterward. No forced rescue expansion.
 
 ## Persistent SA00 checkpoint
 `Rainwright_SA00_ammunition_checkpoint.zip` · Library `libfile_f2e45e81e48c819182f6270288b9aa2e` · backing `file_00000000f09c81f5847d15e8916a86ce` · 643,177 bytes · SHA-256 `e1e81eec61f887b84bf15c89aef51b4dbeecfa7224a40c9738d6b8fa999d191a`. Internal archive checksums verified. Use v68 master, this roadmap and SA00 package for continuation; SA01 next. Original master unchanged.
@@ -117,3 +117,7 @@ Before release, verify actual original master fingerprint, reversible protected 
 
 ## ACTIVE EQUIPMENT WORKSTREAM — SAR02 editorial pass; SA05 next (2026-12-09)
 [SAR02 corrective review](SAR02_ELECTRICAL_RESTRAINT_CORRECTIVE_REVIEW.md). All 11 SA03–04 originals and five new concepts reviewed individually; eight descriptions corrected, three retained, five concepts refined, eleven proposals clarified. 26/70 developed and paired reviewed; 44 remain. 24 original-item proposals and eight provisional concepts unimplemented. Twelve missing comparison source-item identifiers repaired using unique matches to individual records; 36 rechecked/new relationships, 250 cumulative. Eleven exact host links rechecked; no fit changes. Six fresh source entries, sixteen applications, all inherited source keys resolve. Verified archive Rainwright_SAR02_reviewed_checkpoint.zip · Library libfile_645351bc51ac81918c8c4dc041856407 · backing file_00000000a40881f592fb5121032e3b23 · 4,703,621 bytes · SHA256 80e0f2f245141c0c99abe9dff6679196b8b4a002eb7672f151aee334b8b60799. Saved copy byte-compared; 125 internal hashes verified. All 1,573 original v68 rows recover exactly; 15 earlier SAR01 drafts and 323 cyberware unchanged. **Next SA05: fourteen light/sound/signature/concealment/decoy originals and justified gaps, then SA06 and mandatory SAR03.** Primary prose replacement at release, approved mechanics separate; no live changes or world advancement.
+
+
+## ACTIVE EQUIPMENT WORKSTREAM — SA05 complete; combined SA06–07 next (2026-12-09)
+[SA05 development report](SA05_SIGNATURE_AMMUNITION_DEVELOPMENT.md). Fourteen originals individually developed (8 refine, 6 rework), 40/70 cumulative, 30 remain; 26 previously paired reviewed. 14 new proposed exceptions (38 cumulative), one provisional Eclipse Ink concept (9 cumulative), all unimplemented. Eleven source entries, 36 individual applications; 62 new named comparisons (312 cumulative), 23,581 candidate scores and 900 departmental candidates. Six new exact host links (17 cumulative) preserved. Quiet-Load/Quiet-Match and Obscura/Whiteout overlaps, Knell host-label mismatch and Low-Flash/Nerveblur rename proposals tracked; no actual fit, price or mechanics changes. Verified archive Rainwright_SA05_signature_ammunition_checkpoint.zip · Library libfile_ad9543da1d008191b56e24fb6279b888 · backing file_000000000b3c81f5b15400e5bbf250ad · 5,487,917 bytes · SHA256 82527f3ec3b1798f698453961ffb819a758c2775511c39c6bec82ac4a78bb478. Saved copy retrieved and byte-compared; 145 internal hashes verified. All 1,573 original v68 rows recover exactly; 26 prior drafts and 323 cyberware unchanged. **Next combined SA06 + SA07 (16+14 originals), then SAR03 (44 originals, new concepts, prior scope candidates), SA08, SAR04, SA-RELEASE.** Controlling scope correction binding: ammunition remains ammunition; no forced rescue/medical/power/engineering expansion; retain existing useful consumables, propose category transfers/consolidation separately. No live changes or world advancement.
