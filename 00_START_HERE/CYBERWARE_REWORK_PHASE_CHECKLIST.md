@@ -1,9 +1,9 @@
 # PORT MERIDIAN — CYBERWARE CREATION, EXPANSION & INDIVIDUAL REWORK
 **v1.0 · 2026-12-09 · Human Keeper approved cyberware-first planning.**
-**Status:** CW00 complete; CW01-C 48/48 researched drafts; residual named/candidate comparison closure and individual final QC pending, then CW02/CR01. 275/323 cyberware not drafted. [Latest verified checkpoint](RAINWRIGHT_CW00_CW01A_CHECKPOINT.md).
+**Status:** CW00 complete; CW01 48/48 drafts, residual comparisons/QC open; CW02-A 23/56 researched drafts, 33 remaining; 71/323 cumulative, 252 not drafted. No final CR gate certified. [Latest checkpoint](RAINWRIGHT_CW00_CW01A_CHECKPOINT.md).
 [Individual item standard](EQUIPMENT_CREATION_AND_INDIVIDUAL_ITEM_REWORK_STANDARD.md) · [Expanded Creative Bible](PORT_MERIDIAN_CREATIVE_INSPIRATION_AND_RESEARCH_BIBLE.md) · [Current catalog router](../04_EQUIPMENT/JOHNS_SHOP.md) · [World technology](../02_WORLD/global/TECHNOLOGY_CYBERNETICS_MACHINES_AND_PHYSICAL_LIMITS.md) · [Body and medicine](../02_WORLD/16A_THE_BODIES_WE_INHERITED.md) · [Memory and control](../02_WORLD/16C_MEMORY_AND_THE_LIMITS_OF_CONTROL_KEEPER.md).
 
-**Research correction:** Hollowglass revised to provide actionable assembly analysis and compatible fictional manipulation; all 30 remaining CW01 IDs drafted. 25 REWORK / 23 REFINE; 28 proposed exceptions. Full corpus research cumulative. No live changes.
+**Research correction:** CW02-A differentiates memory, evidence and impact recording systems; ten CW01 cross-phase comparison updates, 84 CW02 named comparisons. 43 cumulative proposed exceptions. No live changes.
 
 ## 0. Objective and creative mandate
 Cyberware is first. Design every individual implant, augmentation, integrated system and relevant variant to deserve its place. Strong identity and cinematic effects outweigh forced compatibility with today's 3d6 mechanics. The Keeper explicitly authorizes concepts that can break the existing system, including exceptional action, perception, mobility, defensive, offensive or other effects, and speculative corporate phase/nanotech. Design them boldly; a novel mechanic can be written as a clearly tagged **proposed device-specific exception**, with the functional intent, interaction/conflict with current rules and possible consequences recorded, not watered down to a +1 or arbitrary per-fight limitation. No need for routine creative permission. Actual global rules, published item stats/price, PC builds and live site do not change by implication: the Keeper decides implementation. Ordinary useful implants need not become superweapons. No magical/alien cosmology, unlimited omnipotence, unsupported real science claims or real-world weapon construction instructions. The existing every-item ten-step standard remains binding; its creative/mechanical boundary is updated by this latest instruction.
@@ -91,7 +91,7 @@ At every phase report actual reviewed/remaining counts and ID manifest, notewort
 | CW01 | 48/48 researched drafts; residual comparison/QC closure pending |
 | CW02–CW14 | NOT STARTED |
 | CR01–CR07 | PENDING |
-| Reviewed current cyberware | 48/323 researched drafts; 275 not drafted |
-| New/revised items | 0 new; 48 drafts (23 refine / 25 rework), 28 proposed exceptions; no live changes |
+| Reviewed current cyberware | 71/323 researched drafts; 252 not drafted |
+| New/revised items | 0 new; 71 drafts (31 refine / 40 rework), 43 proposed exceptions; no live changes |
 | World phases | 01–17 DONE; 18 next; R09 waiting |
-**Next actionable step:** close remaining CW01 manual comparison and individual QC, then CW02 and mandatory CR01.
+**Next actionable step:** CW02 remaining 33, close residual individual checks across CW01–02, perform CR01 before CW03.
