@@ -1,6 +1,6 @@
 # PORT MERIDIAN — CYBERWARE CREATION, EXPANSION & INDIVIDUAL REWORK
 **v1.0 · 2026-12-09 · Human Keeper approved cyberware-first planning.**
-**Status:** CW00 plan and actual v66 baseline acquisition/extraction complete; functional routing and comparison index pending; CW01–14 not started. [Active handoff](RAINWRIGHT_V66_EQUIPMENT_HANDOFF.md). No items revised. Separate from the world phases (17 complete, 18 next) and the other ongoing Rainwright equipment work. 
+**Status:** CW00 preparation complete; CW01 batch A partial, 9/48 draft-reviewed, 39 remaining; 314/323 overall unreviewed. [Verified continuation checkpoint](RAINWRIGHT_CW00_CW01A_CHECKPOINT.md). CW02–14 and CR01–07 pending.
 [Individual item standard](EQUIPMENT_CREATION_AND_INDIVIDUAL_ITEM_REWORK_STANDARD.md) · [Expanded Creative Bible](PORT_MERIDIAN_CREATIVE_INSPIRATION_AND_RESEARCH_BIBLE.md) · [Current catalog router](../04_EQUIPMENT/JOHNS_SHOP.md) · [World technology](../02_WORLD/global/TECHNOLOGY_CYBERNETICS_MACHINES_AND_PHYSICAL_LIMITS.md) · [Body and medicine](../02_WORLD/16A_THE_BODIES_WE_INHERITED.md) · [Memory and control](../02_WORLD/16C_MEMORY_AND_THE_LIMITS_OF_CONTROL_KEEPER.md).
 
 ## 0. Objective and creative mandate
@@ -12,10 +12,10 @@ Cyberware is first. Design every individual implant, augmentation, integrated sy
 - [x] Previous source search was inconclusive; superseded by the Keeper supplying the v66 Master Gun Mod Refit HTML on 2026-12-09. Exact source and extracted data saved in personal Library, fingerprinted in [handoff](RAINWRIGHT_V66_EQUIPMENT_HANDOFF.md).
 - [x] Current user-approved v66 master obtained; public/player DATA extracted, immutable source preserved, 1,573 records and unique IDs, 323 Cyberware, 9 disciplines, 12-field positional schema, actual initial manifest saved. Runtime/decrypted/locally saved data not tested or inventoried.
 - [x] Extract stable IDs across all ten embedded departments; verified 1,573 unique IDs, no duplicate IDs, all rows 12 fields and object metadata.
-- [ ] Inspect family/variant fields, category aliases, missing data and stale references. Reconcile current cyberware body-region labels to the functional plan below. Do not manufacture inventory.
-- [ ] Assign one primary work phase per actual cyberware ID and secondary tags, including multi-role implants; each actual category/subcategory/rarity covered. Capture known adjacent categories (weapons, ammo, attachments, suits/armor, medicine, electronics, drones, tools, vehicles and any additional actual categories). Current cyberware baseline N=323, reviewed=0, remaining=323; other departments 1,250 cross-reference-only. Verify file fingerprint before continuation.
-- [ ] Seed global cross-reference matrix with actual descriptions and functional fingerprints before editing. Compare all existing records as a catalog index, not a claim of individual item review; update every time a record changes.
-**Exit:** baseline and manifest now verified; functional primary-phase routing and full cross-reference index still pending. The next chat must access the original file or its exact Library copy, verify hash, and complete these tasks before CW01. No silent fallback to historical data.
+- [x] Inspect family/variant fields, category aliases, missing data and stale references. Reconcile current cyberware body-region labels to the functional plan below. Do not manufacture inventory.
+- [x] Assign one primary work phase per actual cyberware ID and secondary tags, including multi-role implants; each actual category/subcategory/rarity covered. Capture known adjacent categories (weapons, ammo, attachments, suits/armor, medicine, electronics, drones, tools, vehicles and any additional actual categories). Current cyberware baseline N=323, reviewed=0, remaining=323; other departments 1,250 cross-reference-only. Verify file fingerprint before continuation.
+- [x] Seed global cross-reference matrix with actual descriptions and functional fingerprints before editing. Compare all existing records as a catalog index, not a claim of individual item review; update every time a record changes.
+**Exit:** verified static source, routing and global functional candidate index complete; manual adjudication and individual host fit remain part of item reviews. Continue CW01 batch B; see verified checkpoint.
 
 ## CW01–14 — Functional work packages
 These are editorial work packages, not a forced rename of catalog categories, new slots, rarity tiers or a fixed number of items. Preserve actual IDs and taxonomy unless a specifically documented revision is warranted. Each package applies all ten individual steps, records item-level results, fills justified capability gaps only, and updates the global comparison index. If a category is huge, divide into bounded sub-batches under its phase; finish ALL mapped IDs before marking complete. If a category has no records, document zero baseline, evaluate useful gaps without forced quotas. Late discoveries re-open the affected phase. Each phase is complete only after verified coverage and correction, regardless of time/length.
@@ -85,10 +85,11 @@ At every phase report actual reviewed/remaining counts and ID manifest, notewort
 |---|---|
 | CW00 plan | DONE |
 | CW00 source acquisition and static baseline | DONE — v66, 1,573 / 323 cyberware; Library copies + hashes in handoff |
-| CW00 functional routing and fingerprint index | PENDING — complete in new chat |
-| CW01–CW14 | NOT STARTED |
+| CW00 functional routing and fingerprint index | DONE — 1,573 records, all 323 routed; candidate retrieval, not final adjudication |
+| CW01 | IN PROGRESS — 9/48 draft reviews, 39 remaining |
+| CW02–CW14 | NOT STARTED |
 | CR01–CR07 | PENDING |
-| Reviewed current cyberware | 0/323; 323 remaining |
-| New/revised items | 0 |
+| Reviewed current cyberware | 9/323 draft reviews; 314 remaining |
+| New/revised items | 0 new; 9 draft descriptions (7 refine / 2 rework), 2 proposed exceptions; no live changes |
 | World phases | 01–17 DONE; 18 next; R09 waiting |
-**Next actionable step:** verify exact v66 source, finish CW00 functional routing and full catalog index, then CW01 when directed. This document authorizes planning and the upcoming cyberware workflow, not a claim of item edits or a global rule change. No automatic phase tick. 
+**Next actionable step:** resume CW01 from verified [checkpoint](RAINWRIGHT_CW00_CW01A_CHECKPOINT.md), complete remaining 39, then CW02 and actual CR01.
