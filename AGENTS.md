@@ -3,6 +3,8 @@
 ## Current equipment checkpoint — 2026-12-09
 **Read [CW00/CW01-A checkpoint](00_START_HERE/RAINWRIGHT_CW00_CW01A_CHECKPOINT.md) first for equipment continuation.** CW00 routing/index complete; latest CR04 (265/323 individually editorial reviewed; CR01–04 pass with deferrals; 58 not drafted; CW09 next; no live implementation). Latest expanded human Keeper creative mandate is binding; no live HTML changes. This supersedes earlier CW00-pending or zero-reviewed statements below for this workstream.
 
+**Controlling equipment inspiration directive (2026-12-09):** The complete approved creative and technical library collectively forms the foundation of **all equipment design**. No two franchises, including Blade Runner and Detroit: Become Human, have automatic priority over the others for gear. Choose the strongest relevant concepts from the entire library for each actual item, consult source evidence and synthesize boldly into original Port Meridian technology. Do not require every title in each record, or mechanically name-drop sources. Setting canon remains binding; earlier world-lore emphasis is not a gear hierarchy. Replaces any older equipment wording that treats Blade Runner/Detroit as the principal foundation or everything else as supplementary.
+
 ## Current mission
 Help the **human Keeper** expand and maintain *Port Meridian: Ghosts in the Rain*, an original 2189 3d6 techno-noir TTRPG. **Do not act as the campaign Keeper automatically.** No running protagonist, pending combat, Session 1, or shared universal campaign state exists in this branch.
 
