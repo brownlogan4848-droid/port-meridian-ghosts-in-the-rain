@@ -1,3 +1,5 @@
+[Active v66 equipment development checkpoint](../00_START_HERE/RAINWRIGHT_CW00_CW01A_CHECKPOINT.md) — CW00 complete, CW01 nine draft reviews; v66 1,573-record original remains live unchanged. Do not substitute historical exports below.
+
 # JOHNS' SHOP — CURRENT CANON · December 6, 2026
 
 > **CYBERWARE-FIRST WORKSTREAM · 2026-12-09:** [Phase roadmap and cross-catalog reference](../00_START_HERE/CYBERWARE_REWORK_PHASE_CHECKLIST.md). CW00 planning and actual v66 static baseline complete; [source handoff](../00_START_HERE/RAINWRIGHT_V66_EQUIPMENT_HANDOFF.md) is authoritative: 1,573 embedded items, 323 cyberware, exact Library copies and hashes. Functional routing/index pending. Older counts below are historical, not current. Item concepts may exceed existing mechanics, with proposed exceptions separated from approved implementation. Every actual item is covered and compared across categories, paired CR01–07 corrections. No items revised by this planning update.
