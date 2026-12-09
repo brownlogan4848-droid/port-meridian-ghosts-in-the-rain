@@ -344,6 +344,13 @@ Phase 17 complete; Phase 18 next; R09 waits for 18. [Individual audit](../02_WOR
 | C159 | LOCKED CREATIVE DIRECTION | Rare corporate phase technology, nanotech, biosuits and other advanced speculative concepts permitted for coherent fictional design; not supernatural, unrestricted teleportation, universal access or automatic implementation. Specific devices and stats not established by this instruction. |
 | C160 | LOCKED WORKFLOW | Save guidelines only; equipment audit and revisions paused until Keeper directs work. Actual latest catalog remains required for full coverage. No world phase or campaign advancement. |
 
+## Cyberware-first decisions (2026-12-09)
+| ID | Status | Decision |
+|---|---|---|
+| C161 | LOCKED CREATIVE DIRECTION | User explicitly permits item designs exceeding or breaking current mechanics; propose coherent cinematic effects and device-specific exceptions, with actual conflict/implementation tracked. No automatic global rules changes. |
+| C162 | LOCKED WORKFLOW | Cyberware first; [CW00–14 roadmap](CYBERWARE_REWORK_PHASE_CHECKLIST.md), fair coverage per actual ID/category, CR01–07 after pairs, cross-catalog fingerprints and justified alternatives/variants. |
+| C163 | BLOCKED DEPENDENCY | Actual latest complete approved inventory not accessible in this chat; CW00 planning complete, intake blocked, zero current items reviewed. Historical 400/56 cyberware data not current. World Phase 18 unchanged. |
+
 ## Current editorial conflicts/risks to watch
 **R01 • High • New physical detail versus interactive map.** The earliest estuary may have buried streams, old landings and marsh gradients, but all exact modern placements must be compared with existing Meridian streets, 88 locations and travel connectivity. **Status:** Phase 09 reconciled comparative terrain and MR-25 with the source atlas and 88 keyed sites ([09D](../02_WORLD/global/09D_CAPE_MERIDIAN_TERRAIN_AND_LIVING_CONNECTIONS.md)); exact elevations, drainage geometry and interactive map verification are still deferred.
 

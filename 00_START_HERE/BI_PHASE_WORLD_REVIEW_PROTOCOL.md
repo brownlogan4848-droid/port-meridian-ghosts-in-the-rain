@@ -86,6 +86,9 @@ Apply the [compendium standard](WORLD_COMPENDIUM_STRUCTURE_AND_DEPTH_STANDARD.md
 ## 3C. Mandatory equipment-specific review (2026-12-08)
 The human Keeper approved the expanded creative library and [individual item creation/rework standard](EQUIPMENT_CREATION_AND_INDIVIDUAL_ITEM_REWORK_STANDARD.md). In authorized equipment work, apply the actual ten-step process to EVERY record (including retained items); count and track stable IDs individually. After every two equipment phases re-read and correct all touched records, check adjacent alternatives, compatibility, creative quality, readability and preserved approved mechanics. Report coverage, actual changes, remaining IDs and deferred tests. No sample-based pass, arbitrary restrictions, automatic stat changes or claiming latest catalog integration without the actual file. World A–K gates remain unchanged; in world reviews involving equipment, apply this standard to the actual affected items, not an invented catalog. Saving this directive does not activate work.
 
+### Cyberware roadmap and creative exceptions (2026-12-09)
+[CW00–14](CYBERWARE_REWORK_PHASE_CHECKLIST.md) is the dedicated cyberware workstream; CR01–07 are separate paired gates. Require actual inventory coverage, cross-category functional comparison, useful alternative/variant reasoning and actual corrections. Record system-breaking device concepts as proposed exceptions; assess intended effect and interactions rather than rejecting creativity for violating current rules. Approved rules remain unchanged until Keeper implementation. Intake blocked pending actual latest export; no item audit claimed.
+
 ## 4. Explicit approval system, without making the Keeper manage us
 Each review produces an **Approval Register** containing only consequential choices. Categorize each as:
 - **AUTO-SAFE:** additional compatible detail within the user's approved scope. May be authored and verified, with an audit trail, without interrupting the user.
