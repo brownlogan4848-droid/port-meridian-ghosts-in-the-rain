@@ -1,6 +1,6 @@
 # PORT MERIDIAN — CYBERWARE CREATION, EXPANSION & INDIVIDUAL REWORK
 **v1.0 · 2026-12-09 · Human Keeper approved cyberware-first planning.**
-**Status:** CW00 complete; CW01–12 CR01–06 editorial passes with deferrals. 315/323 existing implants reviewed; 12 separate provisional CW11–12 technologies reviewed; eight originals undrafted. CW13 next. [Latest checkpoint](RAINWRIGHT_CW00_CW01A_CHECKPOINT.md) · [CR06 report](CR06_WHOLE_BODY_EXPERIMENTAL_CORRECTIVE_REVIEW.md).
+**Status:** CW00 complete; CW01–12 CR01–06 editorial passes with deferrals; CW13 eight remaining originals individually drafted. 323/323 editorial drafts, 315 paired-reviewed, eight pending CR07. CW14 next. [Latest checkpoint](RAINWRIGHT_CW00_CW01A_CHECKPOINT.md) · [CW13 report](CW13_IDENTITY_ACCESSIBILITY_DEVELOPMENT.md).
 [Individual item standard](EQUIPMENT_CREATION_AND_INDIVIDUAL_ITEM_REWORK_STANDARD.md) · [Expanded Creative Bible](PORT_MERIDIAN_CREATIVE_INSPIRATION_AND_RESEARCH_BIBLE.md) · [Current catalog router](../04_EQUIPMENT/JOHNS_SHOP.md) · [World technology](../02_WORLD/global/TECHNOLOGY_CYBERNETICS_MACHINES_AND_PHYSICAL_LIMITS.md) · [Body and medicine](../02_WORLD/16A_THE_BODIES_WE_INHERITED.md) · [Memory and control](../02_WORLD/16C_MEMORY_AND_THE_LIMITS_OF_CONTROL_KEEPER.md).
 
 **Research correction:** CR01 22 implants corrected, 16 description edits, 9 newly recorded and 2 clarified exception proposals; 75 cumulative. 29 future-neighbor dependencies; economy and live mechanics deferred.
@@ -106,7 +106,8 @@ At every phase report actual reviewed/remaining counts and ID manifest, notewort
 | CW10 | 28/28 individually reviewed; CR05 editorial pass with deferred dependencies |
 | CW11 | 3/3 actual and 3 provisional concepts reviewed; CR06 editorial pass with deferrals |
 | CW12 | 0 baseline IDs; 9 provisional concepts reviewed; CR06 editorial pass with deferrals |
-| CW13–CW14 | NOT STARTED; CW13 next |
+| CW13 | 8/8 researched drafts; all 18 upgrades, four Fashionware and three Borgware statically reconciled; CR07 pending |
+| CW14 | NEXT — reconciliation and selective creative refresh |
 | CR01 | EDITORIAL PASS WITH DEFERRED DECISIONS — [report](CR01_SENSORY_NEURAL_CORRECTIVE_REVIEW.md) |
 | CR02 | EDITORIAL PASS WITH DEFERRED DEPENDENCIES — [report](CR02_UPPER_BODY_MOBILITY_CORRECTIVE_REVIEW.md) |
 | CR03 | EDITORIAL PASS WITH DEFERRED DEPENDENCIES — [report](CR03_DEFENSIVE_BIOLOGICAL_CORRECTIVE_REVIEW.md) |
@@ -114,7 +115,7 @@ At every phase report actual reviewed/remaining counts and ID manifest, notewort
 | CR05 | EDITORIAL PASS WITH DEFERRED DEPENDENCIES — [report](CR05_UTILITY_COMBAT_CORRECTIVE_REVIEW.md) |
 | CR06 | EDITORIAL PASS WITH DEFERRED DEPENDENCIES — [report](CR06_WHOLE_BODY_EXPERIMENTAL_CORRECTIVE_REVIEW.md) |
 | CR07 | PENDING |
-| Reviewed current cyberware | 315/323 individually editorial reviewed; 8 not drafted |
-| New/revised items | 0 new inventory IDs; 315 drafts (101 refine / 214 rework), 240 proposed exceptions; 5 earlier future concepts + 12 CW11–12 provisional concepts; no live changes |
+| Reviewed current cyberware | 323/323 individually drafted; 315 CR01–06 paired reviewed; 8 pending CR07 |
+| New/revised items | 0 new inventory IDs; 323 drafts (104 refine / 219 rework), 247 proposed exceptions; 5 earlier future concepts + 12 CW11–12 provisional concepts; no live changes |
 | World phases | 01–17 DONE; 18 next; R09 waiting |
-**Next actionable step:** CW13 eight remaining original implants; then CW14 reconciliation and selective creative refresh, CR07 final comprehensive review. Carry earlier directives and dependencies.
+**Next actionable step:** CW14 whole-catalog reconciliation and selective creative refresh, then CR07 final comprehensive review. Carry earlier directives and dependencies.
