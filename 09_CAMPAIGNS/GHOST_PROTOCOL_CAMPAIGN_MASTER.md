@@ -1,0 +1,250 @@
+# THE GHOST PROTOCOL
+## Campaign Master File — Port Meridian, 2189
+**Campaign type:** Solo-capable / adaptable party campaign; original techno-noir investigation, espionage, identity horror and consequential action.
+**Document status:** CHUNK 01 COMPLETE — campaign foundation and architecture.
+**Continuity:** Campaign-specific. Does not alter shared setting canon or another table's campaign.
+**Keeper use:** Authoritative campaign design and continuity document. Sections marked SEALED are Keeper-only. Do not expose sealed truths, future scenes, clue solutions or NPC private beliefs as player knowledge.
+**Player character(s):** Not yet created. Never assume the player's name, identity, history, species, relationships, affiliations, dialogue, choices or consent.
+
+---
+
+# 0. CAMPAIGN NORTH STAR
+
+Build a campaign with the emotional and intellectual weight of a great techno-noir mystery: a personal discovery that changes the meaning of the story, followed by consequences that keep widening without reducing the entire world to one villain's master plan.
+
+The campaign begins with a mission experienced through a group of apparently dead Ghost operatives. They are sent into a corporate facility to recover a classified device known as **the Egg**. The mission becomes a desperate last stand. Their companion, a synthetic woman called **Nell**, is revealed to be derived from a real human girl who was abducted in childhood and studied over sixteen years. Researchers used longitudinal neural and cognitive records from her development to build and repeatedly update a human-derived construct stored in the Egg. The synthetic Nell is not thereby proven to be the original human Nell, and the human subject's present condition remains an urgent unknown.
+
+The team dies during the retrieval. Their final sensory impressions collapse into repeated fragments of scenes and a familiar voice calling to them. They awaken in a Ghost facility, connected to neural immersion equipment. Nearby lies the dead body of the person whose identity they inhabited during the Dive. Wires and diagnostic paths lead back to the player's own immersion station. Anna, previously known as an AI voice, is now physically present. She explains that the experience was **the Dive**. The player characters are Ghost operatives. They have completed a Dive that the organization has not previously confirmed anyone surviving. The evidence they recovered points to the Egg's human constructs, Dr. Elara Senn, Nell's origin, a sixteen-year research history and a termination control whose location or function was not recovered before the final assault.
+
+This is the campaign's opening revelation, not its final revelation.
+
+## Core emotional promise
+- Identity is more than a memory file, but memory can still be used to build a convincing person.
+- A person can be made from another person's history without becoming that person.
+- Survival is not the same as consent, and rescue is not ownership.
+- Human and synthetic characters are capable of courage, cruelty, fear, loyalty, selfishness and change.
+- A revelation should deepen the player's choices, not invalidate their agency.
+- The city keeps living while the campaign's exceptional secrets unfold.
+
+## Design rule
+Every major twist must have retrospective coherence, at least three independent obtainable evidence routes, and a real choice after the revelation. A twist must not depend on the player failing to ask one correct question. The campaign can become large, but not every case, corporation, Phenom operation, Ghost action or historical event secretly belongs to one conspiracy. Independent causes remain independent unless evidence earns a connection.
+
+---
+
+# 1. CANON AND CONTINUITY CONTRACT
+
+## Shared setting facts to preserve
+- Port Meridian is one of eight surviving major fortified port cities in 2189, with eight unequal internal districts.
+- The city is materially dependent on inter-port trade, corporate concessions, insurance, freight, power, seawalls and synthetic labor.
+- The 2172 Synthetic Utilization Compact, 2181 Vicarious Responsibility Act, Directive 14-R and limited S-RED framework remain distinct legal structures. None makes every private operation lawful.
+- The Rising is not a universal magic awakening or a detectable soul signal. Synthetic personhood, memory, choice and continuity remain ethically and technically complex.
+- The Ghost Program descends from a civilian resistance circle founded in 2107 against expanding corporate reclamation power. Its authentic mission is the survival and betterment of beings with a soul and will to live, including humanity and awakened synthetics.
+- T.A.S. is a real underground town and sanctuary, not merely a military base or a false-front prison. Hundreds of awakened synthetics live there; residents choose civilian life or military training.
+- Exactly three people govern T.A.S. Iris is one. The other two remain unnamed and undefined.
+- The Long Memory preserves authentic cognitive histories and interactive patterns of the First Voices. It does not prove continuous consciousness after upload, grant omniscience or govern T.A.S.
+- Phenoms are elite black-tier retrieval operators. They have real logistics, finite knowledge and physical limits. City police and local authorities do not intervene against their operations. This immunity does not erase witnesses, evidence or third-party consequences.
+- The city has a concealed beyond-wall reality and independent human-synthetic communities. These truths remain sealed until earned.
+
+## Campaign-specific truths, not global retcons
+The following are established for this campaign only unless the human Keeper later explicitly promotes them into shared canon:
+- The corporate facility and retrieval mission involving the Egg.
+- The Dive, its neural immersion architecture, its source material and the dead identity the player inhabited.
+- Dr. Elara Senn's role in the Egg research.
+- The sixteen-year human Nell research history and the specific human-derived Nell construct.
+- The campaign's particular termination control, its purpose and the consequences of using it.
+- The identity of the original patrons, collaborators, whistleblowers and internal dissenters involved in this operation.
+- Any newly established personal history of campaign NPCs beyond their shared-source profiles.
+
+The campaign's Nell may be the established recurring Nell. Her existing sealed profile deliberately leaves her original maker, model, early memories and exact understanding of her capabilities unresolved. This campaign may answer selected questions for this table, but must not silently rewrite shared setting files or import unrelated sealed biological facts as the motive for the Egg. Her autonomy, privacy and consent remain absolute.
+
+## Player sovereignty
+The player controls their character's dialogue, actions, intentions, beliefs, targets, morality, consent, contracts, relationships and decisions. The Keeper controls the world, NPCs, consequences, evidence and opposition. No player character is assigned a hidden origin, romance, betrayal, memory, parentage or prior consent without explicit agreement.
+
+---
+
+# 2. CAMPAIGN SHAPE
+
+**Recommended structure:** Five major movements, with optional investigations and quiet character scenes between them. This is a preparation map, not a mandatory mission order. A movement may branch, be delayed, be refused or end differently.
+
+| Movement | Dramatic function | Player-facing question |
+|---|---|---|
+| I — THE DEAD FILE | The Dive, apparent deaths, awakening and first evidence | What did we experience, and why were we shown it? |
+| II — THE LIVING RECORD | Establish the Ghost team, Anna, Nell, the Egg fragments and the missing termination control | Who is being preserved, copied, hunted or erased? |
+| III — THE HUMAN TEMPLATE | Investigate the sixteen-year Nell program, Elara Senn and the people who kept it running | What does it mean to be made from someone else's life? |
+| IV — THE QUIET TABLE | Follow money, custody, procurement, Phenom operations and competing institutional interests | Who wants the Egg, and what do they believe it will solve? |
+| V — THE LAST INHERITANCE | Reach the actual human stakes of the Egg, the termination decision and the larger consequences | What deserves to survive, and who gets to decide? |
+
+**No fixed ending.** The campaign should support exposure, extraction, negotiated containment, selective destruction, public disclosure, covert custody, refusal, loss, partial rescue, a changed Ghost mandate, or an outcome the player creates. The termination control must not be a binary red button that resolves every question.
+
+## Scale balance
+Use multiple story scales:
+- Room/household: a witness, a family, a synthetic person's daily life, a missing child record.
+- Street/work crew: technicians, transport workers, a repair shop, a union or clinic.
+- District: a corporate campus, medical archive, housing block, freight terminal or private security corridor.
+- City: Ghost operations, the Phenom requisition economy, evidence law, public trust and institutional silence.
+- Inter-port: research supply chains, medical certification, archival standards and corporate competition.
+- Beyond-wall / exceptional: only when the player earns the relevant access and evidence.
+
+Not every session should escalate. Let an ordinary person, relationship, repair, meal, argument or small victory matter.
+
+---
+
+# 3. MOVEMENT I — THE DEAD FILE
+
+## Opening Dive: mission premise
+The player inhabits a dead Ghost operative identity during a recorded or reconstructed operation. The first scene should feel complete and physically coherent, not like an obvious dream. The team has a practical objective: enter a corporate facility, locate the Egg, retrieve it or its critical data and get out. The team has an AI companion voice, Anna, and a synthetic companion, Nell. Their interactions should be grounded, specific and humanly legible.
+
+The facility contains ordinary operations, personnel, security systems, service routes and conflicting records. It must feel like a working institution rather than a villain's theatrical lair. The mission reveals its story through objects, people, access controls, conflicting documents and the team's choices.
+
+## Required beats, with flexible order
+1. **Insertion and purpose:** The team has a plausible briefing, limited objective and incomplete intelligence. The Egg is a physical technology, not a magical object.
+2. **First contradictions:** The facility's records do not agree about the purpose, ownership or contents of the Egg. Some staff are frightened; others believe the work is legitimate.
+3. **The human constructs:** The team finds credible evidence that the Egg houses human-derived cognitive constructs. No single display explains every implication.
+4. **Nell's provenance:** Independent records show that synthetic Nell was modeled from a real human subject, abducted in childhood and monitored across sixteen years. Researchers repeatedly updated a cognitive construct from her developmental history. The real Nell's present location and survival are not confirmed.
+5. **Elara Senn:** The team learns the name of the lead researcher and enough to pursue her, but not a complete biography, motive or final culpability.
+6. **Termination control:** A partial reference, access path or warning points to a termination control. Its exact function and collateral consequences remain unresolved.
+7. **Last stand:** The retrieval turns into a real tactical crisis. The player retains choices. The team may attempt escape, protect a witness, preserve evidence, split objectives or fight. The scenario must not erase a successful alternative with a compulsory scripted death.
+8. **The fall:** If the team dies, the ending is a sensory sequence of broken familiar scenes, a voice calling to them and loss of orientation. If the player avoids the presumed death, the Dive still has consequences and the later awakening must be re-authored to fit what actually happened.
+
+## Awakening scene
+The player wakes physically connected to neural immersion equipment in a secure Ghost facility. The dead body of the Dive identity is visible nearby. Wires and diagnostic paths lead back to the player's own immersion station. Anna's familiar voice is now attached to a visible person. She explains the Dive, the Ghost operation and the extraordinary fact that the player has survived an immersion no one in the facility can confirm another operative has completed.
+
+Do not dictate what the player feels, believes or says. Give them time to inspect the room, body, equipment, other people and evidence. Anna answers what she actually knows, distinguishes observation from interpretation and does not immediately solve the mystery.
+
+## Movement I's actual rewards
+- Proof that the Dive is a real operational technology with a physical infrastructure.
+- The identity and provenance of the dead Dive subject, if the player investigates.
+- A first evidence packet about the Egg and the human constructs.
+- A lead to Elara Senn.
+- A lead to the sixteen-year Nell research history.
+- An incomplete lead to the termination control.
+- A first understanding of the Ghost Program and the limits of Anna's knowledge.
+- At least one human or synthetic witness whose interests are not identical to the Ghost team's.
+
+---
+
+# 4. MOVEMENT II — THE LIVING RECORD
+
+This movement establishes the campaign's real operating rhythm. The player can investigate the Egg, work with or question Ghost leadership, pursue Elara Senn, protect Nell, seek the human subject, or follow an apparently unrelated lead. The campaign should not force all of these into a single sequence.
+
+## The Ghost team
+The player character(s) are Ghost operatives, but the exact role, rank, prior service, species, history and relationship to the organization are created with the player. A Ghost operative's access is not omniscience. T.A.S., the Long Memory and Ghost infrastructure have real people, disagreements, resource needs and compartmentalized knowledge.
+
+## Anna
+Anna is a person in the room, not merely a floating exposition terminal. Her face and physical presence should be introduced as a genuine change in the player's understanding of their prior relationship. She has operational competence, bounded access, her own history and blind spots. Her exact nature, origin and limits are to be designed in a later chunk; she must not be reduced to a secret villain, omniscient narrator or disposable plot device.
+
+## Nell
+Nell is autonomous. Her synthetic identity does not make her the human subject, and the human subject's existence does not make synthetic Nell a disposable copy. She can disagree with the player, refuse disclosure, pursue her own evidence, protect herself, make mistakes, leave, return or choose a different relationship to the mission. Her history is not a romantic reward or an obligation to accept rescue.
+
+## The Egg
+The Egg's capabilities, access model, limits, data architecture, physical security and termination procedure will be fully designed in Chunk 03. It must obey the setting's limits: no universal upload, no perfect resurrection, no magical soul detector, no flawless memory extraction and no effortless remote control of every synthetic.
+
+---
+
+# 5. CAMPAIGN-WIDE STORY ENGINES
+
+These are independent engines that may intersect through evidence, not a single omniscient conspiracy.
+
+1. **The Egg research program:** A specific corporate research effort with its own budget, staff, technical failures, internal disputes and human cost.
+2. **The Nell recovery operation:** A specific Phenom or patron objective. The Phenoms know only what their actual orders and intelligence provide. Their operation does not automatically explain all other Phenom activity.
+3. **Ghost institutional judgment:** The Ghost Program has a genuine protective mission, but its people can disagree about risk, secrecy, consent, evidence custody and the consequences of exposing the Egg.
+4. **The human subject's fate:** The original Nell is a living person or a person whose fate must be established through evidence. Her survival, location, health, memory and wishes are not to be assumed.
+5. **Corporate competition:** Different firms and executives may compete for the technology, fear it, exploit it, expose it or try to bury it. They do not all share one plan.
+6. **The wider city:** Independent labor, legal, medical, civic and synthetic-personhood conflicts continue regardless of the Egg.
+
+At any active point, maintain no more than three relevant offscreen fronts. Every front needs a named actor, actual knowledge, motive, assets, limits, next action and trigger.
+
+---
+
+# 6. REVELATION ENGINEERING STANDARD
+
+Each major revelation will have a private Keeper entry containing:
+- Exact objective truth.
+- What the player can observe before knowing it.
+- Three independent clue routes (physical, witness/social, records/technical or equivalent).
+- What each NPC believes, including errors and self-deception.
+- What is still genuinely unknown.
+- False interpretations that are plausible but falsifiable.
+- What changes if the player discovers it early, late, partially or never.
+- The choices opened by the revelation.
+- The consequences of each choice.
+
+Evidence statuses: Rumor / Found / Corroborated / Contaminated / Verified. Track source, custody, time, handler and who knows.
+
+---
+
+# 7. CREATIVE AND RULES REFERENCES
+
+## Creative transformation
+Use the approved inspiration library as craft references, not as borrowed plot:
+- Blade Runner: ordinary life under institutional dehumanization, atmosphere, melancholy, compromised investigators and emotional weight in small objects.
+- Detroit: Become Human: diverging moral perspectives, synthetic agency, consequences and the human scale of systemic oppression.
+- Ghost in the Shell: identity, memory, networked systems and embodied action, translated into original Port Meridian technology.
+- SOMA / Total Recall / Westworld: cognitive copies, memory provenance and uncertainty about continuity, without importing their plot or answers.
+- Disco Elysium / Citizen Sleeper / Andor / The Expanse: lived-in institutions, labor, political tradeoffs, character voice, logistics and competing interests.
+- Real technical grounding: memory systems, neural interfaces, access control, evidence provenance, clinical research ethics, corporate procurement and infrastructure security. Avoid unsupported claims presented as real science.
+
+## Table rules
+Use Port Meridian's existing 3d6 system and current combat/investigation sources. Combat is physical and positional. NPCs act autonomously. No Keeper rolls for the player. No clocks advance per reply. Every mystery has independent evidence routes. Combat should reveal observable evidence through equipment, injuries, actions, witnesses and custody, not deliver sealed truths by narration.
+
+---
+
+# 8. CHUNK ROADMAP
+
+| Chunk | Scope | Status |
+|---|---|---|
+| 01 | Campaign foundation, canon contract, opening premise, five-movement architecture | COMPLETE |
+| 02 | The Dive operation: facility, team roster framework, mission objective, scene sequence, physical clues, last-stand alternatives and awakening room | NEXT |
+| 03 | The Egg: exact technology, human-construct architecture, limits, termination control and evidence matrix | PLANNED |
+| 04 | Nell, human Nell and Elara Senn: biographies, timelines, motivations, agency, custody and three-route revelations | PLANNED |
+| 05 | Ghost Program, Anna, Phenoms, corporate patrons and independent faction agendas | PLANNED |
+| 06 | Full campaign movement/mission map, optional cases, clocks, branching outcomes and finale architectures | PLANNED |
+| 07 | Full Keeper audit: continuity, evidence routes, twist fairness, player agency, logistics, mechanics and campaign usability | PLANNED |
+
+Every completed chunk is appended to this file with a dated status, decisions made, unresolved questions and source references. Never silently overwrite an earlier settled decision. If a later chunk changes a prior assumption, record the reason and update the affected section explicitly.
+
+---
+
+# 9. SOURCEBOOK GROUNDING — CHUNK 01
+
+Primary sources consulted:
+- AGENTS.md — current Keeper hierarchy and active sourcebook authority.
+- 00_START_HERE/KEEPER_FAST_INDEX.md — repository routing and source map.
+- 00_START_HERE/KEEPER_BOOTSTRAP.md — new-table setup and campaign-specific continuity.
+- 02_WORLD/CITY_BIBLE.md — Port Meridian, law, technology, history, districts and public/sealed setting facts.
+- 06_FACTIONS/FACTION_BIBLE.md — faction motives, limits, Phenoms and Ghost Program.
+- 00_START_HERE/LIVING_MYSTERY_ECOSYSTEM_AND_CAMPAIGN_DEPTH_STANDARD.md — independent arcs, three clue routes, real endings and no forced convergence.
+- 08_KEEPER/GHOST_PROGRAM_FOUNDING_MISSION_GOVERNANCE.md — 2107 civilian origins, authentic mission, three governors and knowledge limits.
+- 02_WORLD/TAS_AND_2169_MACHINE_WAR_KEEPER.md — T.A.S., the sanctuary, hunter workflow and Ghost context.
+- 08_KEEPER/THE_FIRST_GHOSTS_AND_THE_LONG_MEMORY.md — human founder cognitive archives and continuity limits.
+- 08_KEEPER/PHENOMS_BLACK_REQUISITION.md — black-tier retrieval operations, tactics, logistics and evidence.
+- 08_KEEPER/NELL_SEALED_PROFILE.md — Nell's established autonomy and protected truths.
+- 07_CASES/keeper/A01_GLASS_CRADLE.md — optional Nell retrieval situation and its three evidence routes.
+- 02_WORLD/16C_MEMORY_AND_THE_LIMITS_OF_CONTROL_KEEPER.md — memory, identity, technical limits and evidence.
+- 08_KEEPER/CAMPAIGN_OPERATIONS.md — living fronts, evidence firewall and endings.
+- 01_RULES/INVESTIGATION.md — clue design, failed checks and evidence custody.
+- 00_START_HERE/PORT_MERIDIAN_CREATIVE_INSPIRATION_AND_RESEARCH_BIBLE.md — approved creative references and originality rules.
+- 09_SESSION_TEMPLATES/SESSION_LOG_TEMPLATE.md — independent campaign continuity practice.
+
+## Chunk 01 decisions
+- The user's Dive / dead identity / Egg / Nell / Elara Senn / awakening premise is the campaign's required opening foundation.
+- The first reveal is a beginning, not the campaign's ultimate answer.
+- The Egg and Nell's specific research history are campaign-specific sealed truths until the relevant chunks establish their causal details.
+- The Ghost Program remains an authentic organization with a real sanctuary and a protective mission; it is not secretly redefined as the universal antagonist.
+- Phenoms remain a distinct black-tier retrieval service with finite intelligence and logistics.
+- The campaign supports one player or a party without assuming a prewritten protagonist.
+- No player character, relationship, history, consent, action or ending has been authored.
+- No shared world sourcebook file has been modified by this campaign chunk.
+
+## Unresolved for later chunks
+- Exact Dive subject identity, death circumstances and the reason their recorded experience was selected.
+- Exact facility name, district, floorplan, staffing, security layers and evacuation routes.
+- Exact original team composition and whether any Dive character is an established NPC or a new campaign-only character.
+- Exact Egg architecture, construct count, research methods, termination control and collateral effects.
+- Human Nell's present location, condition, wishes and whether she can be reached.
+- Elara Senn's full motive, culpability, current status and what she believes she is protecting.
+- Anna's nature, physical role and limits.
+- The specific Phenom requisition sponsor and what the operators know.
+- The campaign's deepest revelation and final moral architecture. These will be designed after the causal foundations are complete, not improvised as a last-minute twist.
+
+**END CHUNK 01 — DO NOT BEGIN PLAY UNTIL THE PLAYER CHOOSES TO START.**
