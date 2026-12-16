@@ -709,3 +709,170 @@ The player's description of Elane Schafer:
 - Her professional and carefree sides can coexist naturally. She does not need a dramatic personality transformation every time a shift ends.
 
 **END ELANE SCHAFER PLAYER-DEFINED PERSONALITY.**
+
+
+---
+
+# 16. ELANE SCHAFER — KEEPER-AUTHORIZED ELITE GHOST OPERATIVE BUILD
+**Status:** The player explicitly delegated Elane's origin and complete character construction to the Keeper, authorizing a highly capable build and specifically requesting an invisibility cyber-implant. This is the campaign-authorized character build. Elane's moment-to-moment agency remains exclusively with the player.
+
+## 16.1 Core identity
+- **Name:** Elane Schafer.
+- **Origin:** Human.
+- **Age:** 29.
+- **Home:** Port Meridian; raised in Tidehook.
+- **Occupation:** Ghost Program elite field operative.
+- **Operational specialty:** Covert entry, urban pursuit, close-range intervention, precision sidearm work, reconnaissance and emergency extraction.
+- **Concept:** A mobile, technically literate Ghost operative who can disappear from ordinary sight, cross difficult urban geometry, disable threats at close range and deliver precise pistol fire when concealment is no longer the right tool.
+- **Appearance:** Lean, athletic build conditioned by climbing, swimming and movement through dense infrastructure. Dark auburn hair, grey-green eyes, and a small pale scar cutting through the right eyebrow. Practical low-profile field clothing with the adaptive cloak mesh integrated into a fitted Ghost underlayer.
+- **Civilian background:** Before Ghost service, Elane worked in Tidehook's flood-response and industrial extraction environment. She became skilled at moving through unstable structures, finding access routes and getting people out of dangerous places. Her Ghost recruitment followed demonstrated field competence; no single recruitment incident, named mentor or prior relationship with Deunan or Briareos is established here.
+- **Personality:** Section 15 remains authoritative: smart, direct, punchy, courageous, willing, professional when needed and carefree outside work.
+- **Open by design:** No imposed moral code, private motivation, romance, family situation, personal contact or specific history with Deunan and Briareos. These remain open for player definition and later team-history work.
+
+## 16.2 Character tier and creation treatment
+- **Build designation:** Keeper-authorized Tier 3 elite Ghost operative.
+- This is an advanced campaign build, not an ordinary unmodified starting character. The Rainwright HTML's normal allocation framework is preserved for base attributes, skills, derived statistics, equipment records, implant capacity and technique categories. Advanced training and Ghost-issued equipment are explicitly authorized for this campaign premise.
+- No extra paid actions, extra reactions, free attacks, automatic successes or immunity to consequences are granted.
+- **Attributes:** 13 total creation points; each rank remains within the normal 1–3 range.
+- **Skills:** 22 total creation ranks; each rank remains within the normal 0–3 range.
+- **Techniques:** Two Close, two Ranged and two Ability entries. Advanced tiers represent Elane's established elite training and are a Keeper-approved Tier 3 exception to ordinary new-character technique grade.
+
+## 16.3 Attributes
+| Attribute | Rank |
+|---|---:|
+| Might | 2 |
+| Agility | 3 |
+| Endurance | 2 |
+| Perception | 2 |
+| Logic | 2 |
+| Nerve | 1 |
+| Presence | 1 |
+| **Total** | **13** |
+
+## 16.4 Trained skills
+| Skill | Rank | Skill | Rank |
+|---|---:|---|---:|
+| Athletics | 2 | Brawling | 2 |
+| Blades | 0 | Sidearms | 3 |
+| Longarms | 0 | Heavy Weapons | 0 |
+| Evasion | 3 | Stealth | 3 |
+| Investigation | 2 | Forensics | 0 |
+| Medicine | 1 | Engineering | 0 |
+| Electronics | 1 | Intrusion | 2 |
+| Vehicles | 1 | Streetwise | 1 |
+| Empathy | 0 | Persuasion | 0 |
+| Intimidation | 0 | Deception | 1 |
+| Bureaucracy | 0 | Survival | 0 |
+| Command | 0 | **Total** | **22** |
+
+## 16.5 Derived combat profile
+- **Health:** 16 maximum (12 + 2 × Endurance).
+- **Defense:** 17 (11 + Agility 3 + Evasion 3).
+- **Guard:** 9 maximum (min 10, 3 + Agility 3 + Evasion 3).
+- **Protection:** 1 from fitted low-profile ballistic jacket; apply actual coverage and normal Protection threshold rules.
+- **Stress:** 0 at campaign start.
+- **Strain:** 0 at campaign start; implant shutdown at Strain 6 follows normal rules.
+- **Wounds:** None.
+- **Implant capacity:** 4 slots, all occupied by the three installed implants below.
+- **Actions:** Standard two paid actions, one reaction and one free move per turn.
+- **Starting credits:** 4,500 personal operating credits. High-value specialist equipment below is Ghost Program-issued, not silently purchased from this balance.
+
+## 16.6 Signature cyberware
+### XDC004 — Graft Glassveil Cloak (RA)
+**1 implant slot · Dermal/external · back and torso skin lattice with supplied adaptive body mesh · 2 Strain**
+
+Elane's signature implant. A fitted skin lattice synchronizes with an adaptive body mesh and bends ordinary visible light around her silhouette. The transition looks like the city briefly forgetting how to draw her: edges fracture into wavering distortion, then the body disappears from ordinary direct sight.
+
+- Activate on Elane's turn for **2 Strain**.
+- The optical cloak lasts until the start of her next turn.
+- Direct visual targeting loses her unless another reliable cue reveals her position.
+- Attacking or sustained contact ends the cloak.
+- Movement produces a faint shimmer.
+- Thermal imaging, sound, physical contact, displaced rain, tracks and independent tracking cues can still reveal or locate her.
+- Equipment outside the fitted mesh's coverage remains visible.
+- This is concealment, not intangibility, armor, teleportation or immunity to area effects.
+- The cloak does not make doors, floors, cameras, sensors or witnesses cease to exist.
+
+### JCY019 — Thermal Drift Skin (RA)
+**2 implant slots · Dermal · 1 Strain**
+
+A quilt of individually addressable thermal cells beneath the dermis. The cells alter apparent infrared output while an internal reservoir handles the associated heat.
+
+- Activate Thermal Ghost for **1 Strain**.
+- Ordinary thermal imaging loses a distinct body silhouette for **2 rounds**.
+- Optical sight, sound, exposed hot equipment and other independent cues remain relevant.
+- The advanced fitted-cell profile can be managed by body sector, but no sector selection creates a new viewpoint or conceals equipment outside its actual coverage.
+- This system complements Glassveil; it does not replace optical concealment.
+
+**Combined use:** If Elane activates both systems, she spends 3 Strain total to defeat ordinary visible-light and ordinary thermal silhouette acquisition for their overlapping duration. Sound, rain displacement, touch, tracks, exposed equipment, area effects and reliable independent tracking remain valid countermeasures. At Strain 6, normal implant shutdown applies after the triggering action.
+
+### IRCY006 — Halo Skylift Tendons (ST)
+**1 implant slot · Cyberlimb/legs · 1 Strain**
+
+Twin tendon cartridges store and release energy for deliberate urban traversal.
+
+- During a paid Sprint, spend **1 Strain** to launch up to **14m horizontal travel total**, or leap to a physically reachable ledge up to **2m higher**.
+- Choose the landing before the Athletics check.
+- On a successful jump, spring-assisted landing reduces ordinary landing impact by 2 raw.
+- It is a launch between real surfaces, not flight or sustained propulsion.
+- The normal Sprint, action economy, physical route, landing and Athletics resolution still matter.
+
+## 16.7 Techniques
+**Close**
+1. **Quiet Takedown — EX.** Requires real surprise and a paid attack. Against a genuinely unaware target, retain the technique's +2 raw benefit. If declared nonlethal and the hit Downs the target, the EX tier prevents an automatic audible alarm; it does not erase witnesses, injury, evidence or other consequences. Not an automatic kill.
+2. **Blackglass Discharge — EX.** Requires a ready pistol, free hand, Brawling 2 and Sidearms 2. Uses two paid Attacks and the same-turn shared attack dice. After the first pistol hit, the second melee attack gains +2 accuracy; once per fight Elane may spend 1 Stress to choose +2 raw or a TN16 resisted Grounded result.
+
+**Ranged**
+3. **Split Second Symphony — RA.** Requires Sidearms 3 and two paid pistol Attacks against the same visible target. If the first attack hits, the second gains +2 accuracy; if the first hit's margin is 5+, the second also gains +1 raw. The ordinary second-Attack −2 still applies.
+4. **Two-Silhouette Sweep — EX.** Requires Sidearms 3, two visible targets within 3m, and two rounds. Once per fight, spend 1 Stress before the roll to attack both with the shared roll at −1 accuracy and normal weapon raw against each; each target resolves Protection separately. Maximum two targets and two rounds, plus only any separately legal GHOST effect if one is ever installed and authorized. No extra paid action.
+
+**Ability**
+5. **Aegis Instinct — RA.** Once per fight, spend 1 Stress to use Dodge +4 or Brace +3 Protection for one hit. This uses the normal reaction and does not grant an additional reaction.
+6. **Streetborne Acrobat — RA.** Once per scene, spend 1 Stress for +2 Athletics and 2m additional rise on a paid Sprint along a real physical route. It does not stack with an implant movement exception.
+
+## 16.8 Issued equipment and field kit
+- **Primary sidearm:** JSW025 Ashen Cathedral 9 (EX). Pistol; Raw 5; Accuracy +1; effective/max range 27m/58m; 9-round capacity; one paid action to reload. Once per scene, after paid Aim from stable cover, cancel up to two actual sight-picture penalties on one legal shot. This does not create line of sight, defeat cover, extend range or cancel the second-Attack/Sprint penalty.
+- **Ammunition:** 9 loaded, 18 reserve standard rounds. Caliber and any specialized ammunition must match the actual issued weapon record; no incompatible special lot is assumed.
+- **Armor:** Fitted low-profile ballistic jacket, Protection 1, torso coverage, worn beneath the adaptive mesh where compatible.
+- **Field clothing:** Ghost Program fitted underlayer and adaptive body mesh compatible with Glassveil's actual coverage.
+- **Utility kit:** Ghost wrist-console, compact entry/diagnostic kit, evidence collection wallet, restraint cuffs, medical trauma pouch, microline and standard communications.
+- **No secondary weapon, special ammunition, GHOST system or unlisted powered equipment is silently added.** Additional equipment may be issued or acquired later through actual campaign events and the Rainwright catalog.
+
+## 16.9 Tactical identity and limitations
+Elane is a covert-entry and intervention specialist, not a one-trick invisible assassin. Her best operational rhythm is to use observation and access to choose the ground, use Glassveil to cross exposed sightlines, exploit vertical routes when they genuinely exist, then shift to precision pistol work or close-range control when concealment ends.
+
+Strengths:
+- Excellent stealth and evasion.
+- Elite sidearm accuracy and disciplined follow-up fire.
+- Strong close-range transition from pistol to melee.
+- High mobility through real vertical and horizontal routes.
+- Useful investigation and intrusion skills.
+- A short-duration optical cloak with a separate thermal-concealment option.
+
+Meaningful constraints:
+- The cloak is brief and costs Strain; sustained use risks implant shutdown.
+- Thermal masking and optical concealment are separate systems with separate costs.
+- Sound, rain, touch, tracks, area effects and independent sensors remain threats.
+- The Ashen Cathedral 9 has a finite 9-round magazine and requires real reloads.
+- Her Protection is modest; Defense and positioning matter more than absorbing punishment.
+- Techniques still require prerequisites, legal targets, paid actions, available hands, ammunition and real geometry.
+- She is elite, not invulnerable or omniscient.
+
+## 16.10 Team integration boundary
+Elane is assigned as an elite Ghost operative alongside Deunan Knute and Briareos Hecatonchires. This build does not establish the precise date, circumstances, command decision, shared mission, personal history or emotional dynamic through which the three became a unit. Deunan and Briareos remain autonomous characters. Their relationships with Elane will develop through actual shared events and dialogue, not prewritten loyalty or assumed intimacy.
+
+## 16.11 Rainwright HTML grounding and validation
+The uploaded **Port_Meridian_Rainwright_v103_GFR01_Candidate.html** was consulted for attribute and skill rank limits and totals; Health, Defense and Guard formulas; implant capacity and equipment audit logic; XDC004 Glassveil Cloak, JCY019 Thermal Drift Skin and IRCY006 Halo Skylift Tendons catalog records and printed effects; JSW025 Ashen Cathedral 9 frame statistics; and technique prerequisites and tier effects.
+
+Build validation:
+- Attributes total **13**, all seven attributes between ranks 1 and 3.
+- Skills total **22**, every skill between ranks 0 and 3.
+- Implant slots total **4/4**, with three distinct implant families.
+- Two Close, two Ranged and two Ability techniques are assigned.
+- All selected technique prerequisites are met by Elane's listed skills.
+- Derived statistics recomputed: Health 16, Defense 17, Guard 9.
+- Advanced technique tiers and Ghost-issued specialist kit are explicitly recorded as campaign-authorized exceptions, not misrepresented as ordinary starting creation.
+
+**END ELANE SCHAFER ELITE OPERATIVE BUILD.**
+
+**Chunk 02 completion note:** Elane's identity, player-authorized origin, attributes, skills, advanced techniques, signature cyberware, derived combat profile and initial issued kit are established. Exact team history, Ghost command, base, support cast and recurring contacts remain for Chunk 03. The campaign remains out of game; no patrol, case, clock or in-world time has begun.
