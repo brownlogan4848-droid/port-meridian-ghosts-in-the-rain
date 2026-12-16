@@ -118,3 +118,15 @@ No additional offscreen front or clock should be invented from this handoff.
 
 ## Resume instruction
 Resume from the group's return to Port Meridian after the successful recovery operation. Establish the exact current scene, recovered operative details and player-character resources from the actual table record before continuing. Do not replay the Echo Dive, force a debrief, decide what the players believe or dictate their next actions.
+
+## Upcoming encounter design — The Senn Extraction
+
+A full upcoming Campaign B operation is designed in Section 8 of the Campaign Master. It is not yet played and must not be treated as current live scene state.
+
+The planned target is the campaign-specific **Aster Vale Continuity Annex**, attached to the established HS-01 Aster Vale Cognition Campus in Halo Stack. Amanda's terminal marks the place where Dr. Elara Senn is believed to be hidden. The tracker order on synthetic Nell is established, but actual injection/live signal status must match the Echo record. Primary objective: recover Senn. Secondary objective: recover the Egg if present and feasible. Senn comes first.
+
+The encounter includes three distinct hostile forces with independent objectives: Cyphers (scenario-specific information-intrusion crew), Null Guard (scenario-specific containment specialists; not yet a fully established shared faction) and the established F15 Phenoms (four-operator high-value retrieval cell). Do not assume shared command or sponsorship.
+
+The intended escape is across Halo Stack to **Crownspindle Tower**, a new campaign-specific landmark designated the district's tallest tower for this encounter. A concealed Ghost VTOL skyhook rendezvous on its roof provides extraction toward Ghost HQ, whose location remains compartmentalized. The intended climax involves all three hostile forces converging, local infrastructure failures and the team barely clearing the rooftop as nearby structures fail. This is a planned set-piece, not a forced outcome if the players choose a different route or objective.
+
+The Campaign Master contains the site zones, three independent clue routes for Senn and the Egg, entry alternatives, escape links, antagonist roles, clocks, fair counterplay and aftermath. Exact player stats, party size, site security roster, tracker outcome and current scene remain unrecorded; scale the encounter to the actual table and do not invent those details.
