@@ -35,7 +35,7 @@ See `09_CAMPAIGNS/GHOST_PROTOCOL_ECHO_DIVE_CAMPAIGN_MASTER.md`, Section 3, for t
 - Deunan and Briareos returned with the group.
 
 ## Deunan and Briareos
-**Deunan:** Former high-ranking military personnel within Port Meridian before/during the Machine War. She fought in Ashborough during the Million Machine March, twenty years before the 2189 campaign. In the postwar years, she and Briareos became police officers patrolling Port Meridian.
+**Deunan:** Former high-ranking military personnel within Port Meridian before the Machine War. She fought in Ashborough during the Million Machine March, twenty years before the 2189 campaign. In the postwar years, she and Briareos became police officers patrolling Port Meridian.
 
 **Briareos:** An older-generation synthetic with a military/war-oriented design. He fought alongside Deunan in Ashborough during the Million Machine March. He and Deunan have remained together since that wartime service and later served as Port Meridian police officers.
 
