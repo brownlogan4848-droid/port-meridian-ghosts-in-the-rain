@@ -2,12 +2,16 @@
 ## Ghost Protocol: Echo Dive — Campaign B
 **Branch:** main  
 **Purpose:** Sole live campaign handoff. This file records only established group-campaign continuity.  
-**Last verified continuity point:** The group's awakening in the physical Dive laboratory and Anna's explanation.
+**Last verified continuity point:** The group has returned to Port Meridian after a successful Ghost Operative recovery mission, accompanied by Deunan and Briareos.
 
 ## Current scene
-The group has awakened in the physical Dive laboratory after experiencing the final Echo traces of deceased Ghost Initiatives. Anna is physically present. The dead bodies of the Initiatives the group inhabited are visible, with neural connections leading back to the players' immersion stations.
+The group awakened in the physical Dive laboratory after experiencing the final Echo traces of deceased Ghost Initiatives. Anna was physically present. The dead bodies of the Initiatives the group inhabited were visible, with neural connections leading back to the players' immersion stations.
 
-**Exact immediate scene positions, dialogue in progress, available exits, nearby NPC actions and next player decision:** Not yet recorded in a verified handoff. Establish from the actual table before continuing; do not invent.
+The group has since been awake in the physical world for a period and was sent back out into Port Meridian. Their assignment was to retrieve a Ghost Operative who had remained inside the Dive longer than anticipated. The group succeeded and has now returned.
+
+Deunan and Briareos returned with the group. Their presence and established shared history are now part of Campaign B continuity.
+
+**Exact present location, immediate scene positions, dialogue in progress, available exits, nearby NPC actions and next player decision:** Not yet recorded in a verified handoff. Establish from the actual table before continuing; do not invent.
 
 ## Player characters and resources
 Player-character names, builds, HP, Defense, wounds, Stress, Strain, armor, ammunition, credits, equipment, carried evidence and current action budgets are not present in a verified Campaign B state record. Do not import Logan Brown, Elane Schafer or any other personal-campaign character sheet or resource state.
@@ -26,6 +30,23 @@ See `09_CAMPAIGNS/GHOST_PROTOCOL_ECHO_DIVE_CAMPAIGN_MASTER.md`, Section 3, for t
 - Group found the Egg, encountered Dr. Elara Senn and recovered a recording about synthetic Nell's human-derived construct and the more-than-sixteen-year human subject research history.
 - Final stand against a large Phenom force; the players experienced being shot down within the Echo sequence while Nell continued fighting.
 - Group awakened in the Dive laboratory; Anna explained the Echo Dive.
+- After being awake for a period, the group returned to Port Meridian for a recovery assignment.
+- The group successfully retrieved a Ghost Operative who had remained in the Dive longer than anticipated.
+- Deunan and Briareos returned with the group.
+
+## Deunan and Briareos
+**Deunan:** Former high-ranking military personnel within Port Meridian before/during the Machine War. She fought in Ashborough during the Million Machine March, twenty years before the 2189 campaign. In the postwar years, she and Briareos became police officers patrolling Port Meridian.
+
+**Briareos:** An older-generation synthetic with a military/war-oriented design. He fought alongside Deunan in Ashborough during the Million Machine March. He and Deunan have remained together since that wartime service and later served as Port Meridian police officers.
+
+**Shared history:** They fought alongside each other during the Million Machine March in Ashborough, when older machines revolted and threatened the city. Their bond has endured from the war through their police careers. The event is established as part of their personal history; do not generalize it into a claim that all synthetics were unified or that the entire global Machine War had one command structure.
+
+**Unverified:** Stories that Deunan and Briareos may have travelled to other port cities remain speculation. No specific journey, destination, date, or contact is established.
+
+Their exact current injuries, equipment, legal status, rank, authority, personal goals, knowledge of the group's prior events and immediate intentions are not recorded. Treat both as autonomous NPCs. Briareos is not Deunan's equipment or subordinate by default; Deunan is not his handler. Do not assign their dialogue, beliefs or decisions in advance.
+
+## Recovered Ghost Operative
+The group successfully retrieved a Ghost Operative who had remained inside the Dive longer than anticipated. The operative's name, identity, physical/mental condition, length of time in the Dive, reason for the delay, memories, evidence, and current medical or operational status have not been provided. Do not invent these details.
 
 ## Evidence and custody
 - **Aster Vale / Egg program:** Group located the Egg. Physical recovery and present custody are unconfirmed.
@@ -33,17 +54,28 @@ See `09_CAMPAIGNS/GHOST_PROTOCOL_ECHO_DIVE_CAMPAIGN_MASTER.md`, Section 3, for t
 - **Nell-origin recording:** Found and heard by the group. Treat its claims as recorded evidence; authenticity, completeness, custody and independent corroboration are not yet recorded.
 - **Human Nell:** The recording described a human subject abducted and researched for more than sixteen years, with a cognitive construct updated from developmental information. Present location, condition and wishes are unknown.
 - **Dive:** The group directly experienced the Echoes and awakened in the laboratory. The dead Initiative bodies and neural connections were observed. Anna's account is testimony, not omniscient proof of every underlying fact.
+- **Recovery mission:** The successful retrieval is established. Any records, testimony, physical evidence or consequences from the mission remain unspecified until supplied by play.
 
 ## NPCs and fronts
-- **Nell:** Autonomous synthetic person; previously left in Amanda Iris's care and later found training as a Ghost Initiate. Current location and immediate wishes after the Aster Vale operation are not recorded.
+- **Nell:** Autonomous synthetic person; previously left in Amanda Iris's care and later found training as a Ghost Initiate. Current location and immediate wishes are not recorded.
 - **Amanda Iris:** Ghost Program director; current location and response to the group's disappearance/awakening are not recorded.
 - **Johns:** Mutual friend and weapons vendor with undisclosed wider connections; current knowledge and actions are not recorded.
 - **Anna:** Physically present in the Dive laboratory at awakening; exact current actions and knowledge boundaries need to be established in play.
+- **Deunan:** Former senior Port Meridian military figure and later police officer; veteran of the Million Machine March; returned with the group. Current authority, condition, motives and knowledge are open.
+- **Briareos:** Older military-pattern synthetic and Deunan's longtime wartime partner; later Port Meridian police officer; returned with the group. Current condition, capabilities, motives and knowledge are open.
+- **Recovered Ghost Operative:** Successfully retrieved; identity and current condition are open.
 - **Phenoms:** Large force engaged the group at Aster Vale. Remaining personnel, command decisions, losses and follow-on actions are not recorded.
 
 No additional offscreen front or clock should be invented from this handoff.
 
 ## Open questions
+- What happened during the recovery mission, and what did the group learn or leave behind?
+- Who is the recovered Ghost Operative, and what caused the extended Dive?
+- What is the operative's current condition, and what do they remember?
+- What are Deunan and Briareos doing now, and what do they want from the Ghost Program and the group?
+- What exactly happened during the Million Machine March, and what parts of it do Deunan and Briareos remember differently?
+- Are there authenticated records of their military service and later police careers?
+- Did Deunan and Briareos ever travel to another port city, or is that only rumor?
 - Is the Egg physically recovered, and who has custody?
 - What became of the recording and other Aster Vale evidence?
 - Where is human Nell, and what does she want?
@@ -54,4 +86,4 @@ No additional offscreen front or clock should be invented from this handoff.
 - What does the Ghost Program do with the group's survival and recovered intelligence?
 
 ## Resume instruction
-Resume from the physical Dive laboratory only after establishing the exact current scene and player-character resources from the group's actual table record. Do not replay the Echo Dive, force a debrief, decide what the players believe or dictate their next actions.
+Resume from the group's return to Port Meridian after the successful recovery operation. Establish the exact current scene, recovered operative details and player-character resources from the actual table record before continuing. Do not replay the Echo Dive, force a debrief, decide what the players believe or dictate their next actions.
