@@ -1,0 +1,156 @@
+# GHOST PROTOCOL: ECHO DIVE
+## Campaign B — Group Campaign Master
+**Setting:** Port Meridian, 2189  
+**Status:** Sole active campaign designated for `main`.  
+**Table:** The human Keeper runs the world and NPCs for the player group. Players alone control their own characters' dialogue, intentions, actions, targets, beliefs, morality, consent and decisions.  
+**Continuity rule:** This document is the campaign-specific authority. Shared Port Meridian rules, world lore, equipment and Keeper procedures remain in their existing sourcebook locations. No other campaign's protagonist, relationships, choices or state carry into Campaign B.
+
+---
+
+## 1. Campaign identity and premise
+
+**Official title:** *Ghost Protocol: Echo Dive*  
+**Designation:** Campaign B  
+**Core premise:** A group of Ghost operatives were drawn into the final recorded experiences of deceased Ghost Initiatives through a dangerous neural process called the Dive. Within those Echoes, they experienced the Initiatives' final operation at Aster Vale, uncovering evidence about the Egg, its creators and synthetic Nell's human-derived origins. Their apparent deaths inside the Echoes gave way to an awakening in the physical Dive laboratory, where Anna was present in person and the dead bodies of the Initiatives they had inhabited lay nearby.
+
+This is a group campaign, not a solo Elane Schafer, Deunan Knute or Briareos Hecatonchires campaign. Those personal-campaign characters and premises are not part of Campaign B.
+
+The campaign's central concerns are identity, memory, synthetic personhood, institutional secrecy, loyalty, consent, the limits of recovered memories and the consequences of what the group chooses to do with dangerous evidence. The wider city remains alive and independent; not every incident or faction is secretly connected to the Egg.
+
+## 2. Authoritative Echo Dive opening
+
+### What happened before the players entered the Dive
+
+The original Ghost Initiatives were already dead before the player group entered their Echoes. The players did not travel back in time, possess living operatives or change the Initiatives' historical deaths. The Dive presented residual traces of the dead Initiatives' final experiences as an embodied, navigable operation.
+
+The original mission at Aster Vale was an intelligence-gathering infiltration. The Initiatives were tasked with:
+- Entering Aster Vale and mapping what they could.
+- Gathering information about the Egg and its purpose.
+- Identifying the people responsible for the Egg program.
+- Learning what they could about its research, personnel, procedures and creators.
+- Preserving and extracting as much intelligence as possible.
+
+Player decisions within the Echoes affected what information they noticed, accessed and recovered. They did not change the original outcome.
+
+### Diving Deep and Echo Isolation
+
+The Dive was not a harmless simulation. Significant deviation from the Echo's stable sequence could destabilize the connection between the living diver and the dead Initiative's residual identity structure. The danger escalated progressively: the diver's own Echo could begin transferring into the dead body associated with the experience. Complete isolation of the living Echo in that corpse is known as **Echo Isolation**.
+
+Warning signs included visual static, sensory discontinuities, repeated or misaligned scene details, familiar voices breaking through the remembered experience, blurred vision and physical distress. These signs are meaningful warnings, not decorative glitches. A deviation does not automatically cause complete isolation; the risk grows with the diver's actions and the depth of the disruption.
+
+The Keeper must preserve player agency and fair warning. The Dive's danger is real, but it is never an unavoidable gotcha.
+
+### The awakening
+
+The group awoke in the physical Dive laboratory. Anna, whose voice had been familiar to them for years, was physically present. The players could see the dead bodies of the Ghost Initiatives whose Echoes they had inhabited, with neural connections leading back to their own immersion stations.
+
+Anna explained that the group were Ghost Operatives and that they had undergone the Dive, experiencing the final traces of the deceased Initiatives and recovering intelligence from those experiences. Anna described their survival as the first successful/confirmed completion known to the organization. Do not turn that statement into an omniscient claim that no prior or concealed Dive attempt ever occurred without evidence.
+
+The awakening does not automatically verify every memory fragment, theory, Nell-related conclusion or Egg-related hypothesis. Distinguish what the group directly observed, what the recording stated, what Anna explained, what has been independently corroborated and what remains unknown.
+
+## 3. Campaign chronology — events established by the Keeper
+
+The following is the group's established history, recorded in sequence. It is not a script for future play.
+
+1. **The backstreet clinic:** The group encountered synthetic Nell at a hospital clinic in a backstreet alley.
+2. **The first Phenom warning:** Through their investigation, the group learned that Phenoms were coming. The party split its immediate priorities: one member escorted Nell toward the vehicle while another remained to search for information.
+3. **Escape to Halo Stacks:** The group escaped with Nell and reached their residence in Halo Stacks.
+4. **The residence attack:** Phenoms infiltrated the residence intending to kill or extract Nell. Their attempt failed, and the group escaped.
+5. **Johns' refuge:** The group sought shelter with Johns, a mutual friend and weapons vendor whose connections quietly extend across multiple organizations. His full affiliations and limits are not to be assumed beyond what the campaign has established.
+6. **The incomplete Ghost report:** The group's initial report to the Ghost Program omitted important information about Nell. The resulting response included an order to kill Nell. The group found a way through the situation; do not simplify this into a clean institutional resolution or assume every relevant person knows the full truth.
+7. **Amanda Iris:** The group eventually met Ghost Program director Amanda Iris, who provided partial information about Nell. The group left Nell in Amanda's care and went out into the city.
+8. **The bridge pursuit:** A major Phenom chase ended with a bridge being destroyed. Preserve the physical, civic and human consequences of that event; do not treat it as disposable spectacle.
+9. **Nell's training:** After approximately a day, the group returned to Amanda Iris and found Nell training to become a Ghost Initiate.
+10. **The Aster Vale assignment:** Amanda assigned the group to infiltrate Aster Vale / Vale Tower, identify the creators of the Egg, gather intelligence and retrieve the Egg if possible.
+11. **The tower operation:** The group fought its way through a major engagement across the tower. During the operation, the characters experienced warning symptoms including visual static, heart pain and blurred vision. These symptoms foreshadowed the Echo/Dive truth; they were not random effects.
+12. **The Egg and Elara Senn:** The group located the Egg and encountered Dr. Elara Senn. They found a recording explaining that synthetic Nell had been built from a construct derived from a real human Nell. The human subject had been taken and researched for more than sixteen years, with researchers repeatedly updating the construct using information from her development.
+13. **The final stand:** The operation culminated in a desperate stand against a large Phenom force. The group was overwhelmed and the player characters were shot down. Nell was still fighting and sustained multiple hits before the perspective faded to black. Preserve this as the experienced end of the Echo sequence, not proof that the players' real bodies died.
+14. **The laboratory reveal:** The group awoke in the physical Dive laboratory, saw Anna in person, saw the dead bodies of the Initiatives they had inhabited and traced the neural connections back to their own stations. Anna explained the Ghost Operative / Dive situation described above.
+
+### Chronology boundaries
+
+- The group found the Egg. Whether it was physically removed from Aster Vale, who has custody of it now, and what survived the final operation must not be invented.
+- The recording was found and its contents were heard. Its authenticity, completeness, provenance and independent corroboration remain matters of evidence handling.
+- The recording's account establishes the human-derived basis of synthetic Nell's construct as information the group encountered. It does not establish that synthetic Nell is the same individual as the human subject.
+- The human Nell's present location, condition, memories, wishes and survival remain unknown unless later play establishes them.
+- The bridge's exact name, engineering details, casualty record and current repair status are not specified in this consolidated history.
+- The exact identities and personal histories of the dead Initiatives are not established here.
+- Do not invent player-character names, builds, resources, injuries, relationships or decisions that are not recorded in the current campaign state or actual play.
+
+## 4. Principal campaign figures and institutions
+
+### Nell
+Synthetic Nell is an autonomous person, not property, a mission object or an automatic stand-in for the human subject whose developmental records informed her construct. She may disagree, refuse, investigate independently, protect herself, make mistakes or pursue goals beyond the group's expectations. Her consent and privacy matter. Her Ghost Initiate training was observed by the group after the return to Amanda Iris.
+
+### Johns
+A mutual friend and weapons vendor who sheltered the group. He has discreet connections to multiple organizations. Do not assign him omniscient knowledge or reveal unnamed affiliations without evidence.
+
+### Amanda Iris
+The Ghost Program director who gave the group partial information about Nell, later took Nell into her care and oversaw her training toward Ghost Initiate status. Do not conflate her automatically with any other character named Iris in shared lore; any identity link must be explicitly supported by campaign evidence.
+
+### Anna
+Previously familiar to the group as an AI voice, physically present in the Dive laboratory after the awakening. Anna is an important source of explanation, but her knowledge is bounded. Separate what she directly observed, what the facility records show, what she infers and what she does not know.
+
+### Phenoms
+An elite retrieval force with real organization, logistics, finite intelligence and physical limits. Their operations can be lethal, but they are not omniscient or invulnerable. Track their actual orders, resources, knowledge and evidence. Do not assume every Phenom action shares one sponsor or purpose unless the group earns that connection.
+
+### Aster Vale and the Egg program
+Aster Vale / Vale Tower was the site of the original Ghost Initiative operation and the group's later infiltration. The Egg is a physical technology connected to human-derived cognitive constructs. Dr. Elara Senn was encountered at the tower. Her full motive, culpability, knowledge and present status remain unresolved unless established by play.
+
+## 5. Evidence and knowledge firewall
+
+Track every important claim by source and status:
+- **Rumor:** heard but not independently established.
+- **Found:** directly located or observed by the group.
+- **Corroborated:** supported by independent sources.
+- **Contaminated:** compromised, altered, coerced, incomplete or chain-of-custody challenged.
+- **Verified:** sufficiently authenticated for the claim being made.
+
+For each item, preserve source, custody, time, handler, who knows it and what the item actually proves. A recording can prove that a statement was made without automatically proving every statement true.
+
+Keep separate:
+1. Objective Keeper truth.
+2. Public rumor and institutional narrative.
+3. What the player group directly observed.
+4. What each NPC believes or has been told.
+5. What remains undecided or unknown.
+
+Do not disclose sealed truths through narration before the group earns them.
+
+## 6. Open questions — do not fill by invention
+
+- Who created, funded and authorized the Egg program, and which people knew its actual purpose?
+- What exactly is the Egg capable of, what are its physical and technical limits, and what does it require to operate?
+- What was the full research history of the human Nell, and where is she now?
+- What does synthetic Nell know about her origin, and what does she want to do with that knowledge?
+- What was Dr. Elara Senn's role, motive and degree of responsibility?
+- Who ordered the Phenom operations against Nell, and what did each field team actually know?
+- What was the source and purpose of the final Phenom assault at Aster Vale?
+- Was the Egg recovered from the tower, and who currently has custody?
+- What happened to the remaining evidence and witnesses after the final stand?
+- What does Anna know about the Dive, its history, the dead Initiatives and the group's survival?
+- What is the full history and purpose of the Ghost Program's Dive capability?
+- What consequences followed the bridge's destruction and the group's disappearance from the operation?
+
+These are investigation questions, not promises that every answer must be a single conspiracy or that every mystery must be resolved.
+
+## 7. Keeper operating rules for this campaign
+
+- Player characters are controlled only by their players. Never author their dialogue, intentions, actions, targets, beliefs, morality, consent or contracts.
+- Nell, Johns, Amanda Iris, Anna, Phenoms, corporate personnel and all other NPCs have independent motives, limited knowledge and the ability to act without waiting for the group.
+- Cases are situations, not scripts. The group may investigate, negotiate, refuse, retreat, split priorities, change objectives or leave a mystery unresolved.
+- Every central mystery needs at least three independent clue routes. A failed check may cost quality, time or access, never the only route to a core fact.
+- Combat and investigations must leave physical evidence, witnesses, injuries, custody questions and consequences.
+- Maintain no more than three relevant offscreen fronts at once. Each needs an actor, motive, assets, limits, actual knowledge and a next-action trigger.
+- Clocks advance only through meaningful actions, elapsed time, deadlines or established triggers, never merely because another Keeper reply is sent.
+- Use the shared 3d6 rules and current combat quick-flow references. Do not invent character resources or roll player-owned dice.
+- Shared Port Meridian lore is the setting foundation; campaign events do not silently rewrite shared canon.
+- The story continues after the Dive reveal. The Echo Dive is the opening foundation, not an ending or a mandate to make every future case about the Egg.
+
+## 8. Current continuity handoff
+
+The last consolidated event is the group's awakening in the physical Dive laboratory and Anna's explanation. This is the latest campaign position established in the material used to build this master.
+
+The exact live scene, character sheets, player-character identities, current HP/ammunition/credits, carried equipment, active clocks, evidence custody and immediate next decision have not been supplied in a verified campaign-state record. Do not fabricate them. Populate those fields from the next verified table checkpoint before resuming play.
+
+**This is the sole Campaign B master on `main`: _Ghost Protocol: Echo Dive_.**
