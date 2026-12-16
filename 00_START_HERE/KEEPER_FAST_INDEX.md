@@ -6,6 +6,8 @@
 |---|---|
 | **Campaign B master — Ghost Protocol: Echo Dive** | `09_CAMPAIGNS/GHOST_PROTOCOL_ECHO_DIVE_CAMPAIGN_MASTER.md` |
 | **Current live campaign state — read first** | `09_STATE/CURRENT_CAMPAIGN_STATE.md` |
+| **Ghost Program origins, doctrine, covert operations, sanctuary and long strategy (KEEPER ONLY)** | `08_KEEPER/GHOST_PROGRAM_FOUNDING_MISSION_GOVERNANCE.md` |
+| **Amanda Iris's Campaign B debrief — approved player-facing reveal and scene guidance** | Section 7 of `09_CAMPAIGNS/GHOST_PROTOCOL_ECHO_DIVE_CAMPAIGN_MASTER.md` |
 | **Thematic lore compendium / depth and pillars** | `00_START_HERE/WORLD_COMPENDIUM_STRUCTURE_AND_DEPTH_STANDARD.md`; `00_START_HERE/REVIEWS/EDITORIAL_FOUNDATION_REVIEW_01_09.md` |
 | **Complete eight-port world sourcebook master index** | `02_WORLD/WORLD_LORE_MASTER_INDEX_2189.md` — canonical history, cultures, economies, legal systems, playable sites and public/secret separation |
 | **World trade, governance, law, tech and culture** | `02_WORLD/global/` — government, Lifeline ships/supplies, personhood laws, cultural life, technologies, demographics and oceans |
