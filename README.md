@@ -1,7 +1,7 @@
 # PORT MERIDIAN: GHOSTS IN THE RAIN
 ## 2189 | Techno-noir tabletop RPG | Keeper's worldbuilding repository
 
-**Status: Setting and rules development, not a live campaign.** This repository belongs to the human Keeper and provides a reusable world, game system, cases, characters, equipment and tools for any tabletop group. No player character or scene is assumed to exist.
+**Status: Shared setting and rules sourcebook supporting one active group campaign.** The sole active campaign on `main` is [Ghost Protocol: Echo Dive — Campaign B](09_CAMPAIGNS/GHOST_PROTOCOL_ECHO_DIVE_CAMPAIGN_MASTER.md). Its live continuity handoff is [CURRENT_CAMPAIGN_STATE.md](09_STATE/CURRENT_CAMPAIGN_STATE.md). Shared world lore, rules, cases, characters, equipment and Keeper tools remain reusable references; no other campaign is active on `main`.
 
 ## Creative design foundation
 **[Creative Inspiration & Research Bible](00_START_HERE/PORT_MERIDIAN_CREATIVE_INSPIRATION_AND_RESEARCH_BIBLE.md)** is the permanent reference for worldbuilding: **Blade Runner** and **Detroit: Become Human** as primary tonal/ethical inspirations, with select supporting works and real-world ecological, legal and historical research. No fictional characters, copyrighted plots or mechanics are imported.
