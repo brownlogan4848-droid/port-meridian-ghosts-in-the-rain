@@ -46,6 +46,25 @@ The group's likely immediate priorities are:
 
 These are likely player priorities, not mandatory objectives, accepted contracts or guaranteed linked outcomes. Do not force the group to pursue them in a fixed order. Preserve independent evidence routes and allow the players to redefine their priorities.
 
+## Amanda's upcoming operational debrief — Elara Senn and human Nell
+
+This is approved upcoming briefing content, not an event already played.
+
+During the Aster Vale fight, synthetic Nell was given an order to inject Dr. Elara Senn with a tracking device. The order is established. Whether the injection succeeded, whether the device remained attached and whether its signal is live must be checked against the actual Echo actions; do not assume success solely from the order. Amanda's terminal is intended to show the current target location if a successful live tracker signal was established. If not, the displayed marker must be described accurately as a last-known ping, partial trace or independently sourced lead.
+
+Amanda will show the group a Port Meridian map on her terminal, marking the location where Dr. Senn is believed to be hidden. The exact site name, district, layout, ownership, security and current condition of Senn are not yet specified and must be established before the infiltration begins.
+
+Amanda reveals that the real human Nell is her daughter and was taken sixteen years ago. Amanda believes Senn knows where her daughter is being held, or can lead the Ghosts to the people and place responsible. This belief is not proof that Senn knows, will cooperate, or that human Nell's current condition or location is confirmed.
+
+**Upcoming mission priorities:**
+1. Infiltrate the marked site and find/recover Dr. Elara Senn. This is the primary objective.
+2. Locate and recover the Egg if possible, without sacrificing the primary objective.
+3. Extract the team, Senn and any secured evidence by a viable route.
+
+Amanda explicitly states: **Dr. Senn comes first. The Egg comes second.** The assignment remains subject to player choice, negotiation, refusal and tactical redesign. Do not force acceptance or a combat approach.
+
+The human Nell being Amanda's daughter and having been taken sixteen years ago are Keeper-established truths. Synthetic Nell remains a distinct person whose construct was derived from the human Nell; do not conflate their identities.
+
 ## Deunan and Briareos
 **Deunan:** Former high-ranking military personnel within Port Meridian before the Machine War. She fought in Ashborough during the Million Machine March, twenty years before the 2189 campaign. In the postwar years, she and Briareos became police officers patrolling Port Meridian.
 
