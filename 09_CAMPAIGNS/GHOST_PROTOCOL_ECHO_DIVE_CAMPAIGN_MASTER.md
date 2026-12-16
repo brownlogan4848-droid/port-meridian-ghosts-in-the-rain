@@ -163,6 +163,68 @@ She then expands the meaning of their work:
 
 **The Program has a future beyond today's missions.** Its long-term ambition is to take Port Meridian back from corporate domination and return its future to the people and synthetics who live there. Far beyond that, it hopes to help the other surviving ports regain their own self-determination. Amanda frames this as a generational project, not a current military timetable. They are not being told to conquer the city tomorrow. They are being trusted with the truth that their work serves something much larger.
 
+### The Aster Vale tracker and the new operation
+
+This is the immediate operational turn in the debrief, not merely background exposition.
+
+Amanda brings up the Aster Vale engagement and specifically recalls the moment synthetic Nell was given the order to inject Dr. Elara Senn with a tracking device. She makes clear that this was not a random detail in the chaos: the purpose was to give the Ghosts a way to locate Senn after the operation.
+
+**Continuity safeguard:** The order being issued is established. Whether Nell successfully administered the tracker, whether it remained attached, and whether its signal is still live must match the actual events and player decisions in the Echo. Do not silently convert an order into a successful injection if the table did not establish that outcome. The terminal can display the resulting tracker location if placement and signal were successful; otherwise Amanda must identify the displayed location as a last-known ping, partial trace or independently obtained lead, and explain the limitation.
+
+Amanda turns a terminal toward the group. The display resolves into a Port Meridian map and an intelligence file for **Dr. Elara Senn**. A marked site identifies where Senn is currently believed to be concealed. The display should show the location clearly enough for the group to understand that this is a real infiltration target, while the exact facility name, district and physical layout remain to be fixed by the Keeper before play rather than improvised inconsistently. The site is a holding location, not proof of who controls it, how many guards are present, or what Senn's current condition is.
+
+Amanda explains the assignment plainly:
+- Infiltrate the site and reach Dr. Elara Senn.
+- Find and secure Senn. She is the first priority.
+- Search for the Egg and recover it if the opportunity is there, without allowing the secondary objective to compromise the primary one.
+- Extract the team and any recovered person or evidence by a viable route.
+
+If the objectives conflict, Amanda is explicit: **Dr. Senn comes first. The Egg comes second.** The Egg matters enormously, but the doctor is the lead to something Amanda cannot treat as another piece of technology.
+
+### Amanda's personal stake — the human Nell
+
+Amanda reveals that the real, human Nell is her daughter. Nell was taken sixteen years ago. Amanda believes Dr. Senn knows where her daughter is being kept, or possesses information that can lead directly to the people and place holding her. Amanda does not claim that Senn will necessarily cooperate, that she knows the daughter's present condition, or that locating Senn guarantees finding Nell. This is Amanda's informed belief and personal reason for putting Senn first, not proof of the human Nell's current whereabouts or survival.
+
+This is a major disclosure. Do not have Amanda casually fold it into the general institutional speech. Let the room register the change in stakes. She has been speaking as the Program's director; now the group understands that the mission is also about her missing child. She remains capable of command and judgment, but the personal cost is visible. Do not decide how the player characters react, whether they sympathize, trust her, accept the mission or challenge the priority.
+
+### Suggested operational dialogue
+
+After the wider explanation of the Ghost Program, Amanda brings up the Aster Vale recording and the tracker order.
+
+> "There is one part of Aster Vale we need to act on. In the middle of that fight, Nell was ordered to put a tracker on Elara Senn. That order mattered. It was our chance to keep the doctor from disappearing into whatever network protected that facility."
+>
+> Amanda turns the terminal around. A map of Port Meridian opens. One location is marked, with Senn's file beside it.
+>
+> "This is where she's being kept. The signal gives us a place to start. We don't know everything waiting inside, and I won't pretend we do. We know enough to move."
+>
+> She enlarges the site marker.
+>
+> "We go in. We find Senn. We get her out. If the Egg is there and we can take it without losing the doctor or the team, we take it. But if you have to choose, you choose Senn. The doctor comes first. The Egg comes second."
+>
+> Amanda pauses before continuing.
+>
+> "Because Senn may know where they're keeping the real Nell."
+>
+> Her expression tightens.
+>
+> "The human Nell is my daughter. She was taken sixteen years ago. The synthetic Nell you met was built from a construct derived from her. I believe Elara Senn knows where my daughter is. Maybe she knows who has her. Maybe she knows what they've done to her. I don't know which. I won't lie to you and pretend I do."
+>
+> "I am asking you to bring me the doctor. The Egg is important. Nell is not an asset, and neither is Senn. But if we lose the chance to reach my daughter because we chose a machine over the person who may know where she is, I will not be able to justify that."
+>
+> Amanda leaves the map on the screen. "That's the operation. Ask me what you need to ask. Then decide what you are willing to do."
+
+This passage is a draft, not mandatory verbatim dialogue. Amanda must answer questions within her actual knowledge, distinguish evidence from belief, and allow the group to negotiate, refuse, alter the plan or pursue another approach.
+
+### Operational and knowledge boundaries
+- The tracker order is established; successful placement and current signal status must follow the actual Echo outcome.
+- The terminal's marked location establishes Amanda's current lead on Senn, not the site's full security picture, ownership, command chain or every occupant.
+- Amanda's belief that Senn can lead them to human Nell is not proof that Senn knows, will tell them, or that the daughter is at the same location.
+- The human Nell being Amanda's daughter and having been taken sixteen years ago are now Keeper-established campaign truths. Amanda may disclose them in this debrief.
+- Do not imply synthetic Nell is the same person as Amanda's daughter. She is a distinct synthetic person whose construct was derived from the human Nell.
+- The primary objective is Dr. Senn; the secondary objective is the Egg. The group retains agency over tactics, consent, risk, extraction and whether to accept the assignment.
+- Do not invent the target site's exact name, district, floor plan, guard count, sponsor, security systems or current Senn condition until established for play.
+- The mission is an infiltration and recovery operation, not an automatic combat encounter. Social access, stealth, deception, surveillance, negotiation, alternate entry and withdrawal remain viable.
+
 ### Suggested Amanda passage
 > "You were told you were Hunters. That was true. You were told you were Ghosts. That was true, too. But neither word tells you what you belong to.
 >
