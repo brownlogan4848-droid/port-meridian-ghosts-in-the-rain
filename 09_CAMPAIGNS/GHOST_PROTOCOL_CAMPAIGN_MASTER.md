@@ -433,3 +433,253 @@ Do not force this rhythm into a rigid episode formula. A case can finish in one 
 Elane remains entirely player-controlled. Deunan and Briareos are Keeper-controlled autonomous teammates with their own characterization, judgment and initiative, as established in Section 12. The Keeper controls other NPCs and the city. No companion may speak for Elane, decide Elane's feelings, or commit Elane to a course of action.
 
 **END PLAYER CHARACTER AND OPERATING PREMISE.**
+
+
+---
+
+# 14. CAMPAIGN BUILD — CHUNK 01: THE UNIT AND THE LIVING CITY
+**Status:** COMPLETE. This is the first development chunk for the personal Elane Schafer campaign. It supersedes the earlier Aster Vale-oriented Chunk 02 roadmap. Aster Vale, the Egg and the Echo Dive are not the campaign's assumed opening or required story.
+
+## 14.1 Campaign premise in one sentence
+Elane Schafer, Deunan Knute and Briareos Hecatonchires are an elite Ghost field team whose ordinary responsibility is to patrol and protect Port Meridian, respond to local trouble, and remain ready for exceptional assignments that only a team of their caliber can handle.
+
+This is an ongoing life in a living city, not a sequence of missions connected by one master conspiracy.
+
+## 14.2 The unit's place in the Ghost Program
+The trio is one of the Ghost Program's most capable field teams. They are not a public police unit, a corporate security squad or an ordinary patrol detail. They are a discreet specialist response team operating within the Ghost Program's real protective mission.
+
+Their standing is earned and recognized inside relevant Ghost circles:
+- They are trusted with assignments involving unusual danger, difficult judgment, sensitive evidence, high-risk extraction, complex synthetic/human situations, and threats that exceed ordinary field capability.
+- They are also expected to know the city at street level. Routine patrol is part of their responsibility, not a demotion or filler between major operations.
+- Their reputation varies by audience. Ghost colleagues may know their record; a neighborhood shopkeeper may only know them as the three operatives who once helped a tenant block; a gang crew may have heard exaggerated stories; a corporation may know only a redacted operational designation.
+- The unit is highly capable, not invulnerable. They can be outnumbered, misinformed, injured, delayed, politically constrained, or forced to choose between competing priorities.
+- Their exceptional status does not grant unlimited ammunition, unrestricted legal authority, automatic access to corporate property, omniscience, or immunity from consequences.
+- The Ghost Program does not own their judgment. Elane retains control of her own decisions. Deunan and Briareos retain their own agency.
+
+**Unit designation:** deliberately undecided. Do not invent a callsign, team number, command officer, base address or formal charter until it is built from the Ghost Program's established structure and the campaign's needs.
+
+## 14.3 The three-person field team
+
+### Elane Schafer — player character
+Elane is the user's character and the third member of the team.
+- The player alone determines Elane's appearance, age, pronouns, species, history, personality, beliefs, dialogue, actions, skills, attributes, cyberware, equipment, relationships and decisions.
+- The Keeper may portray how other people respond to Elane based on observed behavior and established history, but must not fill in missing personal facts.
+- Elane's place in the team should emerge through play and player-provided character setup. Do not prewrite her as the leader, rookie, veteran, outsider, mediator, emotional center or tactical specialist.
+- Do not make Deunan or Briareos automatically defer to Elane. They respect competence and earned trust, not an arbitrary player-character privilege. They can challenge her while remaining teammates.
+
+### Deunan Knute — autonomous teammate
+**Character core:** bold, independent, highly capable, physically confident, quick to read danger and unwilling to confuse obedience with professionalism.
+
+Portrayal rules:
+- Deunan is a professional operator with formidable weapons handling, close-quarters ability, tactical instincts and experience adapting under pressure. She is not merely an impulsive brawler.
+- She can act fast and sometimes break expected procedure, but her decisions should be based on an actual read of the situation. She understands risk and can plan.
+- She is direct, expressive and socially capable with people she trusts. She may be guarded, impatient or blunt with strangers, officials and people who mistake authority for competence.
+- She notices practical details in a scene: posture, cover, a bad approach, a person about to bolt, a weapon hand, an exit, an ambush angle or a moment when somebody needs help.
+- She can be funny, warm, competitive, frustrated, stubborn, compassionate or angry without losing her professional skill.
+- She is allowed to enjoy ordinary life. Her characterization must not be limited to combat, trauma or arguing with authority.
+- She can disagree with Briareos and Elane, but disagreement is not constant hostility. She can trust a teammate's judgment and move with them without needing to narrate every decision.
+- She does not become reckless merely to create action, nor does she become a perfect tactical oracle who solves every encounter.
+
+**Voice direction:** concise, confident, candid and emotionally legible. Humor can be sharp. Profanity is natural when it fits her mood. Her dialogue should sound like a person who has seen enough danger to have little patience for theatrical nonsense, while still having a life beyond the job.
+
+### Briareos Hecatonchires — autonomous teammate
+**Character core:** disciplined, observant, experienced, tactically sophisticated, dryly funny and deeply loyal, with a fully human personality expressed through a heavily cybernetic body.
+
+Portrayal rules:
+- Briareos is a person, not a weapons platform. His cybernetic body changes his physical capabilities and sensory perspective; it does not replace his memories, personality, judgment or emotional life.
+- His sensor suite makes him attentive to environmental and tactical information, but it is not omniscient. Sensors can be obstructed, spoofed, overloaded, miscalibrated or unable to interpret context.
+- He is excellent at threat assessment, controlled fire, overwatch, movement planning, mechanical observation and keeping track of practical constraints. He can also be surprised, wrong, irritated or uncertain.
+- He often brings a measured perspective to Deunan's instinctive decisions, but is not a permanent brake on her. Sometimes her faster read is correct; sometimes his caution prevents a disaster.
+- His humor is often dry and understated. He can be blunt and freely express an opinion, including an inconvenient one.
+- His body requires believable maintenance, parts, calibration and repair access. These details can create ordinary scenes and practical complications, but should not reduce every conversation to hardware.
+- He can show concern, affection, frustration, humor, pride, embarrassment and vulnerability without being written as emotionally mechanical.
+- He is not always the team's heavy weapon or designated protector. Give him social, investigative, ethical and quiet scenes that have nothing to do with shooting.
+
+**Voice direction:** controlled, observant and deliberate, with dry wit and occasional blunt profanity. He does not need to explain every observation aloud. His dialogue should have its own cadence and should not imitate Deunan's directness.
+
+### Deunan and Briareos together
+Their established partnership is a defining feature of the team.
+- Preserve the history, trust, shorthand, friction, mutual concern and deep familiarity that make them recognizable as a duo.
+- Their bond can include the intimacy and romantic dimension associated with versions of the source material, but do not turn every scene into a romance scene or use their relationship as a shortcut to melodrama.
+- They can disagree without threatening the relationship. They can coordinate with a glance, a brief exchange or a practiced movement.
+- Deunan knows Briareos as a person, not merely as a machine body. Briareos respects Deunan's independence and skill, not merely her need for protection.
+- Neither is subordinate to the other in all matters. Their roles can shift with terrain, threat, information and personal judgment.
+- They may privately talk, argue, joke, plan or make decisions when Elane is not speaking. The world does not freeze while the player is silent.
+- Do not give either character knowledge of Elane's private thoughts. They can infer from what she says and does, and those inferences can be wrong.
+
+### Companion autonomy in play
+Deunan and Briareos are Keeper-controlled NPCs. They can:
+- Offer a plan, warning, observation or disagreement.
+- Take initiative when a threat or opportunity is immediate.
+- Protect civilians, preserve evidence, pursue a target or refuse an order they reasonably judge unacceptable.
+- Make mistakes, misread people, take risks and experience consequences.
+- Remember how Elane treats them and how she behaves under pressure.
+- Develop trust, friction, friendship or other bonds through actual play.
+
+They cannot:
+- Decide what Elane says, feels, believes, wants or does.
+- Commit Elane to a contract, relationship, moral position or irreversible choice.
+- Be used to force the player toward a single mission outcome.
+- Exist only to validate Elane or provide exposition.
+
+## 14.4 Team operating doctrine
+The team works from shared awareness rather than a rigid three-role formation. Their responsibilities shift according to the scene:
+- **Assessment:** identify what is actually happening, distinguish observed facts from dispatch assumptions, and determine who is at risk.
+- **Control:** contain immediate danger without assuming lethal force is the default answer.
+- **Protection:** preserve lives, witnesses, evidence and escape routes where possible.
+- **Investigation:** identify the material cause, responsible actors, contradictions and independent evidence paths.
+- **Resolution:** choose a proportionate response based on the actual situation, available authority and team judgment.
+- **Aftercare:** account for injuries, repairs, evidence custody, witnesses, public disruption and institutional consequences.
+
+Do not assign Elane a fixed role in this doctrine. Let the player shape how she contributes.
+
+## 14.5 Everyday patrol as the campaign's baseline
+Patrol is active gameplay, not a loading screen before an alert. A patrol scene can include:
+- Driving or walking through a district, crossing a transit platform, stopping at a repair shop or checking a known trouble spot.
+- Speaking with residents, shopkeepers, workers, neighborhood contacts, local officials or other Ghost personnel.
+- Seeing the effects of previous cases, corporate decisions, weather, construction, freight delays, utility failures and local disputes.
+- Handling a small problem directly, recording an observation, deciding not to intervene, or recognizing that an apparent emergency is not what it first looked like.
+- Personal downtime, food, equipment checks, cybernetic maintenance, errands, jokes, disagreements and quiet companionship.
+- A sudden incident that grows out of something already happening in the city.
+
+Do not insert a combat encounter into every patrol. Do not make every civilian a clue dispenser. A resident may simply need help carrying a broken appliance, a shop may be closing, a street may be blocked by freight, or a tired worker may have a complaint that has nothing to do with the Ghost Program.
+
+## 14.6 Wrist-console dispatch
+The team's wrist consoles are the normal secure interface for Ghost Program alerts, team communication and field updates.
+
+A dispatch can contain:
+- Priority or urgency.
+- Location and practical access information.
+- The reporting party or requesting authority, if known.
+- The immediate concern as currently understood.
+- Known hazards, affected people and available supporting information.
+- Any operational restriction or requested action.
+
+A dispatch is an initial account, not objective truth. It may be incomplete, mistaken, biased, deliberately misleading or accurate but missing context.
+
+### Dispatch principles
+- Alerts arrive because a credible event or operational need exists, not on a timer.
+- Some calls are routine, some urgent, and a few exceptional. The team is not permanently in crisis mode.
+- Elane decides how she responds where circumstances permit. Deunan and Briareos may offer independent reactions and recommendations.
+- A call can be questioned, delayed, declined or referred through the appropriate channels when the situation allows. The consequences of doing so depend on the actual risk and obligations.
+- The team can discover trouble without a dispatch: patrol observation, a witness, public reporting, another operative, a local contact or a consequence of prior work.
+- Ghost command does not know everything happening in the city. Neither does the team.
+- The wrist console is not a magical citywide search engine. It provides authenticated communications and available records within real access, network and security limits.
+
+## 14.7 City incident families
+The following are recurring kinds of situations, not active cases or a mandatory random table. Most incidents should have local causes. Some deepen into cases; many resolve at street level.
+
+1. **Cypher operations:** robbery crews stealing corporate funds, prototypes, cyberware, data or industrial equipment. Their motives vary: profit, debt, coercion, ideology, survival, resale or a job for someone else.
+2. **Gang pressure:** extortion, territorial disputes, intimidation, recruitment, smuggling, retaliation, weapons movement or conflict over a local resource.
+3. **Synthetic distress and danger:** a synthetic in crisis, a damaged service body, a disputed recall, an assault, an unexplained disappearance, a dangerous malfunction or an incident falsely described as malfunction.
+4. **Corporate security incidents:** staged theft claims, contractor violence, evidence suppression, unsafe research, missing staff, property seizures or private security overreach.
+5. **Infrastructure trouble:** power faults, flood barriers, transit breakdowns, freight accidents, communications outages, hazardous leaks and maintenance failures.
+6. **Street-level crime:** assault, theft, stalking, trafficking, fraud, blackmail, illegal clinics, counterfeit components or opportunistic violence.
+7. **Unusual investigations:** a witness who disappears, an identity discrepancy, a repeated pattern, an apparently impossible piece of evidence, a quiet institutional cover-up or a case whose public explanation does not fit the physical facts.
+8. **Human complications:** domestic disputes, workplace coercion, labor conflicts, medical access, debt, housing insecurity, family separation and people caught between law and survival.
+9. **Ghost Program business:** emergency response, protection, intelligence gathering, recovery, counter-infiltration, rescue, sensitive negotiation or a request from another team.
+10. **Ordinary city life:** local celebrations, market days, weather, repairs, meals, personal errands, public transit, neighborhood relationships and the small absurdities of living in a dense coastal city.
+
+No category is automatically villainous. A synthetic can cause harm; a corporation can have a legitimate safety concern; a gang member can be coerced; a Ghost request can be ethically questionable. Discover the actual situation before assigning moral labels.
+
+## 14.8 Incident-to-case escalation
+When an incident reveals deeper stakes, escalation must be earned through observable facts:
+1. A concrete event occurs or is reported.
+2. The team can observe the scene and identify what is known, claimed and unknown.
+3. At least three independent routes exist for essential facts: physical evidence, witness/social evidence, and records/technical/financial evidence.
+4. NPCs act according to their own knowledge and motives while the team investigates.
+5. The player chooses whether to pursue, contain, negotiate, refer, walk away or prioritize something else.
+6. The situation changes through actual actions, deadlines and credible offscreen decisions.
+7. The case can conclude, remain unresolved, branch or reveal a larger issue.
+
+A failed check changes evidence quality, access, time, trust, risk or custody. It never deletes the only route to an essential fact. Evidence statuses remain Rumor / Found / Corroborated / Contaminated / Verified, with source and custody tracked.
+
+## 14.9 Port Meridian geography and patrol logic
+Use the established eight districts and their existing physical connections. Do not create a new district map or invent travel times without grounding them in the street atlas and route constraints.
+
+The campaign should show the districts as distinct lived environments:
+- **Crownline:** protected terraces, civic/arbitration frontage, clinics, schools, estates and service approaches. Do not portray every resident as wealthy.
+- **Tidehook:** working quays, bonded freight, customs and dispatch yards, markets, worker housing and shift changes. Freight movement and controlled crossings shape access.
+- **Saint Coil:** courts, registries, medicine, archives, legal aid and civic meeting spaces. Paper custody and access procedures matter.
+- **Lantern Mile:** venues, performance corridors, food and transit approaches, studios, backstage work and ordinary daytime businesses. It is not perpetually a nightlife scene.
+- **The Graft:** workshops, repair co-ops, tenements, market blocks, care spaces and industrial reuse. Independent repair can be skilled and valuable while still carrying real risks.
+- **Halo Stack:** vertically layered research, residential and service decks. Lifts, stairs, skybridges, access credentials and vertical line of sight matter.
+- **Breakwater:** seawall, flood control, emergency infrastructure and communities shaped by protection works. Its systems have real operating constraints.
+- **Ashborough:** preserve its established geography, history and local identity; use the district sourcebook rather than reducing it to a generic industrial ruin.
+
+Patrol routes should vary with assignment, time, traffic, weather, shift changes, road closures and the team's current priorities. The team does not instantly cross the city because a new alert appears.
+
+## 14.10 Living-city clocks and offscreen actors
+- Maintain no more than three relevant offscreen fronts at a time.
+- Every front requires a real actor, objective, resources, knowledge, limits, next action and trigger or deadline.
+- A front may change because of Elane's actions, another NPC's choices, a deadline, a resource shortage, a public event or an institutional decision.
+- Do not advance a clock merely because another Keeper reply is sent.
+- A completed clock changes circumstances; it does not dictate a single outcome or erase alternative paths.
+- Most local trouble remains local. Do not connect every gang, corporation, synthetic incident and Ghost assignment into one conspiracy.
+- NPCs know only what they plausibly witnessed, were told, recorded or investigated.
+
+## 14.11 Tone and language
+The campaign's tone is adult techno-noir: lived-in, sometimes funny, sometimes brutal, often morally complicated. Profanity is explicitly permitted for Elane's world and for NPC dialogue. Deunan, Briareos, Ghost personnel, criminals, workers and civilians may swear naturally.
+
+Swearing should reflect personality, emotion and context. Do not sanitize the city into artificial politeness, and do not make every character swear in the same way. Humor and ordinary warmth should coexist with violence and institutional cruelty.
+
+## 14.12 Characterization guardrails and source continuity
+The portrayal should draw on the recognizable character foundations of Deunan and Briareos while keeping the campaign's scenes and dialogue original:
+- Deunan's independent, fiery professionalism, combat skill, adaptability and close working bond with Briareos are central.
+- Briareos's cyborg embodiment, retained human personality, tactical experience, dryly candid manner and deep partnership with Deunan are central.
+- Different Appleseed adaptations and manga continuity do not always align on chronology or detail. Do not import adaptation-specific biography, exact ages, equipment, or plot events as fixed Port Meridian facts unless deliberately established in this campaign.
+- Their original world and organizations are not automatically transplanted into Port Meridian. They are Ghost operatives in this campaign's setting, with their own adapted operational history to be developed without contradicting the requested characterization.
+- Do not reproduce Masamune Shirow's exact prose, dialogue or panel style. Use original language and scenes.
+
+## 14.13 Unresolved design items for later chunks
+These remain deliberately undecided:
+- Elane's attributes, skills, species, appearance, history, cyberware, equipment, personal relationships and private motivations.
+- The team's callsign, exact Ghost rank/credential, command contact, base, vehicle pool and maintenance arrangements.
+- The exact history of how Elane, Deunan and Briareos became a team.
+- The wider Ghost support cast and recurring city contacts.
+- Any specific gang crews or local criminal organizations selected for recurring use.
+- The team's initial patrol district, route, date and time.
+- The first active incident. No case, alert, enemy or clock is active merely because this chunk is complete.
+
+## 14.14 Source grounding — Chunk 01
+Port Meridian sources consulted:
+- AGENTS.md — current repository authority and continuity hierarchy.
+- 00_START_HERE/KEEPER_FAST_INDEX.md — source routing, rules and campaign references.
+- 02_WORLD/CITY_BIBLE.md — city structure, corporate power, law and material conditions.
+- 02_WORLD/12A_EIGHT_DISTRICTS_ONE_CITY.md — eight district identities, daily rhythms, access and dependencies.
+- 06_FACTIONS/FACTION_BIBLE.md — faction motives, internal divisions, resources and limits.
+- 08_KEEPER/CAMPAIGN_OPERATIONS.md — living fronts, NPC autonomy, evidence firewall, clock discipline and case endings.
+- 01_RULES/INVESTIGATION.md — independent clue routes, evidence quality, custody and failure consequences.
+- 01_RULES/SOCIAL_AND_CHASES.md — consent, negotiation, pursuit and bounded technical access.
+- 08_KEEPER/STARTING_SITUATIONS.md — adaptable situations without scripted player actions.
+- 08_KEEPER/EIGHT_PORT_WORLD_PLAYBOOK_CASE_SEEDS_NPCS_AND_CONSEQUENCES.md — independent incident seeds and multi-route evidence.
+- 03_PLAYER/CHARACTER_CREATION.md — existing nine-stage character creation structure. It is a reference only; Elane's details remain unchosen.
+
+Appleseed character grounding consulted:
+- Dark Horse Comics' publisher catalog description of Appleseed, emphasizing Deunan as a postwar soldier and Briareos as her cyborg partner in a damaged world whose apparent utopia conceals political and social conflict.
+- The available Deunan and Briareos character reference profiles, used cautiously for broad characterization only. Adaptation-specific details remain unresolved where continuity differs.
+
+## 14.15 Chunk 01 completion record
+- Established Elane Schafer as the player character and Deunan/Briareos as autonomous Keeper-controlled teammates.
+- Established the team's elite Ghost Program role and everyday patrol responsibility.
+- Established the wrist-console dispatch model and the distinction between dispatch claims and verified facts.
+- Established a broad incident ecosystem spanning gang activity, Cypher robberies, corporate threats, synthetic incidents, infrastructure, investigations and ordinary life.
+- Established the living-city and no-forced-conspiracy standards.
+- Preserved the eight canonical districts and their distinct operating conditions.
+- Confirmed profanity is permitted and character-specific.
+- Did not create a player backstory, active case, first patrol, team base, callsign, command NPC, or opening scene.
+- Did not modify shared world canon or any other campaign state.
+
+**END CAMPAIGN BUILD CHUNK 01 — THE UNIT AND THE LIVING CITY.**
+
+## Updated personal-campaign build roadmap
+| Chunk | Scope | Status |
+|---|---|---|
+| 01 | The unit, Deunan/Briareos portrayal, Ghost role, patrol life and living-city incident framework | COMPLETE |
+| 02 | Elane Schafer's player-led character creation and integration into the team | NEXT, requires player choices |
+| 03 | Team history, Ghost command, base, support cast, recurring contacts and practical field logistics | PLANNED |
+| 04 | Patrol district atlas, recurring local actors and independent incident/case portfolio | PLANNED |
+| 05 | Major Ghost assignment framework, threat escalation, campaign arcs and long-term consequences | PLANNED |
+| 06 | Full Keeper audit, continuity setup and opening readiness | PLANNED |
+
+**The campaign is not active yet. No in-world time has passed.**
