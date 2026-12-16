@@ -1,9 +1,11 @@
 # KEEPER FAST INDEX — tabletop reference
 
-No active campaign or designated player character is stored in this setting repository.
+**Sole active campaign on main:** [Ghost Protocol: Echo Dive — Campaign B](../09_CAMPAIGNS/GHOST_PROTOCOL_ECHO_DIVE_CAMPAIGN_MASTER.md). **Live handoff:** `09_STATE/CURRENT_CAMPAIGN_STATE.md` (read this first before continuing play). No other campaign's characters, choices or state carry into Campaign B.
 
 | Need | Primary source |
 |---|---|
+| **Campaign B master — Ghost Protocol: Echo Dive** | `09_CAMPAIGNS/GHOST_PROTOCOL_ECHO_DIVE_CAMPAIGN_MASTER.md` |
+| **Current live campaign state — read first** | `09_STATE/CURRENT_CAMPAIGN_STATE.md` |
 | **Thematic lore compendium / depth and pillars** | `00_START_HERE/WORLD_COMPENDIUM_STRUCTURE_AND_DEPTH_STANDARD.md`; `00_START_HERE/REVIEWS/EDITORIAL_FOUNDATION_REVIEW_01_09.md` |
 | **Complete eight-port world sourcebook master index** | `02_WORLD/WORLD_LORE_MASTER_INDEX_2189.md` — canonical history, cultures, economies, legal systems, playable sites and public/secret separation |
 | **World trade, governance, law, tech and culture** | `02_WORLD/global/` — government, Lifeline ships/supplies, personhood laws, cultural life, technologies, demographics and oceans |
