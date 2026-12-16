@@ -34,6 +34,18 @@ See `09_CAMPAIGNS/GHOST_PROTOCOL_ECHO_DIVE_CAMPAIGN_MASTER.md`, Section 3, for t
 - The group successfully retrieved a Ghost Operative who had remained in the Dive longer than anticipated.
 - Deunan and Briareos returned with the group.
 
+## Upcoming debrief and likely priorities
+The group is due to receive a debrief from Amanda Iris after returning from the successful recovery mission. The debrief has not yet been recorded as delivered. Approved briefing content is in Section 7 of the Campaign Master.
+
+Amanda is intended to explain the Ghost Program's evolution from the 2107 civilian resistance network into a modern covert synthetic-Hunter and protective-policing organization. The Program conducts intelligence work and corporate espionage, protects people and synthetic persons, intervenes against grave threats, may sabotage dangerous infrastructure when justified, intercepts technology whose consequences exceed defensible human need, and offers awakened synthetics sanctuary at T.A.S. Its far-future strategic ambition is to reclaim Port Meridian's self-determination from corporate domination and eventually help the other ports do the same. This is a generational horizon, not an immediate campaign order.
+
+The group's likely immediate priorities are:
+- Locate synthetic Nell.
+- Find and recover the real human Nell, whose present location and condition remain unknown.
+- Locate and recover the Egg, whose present custody and exact function remain unconfirmed.
+
+These are likely player priorities, not mandatory objectives, accepted contracts or guaranteed linked outcomes. Do not force the group to pursue them in a fixed order. Preserve independent evidence routes and allow the players to redefine their priorities.
+
 ## Deunan and Briareos
 **Deunan:** Former high-ranking military personnel within Port Meridian before the Machine War. She fought in Ashborough during the Million Machine March, twenty years before the 2189 campaign. In the postwar years, she and Briareos became police officers patrolling Port Meridian.
 
