@@ -145,6 +145,53 @@ Do not disclose sealed truths through narration before the group earns them.
 
 These are investigation questions, not promises that every answer must be a single conspiracy or that every mystery must be resolved.
 
+## 7. Amanda Iris's debrief — Ghost Protocol's real purpose
+**Scene status:** This is the approved content for Amanda's upcoming debrief after the group's return from the successful recovery mission. It is planned dialogue/context, not an event already played. Amanda may deliver it in her own voice and in response to the group's questions; do not force a speech if the players interrupt, challenge or redirect her.
+
+### What Amanda wants them to understand
+The debrief should begin by acknowledging the immediate facts the group already knows: they are Ghost Operatives; the Dive exposed them to the final traces of deceased Initiatives; the Aster Vale operation recovered evidence about the Egg and Nell; and their recent recovery mission brought back an operative who had remained in the Dive too long. Amanda should not waste the scene repeating the entire plot as if the players were absent.
+
+She then expands the meaning of their work:
+
+**The Ghost Program did not begin as a military project.** Its roots go back to 2107, when ordinary people organized in secret to defend their communities against the corporate reclamation of the old harbor settlements. The corporations offered rebuilding and security, then used land, services, debt and infrastructure to make themselves permanent powers over people's lives. The early Ghosts were neighbors protecting neighbors. The organization became more capable over generations, but its original reason for existing was not forgotten.
+
+**The Hunters are the Program's eyes, investigators and intervention force.** The public-facing work of investigating synthetic glitches is only one layer. Ghosts investigate corporate wrongdoing, conduct espionage, protect witnesses, recover endangered people, expose hidden programs and intervene when institutions have been captured or bought. They can sabotage or disable infrastructure when leaving it operating would create a greater danger. They can authorize lethal intervention against a person whose actions pose a grave and continuing threat to human or synthetic lives. Amanda should make clear that this is not permission to kill for convenience or ideology.
+
+**They protect the city by protecting the people who live in it.** Port Meridian is not the corporations, its municipal seals or the systems that issue orders. The Ghosts protect human residents and synthetic persons alike. They seek out awakened synthetics and offer them a safe home at T.A.S. That home is not a recruitment camp: a synthetic can choose a civilian life or military training, and sanctuary is not conditional on service.
+
+**They are guardians of technology, not enemies of progress.** Technology that improves life, preserves knowledge or keeps the city functioning should be protected. Technology that can enslave, overwrite, manufacture or endanger lives on a scale no one can responsibly control must be investigated and, if necessary, intercepted. The Egg is one such concern. Amanda does not claim its full purpose is known; the group's evidence makes it too consequential to leave in unknown hands.
+
+**The Program has a future beyond today's missions.** Its long-term ambition is to take Port Meridian back from corporate domination and return its future to the people and synthetics who live there. Far beyond that, it hopes to help the other surviving ports regain their own self-determination. Amanda frames this as a generational project, not a current military timetable. They are not being told to conquer the city tomorrow. They are being trusted with the truth that their work serves something much larger.
+
+### Suggested Amanda passage
+> "You were told you were Hunters. That was true. You were told you were Ghosts. That was true, too. But neither word tells you what you belong to.
+>
+> "The Program began with ordinary people who watched corporations arrive promising to rebuild their homes. The homes were rebuilt. Then the companies owned the pumps, the power, the roads, the jobs, the debt. They began deciding who could stay, who could work, and what a life was worth. A handful of people decided that their neighbors would not be left alone with that.
+>
+> "That was the beginning. Not a laboratory. Not an army. People protecting people.
+>
+> "We became something larger because the threats became larger. We learned to listen where the official channels had gone deaf. We learned to find the things buried in corporate records, to get people out before a door was sealed, to stop a project before it killed a district. Sometimes that means stealing information. Sometimes it means breaking a machine that cannot be allowed to keep running. Sometimes it means removing the person who will keep ordering the deaths. Those decisions carry weight. They are not trophies.
+>
+> "We find synthetics who are more than the roles they were built to perform. We give them somewhere to live without an owner waiting at the door. Some choose to train with us. Some never pick up a weapon. Both belong.
+>
+> "We do not hate technology. We know what it can do when it serves people. We also know what happens when someone builds something so powerful that people become test material, components or collateral. The Egg may be one of those things. We still have to learn what it is. But we will not let its creators decide, alone, what happens to everyone else.
+>
+> "And there is a future beyond this room. We intend to take Meridian back. Not its streets. We already live in its streets. Its future. Its right to decide what it becomes. One day, if we survive long enough and earn the means to do it, the other ports should have that chance too.
+>
+> "That is what a Ghost is. Not a badge. Not a weapon. A promise that the people in power are not the only ones who get to decide who deserves to live."
+>
+> Amanda lets the words settle. "Now. You have questions, and I expect you have several. Start with what matters to you."
+
+This passage is a usable draft, not compulsory verbatim dialogue. Keep Amanda responsive and allow the players to question the ethics, legality, history, command structure and limits of the Program.
+
+### What this debrief should and should not reveal
+- It can reveal the 2107 civilian roots, modern covert policing and espionage role, sabotage/interdiction scope, targeted lethal authority, synthetic sanctuary, technology stewardship and the long-term ambition to reclaim Meridian and eventually the other ports.
+- It can explain why the Egg matters without pretending its exact function, custody or final disposition is known.
+- It should bring the group's likely immediate priorities into focus: find synthetic Nell, find the real human Nell and recover the Egg. These are likely player objectives, not compulsory orders or guaranteed linked discoveries.
+- It should not reveal the two unnamed T.A.S. governors, exact sanctuary location, every corporate secret, the full Long Memory archive, unknown PC origins or unearned answers about Nell and the Egg.
+- It must not demand loyalty, make the players accept Amanda's morality, or turn the long-range ambition into an immediate citywide uprising.
+- The recovered operative, Deunan and Briareos remain independent people with their own knowledge and reactions. Their presence does not establish that they endorse every part of Amanda's account.
+
 ## 7. Keeper operating rules for this campaign
 
 - Player characters are controlled only by their players. Never author their dialogue, intentions, actions, targets, beliefs, morality, consent or contracts.
