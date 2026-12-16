@@ -13,7 +13,7 @@
 **Designation:** Campaign B  
 **Core premise:** A group of Ghost operatives were drawn into the final recorded experiences of deceased Ghost Initiatives through a dangerous neural process called the Dive. Within those Echoes, they experienced the Initiatives' final operation at Aster Vale, uncovering evidence about the Egg, its creators and synthetic Nell's human-derived origins. Their apparent deaths inside the Echoes gave way to an awakening in the physical Dive laboratory, where Anna was present in person and the dead bodies of the Initiatives they had inhabited lay nearby.
 
-This is a group campaign, not a solo Elane Schafer, Deunan Knute or Briareos Hecatonchires campaign. Those personal-campaign characters and premises are not part of Campaign B.
+This is the group's campaign. No character, relationship, plot or continuity from a separate personal campaign is imported into Campaign B.
 
 The campaign's central concerns are identity, memory, synthetic personhood, institutional secrecy, loyalty, consent, the limits of recovered memories and the consequences of what the group chooses to do with dangerous evidence. The wider city remains alive and independent; not every incident or faction is secretly connected to the Egg.
 
