@@ -306,3 +306,40 @@ The Keeper must not force the player to miss information or force them to deviat
 This is a campaign the assistant will run as Keeper and the user will play. The campaign master is a Keeper preparation and continuity document. Do not ask the player to co-author sealed truths, approve twists, select the campaign's hidden answer or read the Keeper file before play. Ask only for genuinely necessary player-character setup when it is time to begin. Until then, continue building the campaign privately in chunks and maintain the master file.
 
 **END AUTHORITATIVE ECHO DIVE CLARIFICATION.**
+
+
+---
+
+# 11. AUTHORITATIVE PLAYER DIRECTION — PERSONAL DEUNAN / BRIAREOS CAMPAIGN
+**Status:** New player direction. This section supersedes the assumption that the campaign must use Aster Vale, the Egg, Nell's origin, or the Echo Dive opening. Those elements are not mandatory for this campaign and must not be forced into it.
+
+## Campaign identity
+This is a distinct, personal Port Meridian campaign built for this user. It should be original in its operation, central mystery, antagonists, stakes, locations and history. It does not need to involve Aster Vale. Do not treat the earlier Aster Vale/Echo Dive outline as a required plot, opening, or destination. Reuse any element only if it independently earns a place in the new story and does not undermine the player's requested direction.
+
+## The two Ghost operatives
+The campaign's requested Ghost operative characters are:
+- **Deunan Knute** — from Masamune Shirow's *Appleseed*.
+- **Briareos Hecatonchires** — from Masamune Shirow's *Appleseed*.
+
+They are to be portrayed as recognizable, fully realized characters adapted into the Port Meridian setting, not as generic squad archetypes or superficial name references. Preserve their established high-level characterization and distinctive dynamic:
+- Deunan is fiercely independent, bold, instinctive, physically capable, emotionally direct, and guided by strong personal judgment. Her confidence should not become stupidity, and her compassion should not erase her edge.
+- Briareos is disciplined, observant, tactically sophisticated, measured, dryly humorous, and deeply loyal. His cyborg embodiment and combat experience should shape how he perceives and moves through the world, without reducing him to equipment or a walking weapons platform.
+- Their bond and shared history should be evident through shorthand, friction, trust, concern, disagreement, humor and coordinated action. They are individuals with their own voices, priorities, limits and agency.
+- Both can take initiative, disagree with the player, notice things the player misses, refuse reckless orders when justified, and make consequential decisions consistent with their characterization. Neither is a puppet or an exposition dispenser.
+- Do not reproduce Masamune Shirow's exact prose or panel style. Portray the characters through original dialogue and scenes, grounded in recognizable characterization rather than copying source text.
+
+## Role and continuity to settle before play
+The user has identified Deunan and Briareos as their Ghost operatives. Do not silently decide whether the user directly controls both, controls one while the other is an autonomous teammate, or has them both as Keeper-run companions alongside a separate player character. This is the one unresolved player-facing setup detail; clarify it before the first scene. Until then, prepare them as a duo with complete autonomous characterization and do not begin play.
+
+## Language and tone
+Swearing is explicitly allowed and welcome when natural to the speaker, situation and Port Meridian's established voice. Deunan, Briareos, Ghost personnel, civilians, criminals and other NPCs may swear. Do not sanitize dialogue into artificial politeness. Swearing should express character, stress, humor, anger or intimacy rather than appear mechanically in every line. Keep dialogue distinct: the two operatives should not share one generic voice.
+
+## Keeper obligations
+- The campaign is for the user to play; the assistant is Keeper. This is not a co-design exercise requiring the user to approve sealed plot truths.
+- Preserve the user's control over their player character(s), including dialogue, intentions, actions, targets, beliefs, morality, consent and decisions.
+- Give Deunan and Briareos meaningful independent agency as appropriate to the control arrangement the user chooses.
+- Build an original mission and mystery around the duo only after resolving the control arrangement. The mission must fit Port Meridian canon, physical technology, institutional logic, and evidence standards.
+- Do not assume a romance, pre-existing relationship with the user's character, or a predetermined emotional bond beyond Deunan and Briareos's own established connection.
+- Do not import Aster Vale, the Egg, Nell's human-derived construct history, or the Echo Isolation mechanic merely because they appeared in the previous draft.
+
+**END PLAYER DIRECTION — PERSONAL DEUNAN / BRIAREOS CAMPAIGN.**
