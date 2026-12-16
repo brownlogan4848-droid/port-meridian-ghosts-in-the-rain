@@ -274,3 +274,130 @@ The latest established events are the group's awakening in the physical Dive lab
 The exact current scene, player-character identities and resources, recovered operative's identity/condition, mission route and consequences, current equipment/resources, evidence custody, active clocks and immediate next decision have not been supplied in a verified campaign-state record. Do not fabricate them. Populate those fields from the next verified table checkpoint before resuming play.
 
 **This is the sole Campaign B master on `main`: _Ghost Protocol: Echo Dive_.**
+
+
+## 8. Major upcoming encounter — The Senn Extraction
+**Scene status:** Designed upcoming operation; not yet played. It follows Amanda Iris's debrief. It is a full infiltration, recovery and escape encounter for Campaign B. Player characters retain complete control of their approach, decisions, tactics and whether they accept the mission. The planned cinematic climax is the team's escape from Halo Stack's tallest tower by Ghost VTOL skyhook, if their actions carry them to that extraction point.
+
+### 8.1 Mission premise and priorities
+Amanda's terminal identifies a restricted Aster Vale holding/research site in Halo Stack: the **Aster Vale Continuity Annex**, a campaign-specific sublocation attached to the established **HS-01 Aster Vale Cognition Campus**. It is where Dr. Elara Senn is believed to be concealed. The site name and encounter details are new Campaign B scenario material, not an existing 88-Places landmark.
+
+Primary objective: locate and recover Dr. Elara Senn. Secondary objective: locate and recover the Egg if it is present and can be secured without sacrificing the primary objective. Tertiary requirements: preserve useful evidence and extract the team and Senn. Amanda's priority remains absolute in her briefing: **Senn first; Egg second.**
+
+The tracker order on synthetic Nell during the Aster Vale fight is established, but the actual injection and live signal status must follow the table's Echo record. If a live signal exists, it gives the team a current lead to Senn's holding area. If it does not, Amanda's terminal displays the last confirmed ping/partial trace or a separate intelligence lead, clearly labelled. Do not turn an order into a confirmed successful injection by narration.
+
+### 8.2 Halo Stack approach
+Halo Stack is a vertical district of research campuses, sealed residential tiers and lower support decks. Vertical distance is not horizontal movement. Public street, staffed lift, private skybridge, service stair and emergency ladder have distinct access rules. Affluent research tiers depend on a large lower-level workforce; the encounter must show both.
+
+The approach offers three broad methods, none mandatory:
+- **Public access:** arrive through the transfer concourse as visitors, contractors, clinical staff or a scheduled service. Social access and forged/borrowed credentials can work, but each has a real source, risk and scope.
+- **Service access:** approach through lower worker/service decks, deliveries, maintenance or utility corridors. This provides physical cover and access to building systems but exposes the team to staff, cameras and work schedules.
+- **Technical access:** use a nearby transit/technical connection, records trail or controlled service route to reach a less visible entry. This trades distance and time for fewer public witnesses.
+
+The team can reconnoiter, split tasks, create a diversion, recruit a source, or change the plan. No approach is preselected by Amanda.
+
+### 8.3 Continuity Annex — site layout
+Establish the following connected encounter zones before checks. Each connection is local to the Annex; do not infer that all Halo Stack buildings connect this way.
+
+1. **Lower Service Court — OPEN:** delivery vehicles, waste handling, repair crews, staff doors and loading controls. Crowds and machinery can provide concealment, but workers are witnesses with their own routines and safety concerns.
+2. **Credential Concourse — OPEN / DOOR:** visitor processing, contractor turnstiles, badge verification and a staffed reception desk. Social engineering, forged authority, observation and diversion are possible.
+3. **Clinical Transfer Corridor — DOOR:** patient/subject movement, medical carts, controlled doors and observation glass. Senn may be moved through here if the team loses the exact room lead.
+4. **Continuity Suites — DOOR:** secure holding rooms and examination spaces. This is the primary search area for Senn. The room is not automatically occupied; check current custody and transfer records.
+5. **Research Records Gallery — DOOR:** terminals, physical audit strips, access logs and staff notes. It can identify Senn's handlers, the route of any recent transfer and the Egg's last recorded location.
+6. **Cold Vault / Prototype Store — DOOR:** isolated environmental controls and secured storage. The Egg may be present, relocated, or represented only by an empty cradle and transfer evidence. Never guarantee its presence.
+7. **Utility Spine — DIFFICULT / VERTICAL:** cable galleries, service stairs, ventilation access and maintenance lifts. It offers alternate movement and evidence routes, but is hazardous and not a magic shortcut.
+8. **Upper Transfer Gantry — VERTICAL / OPEN:** a high service level that links the Annex's outer structure to the Halo Stack elevated circulation system. It becomes a key escape route if the public corridors are sealed.
+
+Solid walls block line of sight. Glass, shutters, doors, railings and machinery provide only the cover they physically offer. Mark exact connected links, vertical changes, cover and exits before any combat.
+
+### 8.4 Three independent clue routes
+**Finding Senn**
+- Physical: the tracker signal/last ping, a subject-transfer tag, a medical cart trace or a recently used holding suite.
+- People: a clinical technician, night orderly, contractor or detained witness knows a piece of the transfer routine; no single witness must know the whole truth.
+- Records: custody ledger, access history, shift assignment, environmental-control record or dispatch entry reveals the current suite or transfer destination.
+
+**Finding the Egg**
+- Physical: an empty or occupied containment cradle, specialized cooling/power connections, handling residue or a sealed transfer container.
+- People: a vault technician, records custodian or loading worker knows which team handled the prototype and when.
+- Records: inventory exception, energy draw, environmental log, transport authorization or an altered chain-of-custody entry identifies its current status or next destination.
+
+A failed check may cost time, access, privacy or evidence quality, but cannot erase the only route to Senn or the Egg. A lead can be incomplete or contaminated; preserve source and custody.
+
+### 8.5 The three hostile forces
+These are scenario-specific deployments, not proof that the three organizations share a sponsor or command structure.
+
+**Cyphers — intrusion and data theft.** A small covert intrusion crew is already working inside the district or has penetrated the Annex network. For this encounter, their role is information warfare: spoofing badges, corrupting camera views, diverting lifts, stealing records and disrupting building coordination. They want valuable data and a clean exit; they are not a uniformed assault force. They have finite access and must work through actual terminals, relays, credentials or compromised staff devices. If cornered, they may bargain, misdirect, abandon equipment or flee with partial data rather than fight to the death.
+
+**Null Guard — containment and counter-intrusion.** Null Guard is treated here as a proposed, encounter-specific specialist unit, not a fully established citywide faction. Their task is to isolate the Annex, stop unauthorized movement and prevent sensitive research from leaving. Their gear emphasizes hardened local communications, sensor discipline, signal isolation, access denial and coordinated physical containment. Their systems are robust but local and finite: a relay can be cut, a sealed door can be bypassed, a sensor can be obstructed, and a team can be separated. They are not a universal EMP field and cannot arbitrarily shut down all cyberware or technology.
+
+**Phenoms — high-value retrieval.** Use the established F15 doctrine: a four-operator black-tier recovery cell, professional weapons and armor, contracted transport, purchased camera leads and municipal dispatch silence. They are not the site's ordinary guards and do not answer to Seraph or automatically to Null Guard. Their orders and exact target must be grounded in the encounter's evidence; the default encounter pressure is that they are pursuing Senn as a high-value person and will take the Egg if it becomes an accessible secondary prize. They prefer live extraction when ordered, use lethal force against obstruction, and have finite knowledge, ammunition and time. Police do not intervene in a Phenom confrontation, but witnesses, camera traces, injuries and evidence remain.
+
+**Knowledge firewall:** Do not declare a shared sponsor, common command, or the reason each force wants Senn/the Egg without evidence. Their independent goals can bring them into the same place without making them allies.
+
+### 8.6 Escalation — how the operation breaks open
+The encounter should escalate through cause and effect, not a sudden arbitrary alarm.
+
+1. The team enters the Annex and begins locating Senn. Their method determines what security notices.
+2. The Cyphers' parallel intrusion starts affecting specific systems. A lift may be redirected, a camera loop may become unreliable, a badge may be revoked or a record may be copied. These changes have visible local causes.
+3. Null Guard identify an unauthorized breach or a data-containment failure and begin sealing routes, checking staff and moving a physical containment team toward the affected zone.
+4. The Phenoms arrive through their own surveillance and transport chain once they have enough location confidence. Their arrival is not instantaneous; show approach, vehicle or access trace and the point at which they gain a firing or interception position.
+5. The forces' incompatible priorities collide. Cyphers try to leave with data; Null Guard try to isolate the site and recover sensitive material; Phenoms push toward Senn. Crossfire, blocked doors, failing lifts and civilians trying to evacuate make the building unstable.
+
+The group can exploit this conflict, negotiate with one side, use a service route, misdirect pursuit, abandon the Egg, secure evidence or take another exit. Combat is possible, not compulsory.
+
+### 8.7 Escape route — across Halo Stack to the tallest tower
+The intended extraction point is **Crownspindle Tower**, a new campaign-specific landmark designated as the tallest tower in Halo Stack for this encounter. Its roof has a maintained Ghost skyhook rendezvous fixture concealed among legitimate high-rise maintenance equipment. It is not a public Ghost headquarters or a known public VTOL pad.
+
+The planned local route is:
+- Continuity Annex / Utility Spine.
+- Upper Transfer Gantry.
+- Halo elevated circulation and service level.
+- Skybridge 44 access or an alternate exposed maintenance connection.
+- Crownspindle Tower's service core.
+- Crownspindle rooftop skyhook point.
+
+This is the encounter's route, not a claim that every building in Halo Stack is joined by continuous skybridges. Each link must be physically established and can be closed, damaged or contested. Provide alternatives: a public circulation route with witnesses, a difficult maintenance route with hazards, or a longer service route that costs time.
+
+### 8.8 The rooftop skyhook — intended cinematic climax
+A Ghost VTOL cannot safely land on a crowded, contested corporate roof without exposing the aircraft and the extraction team. The **Skyhook** is a prearranged VTOL winch-and-capture system. On the roof, the team reaches a concealed anchor mast and secures the extraction harness/line. A Ghost VTOL makes a narrow high-altitude pass, lowers the powered capture line and winches the team clear before carrying them toward Ghost HQ. The HQ's location remains compartmentalized; do not expose its coordinates merely because the aircraft departs.
+
+The climax should be cinematic but fair:
+- The Cyphers' network disruption has made local lights, signage, lift status and roof access unreliable.
+- Null Guard are closing on the rooftop access route, attempting to prevent any sensitive person or object leaving the district.
+- The Phenoms reach a neighboring roof, gantry or skybridge and establish a real line of sight or physical pursuit, not omnipresent fire from every direction.
+- The building's local failures propagate: a lift stalls, a service bridge twists, facade panels shear away, emergency shutters slam and maintenance structures begin to fail. The collapse is caused by the accumulated sabotage, containment actions and physical damage established earlier, not by a random citywide disaster.
+- The team must reach the skyhook point, attach, protect Senn if present and decide whether to bring the Egg/evidence. The Egg may slow or complicate extraction; Amanda's priority is still Senn.
+- The VTOL's first pass is dangerous and brief. The team can help one another, use cover, clear an obstruction, create a diversion or choose who secures the harness first. Do not pre-decide who is left behind or who performs a heroic sacrifice.
+- As the team is lifted, the roof and adjacent circulation structure fail behind them. The intended image is Halo Stack dropping away beneath the aircraft as the Ghosts barely clear the collapsing tower. The escape should be earned by the team's route, timing and choices, not a free rescue that erases consequences.
+
+If the group abandons the Crownspindle route, changes the mission or secures a different extraction, follow their plan rather than forcing the rooftop finale. The skyhook is the intended set-piece, not a railroading device.
+
+### 8.9 Keeper clocks and fair pressure
+Use only clocks that are actually triggered by play. Do not tick a clock per reply.
+
+**Annex Containment (0–4):** actor: Null Guard; ticks when they confirm a breach, complete a meaningful access sweep or physically secure a route. At 2, a major corridor is restricted and staff checks intensify. At 4, the Annex is compartmentalized and remaining routes require bypass, negotiation or force. Full containment changes the situation; it does not automatically capture the team.
+
+**Cypher Network Failure (0–4):** actor: Cyphers; ticks when they gain access, compromise a relay or execute a deliberate sabotage step. At 2, selected cameras/lifts/signage become unreliable. At 4, the compromised local control layer fails in a cascading but geographically limited way, contributing to the escape hazards. It does not disable every device in Halo Stack.
+
+**Phenom Localization (0–4):** actor: Phenoms; ticks only on actual intelligence gains, verified sightings, purchased camera access or elapsed travel/recon time. At 2, the cell has a likely location and approach route. At 3, they establish an interception position. At 4, they can reach the immediate escape area. This is not automatic capture or guaranteed combat.
+
+**Structural Failure (0–4):** an environmental clock, not a villain's omniscient action. Tick only when a specific compromised support, power/pressure system, collision or containment measure causes observable physical damage. At 2, a local route becomes hazardous. At 3, one established bridge/gantry begins to fail. At 4, the rooftop access or adjacent structure becomes unstable during the finale. It does not mean the entire Halo Stack district collapses.
+
+### 8.10 Combat and encounter scaling
+Use the established Combat Fastflow v3 rules: named connected zones, true line of sight, physical cover, doors, vertical movement, two paid actions, one reaction and one free move per actor. Do not invent PC resources or roll player-owned dice. Use the four-operator Phenom cell as a maximum coherent unit in the direct pursuit beat; do not put every hostile force into one simultaneous firing line. Cyphers should be dangerous through systems and positioning, Null Guard through containment and disciplined pressure, and Phenoms through focused retrieval tactics. Give each group finite resources and clear counterplay.
+
+Scale the number of active opponents to the actual player group and their recorded capabilities. If there are multiple PCs, stage the three forces across connected zones and stagger their arrival. If the group uses stealth, social access, sabotage, deception or negotiation effectively, let those choices materially reduce or redirect the confrontation.
+
+### 8.11 Evidence, aftermath and possible outcomes
+Evidence may include a tracker log, Senn's custody records, Cypher intrusion residue, Null Guard equipment/communications, Phenom transport traces, Egg handling records and witness accounts. Track each source and custody separately. Do not infer that one faction's equipment proves another faction's sponsorship.
+
+Possible outcomes include:
+- Senn recovered, Egg recovered.
+- Senn recovered, Egg left behind or confirmed moved.
+- Senn recovered with compromised or incomplete evidence.
+- Senn not recovered, but a reliable trail to her next location is secured.
+- Egg recovered but Senn's lead is lost, which should be treated as a serious failure against Amanda's stated priority.
+- The group chooses another route, withdraws or refuses the rooftop extraction.
+
+The operation should leave lasting consequences: corporate security review, witnesses, damaged infrastructure, injuries, evidence custody, faction reactions and the group's relationship with Amanda. Do not force a citywide disaster or make every faction automatically know the team's identities.
+
