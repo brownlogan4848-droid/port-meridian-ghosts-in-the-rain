@@ -683,3 +683,29 @@ Appleseed character grounding consulted:
 | 06 | Full Keeper audit, continuity setup and opening readiness | PLANNED |
 
 **The campaign is not active yet. No in-world time has passed.**
+
+
+---
+
+# 15. ELANE SCHAFER — PLAYER-DEFINED PERSONALITY
+**Status:** Confirmed directly by player. This is established characterization, not permission for the Keeper to control Elane.
+
+The player's description of Elane Schafer:
+- **Smart:** intelligent, capable of thinking through problems and making sharp observations.
+- **Direct:** communicates plainly and does not need to wrap every point in layers of politeness.
+- **Punchy:** has bite, energy and force in her manner when the moment calls for it. This may show through quick wit, sharp remarks or decisive presence; do not assume a specific fighting style from the word alone.
+- **Courageous:** willing to face danger and difficult situations without needing to posture or prove herself.
+- **Willing:** prepared to step up and engage when something needs doing; do not convert this into automatic compliance with every order.
+- **Professional when needed:** takes the work seriously, understands when discipline and sound judgment matter, and can bring a focused operational mindset to the job.
+- **Carefree outside work:** away from duty, Elane can relax, enjoy herself, joke around and live a life beyond being a Ghost operative.
+
+## Portrayal and agency boundaries
+- This personality belongs to Elane, but the player decides how it manifests in each moment.
+- Do not write Elane's dialogue, jokes, emotional reactions, decisions, actions or internal thoughts.
+- Do not mistake carefree for careless, unintelligent or irresponsible.
+- Do not mistake courage for recklessness, willingness for obedience, or directness for cruelty.
+- Do not make her permanently punchy, sarcastic or confrontational. Her energy changes with context.
+- Allow other characters to discover these qualities through Elane's actual behavior rather than having NPCs announce them as facts.
+- Her professional and carefree sides can coexist naturally. She does not need a dramatic personality transformation every time a shift ends.
+
+**END ELANE SCHAFER PLAYER-DEFINED PERSONALITY.**
