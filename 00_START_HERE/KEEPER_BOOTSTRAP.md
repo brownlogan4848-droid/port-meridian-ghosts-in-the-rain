@@ -1,24 +1,22 @@
-# Human Keeper quick start
+# Human Keeper quick start — Campaign B
 
-This repository is a **worldbuilding sourcebook and tabletop tool kit**, not a game already in progress. Choose your own cast, party, session zero and opening scenario. No character is required.
+**Sole active campaign on `main`: [Ghost Protocol: Echo Dive](../09_CAMPAIGNS/GHOST_PROTOCOL_ECHO_DIVE_CAMPAIGN_MASTER.md).**
 
-## Before your first session
-1. Pick a district and an immediate human problem from the city bible, atlas and district files.
-2. Agree on table boundaries, tone and whether characters will be investigators, contracted specialists, citizens, fugitives or a mixed group.
-3. Use `03_PLAYER/CHARACTER_CREATION.md` and `01_RULES/CORE_3D6.md` to create characters. Nothing in the repository assigns any prewritten protagonist to a player.
-4. Select one of the fifty optional cases or write your own. Read only its dossier, the relevant faction profile and two or three world references.
-5. For mysteries, prepare three distinct evidence routes and note what each NPC actually knows.
-6. Establish three or fewer independent, grounded offscreen pressures with real motives and triggers. Do not run all fifty cases simultaneously.
-7. Open with a concrete situation and offer meaningful choices; resolve what players attempt.
+## Before continuing play
+1. Read `09_STATE/CURRENT_CAMPAIGN_STATE.md` first. It is the sole current campaign handoff.
+2. Read `09_CAMPAIGNS/GHOST_PROTOCOL_ECHO_DIVE_CAMPAIGN_MASTER.md` for established campaign history, the Echo Dive canon, NPCs, evidence boundaries and unresolved questions.
+3. Read only the 1–3 additional shared rules, world or NPC references required by the immediate scene. For combat, use `01_RULES/COMBAT_FASTFLOW_QUICK_CARD.md` and consult the full v3 rules only for disputes.
+4. Do not import any character, relationship, plot, clue, resource or outcome from another campaign. Campaign B is the only active campaign represented on `main`.
 
 ## At the table
-Describe consequences, people taking their own actions, and what characters can sense. Only ask for a check when failure matters. Let the players negotiate, sneak, investigate, retreat or fight. Make clocks advance through actions and elapsed time, not narration count. Use combat's actual zones, cover, sightlines, action budgets, wounds and ammunition.
+The human Keeper controls the city, NPCs, opposition, evidence and consequences. Each player controls their own character's dialogue, intentions, actions, targets, beliefs, morality, consent and decisions. NPCs act autonomously and possess only knowledge they could plausibly have.
+
+Keep the Echo Dive's fixed historical facts separate from recovered evidence, Anna's testimony, NPC beliefs and unresolved questions. Do not turn an alert, memory fragment or recording into proof of claims it does not establish. Preserve three independent clue routes for each central mystery. Failed checks cost quality, time or access, never the only path to a core fact.
+
+Run Port Meridian as a living city, not a mission queue. Maintain no more than three relevant offscreen fronts. Advance clocks only through meaningful actions, elapsed time, deadlines or established triggers, never merely because another Keeper reply is sent. Use the shared 3d6 rules and physical combat procedures.
 
 ## After a session
-Keep your own party's notes, relationships, equipment, acquired clues, unresolved clocks and consequences in a campaign-specific copy of `09_SESSION_TEMPLATES/SESSION_LOG_TEMPLATE.md`. **Do not replace shared setting facts with party-specific events** unless you intentionally decide to establish new world canon.
+Update **only** `09_STATE/CURRENT_CAMPAIGN_STATE.md` at the end of the session or when the Keeper explicitly requests a cross-chat checkpoint. Record exact resources, scene, evidence and custody, NPC knowledge and motives, clocks and triggers, consequences, and the next playable decision. Do not create per-turn saves or update the frozen historical snapshot.
 
-## Developing this repository with AI
-Ask for a district, faction, mystery, NPC, encounter, item, map, chapter, rulings or consistency pass. We edit sourcebooks, maintain cross-references and distinguish settled lore from proposals. We do not automatically play the game or invent party decisions.
-
-## Keeper-only information
-Dossiers and sealed lore are for you. Public handouts and PC-facing information must honor rumor, evidence, eyewitness knowledge and earned revelation.
+## Shared setting references
+The rest of this repository remains the shared Port Meridian world, rules, equipment and Keeper toolkit supporting Campaign B. Those sourcebooks are not separate campaigns and should not be removed as campaign clutter.
