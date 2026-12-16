@@ -145,114 +145,108 @@ Do not disclose sealed truths through narration before the group earns them.
 
 These are investigation questions, not promises that every answer must be a single conspiracy or that every mystery must be resolved.
 
-## 7. Amanda Iris's debrief — Ghost Protocol's real purpose
-**Scene status:** This is the approved content for Amanda's upcoming debrief after the group's return from the successful recovery mission. It is planned dialogue/context, not an event already played. Amanda may deliver it in her own voice and in response to the group's questions; do not force a speech if the players interrupt, challenge or redirect her.
+## 7. Amanda Iris's debrief — Ghost Protocol's purpose and the Senn Extraction
+**Scene status:** Upcoming player-facing debrief after the group's return from the successful Ghost Operative recovery. This section is the current approved version. Amanda can deliver the speech in her own voice, pause for questions, and respond to interruptions. It is not a cutscene that overrides player agency.
 
-### What Amanda wants them to understand
-The debrief should begin by acknowledging the immediate facts the group already knows: they are Ghost Operatives; the Dive exposed them to the final traces of deceased Initiatives; the Aster Vale operation recovered evidence about the Egg and Nell; and their recent recovery mission brought back an operative who had remained in the Dive too long. Amanda should not waste the scene repeating the entire plot as if the players were absent.
+### Keeper alignment notes
+The debrief now leads directly into Section 8, **The Senn Extraction**. Amanda's actual assignment is to infiltrate the **Aster Vale Continuity Annex**, a restricted holding/research site attached to the **HS-01 Aster Vale Cognition Campus in Halo Stack**, recover **Dr. Elara Senn first**, recover the **Egg only if doing so does not jeopardize Senn or the team**, and extract by a viable route. The intended extraction route ends at **Crownspindle Tower**, Halo Stack's tallest tower, where a concealed Ghost VTOL skyhook rendezvous can lift the team from the roof toward Ghost HQ.
 
-She then expands the meaning of their work:
+The Aster Vale tracker order is established; successful injection and live signal status are not assumed. Amanda's terminal must label the marker accurately as a live tracker location, last-known ping, partial trace or separate intelligence lead, according to the actual Echo events. The map marker is the team's best current lead, not proof that Senn remains in one room or that the Annex's complete security picture is known.
 
-**The Ghost Program did not begin as a military project.** Its roots go back to 2107, when ordinary people organized in secret to defend their communities against the corporate reclamation of the old harbor settlements. The corporations offered rebuilding and security, then used land, services, debt and infrastructure to make themselves permanent powers over people's lives. The early Ghosts were neighbors protecting neighbors. The organization became more capable over generations, but its original reason for existing was not forgotten.
+Amanda has not been established as knowing the identities, command relationships or exact motives of the three hostile forces in Section 8. Do not have her name the Cyphers, Null Guard or Phenoms as confirmed opposition unless the players have earned that intelligence elsewhere. Her briefing can explain that the site is sensitive and that the team should expect resistance without pretending she knows who will arrive or why.
 
-**The Hunters are the Program's eyes, investigators and intervention force.** The public-facing work of investigating synthetic glitches is only one layer. Ghosts investigate corporate wrongdoing, conduct espionage, protect witnesses, recover endangered people, expose hidden programs and intervene when institutions have been captured or bought. They can sabotage or disable infrastructure when leaving it operating would create a greater danger. They can authorize lethal intervention against a person whose actions pose a grave and continuing threat to human or synthetic lives. Amanda should make clear that this is not permission to kill for convenience or ideology.
+### Full player-facing debrief speech
 
-**They protect the city by protecting the people who live in it.** Port Meridian is not the corporations, its municipal seals or the systems that issue orders. The Ghosts protect human residents and synthetic persons alike. They seek out awakened synthetics and offer them a safe home at T.A.S. That home is not a recruitment camp: a synthetic can choose a civilian life or military training, and sanctuary is not conditional on service.
+Amanda waits until the group has had a moment to settle. The successful recovery is acknowledged without turning the debrief into a replay of events the players already lived. She looks over the returned Operatives, then briefly toward the people who came back with them.
 
-**They are guardians of technology, not enemies of progress.** Technology that improves life, preserves knowledge or keeps the city functioning should be protected. Technology that can enslave, overwrite, manufacture or endanger lives on a scale no one can responsibly control must be investigated and, if necessary, intercepted. The Egg is one such concern. Amanda does not claim its full purpose is known; the group's evidence makes it too consequential to leave in unknown hands.
+"First, you brought one of ours home. That matters. I know the recovery was not simple, and I know the Dive has already asked more of you than anyone should have to give. We will account for what happened to the Operative you recovered. They deserve care before they become another line in an intelligence report.
 
-**The Program has a future beyond today's missions.** Its long-term ambition is to take Port Meridian back from corporate domination and return its future to the people and synthetics who live there. Far beyond that, it hopes to help the other surviving ports regain their own self-determination. Amanda frames this as a generational project, not a current military timetable. They are not being told to conquer the city tomorrow. They are being trusted with the truth that their work serves something much larger.
+"But I didn't ask you here just to congratulate you.
 
-### The Aster Vale tracker and the new operation
+"You were told you were Hunters. That was true. You were told you were Ghosts. That was true, too. Neither word tells you what you belong to, or why this organization exists.
 
-This is the immediate operational turn in the debrief, not merely background exposition.
+"The Program began in 2107. Not as an army. Not as a laboratory. It began with ordinary people protecting their neighbors.
 
-Amanda brings up the Aster Vale engagement and specifically recalls the moment synthetic Nell was given the order to inject Dr. Elara Senn with a tracking device. She makes clear that this was not a random detail in the chaos: the purpose was to give the Ghosts a way to locate Senn after the operation.
+"During the reclamation years, corporations arrived promising to rebuild the old harbor communities. They did rebuild them. Then they acquired the pumps, the power, the roads, the housing, the jobs and the debt. The systems people needed to live became the systems that decided what their lives were worth. A handful of people understood what was happening and organized quietly to keep their communities from being swallowed whole.
 
-**Continuity safeguard:** The order being issued is established. Whether Nell successfully administered the tracker, whether it remained attached, and whether its signal is still live must match the actual events and player decisions in the Echo. Do not silently convert an order into a successful injection if the table did not establish that outcome. The terminal can display the resulting tracker location if placement and signal were successful; otherwise Amanda must identify the displayed location as a last-known ping, partial trace or independently obtained lead, and explain the limitation.
+"That was the first Ghost network. People protecting people.
 
-Amanda turns a terminal toward the group. The display resolves into a Port Meridian map and an intelligence file for **Dr. Elara Senn**. A marked site identifies where Senn is currently believed to be concealed. The display should show the location clearly enough for the group to understand that this is a real infiltration target, while the exact facility name, district and physical layout remain to be fixed by the Keeper before play rather than improvised inconsistently. The site is a holding location, not proof of who controls it, how many guards are present, or what Senn's current condition is.
+"We changed because the threats changed. Over generations we built intelligence networks, safe routes, technical capability and the means to intervene when the institutions meant to protect the city stopped doing their jobs. The Machine War changed the stakes again. Human survival, synthetic personhood and corporate power became impossible to separate. We became more capable, but the reason we began did not change.
 
-Amanda explains the assignment plainly:
-- Infiltrate the site and reach Dr. Elara Senn.
-- Find and secure Senn. She is the first priority.
-- Search for the Egg and recover it if the opportunity is there, without allowing the secondary objective to compromise the primary one.
-- Extract the team and any recovered person or evidence by a viable route.
+"Our Hunters are the eyes and hands of that work. The reports you hear about synthetic glitches are one layer of it. We investigate disappearances, hidden research, corporate abuse and threats that official channels ignore or actively conceal. We collect intelligence. We conduct surveillance and espionage. We protect witnesses. We get people out of places they were never meant to leave.
 
-If the objectives conflict, Amanda is explicit: **Dr. Senn comes first. The Egg comes second.** The Egg matters enormously, but the doctor is the lead to something Amanda cannot treat as another piece of technology.
+"Sometimes we have to stop a system before it hurts people. That can mean stealing records, disabling equipment, sabotaging a project or destroying infrastructure that presents a grave enough danger. Sometimes a person is the continuing danger, and lethal intervention becomes necessary. None of that is a license to kill because someone is inconvenient, wealthy, political or disliked. Every intervention has consequences. We can be wrong. We can cause harm even when our reasons are sound. We have to know the difference between evidence and suspicion, and between a threat and someone who simply disagrees with us.
 
-### Amanda's personal stake — the human Nell
+"We protect the people who live in this city. Human and synthetic. Port Meridian is not its corporate seals, its contracts or the people who issue orders from protected floors. It is the people who wake up here, work here, raise families here and try to survive here.
 
-Amanda reveals that the real, human Nell is her daughter. Nell was taken sixteen years ago. Amanda believes Dr. Senn knows where her daughter is being kept, or possesses information that can lead directly to the people and place holding her. Amanda does not claim that Senn will necessarily cooperate, that she knows the daughter's present condition, or that locating Senn guarantees finding Nell. This is Amanda's informed belief and personal reason for putting Senn first, not proof of the human Nell's current whereabouts or survival.
+"That is why we look for synthetics who are more than the functions they were built to perform. When someone has begun to live as a person, we offer them sanctuary at T.A.S. A home. A community. Not a barracks with a nicer name. Some choose to train with us. Some choose a civilian life and never carry a weapon. Both choices are theirs, and both mean they belong.
 
-This is a major disclosure. Do not have Amanda casually fold it into the general institutional speech. Let the room register the change in stakes. She has been speaking as the Program's director; now the group understands that the mission is also about her missing child. She remains capable of command and judgment, but the personal cost is visible. Do not decide how the player characters react, whether they sympathize, trust her, accept the mission or challenge the priority.
+"We are not enemies of technology. We depend on it. This city would not survive without it. We protect the things that preserve life, knowledge and independence. But technology can also become a means of ownership. It can overwrite a person's identity, turn people into research material, or concentrate so much power in so few hands that nobody else gets a choice. When something crosses that line, we investigate it. If the danger is real, we keep it from being used against everyone else.
 
-### Suggested operational dialogue
+"That is why the Egg matters. What you recovered from Aster Vale gives us reasons to take it seriously. It does not give us every answer. We do not yet have a complete account of what it can do, what it was built to become or who ultimately intended to control it. I will not pretend otherwise. We have to learn what it is before anyone gets to decide its future for the rest of us.
 
-After the wider explanation of the Ghost Program, Amanda brings up the Aster Vale recording and the tracker order.
+"And there is a future beyond the missions in front of us. We intend to take Meridian back. Not its streets. We already live in its streets. Its future. Its ability to decide what it becomes, without corporations holding the city's survival hostage. Beyond Meridian, the other surviving ports deserve that same chance. That is a generational ambition, not an order to start a war tomorrow. We have a great deal to learn, build and earn before such a future is possible.
 
-> "There is one part of Aster Vale we need to act on. In the middle of that fight, Nell was ordered to put a tracker on Elara Senn. That order mattered. It was our chance to keep the doctor from disappearing into whatever network protected that facility."
->
-> Amanda turns the terminal around. A map of Port Meridian opens. One location is marked, with Senn's file beside it.
->
-> "This is where she's being kept. The signal gives us a place to start. We don't know everything waiting inside, and I won't pretend we do. We know enough to move."
->
-> She enlarges the site marker.
->
-> "We go in. We find Senn. We get her out. If the Egg is there and we can take it without losing the doctor or the team, we take it. But if you have to choose, you choose Senn. The doctor comes first. The Egg comes second."
->
-> Amanda pauses before continuing.
->
-> "Because Senn may know where they're keeping the real Nell."
->
-> Her expression tightens.
->
-> "The human Nell is my daughter. She was taken sixteen years ago. The synthetic Nell you met was built from a construct derived from her. I believe Elara Senn knows where my daughter is. Maybe she knows who has her. Maybe she knows what they've done to her. I don't know which. I won't lie to you and pretend I do."
->
-> "I am asking you to bring me the doctor. The Egg is important. Nell is not an asset, and neither is Senn. But if we lose the chance to reach my daughter because we chose a machine over the person who may know where she is, I will not be able to justify that."
->
-> Amanda leaves the map on the screen. "That's the operation. Ask me what you need to ask. Then decide what you are willing to do."
+"That is what a Ghost is. Not a badge. Not a weapon. A promise that the people in power are not the only ones who get to decide who deserves to live."
 
-This passage is a draft, not mandatory verbatim dialogue. Amanda must answer questions within her actual knowledge, distinguish evidence from belief, and allow the group to negotiate, refuse, alter the plan or pursue another approach.
+Amanda lets the silence sit for a moment. Then her expression changes. The institutional distance is still there, but it no longer hides the personal weight behind what comes next.
 
-### Operational and knowledge boundaries
-- The tracker order is established; successful placement and current signal status must follow the actual Echo outcome.
-- The terminal's marked location establishes Amanda's current lead on Senn, not the site's full security picture, ownership, command chain or every occupant.
-- Amanda's belief that Senn can lead them to human Nell is not proof that Senn knows, will tell them, or that the daughter is at the same location.
-- The human Nell being Amanda's daughter and having been taken sixteen years ago are now Keeper-established campaign truths. Amanda may disclose them in this debrief.
-- Do not imply synthetic Nell is the same person as Amanda's daughter. She is a distinct synthetic person whose construct was derived from the human Nell.
-- The primary objective is Dr. Senn; the secondary objective is the Egg. The group retains agency over tactics, consent, risk, extraction and whether to accept the assignment.
-- Do not invent the target site's exact name, district, floor plan, guard count, sponsor, security systems or current Senn condition until established for play.
-- The mission is an infiltration and recovery operation, not an automatic combat encounter. Social access, stealth, deception, surveillance, negotiation, alternate entry and withdrawal remain viable.
+"Now I need to tell you why I brought you here. And why this next operation matters."
 
-### Suggested Amanda passage
-> "You were told you were Hunters. That was true. You were told you were Ghosts. That was true, too. But neither word tells you what you belong to.
->
-> "The Program began with ordinary people who watched corporations arrive promising to rebuild their homes. The homes were rebuilt. Then the companies owned the pumps, the power, the roads, the jobs, the debt. They began deciding who could stay, who could work, and what a life was worth. A handful of people decided that their neighbors would not be left alone with that.
->
-> "That was the beginning. Not a laboratory. Not an army. People protecting people.
->
-> "We became something larger because the threats became larger. We learned to listen where the official channels had gone deaf. We learned to find the things buried in corporate records, to get people out before a door was sealed, to stop a project before it killed a district. Sometimes that means stealing information. Sometimes it means breaking a machine that cannot be allowed to keep running. Sometimes it means removing the person who will keep ordering the deaths. Those decisions carry weight. They are not trophies.
->
-> "We find synthetics who are more than the roles they were built to perform. We give them somewhere to live without an owner waiting at the door. Some choose to train with us. Some never pick up a weapon. Both belong.
->
-> "We do not hate technology. We know what it can do when it serves people. We also know what happens when someone builds something so powerful that people become test material, components or collateral. The Egg may be one of those things. We still have to learn what it is. But we will not let its creators decide, alone, what happens to everyone else.
->
-> "And there is a future beyond this room. We intend to take Meridian back. Not its streets. We already live in its streets. Its future. Its right to decide what it becomes. One day, if we survive long enough and earn the means to do it, the other ports should have that chance too.
->
-> "That is what a Ghost is. Not a badge. Not a weapon. A promise that the people in power are not the only ones who get to decide who deserves to live."
->
-> Amanda lets the words settle. "Now. You have questions, and I expect you have several. Start with what matters to you."
+She turns her terminal toward the group. A map of Port Meridian resolves across the display. Halo Stack is highlighted, followed by a marked site attached to the HS-01 Aster Vale Cognition Campus.
 
-This passage is a usable draft, not compulsory verbatim dialogue. Keep Amanda responsive and allow the players to question the ethics, legality, history, command structure and limits of the Program.
+"This is the Aster Vale Continuity Annex. It is a restricted holding and research site. Our current intelligence places Dr. Elara Senn here, or gives us a trail that leads here. The distinction matters. We have a lead, not a complete picture of what is inside."
 
-### What this debrief should and should not reveal
-- It can reveal the 2107 civilian roots, modern covert policing and espionage role, sabotage/interdiction scope, targeted lethal authority, synthetic sanctuary, technology stewardship and the long-term ambition to reclaim Meridian and eventually the other ports.
-- It can explain why the Egg matters without pretending its exact function, custody or final disposition is known.
-- It should bring the group's likely immediate priorities into focus: find synthetic Nell, find the real human Nell and recover the Egg. These are likely player objectives, not compulsory orders or guaranteed linked discoveries.
-- It should not reveal the two unnamed T.A.S. governors, exact sanctuary location, every corporate secret, the full Long Memory archive, unknown PC origins or unearned answers about Nell and the Egg.
-- It must not demand loyalty, make the players accept Amanda's morality, or turn the long-range ambition into an immediate citywide uprising.
-- The recovered operative, Deunan and Briareos remain independent people with their own knowledge and reactions. Their presence does not establish that they endorse every part of Amanda's account.
+She brings up Senn's file.
+
+"During the Aster Vale operation, synthetic Nell was given an order to place a tracking device on Senn. We intended to use it to find her after the engagement. I have checked what we recovered. If the device was successfully placed and is still transmitting, this marker is its live location. If the signal was lost, what you're seeing is the last confirmed ping or the best surviving trace. I won't dress up an old signal as a current one. Either way, this is the strongest lead we have."
+
+Amanda enlarges the Annex marker.
+
+"Your first objective is Dr. Elara Senn. Find her. Secure her. Bring her out alive if that remains possible. The Egg is the second objective. If it is still there, and you can recover it without sacrificing Senn or the team, take it. If those objectives come into conflict, you leave the Egg. Senn comes first. The Egg comes second.
+
+"I want you to understand that before you enter that building. We are not going to lose the person who may answer the most important question we have because we became distracted by the thing she may have helped create."
+
+She looks away from the map for the first time.
+
+"The real, human Nell is my daughter. She was taken sixteen years ago."
+
+Amanda does not rush the next words.
+
+"The synthetic Nell you met is a separate person. Her construct was derived from the human Nell. That connection does not make them the same person, and it does not make synthetic Nell a replacement for my daughter. Both of them matter. Both deserve to be treated as people.
+
+"I believe Elara Senn knows where my daughter is being held, or knows who can lead us to her. The recording you recovered gives me reason to believe Senn was close enough to the research to know more than she has told us. But I do not know whether she has the location. I do not know what she will say. I do not know what condition my daughter is in. I will not turn what I hope is true into something I claim to know."
+
+Amanda returns to the map.
+
+"The Annex is inside Halo Stack. You have more than one way to approach it. You can study the public access, work through the service levels, or find a technical route in. I am not choosing your entry for you. I want a plan that gets you to Senn and gives you a way back out. Do not mistake the first door you find for the only door in the building.
+
+"Once you have what you came for, the intended extraction route takes you across Halo Stack to Crownspindle Tower. It is the tallest tower in the district. There is a concealed Ghost skyhook rendezvous on its roof, disguised among the tower's legitimate maintenance equipment. A VTOL will make a high-altitude pass, lower the capture line and lift you clear. It is not a public landing pad, and the aircraft cannot sit above a contested roof waiting for you. You will have a narrow window to reach the anchor and secure the line.
+
+"That route is our planned extraction, not a promise that the city will politely keep it open. The Annex, the connecting structures and the tower are real places with real access controls. If your route changes, adapt. If the skyhook becomes impossible, find another way to keep the team and Senn alive. I would rather bring you home by a route I did not plan than lose you trying to follow one I did.
+
+"We do not have a complete picture of the site's security or everyone who may take an interest in what is inside. Expect resistance. Expect information to be incomplete. Do not assume every person in the building is your enemy, and do not assume every system is telling you the truth. Verify what you can. Keep track of where Senn is, where the Egg was last recorded and what evidence you can actually carry out.
+
+"Your priorities are clear. Senn first. The Egg second. The team comes home.
+
+"I am asking you to bring me the doctor. Not because she is a key, not because she is a piece of equipment, and not because I believe she belongs to us. She is a person who may know where another person has been taken. We need to find out what she knows, and she deserves the chance to answer for herself.
+
+"I have told you what this organization is, what we are trying to protect, and what this mission means to me. You do not owe me blind loyalty. Ask what you need to ask. Challenge the plan. Tell me what you think we have missed. Then decide how you want to approach it."
+
+Amanda leaves the map open. The Annex marker remains beside Senn's file; farther across Halo Stack, Crownspindle Tower is marked as the planned extraction point.
+
+### Amanda's knowledge and delivery boundaries
+- The successful recovery of the Ghost Operative is established; do not invent the Operative's identity, condition, account or findings in Amanda's speech.
+- The 2107 civilian roots, modern covert protective-policing role, intelligence and espionage work, justified sabotage/interdiction, limited targeted lethal authority, T.A.S. sanctuary, technology stewardship and long-term self-determination ambition are established Program truths.
+- Amanda may explain institutional policy and her own understanding, but must not disclose the two unnamed T.A.S. governors, every safehouse, the full Long Memory, unknown PC origins or unrelated corporate secrets.
+- The human Nell being Amanda's daughter and having been taken sixteen years ago are Keeper-established truths. Synthetic Nell is a distinct person whose construct was derived from the human Nell.
+- Amanda believes Senn can lead them to the human Nell. That belief is not proof that Senn knows, will cooperate, or that the human Nell's location or condition is confirmed.
+- The tracker order is established; successful placement and live signal status must match the actual Echo actions. The terminal marker must be labelled as live, last-known, partial or independently sourced as appropriate.
+- The Continuity Annex is the target established in Section 8. It is attached to HS-01 Aster Vale Cognition Campus in Halo Stack. Crownspindle Tower is the intended roof skyhook extraction point and is the tallest tower in Halo Stack for this encounter.
+- Amanda does not identify the Cyphers, Null Guard or Phenoms as a coordinated force or claim their motives without earned intelligence. The three forces have independent objectives in the encounter.
+- The mission is an infiltration and recovery operation, not an automatic combat encounter. Public access, service access, technical entry, surveillance, negotiation, stealth, deception, diversion, withdrawal and alternate extraction remain viable.
+- **Priority:** recover Senn first. Recover the Egg only if feasible without sacrificing Senn or the team. Preserve useful evidence and bring the team home.
+- This speech is a playable briefing, not a contract imposed on the players. They may question, negotiate, refuse, redesign or pursue a different priority.
 
 ## 7. Keeper operating rules for this campaign
 
