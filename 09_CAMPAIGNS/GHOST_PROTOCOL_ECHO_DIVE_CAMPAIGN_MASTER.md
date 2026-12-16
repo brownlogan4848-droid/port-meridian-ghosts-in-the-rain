@@ -66,6 +66,8 @@ The following is the group's established history, recorded in sequence. It is no
 12. **The Egg and Elara Senn:** The group located the Egg and encountered Dr. Elara Senn. They found a recording explaining that synthetic Nell had been built from a construct derived from a real human Nell. The human subject had been taken and researched for more than sixteen years, with researchers repeatedly updating the construct using information from her development.
 13. **The final stand:** The operation culminated in a desperate stand against a large Phenom force. The group was overwhelmed and the player characters were shot down. Nell was still fighting and sustained multiple hits before the perspective faded to black. Preserve this as the experienced end of the Echo sequence, not proof that the players' real bodies died.
 14. **The laboratory reveal:** The group awoke in the physical Dive laboratory, saw Anna in person, saw the dead bodies of the Initiatives they had inhabited and traced the neural connections back to their own stations. Anna explained the Ghost Operative / Dive situation described above.
+15. **Back into Port Meridian:** After being awake in the physical world for a period, the group was sent back out into Port Meridian on a recovery operation. A Ghost Operative had remained inside the Dive longer than anticipated. The group successfully retrieved the stranded operative and returned.
+16. **Deunan and Briareos return with the group:** The group also brought Deunan and Briareos back with them. They are now part of the present Campaign B continuity. Their shared history reaches back to the Million Machine March in Ashborough during the Machine War, twenty years before the 2189 campaign. Deunan was then high-ranking military personnel within Port Meridian; Briareos was an older military-pattern synthetic built for war. They fought alongside one another and have remained together ever since. In the years after the war, they both became police officers patrolling Port Meridian. There are rumors or speculation that they may have travelled to other port cities, but no such journey is confirmed.
 
 ### Chronology boundaries
 
@@ -90,6 +92,15 @@ The Ghost Program director who gave the group partial information about Nell, la
 
 ### Anna
 Previously familiar to the group as an AI voice, physically present in the Dive laboratory after the awakening. Anna is an important source of explanation, but her knowledge is bounded. Separate what she directly observed, what the facility records show, what she infers and what she does not know.
+
+### Deunan
+A former high-ranking military figure within Port Meridian before and during the Machine War. Deunan fought in Ashborough during the event remembered as the **Million Machine March**, twenty years before the 2189 campaign. In the postwar years, Deunan and Briareos entered police service and patrolled Port Meridian together. Deunan and Briareos have remained together since their wartime service. Deunan is an autonomous NPC with her own judgment, loyalties, memories and limits; do not reduce her to Briareos's handler or assume her current rank, legal status, authority or precise wartime command history beyond what is established here.
+
+### Briareos
+An older-generation synthetic with a military and war-oriented design, dating from the era of the Machine War. Briareos fought alongside Deunan in Ashborough during the Million Machine March and has remained with her ever since. The pair later served as police officers patrolling Port Meridian. His older military construction is a meaningful part of his physical and historical identity, but it does not by itself establish his wartime faction, every action he took, his present capabilities, or his beliefs about synthetic personhood. Briareos is autonomous, not equipment or an extension of Deunan.
+
+### Deunan and Briareos — shared history
+Their bond predates their police careers and is rooted in surviving the Ashborough fighting together. The Million Machine March is a named wartime event in their history, not a claim that every synthetic participated in one unified uprising or that the global war had a single command structure. The established history is that older machines revolted and threatened Ashborough during the event, and Deunan and Briareos fought together in its defense. The exact operation, unit affiliations, casualties, specific actions and full event chronology remain open for future development. Stories that the pair travelled to other port cities remain unverified speculation; do not present them as fact or use them to establish the existence or details of any particular journey.
 
 ### Phenoms
 An elite retrieval force with real organization, logistics, finite intelligence and physical limits. Their operations can be lethal, but they are not omniscient or invulnerable. Track their actual orders, resources, knowledge and evidence. Do not assume every Phenom action shares one sponsor or purpose unless the group earns that connection.
@@ -149,8 +160,8 @@ These are investigation questions, not promises that every answer must be a sing
 
 ## 8. Current continuity handoff
 
-The last consolidated event is the group's awakening in the physical Dive laboratory and Anna's explanation. This is the latest campaign position established in the material used to build this master.
+The latest established events are the group's awakening in the physical Dive laboratory, their successful recovery of a Ghost Operative who had remained in the Dive longer than anticipated, and their return to Port Meridian with Deunan and Briareos. The group has been awake for a period before the recovery mission. Exact scene details, the recovered operative's identity and condition, and the present location/condition of Deunan and Briareos beyond their return with the group must be established from play.
 
-The exact live scene, character sheets, player-character identities, current HP/ammunition/credits, carried equipment, active clocks, evidence custody and immediate next decision have not been supplied in a verified campaign-state record. Do not fabricate them. Populate those fields from the next verified table checkpoint before resuming play.
+The exact current scene, player-character identities and resources, recovered operative's identity/condition, mission route and consequences, current equipment/resources, evidence custody, active clocks and immediate next decision have not been supplied in a verified campaign-state record. Do not fabricate them. Populate those fields from the next verified table checkpoint before resuming play.
 
 **This is the sole Campaign B master on `main`: _Ghost Protocol: Echo Dive_.**
