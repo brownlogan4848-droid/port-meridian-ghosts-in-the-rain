@@ -676,7 +676,7 @@ Appleseed character grounding consulted:
 | Chunk | Scope | Status |
 |---|---|---|
 | 01 | The unit, Deunan/Briareos portrayal, Ghost role, patrol life and living-city incident framework | COMPLETE |
-| 02 | Elane Schafer's player-led character creation and integration into the team | NEXT, requires player choices |
+| 02 | Elane Schafer's character creation and initial Ghost operative build | COMPLETE; exact team history remains for Chunk 03 |
 | 03 | Team history, Ghost command, base, support cast, recurring contacts and practical field logistics | PLANNED |
 | 04 | Patrol district atlas, recurring local actors and independent incident/case portfolio | PLANNED |
 | 05 | Major Ghost assignment framework, threat escalation, campaign arcs and long-term consequences | PLANNED |
