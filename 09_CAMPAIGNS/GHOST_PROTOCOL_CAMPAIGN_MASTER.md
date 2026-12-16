@@ -248,3 +248,61 @@ Primary sources consulted:
 - The campaign's deepest revelation and final moral architecture. These will be designed after the causal foundations are complete, not improvised as a last-minute twist.
 
 **END CHUNK 01 — DO NOT BEGIN PLAY UNTIL THE PLAYER CHOOSES TO START.**
+
+
+---
+
+# 10. AUTHORITATIVE CLARIFICATION — THE ECHO DIVE OPENING
+**Status:** PLAYER CLARIFICATION ACCEPTED. This section supersedes any conflicting description in Sections 0, 3 and 8. The Keeper runs this campaign for the user as the player. This is not a co-design exercise and the player is not expected to know or approve sealed campaign truths.
+
+## The actual operation: Aster Vale
+The opening mission is an intelligence-gathering infiltration of **Aster Vale**, not simply a retrieval mission. The original Ghost initiatives entered Aster Vale to:
+- Infiltrate the facility and map what they could.
+- Gather information about the Egg.
+- Identify who was running the Egg program.
+- Learn what they could about the research, personnel, procedures and purpose.
+- Preserve and extract as much intelligence as possible.
+
+The original Ghost initiatives were already dead by the time the player entered their experiences. The player is not inhabiting a living operative who might survive the mission. They are jacking into the last remaining traces of the dead operatives' Echoes — the residual imprint of their final experiences, sometimes described in-world as their Echo or soul-trace. The Dive reconstructs and presents those final moments as an embodied experience. The player can make decisions within that experience and meaningfully affect what intelligence they recover, what evidence they notice, and how much of the final record they can access.
+
+**The original initiatives' deaths are fixed historical events.** The player is reliving their final moments, not changing the original outcome. The purpose is intelligence recovery, not saving the dead operatives.
+
+## The critical danger: Diving Deep
+The Dive has a dangerous failure mode known as **Diving Deep**. The experience contains a navigable, embodied Echo of a dead operative. The player must remain sufficiently aligned with the residual structure and final sequence of that Echo. Substantial deviation can cause the player's own true Echo — their living consciousness/identity imprint — to begin transferring into the dead body associated with the Echo being inhabited.
+
+This is not ordinary disorientation, a harmless simulation glitch or merely losing the mission. It is a progressive transfer of the player's own Echo into the dead operative's body. If the transfer completes and the player's Echo becomes fully isolated in that dead body, the player has undergone **Echo Isolation**: they have effectively died twice, with their true Echo stranded in a corpse. This is a genuine lethal risk to the player character, not a scripted illusion.
+
+### Keeper handling of Dive alignment
+- The player must receive fair, observable warning before a dangerous deviation becomes irreversible.
+- Early warning signs include vision static, sensory discontinuities, repeated or misaligned scene details, familiar voices breaking through the Echo, and the growing sense that something outside the remembered experience is trying to reach the diver.
+- Anna's voice may intrude or break through the Echo at meaningful moments. These intrusions are clues and warnings, not arbitrary exposition.
+- The experience should naturally and repeatedly steer the player toward Aster Vale and the original initiatives' final sequence. The direction is discoverable through environmental and narrative evidence, not a forced character action.
+- The player retains agency. They may investigate anomalies, test boundaries or deliberately deviate. The Keeper must respond honestly to those choices and escalate the danger according to what the player actually does.
+- A minor deviation does not instantly cause Echo Isolation. Track progressive depth/transfer risk and communicate increasingly unmistakable symptoms as danger grows.
+- Never conceal the risk behind an unavoidable gotcha. The player must have meaningful opportunities to recognize the danger, retreat toward the Echo's stable sequence or accept the risk knowingly.
+- If the player deliberately pushes deeper despite warnings, the consequences are real. Do not secretly reset the danger to preserve a planned reveal.
+
+## The awakening and revelation
+The planned reveal is that the player has been experiencing the last moments of dead Ghost initiatives through their Echo traces. The player awakens in the physical Dive laboratory. Anna, previously familiar only as an AI voice during the experience, is physically present before them. The player can see the dead body of the initiative whose Echo they inhabited, with the neural/Dive connections leading to the player's own station. The player's understanding of the preceding experience should assemble through their own observation and Anna's bounded explanation.
+
+The awakening must establish:
+- The player characters are living Ghost operatives.
+- The prior experience was an Echo Dive into the final traces of deceased Ghost initiatives.
+- The original Aster Vale mission was an intelligence operation.
+- The information recovered during the Dive is real intelligence sourced from the dead initiatives' final experiences, with evidentiary quality depending on what the player actually discovered and corroborated.
+- Anna has a physical presence in the laboratory, despite previously being heard as an AI assistant.
+- The player's survival of the Dive is extraordinary according to the information Anna and the facility can actually verify. Do not overstate this as an absolute world-wide first unless established evidence supports that claim.
+
+The player's awakening does not automatically prove every interpretation of the Echo, every memory fragment, every Nell-related conclusion or every Egg-related hypothesis. Keep observation, recovered evidence, corroboration and unknowns separate.
+
+## Fixed opening canon versus player-dependent outcomes
+**Fixed:** The original initiatives died at Aster Vale; the player entered their final Echo traces; Aster Vale and the Egg program were the intelligence targets; Diving Deep and Echo Isolation are real dangers; the awakening and Anna's physical presence are the intended major opening reveal.
+
+**Player-dependent:** Which clues were noticed, which records or conversations were accessed, how much intelligence was recovered, what was corroborated, how close the player came to Echo Isolation, what they did when anomalies appeared, and what they believe after awakening.
+
+The Keeper must not force the player to miss information or force them to deviate. The opening's emotional impact comes from the player's gradual recognition of the truth, the danger of going too deep, and the amount of intelligence they personally manage to bring back.
+
+## Keeper/player role correction
+This is a campaign the assistant will run as Keeper and the user will play. The campaign master is a Keeper preparation and continuity document. Do not ask the player to co-author sealed truths, approve twists, select the campaign's hidden answer or read the Keeper file before play. Ask only for genuinely necessary player-character setup when it is time to begin. Until then, continue building the campaign privately in chunks and maintain the master file.
+
+**END AUTHORITATIVE ECHO DIVE CLARIFICATION.**
