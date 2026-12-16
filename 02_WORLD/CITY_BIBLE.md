@@ -2,7 +2,7 @@
 
 **Chronological foundation:** [Five-chapter world history](history/00_CHRONOLOGICAL_HISTORY_INDEX.md): [I](history/01_THE_REACH_BEFORE_THE_WALLS.md) (before 2106), [II](history/02_THE_HOLDS_AND_THE_CHARTER.md) (2106–2141), [III](history/03_THE_CORPORATE_HARBOR_AND_SYNTHETIC_AGE.md) (2142–2168), [IV](history/04_THE_GLOBAL_MACHINE_WAR_AND_THE_PORT_COMPACT.md) (2169–2175), [V](history/05_LIFE_BEHIND_THE_WALLS_AND_THE_RISING.md) (2176–2189). Chapters include Keeper-only information where marked. [Global eight-port atlas](EIGHT_PORT_CITIES_WORLD_ATLAS_2189.md).
 
-> **Keeper guidance:** Use `08_KEEPER/CAMPAIGN_OPERATIONS.md` for open cases, NPC motives, the secret/rumor firewall and independent tabletop notes. No campaign is active in this repository.
+> **Keeper guidance:** The active group campaign is [Ghost Protocol: Echo Dive — Campaign B](../09_CAMPAIGNS/GHOST_PROTOCOL_ECHO_DIVE_CAMPAIGN_MASTER.md). Use `08_KEEPER/CAMPAIGN_OPERATIONS.md` for open cases, NPC motives, the secret/rumor firewall and independent tabletop procedures. Shared city canon remains separate from campaign-specific events.
 
 ## The sentence the city will never print
 **Port Meridian was built to survive an ocean, and learned to survive by making people disposable.** The people assigned personhood by law and the people denied personhood by law breathe the same fouled air, wait through the same blackouts, and learn the same terror when something breaks down. The city's central obscenity is that an android's suffering is useful evidence in a service dispute, but not a crime against a person.
